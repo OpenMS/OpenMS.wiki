@@ -1,6 +1,4 @@
-## HowTo: Write Commit Messages
-
-Based on the work of the [http://trac.seqan.de/wiki/HowTo/WriteCommitMessages SeqAn project].
+Based on the work of the [SeqAn project](http://trac.seqan.de/wiki/HowTo/WriteCommitMessages).
 
 ### Format
 
