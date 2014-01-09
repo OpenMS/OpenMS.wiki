@@ -1,0 +1,5 @@
+= Quality Control =
+
+ * The ''LC-MS Quality Control'' script allows to assess the overall quality of raw LC-MS dataset. It generates a short PDF report with meta data, general statistics, TIC and a simple search. [http://open-ms.svn.sourceforge.net/viewvc/open-ms/Wiki/QualityControlScripts/QualityControlLCMS/?view=tar QualityControlLCMS.tar.gz]
+ * The ''Calibration Quality Control'' script allows to compare 5 XICs of two different LC-MS runs. [http://open-ms.svn.sourceforge.net/viewvc/open-ms/Wiki/QualityControlScripts/QualityControlCalibration/?view=tar QualityControlCalibration.tar.gz]
+ * The ''Label Free Quality Control'' script allows to assess the result of a label free quantitation analysis. [http://open-ms.svn.sourceforge.net/viewvc/open-ms/Wiki/QualityControlScripts/QualityControlLabelFree/?view=tar QualityControlLabelFree.tar.gz]

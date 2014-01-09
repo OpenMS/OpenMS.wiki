@@ -1,0 +1,1 @@
+[[TicketQuery(max=10,order=id,desc=1,format=table,col=component|summary|priority|resolution|severity|type|status|owner|reporter|cc|version|milestone|time|description|keywords)]]
