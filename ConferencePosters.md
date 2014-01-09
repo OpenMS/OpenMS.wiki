@@ -1,6 +1,0 @@
-= Conference Posters =
-
- * Erhan Kenar, Sven Nahnsen, Lars Nilse, Timo Sachsenberg, Mathias Walzer, and Oliver Kohlbacher, [https://www.open-ms.svn.sourceforge.net/svnroot/open-ms/Wiki/ConferencePosters/ErhanKenar_ASMS2011_Denver.pdf OpenMS/TOPP - preprogrammed building blocks for the analysis of large-scale proteomics and metabolomics data], ASMS conference, Denver, June 2011.
- * Hendrik Brauer, Julia Burkhart, Lars Nilse, Albert Sickmann, René Zahedi, and Oliver Kohlbacher, [https://www.open-ms.svn.sourceforge.net/svnroot/open-ms/Wiki/ConferencePosters/HendrikBrauer_ASMS2011_Denver.pdf OpenMS/TOPP analysis pipeline for label-free quantitation data], ASMS conference, Denver, June 2011.
- * Hendrik Weisser, Lars Nilse, Sven Nahnsen, Hendrik Brauer, Andreas Quandt, and Lars Malmström, [https://www.open-ms.svn.sourceforge.net/svnroot/open-ms/Wiki/ConferencePosters/HendrikWeisser_workshop2011.pdf Label-free quantification of shotgun LC-MS/MS data with OpenMS 1.8], May 2011.
- * Vincent Geoghan, Lars Nilse, Steffen Sass, Benjamin Thomas, David Trudgian, and Oliver Kohlbacher, [https://www.open-ms.svn.sourceforge.net/svnroot/open-ms/Wiki/ConferencePosters/VincentGeoghan_RECOMB2011_SanDiego.pdf SILACAnalyzer - a tool for quantitation of stable isotope labelled proteomics data], RECOMB conference, San Diego, March 2011.
