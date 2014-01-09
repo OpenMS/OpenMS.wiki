@@ -21,80 +21,82 @@ be responsible to store the modified version of the spectrum somewhere?
 
 ### Example Code
 
-    class MSExperimentSettingsInterface
-    {
-    public:
-      SpectrumSettingsIterator beginSpectrumSettings();
-      SpectrumSettingsIterator endSpectrumSettings();
+```cpp
+class MSExperimentSettingsInterface
+{
+public:
+  SpectrumSettingsIterator beginSpectrumSettings();
+  SpectrumSettingsIterator endSpectrumSettings();
 
-      ConstSpectrumSettingsIterator beginSpectrumSettings() const;
-      ConstSpectrumSettingsIterator endSpectrumSettings() const;
- 
-      ChromatogramSettingsIterator beginChromatogramSettings();
-      ChromatogramSettingsIterator endChromatogramSettings();
+  ConstSpectrumSettingsIterator beginSpectrumSettings() const;
+  ConstSpectrumSettingsIterator endSpectrumSettings() const;
 
-      ConstChromatogramSettingsIterator beginChromatogramsSettings() const;
-      ConstChromatogramSettingsIterator endChromatogramsSettings() const;
+  ChromatogramSettingsIterator beginChromatogramSettings();
+  ChromatogramSettingsIterator endChromatogramSettings();
 
-      // this should be the same as nr of chromatograms / spectra ... maybe unnecessary?
-      Size getNumberOfSpectraSettings() const;
-      Size getNumberOfChromatogramsSettings() const;
+  ConstChromatogramSettingsIterator beginChromatogramsSettings() const;
+  ConstChromatogramSettingsIterator endChromatogramsSettings() const;
 
-      // do we want direct access or only iterators?
-      SpectrumSettingsType& getSpectrumSetting(Size pos);
-      const SpectrumSettingsType& getSpectrumSetting(Size pos) const;
+  // this should be the same as nr of chromatograms / spectra ... maybe unnecessary?
+  Size getNumberOfSpectraSettings() const;
+  Size getNumberOfChromatogramsSettings() const;
 
-      ChromatogramSettingsType& getChromatogramSetting(Size pos);
-      const ChromatogramSettingsType& getChromatogramSetting(Size pos) const;
+  // do we want direct access or only iterators?
+  SpectrumSettingsType& getSpectrumSetting(Size pos);
+  const SpectrumSettingsType& getSpectrumSetting(Size pos) const;
 
-    };
+  ChromatogramSettingsType& getChromatogramSetting(Size pos);
+  const ChromatogramSettingsType& getChromatogramSetting(Size pos) const;
 
-    class MSExperimentReaderInterface
-    {
-    public:
-      //SpectraIterator beginSpectra();
-      //SpectraIterator endSpectra();
+};
 
-      ConstSpectraIterator beginSpectra() const;
-      ConstSpectraIterator endSpectra() const;
- 
-      //ChromatogramIterator beginChromatograms();
-      //ChromatogramIterator endChromatograms();
+class MSExperimentReaderInterface
+{
+public:
+  //SpectraIterator beginSpectra();
+  //SpectraIterator endSpectra();
 
-      ConstChromatogramIterator beginChromatograms() const;
-      ConstChromatogramIterator endChromatograms() const;
+  ConstSpectraIterator beginSpectra() const;
+  ConstSpectraIterator endSpectra() const;
 
-      Size getNumberOfSpectra() const;
-      Size getNumberOfChromatograms() const;
+  //ChromatogramIterator beginChromatograms();
+  //ChromatogramIterator endChromatograms();
 
-      // maybe have some find methods here to retrieve a spectrum by its string-id
-      Size find(const std::string& id) const;
+  ConstChromatogramIterator beginChromatograms() const;
+  ConstChromatogramIterator endChromatograms() const;
 
-      // do we want direct access or only iterators?
-      // do we want to give back Pointers (std::shared_ptr / boost shared_ptr) or references?
-      // direct access would allow to select a random spectrum based on some of the
-      // meta information, e.g. one could use the spectrum/chrom settings to select
-      // a spectrum and then selectively load this one spectrum/chrom.
-                                                                      i
-      //SpectrumType& getSpectrum(Size pos);
-      const SpectrumType& getSpectrum(Size pos) const;
+  Size getNumberOfSpectra() const;
+  Size getNumberOfChromatograms() const;
 
-      //ChromatogramType& getChromatogram(Size pos);
-      const ChromatogramType& getChromatogram(Size pos) const;
-    };
+  // maybe have some find methods here to retrieve a spectrum by its string-id
+  Size find(const std::string& id) const;
 
-    class MSExperimentWriterInterface
-    {
-    public:
-      // function to add a Spectrum / chromatogram
-      void appendSpectrum(SpectrumType& spectrum, bool write_through=false)
-      void appendChromatogram(ChromatogramType& chromatogram, bool write_through=false)
-      void flush(); // write all cached data to disk
-    };
+  // do we want direct access or only iterators?
+  // do we want to give back Pointers (std::shared_ptr / boost shared_ptr) or references?
+  // direct access would allow to select a random spectrum based on some of the
+  // meta information, e.g. one could use the spectrum/chrom settings to select
+  // a spectrum and then selectively load this one spectrum/chrom.
+                                                                  i
+  //SpectrumType& getSpectrum(Size pos);
+  const SpectrumType& getSpectrum(Size pos) const;
 
-    class MSExperiment :
-      public MSExperimentReaderInterface, 
-      public MSExperimentWriterInterface, 
-      public MSExperimentSettingsInterface
-    {
-    };
+  //ChromatogramType& getChromatogram(Size pos);
+  const ChromatogramType& getChromatogram(Size pos) const;
+};
+
+class MSExperimentWriterInterface
+{
+public:
+  // function to add a Spectrum / chromatogram
+  void appendSpectrum(SpectrumType& spectrum, bool write_through=false)
+  void appendChromatogram(ChromatogramType& chromatogram, bool write_through=false)
+  void flush(); // write all cached data to disk
+};
+
+class MSExperiment :
+  public MSExperimentReaderInterface, 
+  public MSExperimentWriterInterface, 
+  public MSExperimentSettingsInterface
+{
+};
+```
