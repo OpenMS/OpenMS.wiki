@@ -1,6 +1,6 @@
-== Retreat - Fall 2012, 16.9. - 18.9. September Tübingen ==
+Fall 2012, 16.9. - 18.9. September Tübingen
 
-=== General Agenda Items ===
+## General Agenda Items
 
  * replace old/inactive Maintainers, maybe find new ones? Is the maintainer concept even working?
  * how to integrate code from Zurich => either utilities or tools (tested and general usefulness)
@@ -41,9 +41,9 @@
    * interface to Scaffold?
 
 
-=== Detailed Agenda ===
+## Detailed Agenda
 
-==== Sunday ====
+### Sunday
 
 Arrival Berlin Team, dinner
 	* Licences change -> BSD (!)
@@ -53,7 +53,8 @@ Preliminary discussions:
 	* moore boost in OpenMS ;)
 	* capsuling vs. interface redesingn (ticket #184 (and #448))
 
-==== Monday ====
+### Monday
+
 TOPs:
  Morning
  * go through all the TRAC tickets: discuss their relevance - propose solutions 
@@ -84,7 +85,7 @@ TOPs:
  * Start preparations for the upcoming OpenMS 1.10 release and finalize release schedule  (release in October/November) (Manager/GK: Timo und Erhan)
 
 
-==== Tuesday ====
+### Tuesday
 
  * remaining TOPs from Monday
  * Start/discuss the planing for OpenMS 2.0, see the [wiki:OpenMS2.0Planing OpenMS 2.0 planing page], here we only list a subset of topics to give an overview
