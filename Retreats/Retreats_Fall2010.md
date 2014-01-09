@@ -1,13 +1,13 @@
-== Retreat Kühlungsborn 09/2010 ==
+## Retreat Kühlungsborn 09/2010
 
-=== Detailed agenda ===
+### Detailed agenda
 
-==== Monday ====
+#### Monday
 
  * 11:00-15:30: Arrival, setup (ALL) and shopping (Berlin group)
  * 15:30-18:00: Individual talks (What is my research subject? What do I intend to do in the next 6 months? Propose BSc, MSc thesis for !OpenMS, Time: 10 Minutes. Prepare PPT slides. (ALL)
 
-==== Tuesday ====
+#### Tuesday
 
  * 08:30-12:00 : Review and improve documentation of TOPP tools and TOPPAS. Think of new TOPPAS pipelines, prepare them if possible, generate sample files, document it. Have it tested by other person. Collect TOPP and TOPPAS wish list. (ALL, coordinator Erhan)
   * possible improvements:
@@ -24,7 +24,7 @@
   * Decon2LS,!MultiAlign, Dante/DanteR (Eryk)
 
 
-==== Wednesday ====
+#### Wednesday
 
  * 08:30-12:00:
   * Feature Finder (Metabolites)
@@ -44,16 +44,16 @@
   * Fileformate: Emanuele Alpi sucht Konverter von MASCOT 2.2 zu mzIdentML -- auch solche (Mathias)
   * Zwischenformate (Mascot,...) in !IDFileConverter einbauen?
 
-==== Thursday ====
+#### Thursday
 
  * 08:30-12:00: tbd
  * 13:00-18:00: tbd, Wrap up (all,done)
 
-==== Friday ====
+#### Friday
 
  * breakfast, pack, return
 
-=== Other things and TODOs ===
+### Other things and TODOs
 
  * FIX untested/broken tools (!SequestAdapter in particular!). ID team Sven, Sandro, Timo divides up responsibilites. Timo takes on Sequest with the help of Sven and Sandro to get acquainted.
   Compare SEQUEST interface across versions (Berlin vs Zürich [Chris], if different, the adapter might be hard to maintain --> look at Crux)
@@ -67,18 +67,18 @@
    * Empty input containers often lead to a crash.
    * Almost empty containers might lead to wrong distribtion estimates with not even a warning given
  * reorder error messages;
-{{{
+
        FalseDiscoveryRate:
        ..\OpenMS\source\ANALYSIS\ID\FalseDiscoveryRate.C(148): Meta value 'target_decoy' does not exists, reindex the idXML file with 'PeptideIndexer' first (run-id='XTandem_2010-06-23T12:32:29, rank=1 of 1)!
        ..\OpenMS\source\APPLICATIONS\TOPP\FalseDiscoveryRate.C(155): FalseDiscoveryRate failed due to missing information (see above).
  
-      --> to
+    **to**
 
        FalseDiscoveryRate:
        Meta value 'target_decoy' does not exists, reindex the idXML file with 'PeptideIndexer' first (run-id='XTandem_2010-06-23T12:32:29, rank=1 of 1)! @ ..\OpenMS\source\ANALYSIS\ID\FalseDiscoveryRate.C(148)
        FalseDiscoveryRate failed due to missing information (see above). @ ..\OpenMS\source\APPLICATIONS\TOPP\FalseDiscoveryRate.C(155)
-}}}
-=== Open Project responsibilites ===
+
+### Open Project responsibilites
 
  * dimethyl labeling (Lars)
  * Datenanalyse für Hartmut Schlüter (Displacement, iTraQ) (Chris)
@@ -94,7 +94,7 @@
  * TMT-Labeling zur Quantifizierung
  * MSMS-'Dekonvolution'
 
-=== Hardware === 
+### Hardware
 
  * Everyone: Notebook + Ethernet Kabel
  * Tübingen [coordinator: Sven]: Switch, evtl Airport, UMTS-WLAN router (Oliver)
@@ -104,7 +104,7 @@
  * Stuff to take with us (in general)
    * Towels and bed sheets
 
-=== Software/data ===
+### Software/data
 
  * aktuelle Contrib & OpenMS revisions
  * compiler, cmake & co installed as public compile platform
