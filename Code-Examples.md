@@ -26,22 +26,29 @@ and here is the answer
 
 Use the RT position from the bounding box 
 
-    // get begin and end rt coordinate
-    DoubleReal rt_begin = feature_iterator->getConvexHull().getBoundingBox().minPosition()[0];
-    DoubleReal rt_end = feature_iterator->getConvexHull().getBoundingBox().maxPosition()[0];
+```cpp
+// get begin and end rt coordinate
+DoubleReal rt_begin = feature_iterator->getConvexHull().getBoundingBox().minPosition()[0];
+DoubleReal rt_end = feature_iterator->getConvexHull().getBoundingBox().maxPosition()[0];
+```
 
 and now get an Iterator to the first/last spectrum which has an RT >= / RT <= your desired position
 
-    // get iterator to nearest position
-    MSExperiment<>::ConstIterator rt_begin_spec = ms_exp.RTBegin(rt_begin);
-    MSExperiment<>::ConstIterator rt_end_spec = ms_exp.RTEnd(rt_end);
-
+```cpp
+// get iterator to nearest position
+MSExperiment<>::ConstIterator rt_begin_spec = ms_exp.RTBegin(rt_begin);
+MSExperiment<>::ConstIterator rt_end_spec = ms_exp.RTEnd(rt_end);
+```
 
 if you now substract the begin iterator of your experiment from your rt_begin iterator it should give you the index of the spectrum.
 
-    Int begin_scan_index = (rt_begin_spec - ms_exp.begin());
-    Int end_scan_index = (rt_end_spec - ms_exp.begin());
+```cpp
+Int begin_scan_index = (rt_begin_spec - ms_exp.begin());
+Int end_scan_index = (rt_end_spec - ms_exp.begin());
+```
 
 With these values you can access the original spectra in your experiment and extract all needed information. 
 
-    std::cout << ms_exp[begin_scan_index].getRT() << std::endl;
+```cpp
+std::cout << ms_exp[begin_scan_index].getRT() << std::endl;
+```
