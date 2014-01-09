@@ -1,23 +1,23 @@
 This page collects dates and tasks for the upcoming release
 
-# Release 1.8
+## Release 1.8
 
-## Dates
+### Dates
 
  * Feature-Freeze: '''03.02.2011'''
  * Branch:         '''04.02.2011''' (Chris)
  * Release:        '''06.03.2011'''
 
-## Tasks
+### Tasks
 
-## General
+### General
  
  * Review CHANGELOG
  * prepare packages
  * reduce checker warnings
  * review Trac Tickets https://sourceforge.net/apps/trac/open-ms/query?status=assigned&status=new&status=accepted&status=reopened&group=status&milestone=Release+1.8
 
-## Testing
+### Testing
 
  * Simulator
  * Id-View
@@ -27,9 +27,9 @@ This page collects dates and tasks for the upcoming release
 
 ***
 
-# Release 1.7
+## Release 1.7
 
-## Dates
+### Dates
 
  - Feature Freeze: '''01.08.2010'''
  - Release branching: '''04.08.2010''' (only branch when CDash is clean? since Monday its a mess)
@@ -37,7 +37,7 @@ This page collects dates and tasks for the upcoming release
  - Testing, package building: '''15.08.2010''' - '''31.08.2010'''
  - Release of (source+binaries): '''31.08.2010'''
 
-## Tasks
+### Tasks
 
  - coordinator in Tübingen: Mathias
  - review TOPP docu (Mathias assigns each developer some tools; ideas on what is missing can be collected here)
@@ -78,7 +78,7 @@ This page collects dates and tasks for the upcoming release
  - see http://sourceforge.net/apps/trac/open-ms/wiki/UpcomingRelease
  
 
-## TOPP tool docu revision
+### TOPP tool docu revision
 
  - what should be contained in every TOPP/UTIL tool:
    - possible Predecessor and Successor tools (e.g. FeatureFinder should say: PeakPicker before (for centroided FF) and MapAligner, IDMapper after)
