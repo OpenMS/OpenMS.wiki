@@ -1,1 +1,1 @@
-Welcome to the OpenMS wiki!
+Welcome to the new home of OpenMS! This wiki will collect the content of the old OpenMS trac as well as documentation regarding the development of OpenMS using git. 
