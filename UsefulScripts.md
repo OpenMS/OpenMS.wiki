@@ -1,11 +1,14 @@
 scripts courtesy of pieter DOT kelchtermans AT ugent.be
 
-'''Use wine to convert raw files'''
+## Use wine to convert raw files
 
+```
 wine /home/compomics/.wine/drive_c/Program\ Files/ProteoWizard/ProteoWizard\ 3.0.4323/msconvert.exe "$@"
+```
 
-'''Use OpenMS tools like a linux tool'''
-{{{
+## Use OpenMS tools like a linux tool
+
+```bash
 #!/bin/zsh
 # This script makes OpenMS tools accept stdin input and stdout output (to chain them as normal Unix tools)
 if [ $# -eq 0 ] ; then
@@ -33,4 +36,4 @@ echo "$(cat)" > $TDIR/in
 rm -rf $TDIR
 # and get the hell out of here!
 exit 0
-}}}
+```
