@@ -45,6 +45,9 @@ Please provide files that we need to reproduce the bug (e.g. TOPP INI files, dat
 ## Develop with OpenMS
 
 ## Technical documentation
+documentation for [HEAD (Berlin)](http://ftp.mi.fu-berlin.de/OpenMS/documentation/)
+
+documentation for [release-branch (Berlin)](http://ftp.mi.fu-berlin.de/OpenMS/release-documentation/)
 
 ## Coding conventions
 
