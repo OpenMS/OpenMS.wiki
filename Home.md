@@ -40,7 +40,7 @@ Please provide files that we need to reproduce the bug (e.g. TOPP INI files, dat
 
 # For Developers
 
-## Report bugs
+## Report or fix bugs
 
 ## Develop with OpenMS
 
