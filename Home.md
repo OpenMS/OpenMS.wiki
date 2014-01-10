@@ -24,12 +24,17 @@ For general usage problems and questions, please contact the mailing list [open-
 ## Report bugs
 If you found a bug in OpenMS/TOPP please see http://www.OpenMS.de/bugs
 
-# Contributing
+# For Developers
 
 ## Report bugs
 
 ## Develop with OpenMS
 
 ## Technical documentation
+
+## Coding conventions
+
+## How to write commit messages
+see manual for proper commit messages: [commit messages](https://github.com/OpenMS/OpenMS/wiki/HowTo---Write-Commit-Messages)
 
 ## Automated unit tests
