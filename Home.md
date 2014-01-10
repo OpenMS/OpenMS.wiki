@@ -19,10 +19,24 @@ Current stable version of OpenMS can be downloaded from the [OpenMS download sit
 
 Novice users should start by reading the OpenMS documentation (especially for TOPP) available from the [OpenMS documentation site](http://www.openms.de/current_doxygen/).
 
-For general usage problems and questions, please contact the mailing list [open-ms-general](https://lists.sourceforge.net/lists/listinfo/open-ms-general/).
+For general usage problems, bug reports and questions, please contact the mailing list [open-ms-general](https://lists.sourceforge.net/lists/listinfo/open-ms-general/).
 
-## Report bugs
-If you found a bug in OpenMS/TOPP please see http://www.OpenMS.de/bugs
+If you only want to be informed of new versions of OpenMS, please subscribe to the openms-announcements mailing list.
+
+## Report Bugs/Issues
+### Known Issues
+A list of known issues in the current OpenMS release can be found here. Please check if your OpenMS version matches the current version and if the bug has already been reported.
+
+In order to report a new bug, please use either our github issues system or contact us through the general OpenMS mailing list.
+
+Please include the following information into your bug report:
+the command line (i.e. call) including the TOPP tool and the arguments you used, or the steps you followed in a GUI tool (e.g. TOPPView) e.g.,
+FeatureFinderCentroided -in myfile.mzML -out myfile.featureXML
+the output of OpenMS/TOPP (or a screenshot if its a GUI problem)
+operating system (e.g. ‘Windows XP 32bit’, ‘Win 7 64bit’, ‘Fedora 8 32bit’, ‘MacOS 10.6 64bit’)
+OpenMS version (e.g. ‘OpenMS 1.6.2′, ‘Revision 63082 from the SVN repository’)
+OpenMS architecture (’32 bit’ or ’64 bit’)
+Please provide files that we need to reproduce the bug (e.g. TOPP INI files, data files – usually mzML) via a download link, the mailing list or by directly contacting one of the developers.
 
 # For Developers
 
