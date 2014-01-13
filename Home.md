@@ -44,6 +44,8 @@ Please provide files that we need to reproduce the bug (e.g. TOPP INI files, dat
 
 ## Develop with OpenMS
 
+OpenMS follows the gitflow development workflow which is excellently described [here](http://nvie.com/posts/a-successful-git-branching-model/). Additionally we encourage every developer (even if he is eligible to push directly to OpenMS) to create his own fork. The github people provide excellent documentation on [forking](https://help.github.com/articles/fork-a-repo) and how to keep your fork [up-to-date](https://help.github.com/articles/syncing-a-fork). With your own fork you can follow directly the gitflow development model but instead of merging into develop in your own fork you can open a [pull request](https://help.github.com/articles/using-pull-requests).
+
 ## Technical documentation
 documentation for [HEAD (Berlin)](http://ftp.mi.fu-berlin.de/OpenMS/documentation/) [doxygen log](http://ftp.mi.fu-berlin.de/OpenMS/documentation/doxygen/doxygen-error.log)
 
