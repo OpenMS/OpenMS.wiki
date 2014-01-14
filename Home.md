@@ -62,6 +62,7 @@ See manual for proper commit messages: [commit messages](https://github.com/Open
 
 ## Automated Unit Tests
 We perform nightly test runs on different platforms. Even if everything compiled well on your machine and all tests passed please check if you broke another platform the other day.
+
 Nightly [CDASH](http://cdash.openms.de/index.php?project=OpenMS) tests
 
 ## Experimental Installers
