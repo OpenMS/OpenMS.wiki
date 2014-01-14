@@ -55,7 +55,7 @@ See the documentation for [release-branch (Berlin)](http://ftp.mi.fu-berlin.de/O
 ## Coding Conventions
 See manual for proper coding style: TODO
 We automatically test for common coding convention violations using a modified version of cpplint.
-Style testing can be enabled using cmake options.
+Style testing can be enabled using cmake options. We also provide a configuration file for Uncrustify for automated style corrections (see tools/uncrustify.cfg) .
 
 ## How to write commit messages
 In order to ease the creation of a CHANGELOG we employ a format for our commit messages.
