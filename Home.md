@@ -59,7 +59,7 @@ Style testing can be enabled using cmake options. We also provide a configuratio
 
 ## How to write commit messages
 In order to ease the creation of a CHANGELOG we employ a format for our commit messages.
-See manual for proper commit messages: [commit messages](https://github.com/OpenMS/OpenMS/wiki/HowTo---Write-Commit-Messages)
+See manual for proper commit messages: [How to write commit messages](https://github.com/OpenMS/OpenMS/wiki/HowTo---Write-Commit-Messages)
 
 ## Automated Unit Tests
 We perform nightly test runs on different platforms. Even if everything compiled well on your machine and all tests passed please check if you broke another platform the other day.
