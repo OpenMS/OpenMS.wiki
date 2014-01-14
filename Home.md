@@ -58,6 +58,7 @@ We automatically test for common coding convention violations using a modified v
 Style testing can be enabled using cmake options.
 
 ## How to write commit messages
+In order to ease the creation of a CHANGELOG we employ a format for our commit messages.
 See manual for proper commit messages: [commit messages](https://github.com/OpenMS/OpenMS/wiki/HowTo---Write-Commit-Messages)
 
 ## Automated Unit Tests
