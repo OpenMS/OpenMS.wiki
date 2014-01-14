@@ -7,13 +7,16 @@ On every commit to our revision control system please provide a commit message o
 ```
 [CLASS1,CLASS2,...] Short description
 
-Optional long description
+Long description
+
+Fixes #42
 ```
 
  * The first line starts with an arbitrary number of tags in square brackets, e.g. `[CLASS1]` or `[CLASS1,CLASS2]`.
    See below for a [#PossibleClasses list of classes].
  * These tags are followed by a short description, try to keep the first line below 120 characters, 80 if possible.
- * You can add an optional long description after an empty line.
+ * You should add a long description after an empty line.
+ * When resolving / fixing an issue, please include a last line with the text "Fixes #Bug-nr". This causes github to automatically close the issue
 
 ### Possible Classes
 
@@ -29,8 +32,9 @@ Optional long description
    * Changes in the implementation. These changes do not influence the public the API, e.g. renaming of variable names, simplification of code
  * **FEATURE**
    * A user-visible feature, e.g. extension of an interface, measurable performance improvement If the change is also API breaking the classes FEATURE and API must be used.
+   * If this fixes a ticket from the issue tracker, please add "Closes #7" to the text message  (this will automatically close the issue on the github issue tracker).
  * **FIX**
-   * Bug removal. If one or more bugs from the ticket tracker are removed then this should be written as `[FIXED-#7,#35]` where `#7` and `#35` are ticket numbers.
+   * Bug removal. If one or more bugs from the ticket tracker are removed then this should be written as `[FIXED-#7,#35]` where `#7` and `#35` are ticket numbers. Please also add the text "Fixes #7 and fixes #35" to the commit message (this will automatically close the issue on the github issue tracker).
  * **TEST**
    * Addition or changes of tests. All code changes that are accompanied with tests must provide the original and the TEST class. Don't consider this as a coercion but as a privilege to use both classes!
  * **FORMAT**
@@ -70,9 +74,11 @@ A fix that solves two tickets:
 [FIX-#240,#356] Fixed bugs in the Logging classes.
 
 Quite involved fix that allows improves the logging classes.
+
+Fixes #240 and fixes #356.
 ```
 
-A fix that does not have a ticket:
+A fix that does not have a ticket (please do not do this, open an issue in the tracker unless it is a really trivial fix):
 
 ```
 [FIX] Fixed unreported error in KERNEL/MSSpectrum.h.
@@ -80,10 +86,10 @@ A fix that does not have a ticket:
 A detailed description of the bug and how it was resolved.
 ```
 
-A fix that corrects a previous commit:
+A fix that corrects a previous commit (using the SHA1 to reference the previous commit):
 
 ```
-[FIX] Fixed error introduced in [9758].
+[FIX] Fixed error introduced in [abcdefgh123].
 
 A short description of the problem introduced in the commit.
 ```
