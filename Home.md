@@ -57,8 +57,11 @@ documentation for [release-branch (Berlin)](http://ftp.mi.fu-berlin.de/OpenMS/re
 ## How to write commit messages
 see manual for proper commit messages: [commit messages](https://github.com/OpenMS/OpenMS/wiki/HowTo---Write-Commit-Messages)
 
-## Automated unit tests
+## Automated Unit Tests
+We perform nightly test runs on different platforms. Even if everything compiled well on your machine and all tests passed please check if you broke another platform the other day.
 Nightly [CDASH](http://cdash.openms.de/index.php?project=OpenMS) tests
 
-## Experimental installers
+## Experimental Installers
+We automatically build installers for different platforms. These usually contain unstable or partially untested code so use them at your own risk.
+
 Nightly (unstable) [installers](http://ftp.mi.fu-berlin.de/OpenMS/nightly_binaries/). Use at own risk.
