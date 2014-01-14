@@ -53,6 +53,9 @@ See the documentation for [release-branch (Berlin)](http://ftp.mi.fu-berlin.de/O
 [doxygen log](http://ftp.mi.fu-berlin.de/OpenMS/release-documentation/doxygen/doxygen-error.log)
 
 ## Coding Conventions
+See manual for proper coding style: TODO
+We automatically test for common coding convention violations using a modified version of cpplint.
+Style testing can be enabled using cmake options.
 
 ## How to write commit messages
 See manual for proper commit messages: [commit messages](https://github.com/OpenMS/OpenMS/wiki/HowTo---Write-Commit-Messages)
