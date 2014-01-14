@@ -64,4 +64,4 @@ Nightly [CDASH](http://cdash.openms.de/index.php?project=OpenMS) tests
 ## Experimental Installers
 We automatically build installers for different platforms. These usually contain unstable or partially untested code so use them at your own risk.
 
-Nightly (unstable) [installers](http://ftp.mi.fu-berlin.de/OpenMS/nightly_binaries/). Use at own risk.
+Nightly (unstable) [installers](http://ftp.mi.fu-berlin.de/OpenMS/nightly_binaries/).
