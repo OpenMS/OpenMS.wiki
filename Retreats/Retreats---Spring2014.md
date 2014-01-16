@@ -6,7 +6,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
  * inheritance vs. composition 
    * MetaValue"Interface"
-   * inheritance from std::string in OpenMS::String)
+   * inheritance from std::string in OpenMS::String
  * avoid/remove excessive use of multiple inheritance
  * get rid of templates (e.g. MSExperiment)
  * forward declarations
@@ -21,3 +21,4 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * replace logging library with Boost.Log
  * use of interfaces for spectrum, chromatogram etc.
  * formal process for including 3 party dependencies
+ * small introduction to git and the targeted workflow
