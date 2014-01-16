@@ -22,3 +22,4 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * use of interfaces for spectrum, chromatogram etc.
  * formal process for including 3 party dependencies
  * small introduction to git and the targeted workflow
+ * discuss location of tutorials, etc. (wiki or doc)
