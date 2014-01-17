@@ -14,7 +14,7 @@ The main contributors of OpenMS are currently Eberhard-Karls Universität in Tü
 ## Getting Started with OpenMS
 The current stable version of OpenMS can be downloaded from the [OpenMS download site](open-ms.de/downloads/)
 
-Novice users should start by reading the OpenMS documentation (especially for TOPP) available from the [OpenMS documentation site](http://www.openms.de/current_doxygen/).
+Novice users should start by reading the OpenMS documentation (especially for TOPP) available from the [OpenMS documentation site](http://www.openms.de/current_doxygen/) or in the folder doc/index.html of stable releases.
 
 ## Getting in Contact
 For general usage problems, bug reports and questions, please contact the mailing list [open-ms-general](https://lists.sourceforge.net/lists/listinfo/open-ms-general/).
@@ -38,6 +38,19 @@ Please provide files that we need to reproduce the bug (e.g. TOPP INI files, dat
 # For Developers
 
 ## Developing with OpenMS
+If you would like to contribute to OpenMS, this is how to best get started: 
+
+- Familiarize yourself with our [online documentation](http://www.openms.de/current_doxygen/html/).
+
+- Learn how to build OpenMS (by reading the building instructions at the online documentation).
+
+- Start reading the [OpenMS tutorial for developers]http://www.openms.de/current_doxygen/html/OpenMS_tutorial.html).
+
+- Any questions can be directed at the mailing list, see [our
+  website](http://openms.de/support) for up-to-date information about how to
+  contact the OpenMS developers.
+
+## Development model
 OpenMS follows the Gitflow development workflow which is excellently described [here](http://nvie.com/posts/a-successful-git-branching-model/). Additionally we encourage every developer (even if he is eligible to push directly to OpenMS) to create his own fork. The GitHub people provide superb documentation on [forking](https://help.github.com/articles/fork-a-repo) and how to keep your fork [up-to-date](https://help.github.com/articles/syncing-a-fork). With your own fork you can follow the Gitflow development model directly, but instead of merging into "develop" in your own fork you can open a [pull request](https://help.github.com/articles/using-pull-requests).
 
 ## Technical Documentation
