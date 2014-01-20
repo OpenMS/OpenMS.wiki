@@ -40,7 +40,7 @@ Please provide files that we need to reproduce the bug (e.g. TOPP INI files, dat
 ## Developing with OpenMS
 If you would like to contribute to OpenMS, this is how to best get started: 
 
-- Familiarize yourself with our [online documentation](.#Technical Documentation).
+- Familiarize yourself with our [online documentation](##Technical Documentation).
 
 - Learn how to build OpenMS (by reading the building instructions at the online documentation).
 
