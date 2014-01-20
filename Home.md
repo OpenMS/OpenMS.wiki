@@ -40,15 +40,13 @@ Please provide files that we need to reproduce the bug (e.g. TOPP INI files, dat
 ## Developing with OpenMS
 If you would like to contribute to OpenMS, this is how to best get started: 
 
-- Familiarize yourself with our [online documentation](##Technical Documentation).
+- Familiarize yourself with our online documentation.
 
 - Learn how to build OpenMS (by reading the building instructions at the online documentation).
 
-- Start reading the [OpenMS tutorial for developers]http://www.openms.de/current_doxygen/html/OpenMS_tutorial.html).
+- Start reading the OpenMS tutorial for developers.
 
-- Any questions can be directed at the mailing list, see [our
-  website](http://openms.de/support) for up-to-date information about how to
-  contact the OpenMS developers.
+- Any questions can be directed at the mailing list.
 
 ## Development model
 OpenMS follows the Gitflow development workflow which is excellently described [here](http://nvie.com/posts/a-successful-git-branching-model/). Additionally we encourage every developer (even if he is eligible to push directly to OpenMS) to create his own fork. The GitHub people provide superb documentation on [forking](https://help.github.com/articles/fork-a-repo) and how to keep your fork [up-to-date](https://help.github.com/articles/syncing-a-fork). With your own fork you can follow the Gitflow development model directly, but instead of merging into "develop" in your own fork you can open a [pull request](https://help.github.com/articles/using-pull-requests).
@@ -68,6 +66,9 @@ Style testing can be enabled using CMake options. We also provide a configuratio
 In order to ease the creation of a CHANGELOG we use a defined format for our commit messages.
 
 See the manual for proper commit messages: [How to write commit messages](https://github.com/OpenMS/OpenMS/wiki/HowTo---Write-Commit-Messages)
+
+## OpenMS tutorial for developers
+Example code can be found in our [OpenMS tutorial for developers]http://www.openms.de/current_doxygen/html/OpenMS_tutorial.html).
 
 ## Automated Unit Tests
 We perform nightly test runs on different platforms. Even if everything compiled well on your machine and all tests passed, please check if you broke another platform on the next day.
