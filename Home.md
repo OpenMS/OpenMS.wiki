@@ -68,7 +68,7 @@ In order to ease the creation of a CHANGELOG we use a defined format for our com
 See the manual for proper commit messages: [How to write commit messages](https://github.com/OpenMS/OpenMS/wiki/HowTo---Write-Commit-Messages)
 
 ## OpenMS tutorial for developers
-Example code can be found in our [OpenMS tutorial for developers]http://www.openms.de/current_doxygen/html/OpenMS_tutorial.html).
+Example code can be found in our [OpenMS tutorial for developers](http://www.openms.de/current_doxygen/html/OpenMS_tutorial.html).
 
 ## Automated Unit Tests
 We perform nightly test runs on different platforms. Even if everything compiled well on your machine and all tests passed, please check if you broke another platform on the next day.
