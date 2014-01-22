@@ -49,7 +49,7 @@ If you would like to contribute to OpenMS, this is how to best get started:
 - Any questions can be directed at the mailing list.
 
 ## Development model
-OpenMS follows the Gitflow development workflow which is excellently described [here](http://nvie.com/posts/a-successful-git-branching-model/). Additionally we encourage every developer (even if he is eligible to push directly to OpenMS) to create his own fork. The GitHub people provide superb documentation on [forking](https://help.github.com/articles/fork-a-repo) and how to keep your fork [up-to-date](https://help.github.com/articles/syncing-a-fork). With your own fork you can follow the Gitflow development model directly, but instead of merging into "develop" in your own fork you can open a [pull request](https://help.github.com/articles/using-pull-requests).
+OpenMS follows the Gitflow development workflow which is excellently described [here](http://nvie.com/posts/a-successful-git-branching-model/). Additionally we encourage every developer (even if he is eligible to push directly to OpenMS) to create his own fork (e.g. @username). The GitHub people provide superb documentation on [forking](https://help.github.com/articles/fork-a-repo) and how to keep your fork [up-to-date](https://help.github.com/articles/syncing-a-fork). With your own fork you can follow the Gitflow development model directly, but instead of merging into "develop" in your own fork you can open a [pull request](https://help.github.com/articles/using-pull-requests).
 
 ## Technical Documentation
 See the documentation for [HEAD (Berlin)](http://www.openms.de/current_doxygen/html/) ([doxygen log](http://ftp.mi.fu-berlin.de/OpenMS/documentation/doxygen/doxygen-error.log)).
