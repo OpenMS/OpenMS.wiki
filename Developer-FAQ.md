@@ -276,7 +276,7 @@ This should only be done if you are sure what you are doing! You might destroy t
 $ rsync -av open-ms.svn.sourceforge.net::svn/open-ms/* .
 
 Now here's how you do the upgrade
-
+```
 ## login to SF
 ssh -t <yourusername>,open-ms@shell.sf.net create
 adminrepo --checkout svn
@@ -299,15 +299,17 @@ svnlook info -r <XXX> /svnroot/open-ms
 # svnlook info -r 100 /svnroot/open-ms
 # svnlook info -r 8635 /svnroot/open-ms
 adminrepo --save svn
-Doxygen documentation
+```
 
-Where can I find the definition of the main page?
+# Doxygen documentation
+
+### Where can I find the definition of the main page?
 OpenMS/doc/doxygen/public/Main.doxygen
 
-Where can I add a new module?
+### Where can I add a new module?
 OpenMS/doc/doxygen/public/Modules.doxygen
 
-How is the parameter documentation for classes derived from DefaultParamHandler created?
+### How is the parameter documentation for classes derived from DefaultParamHandler created?
 You have to add your class to the program OpenMS/doc/doxygen/parameters/DefaultParamHandlerDocumenter.C. This program generates a html table with the parameters. This table can then be included into the class documentation using the following doxygen command:
 
 @htmlinclude OpenMS_<class name>.parameters
@@ -319,13 +321,13 @@ or
 @htmlinclude UTILS_<tool name>.parameters
 You can test if everything worked by calling make doc_param_internal . The parameters documentation is written to OpenMS/doc/doxygen/parameters/output/.
 
-How is the command line documentation for TOPP/UTILS tools created?
+### How is the command line documentation for TOPP/UTILS tools created?
 The program OpenMS/doc/doxygen/parameters/TOPPDocumenter.C creates the command line documentation for all classes that are included in the static ToolHandler.C tools list. It can be included into the documentation using the following doxygen command:
 
 @verbinclude TOPP_<tool name>.cli
 You can test if everything worked by calling make doc_param_internal . The command line documentation is written to OpenMS/doc/doxygen/parameters/output/.
 
-What are the important files for adding a new tutorial section?
+### What are the important files for adding a new tutorial section?
 OpenMS tutorial: 
 OpenMS/doc/OpenMS_tutorial/refman_overwrite.tex.in (for PDF tutorials) 
 OpenMS/doc/doxygen/public/OpenMS_Tutorial_html.doxygen (for html tutorials)
