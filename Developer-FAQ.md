@@ -1,6 +1,7 @@
 This FAQ (formerly called Internal FAQ) is intended for developers. Note that some actions require special permissions like e.g. updating the website.
 
-General information:
+# FAQ
+## General information:
 
 [How to update the openms.de website?](#website_update)
 
@@ -9,6 +10,8 @@ General information:
 [Can the START_SECTION-macro not handle template methods that have two or more arguments?](#macro_startsection)
 
 [Are there binary installers created?](#binary_installers)
+
+## TODO
 
 ***
 
