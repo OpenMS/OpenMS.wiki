@@ -10,7 +10,7 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [Are there binary installers created?](#binary_installers)
 
-## TODO
+## TODO: add anchors and links
 
 ***
 
