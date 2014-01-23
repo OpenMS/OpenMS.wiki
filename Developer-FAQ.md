@@ -1,4 +1,4 @@
-This FAQ is intended for developers. Note that some actions require special permissions like e.g. updating the website.
+This FAQ (formerly called Internal FAQ) is intended for developers. Note that some actions require special permissions like e.g. updating the website.
 
 General information:
 
