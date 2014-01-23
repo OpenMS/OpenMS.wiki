@@ -1,6 +1,5 @@
 This FAQ (formerly called Internal FAQ) is intended for developers. Note that some actions require special permissions like e.g. updating the website.
 
-# FAQ
 ### General information:
 
 [How to update the openms.de website?](#website_update)
