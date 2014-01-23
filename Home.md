@@ -79,3 +79,6 @@ Nightly tests: [CDASH](http://cdash.openms.de/index.php?project=OpenMS)
 We automatically build installers for different platforms. These usually contain unstable or partially untested code - so use them at your own risk.
 
 The nightly (unstable) installers are available [here](http://ftp.mi.fu-berlin.de/OpenMS/nightly_binaries/).
+
+## Developer FAQ (formerly Internal FAQ)
+The [FAQ](https://github.com/OpenMS/OpenMS/wiki/Developer-FAQ) for developers is currently expanded and might contain answers to your questions.
