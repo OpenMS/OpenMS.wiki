@@ -1,7 +1,7 @@
 This FAQ (formerly called Internal FAQ) is intended for developers. Note that some actions require special permissions like e.g. updating the website.
 
 # FAQ
-## General information:
+### General information:
 
 [How to update the openms.de website?](#website_update)
 
@@ -15,7 +15,8 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 ***
 
-# I am new to OpenMS. What should I do first? 
+# General Information
+###  I am new to OpenMS. What should I do first? 
 * Check out the developement version of OpenMS (see website).
 * Try and build OpenMS according to the installation instructions.
 * Read the OpenMS Coding Convention.
