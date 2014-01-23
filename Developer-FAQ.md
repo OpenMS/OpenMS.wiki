@@ -1,5 +1,7 @@
 This FAQ (formerly called Internal FAQ) is intended for developers. Note that some actions require special permissions like e.g. updating the website.
 
+**TODO: add anchors and links, find better structure of document**
+
 ### General information:
 
 [How to update the openms.de website?](#website_update)
@@ -10,7 +12,19 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [Are there binary installers created?](#binary_installers)
 
-## TODO: add anchors and links
+### Builds system:
+
+### Working in IDE's
+
+### Cross-platform thoughts
+
+### Doxygen documentation
+
+### Bug fixes
+
+### Release preparations
+
+### Random stuff
 
 ***
 
