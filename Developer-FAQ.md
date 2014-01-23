@@ -47,49 +47,58 @@ Currently binary installers from the HEAD are available only for Windows: http:/
 
 ***
 
-What is CMake?!
+### What is CMake?!
 * CMake builds BuildSystems for different platforms, e.g. VisualStudio Solutions on Windows, Makefiles on Linux etc. This allows us to define in one central location (namely CMakeLists.txt) how OpenMS is build and have the platform specific stuff handled by CMake. See http://www.cmake.org for more information.
 
-How do I use CMake?!
+### How do I use CMake?!
 * See Installation instructions for your platform. In general, you call CMake(.exe) with some parameters to create the native build-system. Afterwards you can (but usually don't have to edit the current configuration using a GUI named ccmake (or CMake-GUI in Windows), which ships with CMake).
 Note: whenever ccmake is mentionend in this document, substitute this by CMake-GUI if your OS is Windows. You can also edit the CMakeCache.txt file directly.
 
-How do I generate a build-system for Eclipse, KDevelop, CodeBlocks etc?!
+### How do I generate a build-system for Eclipse, KDevelop, CodeBlocks etc?!
 * Type cmake into a console. This will list the available code generators available on your platform, which you can pass to CMake using the -G option.
 
-What are user definable CMake Cache Variables?!
+### What are user definable CMake Cache Variables?!
 They allow the user to pass options to CMake which will influence the build system. The most important option which should be given when calling CMake.exe is:
 
 CMAKE_FIND_ROOT_PATH, which is where CMake will search for additional libraries if they are not found in the default system paths. By default we add OpenMS/contrib. If your have installed all libraries on your system already there is no need to change CMAKE_FIND_ROOT_PATH. If you need the contrib, you will need to set this variable. On Windows, you always need the contrib, as there are no system developer packages. To pass this variable to CMake use the -D switch e.g. cmake -D CMAKE_FIND_ROOT_PATH:PATH="D:\\svn\\contrib" Everything else can be edited using ccmake afterwards. The following options are of interest:
+
 CMAKE_BUILD_TYPE
+
 CMAKE_FIND_ROOT_PATH
+
 STL_DEBUG
+
 DB_TEST
+
 QT_DB_PLUGIN
-MT_CUDA_BUILD_TYPE Their description will be displayed when you call ccmake.
-Can I use another solver than GLPK?!
+
+MT_CUDA_BUILD_TYPE 
+
+Their description will be displayed when you call ccmake.
+
+### Can I use another solver than GLPK?!
 Yes, but by default the build system only links against GLPK (this is how OpenMS binary packages must be build!). To use another solver try cmake ... -D USE_COINOR=1 .... And look at the documentation of the LPWrapper class.
 
-How do I switch to Debug/Release configuration?!
+### How do I switch to Debug/Release configuration?!
 For Makefile generators (typically on Linux) you can set the CMAKE_BUILD_TYPE variable to either Debug or Release by calling ccmake. 
 For Visual Studio, this is not necessary as all configurations are generated and you can choose the one you like within the IDE itself. 
 The 'Debug' configuration enabled debug information. The 'Release' configuration disables debug information and enables optimization.
 
-I changed the contrib path, but re-running CMake won't change the library paths?!
+### I changed the contrib path, but re-running CMake won't change the library paths?!
 Once a library is found and its location is stored in a cache variable, it will only be searched again if the corresponding entry in the cache file is set to false. You can simply delete the CMakeCache.txt, but all other custom settings will be lost as well.
 
-What are the most useful (make) targets?!
+### What are the most useful (make) targets?!
 In Visual Studio you can see all targets on the left. For Makefiles type make help.
 However, this list is quite long. The most useful targets will be shown to you by calling the targets target, i.e. make targets.
 
-CMake can't seem to find a Qt library (usually QtCore)! What now?
+### CMake can't seem to find a Qt library (usually QtCore)! What now?
 CMake finds QT by looking for 'qmake' in your PATH or for the Environment Variable QTDIR! Set these accordingly.
 If the problem still persists: do you have a second installation of Qt (especially the MinGW version?)? This might lead CMake to the wrong path (it's searching for the Qt*.lib files). You should only move/delete the offending Qt version if you know what you are doing! A save workaround is to edit the CMakeCache file (e.g. via ccmake) and set all paths relating to QT (e.g. QT_LIBRARY_DIR) manually.
 
-(Windows) What version of Visual Studio should I use?
+### (Windows) What version of Visual Studio should I use?
 Use the latest if you can. Get the latest CMake, as its generator needs to support your VS. If your VS is too new and there is no CMake for that yet, you're gonna be faced with a lot of conversion issues. This happens whenever the Build-System calls CMake (which can be quite often, e.g., after changes to CMakeLists.txt).
 
-How do I add a new class MyClass to the build system?
+### How do I add a new class MyClass to the build system?
 Create the new class (header in include/ and C file in source/)
 Add both to the respective sources.cmake file in the same directory.
 Add them to svn version control and set the svn:eol-style property to native
@@ -103,29 +112,32 @@ If you created a new directory directly under OpenMS/source, then have a look at
 How do I add a new test for the class MyClass?
 Create the MyClass_test.C in source/TEST/
 Add it to OpenMS/source/TEST/executables.cmake in the correct section. For a new section: register it at the bottom of the file and add a target in OpenMS/source/TEST/CMakeLists.txt that builds all targets of the new section. A test template for your specific class can be generated by the create_test.php script found in OpenMS/tools/.
-How do I add a new TOPP test?
+
+### How do I add a new TOPP test?
 Add commands to OpenMS/source/TEST/TOPP/CMakeLists.txt (where it fits alphabetically).
 
-How do I add a new GUI test (for QT Gui classes) for the class MyClass?
+### How do I add a new GUI test (for QT Gui classes) for the class MyClass?
 Create the MyClass_test.C in source/TEST/GUI
 Add it to OpenMS/source/TEST/executables.cmake in the GUI section.
 Have a look at existing GUI tests, as they use the QT TestLib framework and not the OpenMS macros.
-(Linux) When executing 'make test', all tests fail.
+
+### (Linux) When executing 'make test', all tests fail.
 Please check the LD_LIBRARY_PATH environment variable:
 
 You can print the LD_LIBRARY_PATH with 'echo $LD_LIBRARY_PATH'.
 If your <OpenMS>/lib/ folder is included, check that libOpenMS.so is present.
 With the ldd command, you can show the libraries used by an exutable, e.g. 'ldd <OpenMS>/bin/ClassTest_test'.
-How can I speed up the compile process of OpenMS?
+
+### How can I speed up the compile process of OpenMS?
 
 Build with several threads.
 If you have several pocessors/cores you can build OpenMS classes/tests and TOPP tools in in several threads. On Linux use the make option -j: make -j8 OpenMS TOPP test_build
 
 On Windows, Visual Studio solution files are automatically build with the /MP flag, such that VS uses all available cores of the machine.
 
-Working in IDE's
+# Working in IDE's
 
-Why are there no source/TEST and source/APPLICATIONS/TOPP|UTILS folder?
+### Why are there no source/TEST and source/APPLICATIONS/TOPP|UTILS folder?
 All source files added to an IDE are associated with their targets. You can find the source files for each test within its own subproject.
 The same is true for the TOPP and UTILS classes.
 [Visual Studio] I'm getting the error "Error C2471: cannot update program database".
@@ -138,52 +150,67 @@ Go to Project -> Properties -> C/C++ Include Paths and Preprocessor Symbols -> A
 In the same dialog you can also add an external include path to e.g. /usr/include/c++/4.3.3/, etc. The issue with C++ headers was fixed in the latest galileo release. Hints to resolve the OPENMS_DLLAPI issue using the cmake generator are welcome!
 Debugging
 
-How do I run a single test?
+### How do I run a single test?
 You can can execute an OpenMS class test using the CTest regular expressions: 
+```
 > ctest -V -R "^<class>_test" 
 To build a class test, you simply call the respective make target in ./source/TEST: 
 > make <class>_test
+```
 
-To run a TOPP test, you can use: 
+### To run a TOPP test, you can use: 
+```
 > ctest -V -R "TOPP_<tool>" 
 To build the tool, use: 
 > make <tool>
+```
 
-How do I debug uncaught exceptions?
+### How do I debug uncaught exceptions?
 There is a mechanism to have a core dumped if an uncaught exception occurs.
 
 To enable it, the environment variable OPENMS_DUMP_CORE has to be set.
 
 Each time an uncaught exception occures, the OPENMS_DUMP_CORE variable is checked and a segmentation fault is caused, if it is set.
 
-(Linux) Why is no core dumped, although a fatal error occured?
+### (Linux) Why is no core dumped, although a fatal error occured?
 Try the ulimit -c unlimited command. It sets the maximum size of a core to unlimited.
 
 Note: We observed that, on some systems, no core is dumped even if the size of the core file is set to unlimited. We are not sure what causes this problem.
 
-(Linux) How can I set breakpoints in gdb to debug OpenMS?
-Imagine you want to debug the TOPPView application and you want it to stop at line 341 of SpectrumMDIWindow.C. 
+### (Linux) How can I set breakpoints in gdb to debug OpenMS?
+Imagine you want to debug the TOPPView application and you want it to stop at line 341 of 
+```
+SpectrumMDIWindow.C. 
 Run gdb: 
 shell> gdb TOPPView
+```
 
 Start the application (and close it): 
+```
 gdb> run [arguments]
+```
 
 Set the breakpoint: 
+```
 gdb> break SpectrumMDIWindow.C:341
+```
 
 Start the application again (with the same arguments): 
+```
 gdb> run
-How can I find out which shared libraries are used by an application? 
+```
+
+### How can I find out which shared libraries are used by an application? 
 Linux: ldd <application> 
+
 Windows (Visual studio console): Try "Dependency Walker"(http://www.dependencywalker.com/) (use x86 for 32bit builds and the x64 version for 64bit builds. Using the wrong version of depends.exe will give wrong results!) or dumpbin /DEPENDENTS OpenMS.dll
 
-How can I get a list of the symbols defined in a (shared) library or object file? 
+### How can I get a list of the symbols defined in a (shared) library or object file? 
 Linux: nm <library> Use nm -C to switch on demangling of low-level symbols into their C++-equivalent names. nm also accepts .a and .o files. 
 Windows (Visual studio console): dumpbin /ALL <library> 
 You can use dumpbin on object files (.o) or (shared) library files (.lib) or the DLL itself e.g. dumpbin /EXPORTS OpenMS.dll
 
-Cross-platform thoughts
+# Cross-platform thoughts
 
 OpenMS runs on three major platforms, each one having its own ways of doing things. Here are the most prominent causes of "it runs on Platform A, but not on B. What now?"
 
@@ -204,6 +231,7 @@ Also calling things like uname which are only available on Linux: don't!
 When working with files or directories, it is usually safe to use "/" on all platforms. Even Windows understands that. Take care of spaces in directory names though. You should always quote paths if they are used in a system call to ensure that the subsequent interpreter takes the spaced path as a single entity.
 
 SVN
+TODO
 
 The $id$ string in my test is not expanded to the SVN id. Why?
 In Subversion you have to set the keyword expansion explicitly: 
@@ -306,9 +334,9 @@ TOPP and TOPPView tutorial:
 OpenMS/doc/TOPP_tutorial/refman_overwrite.tex.in (for PDF tutorials) 
 OpenMS/doc/doxygen/public/TOPP_Tutorial_html.doxygen (for html tutorials)
 
-Bug fixes
+# Bug fixes
 
-What is to do for a bugfix?
+### What is to do for a bugfix?
 
 Submit the bug to the tracker (TRAC)
 Fix the bug and add a test for it in the HEAD
@@ -319,66 +347,81 @@ E.g.: "Fixed in revision [3005]"
 Merge the revision into the current release branch (see SVN section above)
 Releases
 
-What has the release manager to do for a release?
-Create release branch
-Add release branch to CDASH
-Distribute tasks among developers:
-Fix automatic tests
-Fix release critical bugs
-Fix compile warnings
-Fix checker violations
-Fix code analysis (e.g. cpplint, cppcheck) violations
-Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
-Declare release candidate and distribute tasks:
+### What has the release manager to do for a release?
+
+1. Create release branch
+2. Add release branch to CDASH
+3. Distribute tasks among developers:
+4. Fix automatic tests
+5. Fix release critical bugs
+6. Fix compile warnings
+7. Fix checker violations
+8. Fix code analysis (e.g. cpplint, cppcheck) violations
+9. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
+10. Declare release candidate and distribute tasks:
 installation on target platforms
-if all installed tools can be executed
-if documentation is available and correct (e.g. version numbers)
-if pipelines run
-if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
+check if all installed tools can be executed
+check if documentation is available and correct (e.g. version numbers)
+check if pipelines run
+check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
 KNIME installation on target platforms
-if automatic update in KNIME works
-Organise packaging
-What has each developer to do for a release?
+check if automatic update in KNIME works
+
+11. Organise packaging
+
+### What has each developer to do for a release?
 
 Each maintainer must check his/her classes and TOPP tools. Keep in mind that missing documention scares off potential users!
 
 Here is a list of what is to do:
 
-Remove classes not ready for release from the release branch.
-Update the CHANGELOG file (also document all parameter names of TOPP tools which have changed!
+* Remove classes not ready for release from the release branch.
+* Update the CHANGELOG file (also document all parameter names of TOPP tools which have changed!
 the easiest way to do this: take all INI files from previous release and call: "<tool> -write_ini bla.ini -ini <previous.ini>" and look at output)
-Check the test builds of the latest gcc/cl version for compiler warnings (32 and 64 bit)
-Check if all examples in OpenMS/doc/code_examples/ compile.
-Make sure the binary packages can be compiled for all platforms (see below). Between releases, the build system usually catches a bug, and you need to fix this!
-Correct errors found by tools/checker.php.
+* Check the test builds of the latest gcc/cl version for compiler warnings (32 and 64 bit)
+* Check if all examples in OpenMS/doc/code_examples/ compile.
+* Make sure the binary packages can be compiled for all platforms (see below). Between releases, the build system usually catches a bug, and you need to fix this!
+* Correct errors found by tools/checker.php.
 The option -u <maintainer> restricts the output to one maintainer
 More options are given with –help
-Documentation:
+
+* Documentation:
+
 OpenMS
+
 Write / correct tutorial
+
 Write / correct class documentation
+
 Complete method documentation
+
 TOPP
+
 Write / correct tutorial
+
 Check if each TOPP/UTIL is listed on the TOPP/UTIL documentation page
+
 Write / correct doxygen documentation of each tool
+
 Proof-read the output of <TOPP-tool> –help
+
 Check if all parameters and sections are documented in INI files (-write_ini and INIFileEditor).
-How is a major release done?
 
-Create the binary/source release packages (see below)
-Upload the Source and Binary packages to SourceForge:
-Go to the OpenMS' sourceforge site & log in
-Create a new folder for the release, e.g., OpenMS-1.9 and upload files to this folder
-Copy the HTML documentation and PDF tutorials of the release to your own FTP server (e.g., 
+### How is a major release done?
+
+* Create the binary/source release packages (see below)
+* Upload the Source and Binary packages to SourceForge:
+* Go to the OpenMS' sourceforge site & log in
+* Create a new folder for the release, e.g., OpenMS-1.9 and upload files to this folder
+* Copy the HTML documentation and PDF tutorials of the release to your own FTP server (e.g., 
 http://ftp.mi.fu-berlin.de/OpenMS/doc-1.9-official).
-Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation
-Check the function of the public search engine at http://www-bs2.informatik.uni-tuebingen.de/services/OpenMS-release/search.php
-Update the website (news, changelog, XML schema files, links for docu and download)
-Send a mail notification to the announcements mailing list and the general mailing list
-How is the platform-independent source release package created?
+* Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation
+* Check the function of the public search engine at http://www-bs2.informatik.uni-tuebingen.de/services/OpenMS-release/search.php
+* Update the website (news, changelog, XML schema files, links for docu and download)
+* Send a mail notification to the announcements mailing list and the general mailing list
+* How is the platform-independent source release package created?
 
-Year numbers update in:
+* Year numbers update in:
 <OpenMS>/source/COPYRIGHT
 All headers and C files and License.txt (adapt years accordingly) cd <OpenMS> find . -name "*.h" -o -name "*.C" -o -name "*.txt" | xargs sed -i 's/(C) 2003-2011/(C) 2003-2012/g'
 Version Number update in:
@@ -400,9 +443,10 @@ Run the script tools/make_source_package.sh according to the help shown when exe
 Test installation of contrib and OpenMS from release package
 How is the Windows binary release package created?
 
-Check out the Windows installer scripts from https://open-ms.svn.sourceforge.net/svnroot/open-ms/win_installer
+* Check out the Windows installer scripts from https://open-ms.svn.sourceforge.net/svnroot/open-ms/win_installer
 see win_installer/README for further instructions
-How are the binary release packages for different Linux distributions created?
+
+### How are the binary release packages for different Linux distributions created?
 
 Prerequisites: make sure the 'rpm' or respective package creation utilities are installed.
 Check out the release branch and contrib
@@ -419,7 +463,7 @@ Profiling and memory leaks and strange behaviour
 
 First check that the executable you are calling actually is the correct one (in case you have multiple OpenMS version installed), and also that it uses the correct OpenMS library (check PATH (Win) or LD_LIBRARY_PATH (Linux)). Otherwise you might get the strangest access violations, pointing to arbitrary code.
 
-How can I profile my code?
+### How can I profile my code?
 
 Try IBM's profiler, available for all platforms (and free for academic use): Purify(Plus) and/or Quantify.
 Windows: this is directly supported by Visual Studio (Depending on the edition: Team and above). Follow their documentation.
@@ -443,7 +487,7 @@ Common errors are:
 For more information see the valgrind documentation at http://valgrind.org/docs/manual/
 TOPP/UTILS
 
-How to create an icon file for a TOPP tool under Windows?
+### How to create an icon file for a TOPP tool under Windows?
 
 Create an .ico file:
 first, you need some graphics program (The GIMP is recommended)
@@ -460,7 +504,8 @@ Insert the following line:
 Put both files in OpenMS/source/APPLICATIONS/TOPP/ (you should find some similar files for other TOPP tools already present).
 Re-run cmake and re-link your TOPP tool.
 Voila. You should have an iconized TOPP tool.
-What do I have to do to add a new TOPP tool?
+
+### What do I have to do to add a new TOPP tool?
 
 Add your tool (with the correct category) to getTOPPToolList() in source/APPLICATIONS/ToolHandler.C 
 This creates a doxygen page with the –help output of the tool (using TOPPDocumenter). 
