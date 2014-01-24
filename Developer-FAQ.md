@@ -13,6 +13,15 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 [Are there binary installers created?](#binary_installers)
 
 ### Builds system:
+[What is cmake?](#cmake_whatisit)
+[How do I use CMake?](#cmake_howtouse)
+[How do I generate a build-system for Eclipse, KDevelop, CodeBlocks etc?](#cmake_generator)
+[What are user definable CMake Cache Variables?](#cmake_uservariables)
+[Can I use another solver than GLPK?](#alternative_solver)
+[How do I switch to Debug/Release configuration?](#cmake_debugrelease)
+[How do I switch to Debug/Release configuration?](#cmake_debugrelease)
+[I changed the contrib path, but re-running CMake won't change the library paths?](#cmake_cache)
+[What are the most useful (make) targets?](#make_targets)
 
 ### Working in IDE's
 
@@ -29,6 +38,8 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 ***
 
 # General Information
+
+<a name="new_developer"></a>
 ###  I am new to OpenMS. What should I do first? 
 * Check out the developement version of OpenMS (see website).
 * Try and build OpenMS according to the installation instructions.
@@ -64,21 +75,27 @@ Currently binary installers from the HEAD are available only for Windows: http:/
 
 ***
 
-### What is CMake?!
+<a name="cmake_whatisit"></a>
+### What is CMake?
 * CMake builds BuildSystems for different platforms, e.g. VisualStudio Solutions on Windows, Makefiles on Linux etc. This allows us to define in one central location (namely CMakeLists.txt) how OpenMS is build and have the platform specific stuff handled by CMake. See http://www.cmake.org for more information.
 
-### How do I use CMake?!
+<a name="cmake_howtouse"></a>
+### How do I use CMake?
 * See Installation instructions for your platform. In general, you call CMake(.exe) with some parameters to create the native build-system. Afterwards you can (but usually don't have to edit the current configuration using a GUI named ccmake (or CMake-GUI in Windows), which ships with CMake).
 Note: whenever ccmake is mentionend in this document, substitute this by CMake-GUI if your OS is Windows. You can also edit the CMakeCache.txt file directly.
 
+<a name="cmake_generator"></a>
 ### How do I generate a build-system for Eclipse, KDevelop, CodeBlocks etc?!
 * Type cmake into a console. This will list the available code generators available on your platform, which you can pass to CMake using the -G option.
 
+<a name="cmake_uservariables"></a>
 ### What are user definable CMake Cache Variables?!
 They allow the user to pass options to CMake which will influence the build system. The most important option which should be given when calling CMake.exe is:
 
-CMAKE_FIND_ROOT_PATH, which is where CMake will search for additional libraries if they are not found in the default system paths. By default we add OpenMS/contrib. If your have installed all libraries on your system already there is no need to change CMAKE_FIND_ROOT_PATH. If you need the contrib, you will need to set this variable. On Windows, you always need the contrib, as there are no system developer packages. To pass this variable to CMake use the -D switch e.g. cmake -D CMAKE_FIND_ROOT_PATH:PATH="D:\\svn\\contrib" Everything else can be edited using ccmake afterwards. The following options are of interest:
+CMAKE_FIND_ROOT_PATH, which is where CMake will search for additional libraries if they are not found in the default system paths. By default we add OpenMS/contrib. If your have installed all libraries on your system already there is no need to change CMAKE_FIND_ROOT_PATH. If you need the contrib, you will need to set this variable. On Windows, you always need the contrib, as there are no system developer packages. To pass this variable to CMake use the -D switch e.g. cmake -D CMAKE_FIND_ROOT_PATH:PATH="D:\\svn\\contrib" Everything else can be edited using ccmake afterwards. 
 
+The following options are of interest:
+```
 CMAKE_BUILD_TYPE
 
 CMAKE_FIND_ROOT_PATH
@@ -90,20 +107,25 @@ DB_TEST
 QT_DB_PLUGIN
 
 MT_CUDA_BUILD_TYPE 
+```
 
 Their description will be displayed when you call ccmake.
 
+<a name="alternative_solver"></a>
 ### Can I use another solver than GLPK?!
 Yes, but by default the build system only links against GLPK (this is how OpenMS binary packages must be build!). To use another solver try cmake ... -D USE_COINOR=1 .... And look at the documentation of the LPWrapper class.
 
+<a name="cmake_debugrelease"></a>
 ### How do I switch to Debug/Release configuration?!
 For Makefile generators (typically on Linux) you can set the CMAKE_BUILD_TYPE variable to either Debug or Release by calling ccmake. 
 For Visual Studio, this is not necessary as all configurations are generated and you can choose the one you like within the IDE itself. 
 The 'Debug' configuration enabled debug information. The 'Release' configuration disables debug information and enables optimization.
 
+<a name="cmake_cache"></a>
 ### I changed the contrib path, but re-running CMake won't change the library paths?!
 Once a library is found and its location is stored in a cache variable, it will only be searched again if the corresponding entry in the cache file is set to false. You can simply delete the CMakeCache.txt, but all other custom settings will be lost as well.
 
+<a name="make_targets"></a>
 ### What are the most useful (make) targets?!
 In Visual Studio you can see all targets on the left. For Makefiles type make help.
 However, this list is quite long. The most useful targets will be shown to you by calling the targets target, i.e. make targets.
