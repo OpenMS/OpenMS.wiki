@@ -14,13 +14,21 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 ### Builds system:
 [What is cmake?](#cmake_whatisit)
+
 [How do I use CMake?](#cmake_howtouse)
+
 [How do I generate a build-system for Eclipse, KDevelop, CodeBlocks etc?](#cmake_generator)
+
 [What are user definable CMake Cache Variables?](#cmake_uservariables)
+
 [Can I use another solver than GLPK?](#alternative_solver)
+
 [How do I switch to Debug/Release configuration?](#cmake_debugrelease)
+
 [How do I switch to Debug/Release configuration?](#cmake_debugrelease)
+
 [I changed the contrib path, but re-running CMake won't change the library paths?](#cmake_cache)
+
 [What are the most useful (make) targets?](#make_targets)
 
 ### Working in IDE's
