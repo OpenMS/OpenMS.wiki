@@ -25,8 +25,6 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [How do I switch to Debug/Release configuration?](#cmake_debugrelease)
 
-[How do I switch to Debug/Release configuration?](#cmake_debugrelease)
-
 [I changed the contrib path, but re-running CMake won't change the library paths?](#cmake_cache)
 
 [What are the most useful (make) targets?](#make_targets)
