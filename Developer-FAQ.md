@@ -39,6 +39,10 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [How do I add a new GUI test (for QT Gui classes) for the class MyClass?](#addnewguitest)
 
+[(Linux) When executing 'make test', all tests fail.](#linux_maketestfail)
+
+[How can I speed up the compile process of OpenMS?](#compile_speedup)
+
 ### Working in IDE's
 
 ### Cross-platform thoughts
