@@ -45,6 +45,8 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 ### Working in IDE's
 
+### Debugging
+
 ### Cross-platform thoughts
 
 ### Doxygen documentation
@@ -205,18 +207,27 @@ On Windows, Visual Studio solution files are automatically build with the /MP fl
 
 # Working in IDE's
 
+<a name="testfolder"></a>
 ### Why are there no source/TEST and source/APPLICATIONS/TOPP|UTILS folder?
 All source files added to an IDE are associated with their targets. You can find the source files for each test within its own subproject.
 The same is true for the TOPP and UTILS classes.
+
+<a name="vs_e2471"></a>
 [Visual Studio] I'm getting the error "Error C2471: cannot update program database".
 This is a bug in Visual Studio and there is a bugfix: http://code.msdn.microsoft.com/KB946040
 Only apply it if you encounter the error. The bugfix might have unwanted side effects!
+
+<a name="ecliose_ctd"></a>
 [Eclipse CDT] The indexer gets stuck at some file which #includes seqan
 It seems that SeqAn code is just too confusing for older eclipse C++ indexers. You should upgrade to eclipse galileo (CDT 6.0.x). Also, increase the available memory limit in eclipse.ini, e.g. -Xmx1024m for one gig.
 [Eclipse CDT] The parser is confused after OPENMS_DLLAPI and does not recognize standard C++ headers
 Go to Project -> Properties -> C/C++ Include Paths and Preprocessor Symbols -> Add Preprocessor symbol -> "OPENMS_DLLAPI=". This tells eclipse that the macro is defined empty.
 In the same dialog you can also add an external include path to e.g. /usr/include/c++/4.3.3/, etc. The issue with C++ headers was fixed in the latest galileo release. Hints to resolve the OPENMS_DLLAPI issue using the cmake generator are welcome!
-Debugging
+
+
+# Debugging
+
+***
 
 ### How do I run a single test?
 You can can execute an OpenMS class test using the CTest regular expressions: 
