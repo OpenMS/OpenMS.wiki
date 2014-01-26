@@ -31,6 +31,14 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [CMake can't seem to find a Qt library (usually QtCore)! What now?](#cmake_cannotfindqtlibrary)
 
+[(Windows) What version of Visual Studio should I use?](#windows_whichvsversion)
+
+[How do I add a new class MyClass to the build system?](#addnewclass)
+
+[How do I add a new TOPP test?](#addnewtopptest)
+
+[How do I add a new GUI test (for QT Gui classes) for the class MyClass?](#addnewguitest)
+
 ### Working in IDE's
 
 ### Cross-platform thoughts
