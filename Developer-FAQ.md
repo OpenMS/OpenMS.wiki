@@ -552,36 +552,40 @@ First check that the executable you are calling actually is the correct one (in 
 
 Try IBM's profiler, available for all platforms (and free for academic use): Purify(Plus) and/or Quantify.
 Windows: this is directly supported by Visual Studio (Depending on the edition: Team and above). Follow their documentation.
-Linux:
-build OpenMS in debug mode (set CMAKE_BUILD_TYPE to 'Debug')
-call the executable with valgrind: 'valgrind –tool=callgrind <executable> <parameters>'
-Note: other processes running on the same machine can influence the profiling. Make sure your application gets enough resources (memory, CPU time).
-You can start and stop the profiling while the executable is running e.g. to skip initialization steps:
-start valgrind with the option –instr-atstart=no
-call 'callgrind -i [on|off]' to start/stop the profiling
-The output can be viewed with 'kcachegrind callgrind.out.<process id>'
-(Linux) How do I check my code for memory leaks?
 
-build OpenMS in debug mode (set CMAKE_BUILD_TYPE to 'Debug')
-call the executable with valgrind: 'valgrind –leak-check=full <executable> <parameters>'
+**Linux:**
+
+* build OpenMS in debug mode (set CMAKE_BUILD_TYPE to 'Debug')
+* call the executable with valgrind: 'valgrind –tool=callgrind <executable> <parameters>'
+Note: other processes running on the same machine can influence the profiling. Make sure your application gets enough resources (memory, CPU time).
+* You can start and stop the profiling while the executable is running e.g. to skip initialization steps:
+* start valgrind with the option –instr-atstart=no
+* call 'callgrind -i [on|off]' to start/stop the profiling
+* The output can be viewed with 'kcachegrind callgrind.out.<process id>'
+
+### (Linux) How do I check my code for memory leaks?
+* build OpenMS in debug mode (set CMAKE_BUILD_TYPE to 'Debug')
+* call the executable with valgrind: 'valgrind –leak-check=full <executable> <parameters>'
+
 Common errors are:
-'Invalid write/read ...' - Violation of container boundaries
-'... depends on uninitialized variable' - Uninitialized variables:
-'... definitely lost' - Memory leak that has to be fixed
-'... possibly lost' - Possible wemory leak, so have a look at the code
+* 'Invalid write/read ...' - Violation of container boundaries
+* '... depends on uninitialized variable' - Uninitialized variables:
+* '... definitely lost' - Memory leak that has to be fixed
+* '... possibly lost' - Possible wemory leak, so have a look at the code
+
 For more information see the valgrind documentation at http://valgrind.org/docs/manual/
 TOPP/UTILS
 
 ### How to create an icon file for a TOPP tool under Windows?
 
-Create an .ico file:
+* Create an .ico file:
 first, you need some graphics program (The GIMP is recommended)
 think of a motive and remind yourself that you have limited space. http://msdn2.microsoft.com/en-us/library/ms997636.aspx gives some useful hints.
 create at least a 16x16, 32x32, 48x48 and 64x64 pixel version and save each of them in a separate layer of the respective size. Do not add any larger sized layers, since Win XP will not display any icon then.
 when saving your image as type .ico the GIMP will ask you for the color depth of each layer. As it is recommended to have multiple color depths of each icon-size, go back to the layers and duplicate each layer twice. That should give you 12 layers.
 now save the image as <binaryname>.ico (e.g. TOPPView.ico) file, giving each group of equal sized layers a 32bit (8bit transparency), 8bit (1bit transparency), 4bit (1bit transparency) color depth. 
 Attention: make sure to assign the higher color depth to the upper layers as Windows will not pick the highest possible color otherwise.
-Create a resource file:
+* Create a resource file:
 Create a text file named <binaryname>.rc (e.g. TOPPView.rc)
 Insert the following line:
 101 ICON "TOPPView.ico"
@@ -592,23 +596,24 @@ Voila. You should have an iconized TOPP tool.
 
 <a name="add_tool"></a>
 ### What do I have to do to add a new TOPP tool?
-Add your tool (with the correct category) to getTOPPToolList() in source/APPLICATIONS/ToolHandler.C 
+* Add your tool (with the correct category) to getTOPPToolList() in source/APPLICATIONS/ToolHandler.C 
 This creates a doxygen page with the –help output of the tool (using TOPPDocumenter). 
-This page must be included at the end of the doxygen documentation of your tool (see other tools for an example).
-Add it to the TOPP docu page (in doc/doxygen/public/TOPP.doxygen)
-Add the executable to the ignore list of the directory (svn propedit svn:ignore source/APPLICATION/TOPP/)
-Add the name to source/APPLICATIONS/TOPP/executables.cmake
-Write a TOPP test (add it to /source/TEST/TOPP/CMakeLists.txt)
+* This page must be included at the end of the doxygen documentation of your tool (see other tools for an example).
+* Add it to the TOPP docu page (in doc/doxygen/public/TOPP.doxygen)
+* Add the executable to the ignore list of the directory (svn propedit svn:ignore source/APPLICATION/TOPP/)
+* Add the name to source/APPLICATIONS/TOPP/executables.cmake
+* Write a TOPP test (add it to /source/TEST/TOPP/CMakeLists.txt)
+
 Warning: handle any kind of input files to your TOPP tool via command line flags and use the ${DATA_DIR_TOPP} prefix. You can use ini-files to specify output-files, but not input-files. Doing otherwise will break out-of-source builds.
 Hint: add "-test" to the call of your TOPP tool and also create the expected output that you put in source/TEST/TOPP with that flag active. The flag ensures that UniqueId's, dates etc are equal no matter where and when the tool is run.
 
 <a name="add_util"></a>
 ### What do I have to do to add a new UTILS tool?
 
-Add your tool to getUtilList() in source/APPLICATIONS/ToolHandler.C 
+* Add your tool to getUtilList() in source/APPLICATIONS/ToolHandler.C.
 This creates a doxygen page with the –help output of the tool (using TOPPDocumenter). 
 This page must be included at the end of the doxygen documentation of your tool (see other tools for an example).
-Add it to the UTILS docu page (in doc/doxygen/public/UTILS.doxygen)
-Add the executable to the ignore list of the directory (svn propedit svn:ignore source/APPLICATION/UTILS/)
-Add the name to source/APPLICATIONS/UTILS/executables.cmake
-Write a test (this is optional for UTILS). See TOPP tools above and add the test to the bottom of /source/TEST/TOPP/CMakeLists.txt.
+* Add it to the UTILS docu page (in doc/doxygen/public/UTILS.doxygen)
+* Add the executable to the ignore list of the directory (svn propedit svn:ignore source/APPLICATION/UTILS/)
+* Add the name to source/APPLICATIONS/UTILS/executables.cmake
+* Write a test (this is optional for UTILS). See TOPP tools above and add the test to the bottom of /source/TEST/TOPP/CMakeLists.txt.
