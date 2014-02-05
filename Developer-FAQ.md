@@ -35,6 +35,10 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [How do I add a new class MyClass to the build system?](#addnewclass)
 
+[How to add a new TOPP tool?] (#add_tool)
+
+[How to add a new TOPP util?] (#add_util)
+
 [How do I add a new TOPP test?](#addnewtopptest)
 
 [How do I add a new GUI test (for QT Gui classes) for the class MyClass?](#addnewguitest)
@@ -586,8 +590,8 @@ Put both files in OpenMS/source/APPLICATIONS/TOPP/ (you should find some similar
 Re-run cmake and re-link your TOPP tool.
 Voila. You should have an iconized TOPP tool.
 
+<a name="add_tool"></a>
 ### What do I have to do to add a new TOPP tool?
-
 Add your tool (with the correct category) to getTOPPToolList() in source/APPLICATIONS/ToolHandler.C 
 This creates a doxygen page with the –help output of the tool (using TOPPDocumenter). 
 This page must be included at the end of the doxygen documentation of your tool (see other tools for an example).
@@ -597,7 +601,9 @@ Add the name to source/APPLICATIONS/TOPP/executables.cmake
 Write a TOPP test (add it to /source/TEST/TOPP/CMakeLists.txt)
 Warning: handle any kind of input files to your TOPP tool via command line flags and use the ${DATA_DIR_TOPP} prefix. You can use ini-files to specify output-files, but not input-files. Doing otherwise will break out-of-source builds.
 Hint: add "-test" to the call of your TOPP tool and also create the expected output that you put in source/TEST/TOPP with that flag active. The flag ensures that UniqueId's, dates etc are equal no matter where and when the tool is run.
-What do I have to do to add a new UTILS tool?
+
+<a name="add_util"></a>
+### What do I have to do to add a new UTILS tool?
 
 Add your tool to getUtilList() in source/APPLICATIONS/ToolHandler.C 
 This creates a doxygen page with the –help output of the tool (using TOPPDocumenter). 
