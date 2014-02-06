@@ -21,6 +21,10 @@ git checkout -b feature/your-cool-new-feature develop
 
 All commits related to this feature will then go into the branch `feature/your-cool-new-feature`.
 
+## Rebasing feature branches
+
+_Discuss rebasing of (non)-public branches_
+
 # Finish a feature 
 
 Features that should go into the main development line of OpenMS should be integrated via a [pull request](https://help.github.com/articles/using-pull-requests). This gives the development community of OpenMS to discuss the changes and suggest possible improvements.
@@ -34,3 +38,9 @@ git push origin feature/your-cool-new-feature
 Followed by opening the pull request via the GitHub web site. Please note that `origin` is your fork and **not** the OpenMS repository.
 
 Please open pull requests only if everything is tested and documented and all tests pass. Pull requests that do not fulfil those requirements will be rejected in favour of a maintainable and stable code base. 
+
+# The release cycle 
+
+## Starting a new release 
+
+## Starting a bugfix release
