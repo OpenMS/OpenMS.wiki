@@ -26,7 +26,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * adoption of C++11
  * TOPP tool for protein inference
  * future of idXML/featureXML (replace by mzIdentML/mzQuantML?)
-
+ * unit test clean-up: reduce long-runners, increase coverage
 
 ## Detailed Agenda
 
