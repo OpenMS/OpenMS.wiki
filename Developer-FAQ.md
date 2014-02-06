@@ -94,8 +94,8 @@ Put round brackets around the method declaration. Then it should work.
 
 <a name="binary_installers"></a>
 ### Are there binary installers created?
-TODO
-Currently binary installers from the HEAD are available only for Windows: http://ftp.mi.fu-berlin.de/bielow/OpenMS/
+
+Currently binary installers from the HEAD are available only for Windows: http://ftp.mi.fu-berlin.de/OpenMS/nightly_binaries/. Please verify the creation date of the individual installers, as there may have been an error while creating the installer. Check also the accompanying log files.
 
 # Build system
 
@@ -121,19 +121,18 @@ They allow the user to pass options to CMake which will influence the build syst
 CMAKE_FIND_ROOT_PATH, which is where CMake will search for additional libraries if they are not found in the default system paths. By default we add OpenMS/contrib. If your have installed all libraries on your system already there is no need to change CMAKE_FIND_ROOT_PATH. If you need the contrib, you will need to set this variable. On Windows, you always need the contrib, as there are no system developer packages. To pass this variable to CMake use the -D switch e.g. cmake -D CMAKE_FIND_ROOT_PATH:PATH="D:\\svn\\contrib" Everything else can be edited using ccmake afterwards. 
 
 The following options are of interest:
-```
-CMAKE_BUILD_TYPE
 
-CMAKE_FIND_ROOT_PATH
+ * `CMAKE_BUILD_TYPE` Define if you want to build `Debug` or `Release` version of OpenMS. `Release` is the default.
 
-STL_DEBUG
+ * `CMAKE_FIND_ROOT_PATH` The path to the contrib libraries. Note that you can also provide more then one value here (e.g., `-D CMAKE_FIND_ROOT_PATH="/path/to/contrib;/usr/" will search in your contrib path and in `/usr` for the required libraries)
 
-DB_TEST
+ * `STL_DEBUG` Enables STL debug mode.
 
-QT_DB_PLUGIN
+ * `DB_TEST` _(deprecated)_ Enables database testing.
 
-MT_CUDA_BUILD_TYPE 
-```
+ * `QT_DB_PLUGIN` _(deprecated)_ Defines the db plugin used by Qt.
+
+ * `MT_CUDA_BUILD_TYPE` ...
 
 Their description will be displayed when you call ccmake.
 
