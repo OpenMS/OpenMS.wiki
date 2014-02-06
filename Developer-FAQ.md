@@ -574,17 +574,19 @@ Note: other processes running on the same machine can influence the profiling. M
 * The output can be viewed with 'kcachegrind callgrind.out.<process id>'
 
 ### (Linux) How do I check my code for memory leaks?
-* build OpenMS in debug mode (set CMAKE_BUILD_TYPE to 'Debug')
-* call the executable with valgrind: 'valgrind –leak-check=full <executable> <parameters>'
+
+ * build OpenMS in debug mode (set `CMAKE_BUILD_TYPE` to `Debug`)
+ * call the executable with valgrind: `valgrind --suppressions=OpenMS/tools/valgrind/openms_external.supp –leak-check=full <executable> <parameters>`
 
 Common errors are:
-* 'Invalid write/read ...' - Violation of container boundaries
-* '... depends on uninitialized variable' - Uninitialized variables:
-* '... definitely lost' - Memory leak that has to be fixed
-* '... possibly lost' - Possible wemory leak, so have a look at the code
+* `'Invalid write/read ...'` - Violation of container boundaries
+* `'... depends on uninitialized variable'` - Uninitialized variables:
+* `'... definitely lost'` - Memory leak that has to be fixed
+* `'... possibly lost'` - Possible wemory leak, so have a look at the code
 
 For more information see the valgrind documentation at http://valgrind.org/docs/manual/
-TOPP/UTILS
+
+## TOPP/UTILS
 
 ### How to create an icon file for a TOPP tool under Windows?
 
@@ -606,24 +608,20 @@ Voila. You should have an iconized TOPP tool.
 
 <a name="add_tool"></a>
 ### What do I have to do to add a new TOPP tool?
-* Add your tool (with the correct category) to getTOPPToolList() in source/APPLICATIONS/ToolHandler.C 
-This creates a doxygen page with the –help output of the tool (using TOPPDocumenter). 
-* This page must be included at the end of the doxygen documentation of your tool (see other tools for an example).
-* Add it to the TOPP docu page (in doc/doxygen/public/TOPP.doxygen)
-* Add the executable to the ignore list of the directory (svn propedit svn:ignore source/APPLICATION/TOPP/)
-* Add the name to source/APPLICATIONS/TOPP/executables.cmake
-* Write a TOPP test (add it to /source/TEST/TOPP/CMakeLists.txt)
 
-Warning: handle any kind of input files to your TOPP tool via command line flags and use the ${DATA_DIR_TOPP} prefix. You can use ini-files to specify output-files, but not input-files. Doing otherwise will break out-of-source builds.
-Hint: add "-test" to the call of your TOPP tool and also create the expected output that you put in source/TEST/TOPP with that flag active. The flag ensures that UniqueId's, dates etc are equal no matter where and when the tool is run.
+ * Add the code to `src/topp/` and register it in `src/topp/executables.cmake`
+ * Add your tool (with the correct category) to `getTOPPToolList()` in `src/openms/source/APPLICATIONS/ToolHandler.cpp` This creates a doxygen page with the `–help` output of the tool (using `TOPPDocumenter`). This page must be included at the end of the doxygen documentation of your tool (see other tools for an example).
+ * Add it to the TOPP docu page (in `doc/doxygen/public/TOPP.doxygen`)
+ * Add the name to `src/topp/executables.cmake`
+ * Write a TOPP test (add it to `src/tests/topp/CMakeLists.txt`)
+
+Warning: handle any kind of input files to your TOPP tool via command line flags and use the `${DATA_DIR_TOPP}` prefix. You can use ini-files to specify output-files, but not input-files. Doing otherwise will break out-of-source builds.
+_Hint_: add `-test` to the call of your TOPP tool and also create the expected output that you put in `src/tests/topp` with that flag active. The flag ensures that UniqueId's, dates etc are equal no matter where and when the tool is run.
 
 <a name="add_util"></a>
 ### What do I have to do to add a new UTILS tool?
 
-* Add your tool to getUtilList() in source/APPLICATIONS/ToolHandler.C.
-This creates a doxygen page with the –help output of the tool (using TOPPDocumenter). 
-This page must be included at the end of the doxygen documentation of your tool (see other tools for an example).
-* Add it to the UTILS docu page (in doc/doxygen/public/UTILS.doxygen)
-* Add the executable to the ignore list of the directory (svn propedit svn:ignore source/APPLICATION/UTILS/)
-* Add the name to source/APPLICATIONS/UTILS/executables.cmake
-* Write a test (this is optional for UTILS). See TOPP tools above and add the test to the bottom of /source/TEST/TOPP/CMakeLists.txt.
+ * Add the code to `src/utils/` and register it in `src/utils/executables.cmake`
+ * Add your tool to `getUtilList()` in `src/openms/source/APPLICATIONS/ToolHandler.cpp` This creates a doxygen page with the –help output of the tool (using TOPPDocumenter).  This page must be included at the end of the doxygen documentation of your tool (see other tools for an example).
+ * Add it to the UTILS docu page (in `doc/doxygen/public/UTILS.doxygen`)
+ * Write a test (this is optional for UTILS). See TOPP tools above and add the test to the bottom of `src/tests/topp/CMakeLists.txt`.
