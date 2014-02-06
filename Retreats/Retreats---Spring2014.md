@@ -23,3 +23,21 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * formal process for including 3 party dependencies
  * small introduction to git and the targeted workflow
  * discuss location of tutorials, etc. (wiki or doc)
+
+## Detailed Agenda
+
+### Sunday, March 23rd
+
+ * Arrival at Izmir, maybe setup of the meeting room. 
+
+### Monday, March 24th
+
+### Tuesday, March 25th
+
+### Wednesday, March 26th
+
+### Thursday, March 27th
+
+### Friday, March 28th
+
+### Saturday, March 29th
