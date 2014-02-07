@@ -27,6 +27,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * TOPP tool for protein inference
  * future of idXML/featureXML (replace by mzIdentML/mzQuantML?)
  * unit test clean-up: reduce long-runners, increase coverage
+ * support for Qt 5.X, Qt 4 updates lack behind (e.g., Mac OS X 10.9 support)
 
 ## Detailed Agenda
 
