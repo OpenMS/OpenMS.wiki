@@ -42,11 +42,17 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 #### Morning session 
 
- * Welcome and discussion of the final agenda
+ * Welcome by Oliver & Knut
+ * Recent news from the OpenMS eco-syste
+   * awesome papers and collaborations
+   * grants
+   * other projects worth to keep an eye on
+   * short overview of the individual divisions (Tübingen, Zürich, Berlin)
  * formation of working groups, e.g.,
    * build system 
    * formats and CV
    * kernel
+   * documentation & wiki
    * ...
 
 #### Lunch
