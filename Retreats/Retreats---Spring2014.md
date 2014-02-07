@@ -4,7 +4,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 ##  OpenMS coding/discussion topics
 
- * inheritance vs. composition 
+ * inheritance vs. composition
    * MetaValue"Interface"
    * inheritance from std::string in OpenMS::String
  * avoid/remove excessive use of multiple inheritance
@@ -15,7 +15,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * automatic scan of header/sources in cmake
    * the CMake authors actually discourage such an approach, see http://www.cmake.org/cmake/help/v2.8.12/cmake.html#command:file
 
-> (We do not recommend using GLOB to collect a list of source files from your source tree. If no CMakeLists.txt file changes when a source is added or removed then the generated build system cannot know when to ask CMake to regenerate.) 
+> (We do not recommend using GLOB to collect a list of source files from your source tree. If no CMakeLists.txt file changes when a source is added or removed then the generated build system cannot know when to ask CMake to regenerate.)
 
  * header guards
  * replace logging library with Boost.Log
@@ -29,18 +29,19 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * unit test clean-up: reduce long-runners, increase coverage
  * support for Qt 5.X, Qt 4 updates lack behind (e.g., Mac OS X 10.9 support)
  * (auto) CV updating
+ * final deprecation of the DB support
 
 ## Detailed Agenda
 
 ### Sunday, March 23rd
 
- * Arrival at Izmir, maybe setup of the meeting room. 
+ * Arrival at Izmir, maybe setup of the meeting room.
 
 ***
 
 ### Monday, March 24th
 
-#### Morning session 
+#### Morning session
 
  * Welcome by Oliver & Knut
  * Recent news from the OpenMS eco-syste
@@ -49,15 +50,15 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * other projects worth to keep an eye on
    * short overview of the individual divisions (Tübingen, Zürich, Berlin)
  * formation of working groups, e.g.,
-   * build system 
+   * build system
    * formats and CV
    * kernel
    * documentation & wiki
    * ...
 
-#### Lunch
+#### Lunch break
 
-#### Afternoon session 
+#### Afternoon session
 
  * **Happy Hacking**
 
@@ -65,24 +66,25 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 ### Tuesday, March 25th
 
-#### Morning session 
+#### Morning session
 
-#### Lunch
+ * Breakout Session: Git basics and the OpenMS git workflow
 
-#### Afternoon session 
+#### Lunch break
+
+#### Afternoon session
 
  * **Happy Hacking**
-
 
 ***
 
 ### Wednesday, March 26th
 
-#### Morning session 
+#### Morning session
 
-#### Lunch
+#### Lunch break
 
-#### Afternoon session 
+#### Afternoon session
 
  * **Happy Hacking**
 
@@ -91,11 +93,11 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 ### Thursday, March 27th
 
-#### Morning session 
+#### Morning session
 
-#### Lunch
+#### Lunch break
 
-#### Afternoon session 
+#### Afternoon session
 
  * **Happy Hacking**
 
@@ -104,14 +106,14 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 ### Friday, March 28th
 
-#### Morning session 
+#### Morning session
 
-#### Lunch
+#### Lunch break
 
-#### Afternoon session 
+#### Afternoon session
 
  * **Happy Hacking**
-
+ * Wrap-Up
 
 ***
 
