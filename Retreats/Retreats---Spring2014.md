@@ -37,12 +37,44 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 ### Monday, March 24th
 
+#### Morning session 
+
+Welcome and discussion of the final agenda
+
+#### Lunch
+
+#### Afternoon session 
+
 ### Tuesday, March 25th
+
+#### Morning session 
+
+#### Lunch
+
+#### Afternoon session 
 
 ### Wednesday, March 26th
 
+#### Morning session 
+
+#### Lunch
+
+#### Afternoon session 
+
 ### Thursday, March 27th
 
+#### Morning session 
+
+#### Lunch
+
+#### Afternoon session 
+
 ### Friday, March 28th
+
+#### Morning session 
+
+#### Lunch
+
+#### Afternoon session 
 
 ### Saturday, March 29th
