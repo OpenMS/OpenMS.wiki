@@ -44,7 +44,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 #### Morning session
 
  * Welcome by Oliver & Knut
- * Recent news from the OpenMS eco-syste
+ * Recent news from the OpenMS eco-system
    * awesome papers and collaborations
    * grants
    * other projects worth to keep an eye on
