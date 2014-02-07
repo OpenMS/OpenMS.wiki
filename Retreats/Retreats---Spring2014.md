@@ -28,6 +28,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * future of idXML/featureXML (replace by mzIdentML/mzQuantML?)
  * unit test clean-up: reduce long-runners, increase coverage
  * support for Qt 5.X, Qt 4 updates lack behind (e.g., Mac OS X 10.9 support)
+ * (auto) CV updating
 
 ## Detailed Agenda
 
@@ -39,7 +40,12 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 #### Morning session 
 
-Welcome and discussion of the final agenda
+ * Welcome and discussion of the final agenda
+ * formation of working groups, e.g.,
+   * build system 
+   * formats and CV
+   * kernel
+   * ...
 
 #### Lunch
 
