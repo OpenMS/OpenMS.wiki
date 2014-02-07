@@ -51,6 +51,8 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 #### Afternoon session 
 
+ * **Happy Hacking**
+
 ### Tuesday, March 25th
 
 #### Morning session 
@@ -58,6 +60,8 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 #### Lunch
 
 #### Afternoon session 
+
+ * **Happy Hacking**
 
 ### Wednesday, March 26th
 
@@ -67,6 +71,8 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 #### Afternoon session 
 
+ * **Happy Hacking**
+
 ### Thursday, March 27th
 
 #### Morning session 
@@ -75,6 +81,8 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 #### Afternoon session 
 
+ * **Happy Hacking**
+
 ### Friday, March 28th
 
 #### Morning session 
@@ -82,5 +90,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 #### Lunch
 
 #### Afternoon session 
+
+ * **Happy Hacking**
 
 ### Saturday, March 29th
