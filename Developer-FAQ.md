@@ -118,7 +118,7 @@ Note: whenever ccmake is mentionend in this document, substitute this by CMake-G
 ### What are user definable CMake Cache Variables?!
 They allow the user to pass options to CMake which will influence the build system. The most important option which should be given when calling CMake.exe is:
 
-CMAKE_FIND_ROOT_PATH, which is where CMake will search for additional libraries if they are not found in the default system paths. By default we add OpenMS/contrib. If your have installed all libraries on your system already there is no need to change CMAKE_FIND_ROOT_PATH. If you need the contrib, you will need to set this variable. On Windows, you always need the contrib, as there are no system developer packages. To pass this variable to CMake use the -D switch e.g. cmake -D CMAKE_FIND_ROOT_PATH:PATH="D:\\svn\\contrib" Everything else can be edited using ccmake afterwards. 
+CMAKE_FIND_ROOT_PATH, which is where CMake will search for additional libraries if they are not found in the default system paths. By default we add OpenMS/contrib. If your have installed all libraries on your system already there is no need to change CMAKE_FIND_ROOT_PATH. If you need the contrib, you will need to set this variable. On Windows, you always need the contrib, as there are no system developer packages. To pass this variable to CMake use the -D switch e.g. cmake -D CMAKE_FIND_ROOT_PATH:PATH="D:\\somepath\\contrib" Everything else can be edited using ccmake afterwards. 
 
 The following options are of interest:
 
@@ -323,77 +323,6 @@ is a big no-no! This must fail on Windows! Use Qt's QDir to get a path to the sy
 Also calling things like uname which are only available on Linux: don't!
 When working with files or directories, it is usually safe to use "/" on all platforms. Even Windows understands that. Take care of spaces in directory names though. You should always quote paths if they are used in a system call to ensure that the subsequent interpreter takes the spaced path as a single entity.
 
-SVN
-TODO
-
-The $id$ string in my test is not expanded to the SVN id. Why?
-In Subversion you have to set the keyword expansion explicitly: 
-svn propset svn:keywords Id <file>
-
-How do I undo a commit?
-Suppose you want to undo the revision 25 in the head branch. Go to your working copy of the head branch and merge in the reversed changes of revision 25: 
-svn merge -r 25:24 https://open-ms.svn.sourceforge.net/svnroot/open-ms/OpenMS/ . 
-svn commit -m "Removed revision 25"
-
-How do I create a branch?
-svn copy https://open-ms.svn.sourceforge.net/svnroot/open-ms/OpenMS https://open-ms.svn.sourceforge.net/svnroot/open-ms/branches/[name]/
-
-How does merging branches work?
-To merge changes from the source branch into the target branch, do the following:
-Check out the target branch.
-Merge the desired revisions into the branch:
-svn merge -r [from]:[to] https://open-ms.svn.sourceforge.net/svnroot/open-ms/[source]
-Resolve conflicts and make sure all tests run
-Commit the changes
-Example 1: From HEAD to release branch
-Suppose you want to merge the changes you made in revision 2325 of the HEAD (/OpenMS) into the current revision of the release branch for target branch (see http://open-ms.svn.sourceforge.net/viewvc/open-ms for the actual names of branches).
-
-Check out the release branch:
-svn co https://open-ms.svn.sourceforge.net/svnroot/open-ms/branches/[target]/
-Merge the changes into the the branch (where the rv in (rv-1):rv corresponds to your svn-revision number you just committed)
-svn merge -r 2324:2325 https://open-ms.svn.sourceforge.net/svnroot/open-ms/OpenMS/
-Resolve conflicts and run tests
-Commit
-Example 2: Merge branch into HEAD
-Suppose you want to merge the changes you made to a branch into the HEAD. The current revision is 25 and you added the branch in revision 10.
-
-Go to the HEAD and update it:
-cd OpenMS/ (HEAD)
-svn update
-Merge the changes in the branch into the HEAD: svn merge -r 10:25 https://open-ms.svn.sourceforge.net/svnroot/open-ms/branches/[source]/
-Resolve conflicts and run tests
-Commit
-How do I speed up the SVN Repo and/or upgrade to a new SVN version on the server?
-This should only be done if you are sure what you are doing! You might destroy the whole OpenMS SVN!!! Make a backup before (preferably not on SF servers, e.g. by using
-
-$ rsync -av open-ms.svn.sourceforge.net::svn/open-ms/* .
-
-Now here's how you do the upgrade
-```
-## login to SF
-ssh -t <yourusername>,open-ms@shell.sf.net create
-adminrepo --checkout svn
-svnadmin dump /svnroot/open-ms > oms_dump.txt
-## make a backup
-cp /svnroot/open-ms oms_backup
-## reload repo (instead of using svnadmin upgrade, which might not be optimal for performance)
-rm -rf /svnroot/open-ms/*
-svnadmin create /svnroot/open-ms
-svnadmin load /svnroot/open-ms < oms_dump.txt
-## increase speed (can be done regularly, without dump/load block above)
-svnadmin pack /svnroot/open-ms
-## check integrity
-svnadmin verify /svnroot/open-ms
-## get latest revision number
-svnlook youngest /svnroot/open-ms
-## check some revisions
-svnlook info -r <XXX> /svnroot/open-ms
-# e.g. 
-# svnlook info -r 100 /svnroot/open-ms
-# svnlook info -r 8635 /svnroot/open-ms
-adminrepo --save svn
-```
-
 # Doxygen documentation
 
 ### Where can I find the definition of the main page?
@@ -433,14 +362,11 @@ OpenMS/doc/doxygen/public/TOPP_Tutorial_html.doxygen (for html tutorials)
 
 ### What is to do for a bugfix?
 
-Submit the bug to the tracker (TRAC)
-Fix the bug and add a test for it in the HEAD
-Commit bugfix and test as a single commit and add the bug number to the comment.
-E.g.: "[FIX] Fixed bug #123"
-Close the bug in the tracker and add the the revision of the fix to the comment.
-E.g.: "Fixed in revision [3005]"
-Merge the revision into the current release branch (see SVN section above)
-Releases
+1. Submit the bug as a github issue
+1. Create a feature branch (e.g. feature/fix_missing_filename_issue_615) from your (up-to-date) develop branch in your fork of OpenMS
+1. Fix the bug and add a test for it
+1. Create a pull request for your branch.
+1. After approval and merge make sure the issue is closed
 
 ### What has the release manager to do for a release?
 
