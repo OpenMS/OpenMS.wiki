@@ -61,6 +61,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 #### Afternoon session
 
+ * Breakout Session: Git basics and the OpenMS git workflow
  * **Happy Hacking**
 
 ***
@@ -69,7 +70,10 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 #### Morning session
 
- * Breakout Session: Git basics and the OpenMS git workflow
+ * Maintenance and compatibility
+   * How do we handle dependencies (e.g., 3rd party libs and versions) 
+   * Currently we spend more time on maintaining OpenMS then adding new features
+   * ... 
 
 #### Lunch break
 
