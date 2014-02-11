@@ -31,6 +31,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * (auto) CV updating
  * final deprecation of the DB support
  * future of the build infrastructure (FU cannot host all build machines)
+ * remove GUI tools from OpenMS_GUI  
 
 ## Detailed Agenda
 
@@ -73,7 +74,9 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * Maintenance and compatibility
    * How do we handle dependencies (e.g., 3rd party libs and versions) 
    * Currently we spend more time on maintaining OpenMS then adding new features
-   * ... 
+   * OpenMS continues to grow but we lack the resources to maintain all the generated code
+   * Strategy to remove code 
+   * Increase focus on quality, adherence to design standards and testing guidelines to keep code maintainable
 
 #### Lunch break
 
