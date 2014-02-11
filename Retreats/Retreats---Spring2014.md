@@ -63,6 +63,10 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 #### Afternoon session
 
  * Breakout Session: Git basics and the OpenMS git workflow
+   * Introduction to Git
+   * the OpenMS git workflow
+   * Github & OpenMS
+   * Advanced tips and tricks
  * **Happy Hacking**
 
 ***
