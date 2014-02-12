@@ -32,6 +32,8 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * final deprecation of the DB support
  * future of the build infrastructure (FU cannot host all build machines)
  * remove GUI tools from OpenMS_GUI  
+ * TOPPView as editor (modification, addition of data via TOPPView)
+ * TOPPView cleanup (e.g., TOPPViewBase has ~4.000 lines of code)
 
 ## Detailed Agenda
 
