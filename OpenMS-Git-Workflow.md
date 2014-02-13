@@ -1,8 +1,21 @@
 OpenMS follows basically the git-flow workflow which is documented [here](http://nvie.com/posts/a-successful-git-branching-model/). The difference is that we do not create the merge commits locally (`git flow feature finish`) but manage these via pull requests. This document tries to give a short introduction into the basic workflow that we try to achieve. This document is subject to change, as we at some point may consider switching to a different strategy.
 
-# Creating your own fork and keep it in-sync
+# Creating your own fork
+Every developer should start by creating its own fork on GitHub (see [here](https://help.github.com/articles/fork-a-repo)).
+Your forked repository is called `origin` while `upstream` refers to the OpenMS repository.
 
-Every developer should start by creating its own fork on GitHub (see [here](https://help.github.com/articles/fork-a-repo)) and try to keep it up to date (see [here](https://help.github.com/articles/syncing-a-fork)). In your individual fork you are free to change everything you like, but please keep in mind that everything that should be (at some point) merged back into OpenMS needs to fulfil certain quality standards (TODO: add some details).
+# Keeping your fork in sync
+It is advisable to keep your fork (`origin`) in sync with the OpenMS repository (`upstream`) (see [here](https://help.github.com/articles/syncing-a-fork)).
+
+Quick reference for syncing: You typically fetch changes from (`upstream`) and update your local develop branch. Then you push your updated develop branch to your fork (`origin`).
+```
+git fetch upstream
+git checkout develop
+git merge --ff-only upstream/develop
+git push origin develop
+```
+
+ In your individual fork you are free to change everything you like, but please keep in mind that everything that should be (at some point) merged back into OpenMS needs to fulfil certain quality standards (TODO: add some details).
 
 To make your live easier you should follow some simple rules
 
@@ -16,6 +29,7 @@ To make your live easier you should follow some simple rules
 All features start from `develop`.
 
 ```
+git checkout develop
 git checkout -b feature/your-cool-new-feature develop
 ```
 
