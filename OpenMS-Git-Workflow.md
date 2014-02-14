@@ -49,7 +49,7 @@ All features start from `develop`.
 
 ```
 git checkout develop
-git checkout -b feature/your-cool-new-feature develop
+git checkout -b feature/your-cool-new-feature
 ```
 
 All commits related to this feature will then go into the branch `feature/your-cool-new-feature`.
