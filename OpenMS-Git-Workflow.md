@@ -3,7 +3,7 @@ OpenMS follows basically the git-flow workflow which is documented [here](http:/
 # Creating your own fork
 Every developer should start by creating its own fork on GitHub (see [here](https://help.github.com/articles/fork-a-repo)).
 Your forked repository is called `origin` while `upstream` refers to the OpenMS repository.
-
+In contrast to your local repository, `origin` and `upstream` are `remote` repositories as they are hosted on github.
 
 You can always call `git branch -va` to display the status of local and remote branches. You should see an output that contains all local branches, the branches on `origin` and `upstream`:
 
