@@ -4,6 +4,25 @@ OpenMS follows basically the git-flow workflow which is documented [here](http:/
 Every developer should start by creating its own fork on GitHub (see [here](https://help.github.com/articles/fork-a-repo)).
 Your forked repository is called `origin` while `upstream` refers to the OpenMS repository.
 
+
+You can always call `git branch -va` to display the status of local and remote branches. You should see an output that contains all local branches, the branches on `origin` and `upstream`:
+
+```
+* develop                         349ec48 Merge pull request #691 from cbielow/MGF_fix
+  feature/my_shiny_new_feature    3c05538 [FEATURE] added option to keep, ensure or reassign UIDs during conversion
+  remotes/origin/SILACAnalyzer    3ceae38 Fixed test.
+  remotes/origin/antilope         3fe5aa3 git-svn-id: https://open-ms.svn.sourceforge.net/svnroot/open-ms/branches/antilope@12117 6adb6e08-d915-0410-941f-83917bcadc18
+  remotes/origin/develop          349ec48 Merge pull request #691 from cbielow/MGF_fix
+  remotes/origin/master           b182ba5 [NOP] first commit after SVN import to git
+  remotes/origin/msnovogen        93a5e4c [OPT] For faster access to specific amino acids a ResidueServer was added.
+  remotes/upstream/HEAD           -> upstream/develop
+  remotes/upstream/SILACAnalyzer  3ceae38 Fixed test.
+  remotes/upstream/antilope       3fe5aa3 git-svn-id: https://open-ms.svn.sourceforge.net/svnroot/open-ms/branches/antilope@12117 6adb6e08-d915-0410-941f-83917bcadc18
+  remotes/upstream/develop        349ec48 Merge pull request #691 from cbielow/MGF_fix
+  remotes/upstream/master         b182ba5 [NOP] first commit after SVN import to git
+  remotes/upstream/msnovogen      93a5e4c [OPT] For faster access to specific amino acids a ResidueServer was added.
+```
+
 # Keeping your fork in sync
 It is advisable to keep your fork (`origin`) in sync with the OpenMS repository (`upstream`) (see [here](https://help.github.com/articles/syncing-a-fork)).
 
