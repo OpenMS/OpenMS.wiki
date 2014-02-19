@@ -1,11 +1,11 @@
 OpenMS follows basically the git-flow workflow which is documented [here](http://nvie.com/posts/a-successful-git-branching-model/). The difference is that we do not create the merge commits locally (`git flow feature finish`) but manage these via pull requests. This document tries to give a short introduction into the basic workflow that we try to achieve. This document is subject to change, as we at some point may consider switching to a different strategy.
 
-# Creating your own fork
+# Creating your fork
 Every developer should start by creating its own fork on GitHub (see [here](https://help.github.com/articles/fork-a-repo)).
 Your forked repository is called `origin` while `upstream` refers to the OpenMS repository.
 In contrast to your local repository, `origin` and `upstream` are `remote` repositories as they are hosted on github.
 
-# Cloning your own fork
+# Cloning your fork
 To obtain a local copy (your working copy) you now clone your fork with:
 ```
 git clone https://github.com/_YOURUSERNAME_/OpenMS.git
