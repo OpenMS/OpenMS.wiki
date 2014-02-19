@@ -32,6 +32,15 @@ It should look something like this:
         fetch = +refs/heads/*:refs/remotes/upstream/*
 ```
 
+Please note that pushing changes to github requires the ssh protocol. Please follow the instruction on https://help.github.com/articles/generating-ssh-keys to allow authentification.
+
+After configuration you should be able to fetch branches from your remotes.
+
+```
+git fetch upstream
+git fetch origin
+```
+
 You can always call `git branch -va` to display the status of local and remote branches. You should see an output that contains all local branches, the branches on `origin` and `upstream`:
 
 ```
