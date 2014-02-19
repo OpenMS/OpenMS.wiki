@@ -7,7 +7,9 @@ In contrast to your local repository, `origin` and `upstream` are `remote` repos
 
 # Cloning your own fork
 To obtain a local copy (your working copy) you now clone your fork with:
-`https://github.com/_YOURUSERNAME_/OpenMS.git`
+```
+git clone https://github.com/_YOURUSERNAME_/OpenMS.git
+```
 
 This will clone your fork (`origin`) into a local copy on your pc.
 
