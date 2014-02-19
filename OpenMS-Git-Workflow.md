@@ -14,6 +14,24 @@ This will clone your fork (`origin`) into a local copy on your pc.
 # Configuring communication with remote branches in your local working repository
 To be able to sync data between your local copy, your fork (`origin`) and the original OpenMS repository (`upstream`) you have edit your configuration file `.git/configure`.
 
+It should look something like this:
+```
+[core]
+        repositoryformatversion = 0
+        filemode = true
+        bare = false
+        logallrefupdates = true
+[branch "develop"]
+        remote = upstream
+        merge = refs/heads/develop
+[remote "origin"]
+        url = ssh://git@github.com/_YOURUSERNAME_/OpenMS.git
+        fetch = +refs/heads/*:refs/remotes/origin/*
+[remote "upstream"]
+        url = ssh://git@github.com/OpenMS/OpenMS.git
+        fetch = +refs/heads/*:refs/remotes/upstream/*
+```
+
 You can always call `git branch -va` to display the status of local and remote branches. You should see an output that contains all local branches, the branches on `origin` and `upstream`:
 
 ```
