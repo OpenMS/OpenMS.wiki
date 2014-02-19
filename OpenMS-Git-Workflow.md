@@ -5,6 +5,15 @@ Every developer should start by creating its own fork on GitHub (see [here](http
 Your forked repository is called `origin` while `upstream` refers to the OpenMS repository.
 In contrast to your local repository, `origin` and `upstream` are `remote` repositories as they are hosted on github.
 
+# Cloning your own fork
+To obtain a local copy (your working copy) you now clone your fork with:
+`https://github.com/_YOURUSERNAME_/OpenMS.git`
+
+This will clone your fork (`origin`) into a local copy on your pc.
+
+# Configuring communication with remote branches in your local working repository
+To be able to sync data between your local copy, your fork (`origin`) and the original OpenMS repository (`upstream`) you have edit your configuration file `.git/configure`.
+
 You can always call `git branch -va` to display the status of local and remote branches. You should see an output that contains all local branches, the branches on `origin` and `upstream`:
 
 ```
@@ -22,6 +31,9 @@ You can always call `git branch -va` to display the status of local and remote b
   remotes/upstream/master         b182ba5 [NOP] first commit after SVN import to git
   remotes/upstream/msnovogen      93a5e4c [OPT] For faster access to specific amino acids a ResidueServer was added.
 ```
+
+Directly after forking you **will not** see all of your remote branches as these are not configured.
+To configure your remote branches 
 
 # Keeping your fork in sync
 It is advisable to keep your fork (`origin`) in sync with the OpenMS repository (`upstream`) (see [here](https://help.github.com/articles/syncing-a-fork)).
