@@ -61,9 +61,6 @@ You can always call `git branch -va` to display the status of local and remote b
   remotes/upstream/msnovogen      93a5e4c [OPT] For faster access to specific amino acids a ResidueServer was added.
 ```
 
-Directly after forking you **will not** see all of your remote branches as these are not configured.
-To configure your remote branches 
-
 # Keeping your fork in sync
 It is advisable to keep your fork (`origin`) in sync with the OpenMS repository (`upstream`) (see [here](https://help.github.com/articles/syncing-a-fork)).
 
