@@ -14,29 +14,32 @@ git clone https://github.com/_YOURUSERNAME_/OpenMS.git
 This will clone your fork (`origin`) into a local copy on your pc.
 
 # Configuring communication with remote branches in your local working repository
-To be able to sync data between your local copy, your fork (`origin`) and the original OpenMS repository (`upstream`) you have edit your configuration file `.git/configure`.
 
-It should look something like this:
+After cloning from your fork your local repository should only know about your fork and it should be named `origin`. You can validate this by executing 
+
 ```
-[core]
-        repositoryformatversion = 0
-        filemode = true
-        bare = false
-        logallrefupdates = true
-[branch "develop"]
-        remote = upstream
-        merge = refs/heads/develop
-[remote "origin"]
-        url = ssh://git@github.com/_YOURUSERNAME_/OpenMS.git
-        fetch = +refs/heads/*:refs/remotes/origin/*
-[remote "upstream"]
-        url = ssh://git@github.com/OpenMS/OpenMS.git
-        fetch = +refs/heads/*:refs/remotes/upstream/*
+$ git remote -v
+origin	https://github.com/_YOURUSERNAME_/OpenMS.git (fetch)
+origin	https://github.com/_YOURUSERNAME_/OpenMS.git (push)
 ```
 
-Please note that pushing changes to github requires the ssh protocol. Please follow the instruction on https://help.github.com/articles/generating-ssh-keys to allow authentification.
+To be able to sync data between your local copy, your fork (`origin`) and the original OpenMS repository (`upstream`) you have to add `OpenMS/OpenMS` as `upstream` repository to your local repository. This can be done using the following command
 
-After configuration you should be able to fetch branches from your remotes.
+```
+git remote add upstream https://github.com/OpenMS/OpenMS.git
+```
+
+You can verify that `upstream` was added correctly by calling
+
+```
+$ git remote -v
+origin	https://github.com/_YOURUSERNAME_/OpenMS.git (fetch)
+origin	https://github.com/_YOURUSERNAME_/OpenMS.git (push)
+upstream	https://github.com/OpenMS/OpenMS.git (fetch)
+upstream	https://github.com/OpenMS/OpenMS.git (push)
+```
+
+If everything worked as expected you should be able to fetch changes and new branches from your fork (`origin`) as well as from the central OpenMS repo `upstream`. 
 
 ```
 git fetch upstream
@@ -62,9 +65,11 @@ You can always call `git branch -va` to display the status of local and remote b
 ```
 
 # Keeping your fork in sync
+
 It is advisable to keep your fork (`origin`) in sync with the OpenMS repository (`upstream`) (see [here](https://help.github.com/articles/syncing-a-fork)).
 
 Quick reference for syncing: You typically fetch changes from (`upstream`) and update your local develop branch. Then you push your updated develop branch to your fork (`origin`).
+
 ```
 git fetch upstream
 git checkout develop
@@ -72,7 +77,7 @@ git merge --ff-only upstream/develop
 git push origin develop
 ```
 
- In your individual fork you are free to change everything you like, but please keep in mind that everything that should be (at some point) merged back into OpenMS needs to fulfil certain quality standards (TODO: add some details).
+In your individual fork you are free to change everything you like, but please keep in mind that everything that should be (at some point) merged back into OpenMS needs to fulfil certain quality standards (TODO: add some details).
 
 To make your live easier you should follow some simple rules
 
