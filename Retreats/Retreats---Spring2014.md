@@ -2,6 +2,32 @@ Retreat Spring 2014 - Izmir
 
 Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer retreat.
 
+## Discussion Topics
+
+ * C++ 11 Adoption
+ * Replace Logging with Boost.Log
+ * inheritance vs. composition
+   * MetaValue"Interface"
+   * inheritance from std::string in OpenMS::String
+ * Interfaces
+ * Implementation of mzQuantML/mzIdentML
+   * The current support for mzQuantML/mzIdentML in OpenMS is far from ideal. This workgroup should discuss/evaluate what is necessary to support reading and writing of mzQuantML/mzIdentML in OpenMS
+
+## Hacking Tasks
+
+ * Qt5 support
+   * We currently have a couple of classes that prevent a migration to Qt5. This workgroup should find all Qt5 incompatible classes and, if possible, replace the code with Qt5 compatible code.
+   * Furthermore it should be evaluated how the build system needs to be adapted to support Qt5 (ideally alongside Qt4)
+   * References:
+     * http://qt-project.org/wiki/Transition_from_Qt_4.x_to_Qt5
+ * Removal of DB Support
+   * OpenMS still contains the (unmaintained) DB support. This workgroup should remove all traces of the DB support (documentation, code, tests, ..) from OpenMS.
+ * Rewrite of ProgressLogger
+   * Currently ProgressLogger has two problems
+     1. All classes derive from ProgressLogger instead of holding it as a member. 
+     1. ProgressLogger is the only class in OpenMS that has dependency on QtGUI.
+   * This workgroup should come up with a new concept for the ProgressLogger and (if possible) implement it. 
+   
 ##  OpenMS coding/discussion topics
 
  * inheritance vs. composition
@@ -18,18 +44,18 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 > (We do not recommend using GLOB to collect a list of source files from your source tree. If no CMakeLists.txt file changes when a source is added or removed then the generated build system cannot know when to ask CMake to regenerate.)
 
  * header guards
- * replace logging library with Boost.Log
- * use of interfaces for spectrum, chromatogram etc.
+ * ~~replace logging library with Boost.Log~~
+ * ~~use of interfaces for spectrum, chromatogram etc.~~
  * formal process for including third-party dependencies
- * small introduction to git and the targeted workflow
+ * ~~small introduction to git and the targeted workflow~~
  * location of tutorials, etc. (wiki or doc)
- * adoption of C++11
+ * ~~adoption of C++11~~
  * TOPP tool for protein inference
  * future of idXML/featureXML (replace by mzIdentML/mzQuantML?)
  * unit test clean-up: reduce long-runners, increase coverage
- * support for Qt 5.X, Qt 4 updates lack behind (e.g., Mac OS X 10.9 support) and conflicts with qt5 installations
+ * ~~support for Qt 5.X, Qt 4 updates lack behind (e.g., Mac OS X 10.9 support) and conflicts with qt5 installations~~
  * (auto) CV updating
- * final deprecation of the DB support
+ * ~~final deprecation of the DB support~~
  * future of the build infrastructure (FU cannot host all build machines)
  * remove GUI tools from OpenMS_GUI  
  * TOPPView as editor (modification, addition of data via TOPPView)
