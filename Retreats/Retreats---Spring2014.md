@@ -95,13 +95,9 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 ### Wednesday, March 26th
 
-#### Morning session
+#### Morning session ?
 
-#### Lunch break
-
-#### Afternoon session
-
- * **Happy Hacking**
+#### Social event ? (or another afternoon/day)
 
 
 ***
