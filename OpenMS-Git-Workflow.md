@@ -1,3 +1,4 @@
+Before getting started, please make sure that you have a recent version of git installed (>=1.7.10) otherwise you might run into problems like e.g. github https authentication errors (see [https-cloning-errors](https://help.github.com/articles/https-cloning-errors) and a solution using [ssh](https://help.github.com/articles/which-remote-url-should-i-use)).
 OpenMS follows basically the git-flow workflow which is documented [here](http://nvie.com/posts/a-successful-git-branching-model/). The difference is that we do not create the merge commits locally (`git flow feature finish`) but manage these via pull requests. This document tries to give a short introduction into the basic workflow that we try to achieve. This document is subject to change, as we at some point may consider switching to a different strategy.
 
 # Creating your fork
