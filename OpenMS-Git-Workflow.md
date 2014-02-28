@@ -100,16 +100,24 @@ All commits related to this feature will then go into the branch `feature/your-c
 
 ## Keeping your feature branch in sync with `develop` branch 
 
-While working on your feature branch it is usual that development continues and new features get integrated into the main development branch. This means your feature branch lacks behind `develop`. To get your feature branch up to date you can rebase your feature branch on `develop` which basically:
+While working on your feature branch it is usual that development continues and new features get integrated into the main development branch. This means your feature branch lacks behind `develop`. To get your feature branch up to date you can rebase your feature branch on `develop` using:
 
+```
+git checkout feature/myfeaturebranch
+git rebase develop
+```
+
+which basically:
 1. Performs a rewind of your commits until the branching point
 1. Applies all commits that have been integrated into `develop`
 1. Reapplies your commits on top of them
 
+see [graphical explanation of rebasing](http://git-scm.com/book/en/Git-Branching-Rebasing)
+
 as result, the history now looks as if your branch has just now been branched of from `develop`.
 As a nice side effect of this **rebase as cleanup** is that your feature branch can now be merged by fast forward (=just applying your commits directly without actual merge) into develop resulting in a linear history.
 
-**IMPORTANT:** Do not rebase published branches (e.g. branches that are part of a pull request). If you made a pull request you should only add commits in your feature branch to fix things that came up e.g. in discussions of the pull request. After your pull request contains all fixes you are ready to merge the pull request into develop **without** rebasing (see e.g. [rebase-vs-merge](http://blogs.atlassian.com/2013/10/git-team-workflows-merge-or-rebase/). 
+**IMPORTANT:** Do not rebase published branches (e.g. branches that are part of a pull request). If you made a pull request you should only add commits in your feature branch to fix things that came up e.g. in discussions of the pull request. After your pull request contains all fixes you are ready to merge the pull request into develop **without** rebasing (see e.g. [rebase-vs-merge](http://blogs.atlassian.com/2013/10/git-team-workflows-merge-or-rebase/)). 
 
 # Finish a feature 
 
