@@ -108,6 +108,7 @@ git rebase develop
 ```
 
 which basically:
+
 1. Performs a rewind of your commits until the branching point
 1. Applies all commits that have been integrated into `develop`
 1. Reapplies your commits on top of them
