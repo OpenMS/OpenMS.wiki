@@ -100,6 +100,7 @@ All commits related to this feature will then go into the branch `feature/your-c
 
 ## Keeping your feature branch in sync with `develop` branch 
 
+**Note: This topic is subject to ongoing discussions.**
 While working on your feature branch it is usual that development continues and new features get integrated into the main development branch. This means your feature branch lacks behind `develop`. To get your feature branch up to date you can rebase your feature branch on `develop` using:
 
 ```
