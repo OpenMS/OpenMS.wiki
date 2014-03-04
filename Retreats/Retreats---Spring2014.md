@@ -25,8 +25,12 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * Rewrite of ProgressLogger
    * Currently ProgressLogger has two problems
      1. All classes derive from ProgressLogger instead of holding it as a member. 
-     1. ProgressLogger is the only class in OpenMS that has dependency on QtGUI.
+     1. ProgressLogger is the only class in OpenMS core that has dependency on QtGUI.
    * This workgroup should come up with a new concept for the ProgressLogger and (if possible) implement it. 
+   * This task could/should be coordinated with the discussion group on Boost.Log as their decisions may affect also the ProgressLogger (e.g., configuration of log targets)
+ * KNIME Testing. 
+   * To be promoted to KNIME's Trusted Community Contributions we need to provide a couple of test workflows that ensure the functionality of OpenMS.
+   * Come up with a handful of small, workflows (ideally involving loops etc.) that test the KNIME integration. 
    
 ##  OpenMS coding/discussion topics
 
