@@ -33,7 +33,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * KNIME Testing
    * To be promoted to KNIME's Trusted Community Contributions we need to provide a couple of test workflows that ensure the functionality of OpenMS.
    * Come up with a handful of small, workflows (ideally involving loops etc.) that test the KNIME integration. 
- * Design and implement a new concept of Resdiues and Modifications
+ * Design and implement a new concept of Resdiues, Modifications, AASequence
    
 ##  OpenMS coding/discussion topics
 
