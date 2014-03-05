@@ -32,8 +32,8 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * This task could/should be coordinated with the discussion group on Boost.Log as their decisions may affect also the ProgressLogger (e.g., configuration of log targets)
  * KNIME Testing
    * To be promoted to KNIME's Trusted Community Contributions we need to provide a couple of test workflows that ensure the functionality of OpenMS.
-   * Come up with a handful of small, workflows (ideally involving loops etc.) that test the KNIME integration. 
- * Design and implement a new concept of Resdiues, Modifications, AASequence
+   * Come up with a handful of small workflows (ideally involving loops etc.) that test the KNIME integration. 
+ * Design and implement a new concept of Residues, Modifications, AASequence
    
 ##  OpenMS coding/discussion topics
 
