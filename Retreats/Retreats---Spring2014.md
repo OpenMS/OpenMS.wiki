@@ -9,7 +9,9 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * inheritance vs. composition
    * MetaValue"Interface"
    * inheritance from std::string in OpenMS::String
- * Interfaces
+   * DefaultParamHandler, ProgressLogger, RangeManager, .. 
+ * Interfaces instead of templates
+   * reduce template usage (e.g., Feature in FeatureMap)
  * Implementation of mzQuantML/mzIdentML
    * The current support for mzQuantML/mzIdentML in OpenMS is far from ideal. This workgroup should discuss/evaluate what is necessary to support reading and writing of mzQuantML/mzIdentML in OpenMS
 
@@ -28,9 +30,10 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
      1. ProgressLogger is the only class in OpenMS core that has dependency on QtGUI.
    * This workgroup should come up with a new concept for the ProgressLogger and (if possible) implement it. 
    * This task could/should be coordinated with the discussion group on Boost.Log as their decisions may affect also the ProgressLogger (e.g., configuration of log targets)
- * KNIME Testing. 
+ * KNIME Testing
    * To be promoted to KNIME's Trusted Community Contributions we need to provide a couple of test workflows that ensure the functionality of OpenMS.
    * Come up with a handful of small, workflows (ideally involving loops etc.) that test the KNIME integration. 
+ * Design and implement a new concept of Resdiues and Modifications
    
 ##  OpenMS coding/discussion topics
 
