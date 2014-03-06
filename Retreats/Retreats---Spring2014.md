@@ -18,6 +18,12 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * Implementation of mzQuantML/mzIdentML
    * The current support for mzQuantML/mzIdentML in OpenMS is far from ideal. This workgroup should discuss/evaluate what is necessary to support reading and writing of mzQuantML/mzIdentML in OpenMS
    * Also performance aspects of the implementation should be discussed.
+ * Modularization of OpenMS 
+   * splitting OpenMS into different, smaller libraries (which would those be? ANALYSIS, CHEMISTRY, DATASTRUCTURES, FORMAT/IO, KERNEL, MATH, metdadata? what is metadata?, SIMULATION)
+   * communicate via interfaces
+   * use forward declarations and reduce multiple inheritance
+ * Requirements for 3rd party libraires
+   * what are the minimal requirements for 3rd party libraries ? (build on all platforms, no conflicts with our other libraries [specifically boost], fast build (travis?) or debian-packages, BSD or Apache licence)
 
 ## Hacking Tasks
 
@@ -44,11 +50,11 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * inheritance vs. composition
    * MetaValue"Interface"
    * inheritance from std::string in OpenMS::String
- * avoid/remove excessive use of multiple inheritance
  * get rid of templates (e.g. MSExperiment)
- * forward declarations
  * static stuff
- * separate libraries - removal of circular dependencies
+ * ~~separate libraries - removal of circular dependencies~~
+   * forward declarations
+   * avoid/remove excessive use of multiple inheritance
  * automatic scan of header/sources in cmake
    * the CMake authors actually discourage such an approach, see http://www.cmake.org/cmake/help/v2.8.12/cmake.html#command:file
 
