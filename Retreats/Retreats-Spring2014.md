@@ -97,13 +97,13 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * awesome papers and collaborations
    * grants
    * other projects worth to keep an eye on
-   * short overview of the individual divisions (Tübingen, Zürich, Berlin)
- * formation of working groups, e.g.,
-   * build system
-   * formats and CV
-   * kernel
-   * documentation & wiki
-   * ...
+ * short overview of the individual divisions
+   * Tübingen (??)
+   * Zürich (??)
+   * Berlin (??)
+ * formation of working groups (
+   * prioritisation of discussion topics/tasks (see top of page)
+   * assignment of groups
 
 #### Lunch break
 
