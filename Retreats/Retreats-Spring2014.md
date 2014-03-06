@@ -15,10 +15,10 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * switch to STL structures instead of home-grown data structures (e.g. vector<double> vs Peak1D)
    * which interfaces should be supported? 
    * de-entangle algorithms from the data structures
- * Implementation of mzQuantML/mzIdentML
+ * Implementation of mzQuantML/mzIdentML [**Mathias**]
    * The current support for mzQuantML/mzIdentML in OpenMS is far from ideal. This workgroup should discuss/evaluate what is necessary to support reading and writing of mzQuantML/mzIdentML in OpenMS
    * Also performance aspects of the implementation should be discussed.
- * Modularization of OpenMS 
+ * Modularization of OpenMS [**Hannes**]
    * splitting OpenMS into different, smaller libraries (which would those be? ANALYSIS, CHEMISTRY, DATASTRUCTURES, FORMAT/IO, KERNEL, MATH, metdadata? what is metadata?, SIMULATION)
    * communicate via interfaces
    * use forward declarations and reduce multiple inheritance
@@ -27,7 +27,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 ## Hacking Tasks
 
- * Qt5 support
+ * Qt5 support [**Stephan, Chris**]
    * We currently have a couple of classes that prevent a migration to Qt5. This workgroup should find all Qt5 incompatible classes and, if possible, replace the code with Qt5 compatible code.
    * Furthermore it should be evaluated how the build system needs to be adapted to support Qt5 (ideally alongside Qt4)
    * References:
@@ -40,10 +40,10 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
      1. ProgressLogger is the only class in OpenMS core that has dependency on QtGUI.
    * This workgroup should come up with a new concept for the ProgressLogger and (if possible) implement it. 
    * This task could/should be coordinated with the discussion group on Boost.Log as their decisions may affect also the ProgressLogger (e.g., configuration of log targets) - specifically boost progress.hpp might be good option
- * KNIME Testing
+ * KNIME Testing [**Stephan**]
    * To be promoted to KNIME's Trusted Community Contributions we need to provide a couple of test workflows that ensure the functionality of OpenMS.
    * Come up with a handful of small workflows (ideally involving loops etc.) that test the KNIME integration. 
- * Design and implement a new concept of Residues, Modifications, AASequence
+ * Design and implement a new concept of Residues, Modifications, AASequence [**Hannes**]
    
 ##  OpenMS coding/discussion topics
 
@@ -84,7 +84,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 ### Sunday, March 23rd
 
- * Arrival at Izmir, maybe setup of the meeting room.
+ * Arrival at Izmir, transport to hotel
 
 ***
 
@@ -93,7 +93,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 #### Morning session
 
  * Welcome by Oliver & Knut
- * Recent news from the OpenMS eco-system
+ * Recent news from the OpenMS eco-system [**Oliver, Knut**]
    * awesome papers and collaborations
    * grants
    * other projects worth to keep an eye on
@@ -101,7 +101,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * Tübingen (??)
    * Zürich (??)
    * Berlin (??)
- * formation of working groups (
+ * formation of working groups
    * prioritisation of discussion topics/tasks (see top of page)
    * assignment of groups
 
@@ -109,7 +109,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 #### Afternoon session
 
- * Breakout Session: Git basics and the OpenMS git workflow
+ * Breakout Session: Git basics and the OpenMS git workflow [**Christian, Hannes, Stephan**]
    * Introduction to Git
    * the OpenMS git workflow
    * Github & OpenMS
@@ -123,7 +123,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 #### Morning session
 
- * Maintenance and compatibility
+ * Maintenance and compatibility [** Hannes, Stephan **]
    * How do we handle dependency versions (e.g., 3rd party libs, min boost, qt versions) w.r.t. to the libraries shipped with different platforms (e.g., RHEL 6 ships qt 4.6)
    * how do we handle compiler support (e.g., Visual Studio versions)
    * Currently we spend more time on maintaining OpenMS than on adding new features
@@ -143,7 +143,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 #### Morning session ?
 
- * OpenMS Interfaces and modularization
+ * OpenMS Interfaces and modularisation [**Hannes**]
   * Define interfaces for current OpenMS data: Experiment, Spectrum, Chromatogram, MassTrace, Feature, Identification
   * Use standard, easy containers for our data (std::vector, iterators)
   * De-couple actual data from meta-data 
