@@ -10,7 +10,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * MetaValue"Interface"
    * inheritance from std::string in OpenMS::String
    * DefaultParamHandler, ProgressLogger, RangeManager, .. 
- * Interfaces instead of templates
+ * Interfaces instead of templates [**Hannes** + ??? ]
    * reduce template usage (e.g., Feature in FeatureMap)
    * switch to STL structures instead of home-grown data structures (e.g. vector<double> vs Peak1D)
    * which interfaces should be supported? 
@@ -19,7 +19,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * The current support for mzQuantML/mzIdentML in OpenMS is far from ideal. This workgroup should discuss/evaluate what is necessary to support reading and writing of mzQuantML/mzIdentML in OpenMS
    * Also performance aspects of the implementation should be discussed.
  * Modularization of OpenMS [**Hannes**]
-   * splitting OpenMS into different, smaller libraries (which would those be? ANALYSIS, CHEMISTRY, DATASTRUCTURES, FORMAT/IO, KERNEL, MATH, metdadata? what is metadata?, SIMULATION)
+   * splitting OpenMS into different, smaller libraries (which would those be? ANALYSIS, CHEMISTRY, DATASTRUCTURES, FORMAT/IO, KERNEL, MATH, metdadata? what is metadata?, SIMULATION), what would be the advantage? how much work would it be? how to best start, which path forward to take?
    * communicate via interfaces
    * use forward declarations and reduce multiple inheritance
  * Requirements for 3rd party libraries [**Timo**]
