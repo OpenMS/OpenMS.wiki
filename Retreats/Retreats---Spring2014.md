@@ -4,7 +4,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 ## Discussion Topics
 
- * C++ 11 Adoption [this is not really an option with our Python bindings (need MSVS2008)]
+ * ~~C++ 11 Adoption~~ [this is not really an option with our Python bindings (need MSVS2008)]
  * Replace Logging with Boost.Log
  * inheritance vs. composition
    * MetaValue"Interface"
