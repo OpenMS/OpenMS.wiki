@@ -80,6 +80,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
  * Ease of getting started -> are we doing enough for new developers?
 
+   
 ## Detailed Agenda
 
 ### Sunday, March 23rd
@@ -101,6 +102,11 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * Tübingen (??)
    * Zürich (??)
    * Berlin (??)
+ * Future of OpenMS [**Oliver, Knut**]
+   * Where are we at the moment ? 
+   * What are/were the goals of OpenMS, were they achieved ?
+   * Where do we want to go ? What will be future goals ? 
+   * Which scientific features should / will be added ?
  * formation of working groups
    * prioritisation of discussion topics/tasks (see top of page)
    * assignment of groups
