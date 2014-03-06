@@ -4,7 +4,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 ## Discussion Topics
 
- * C++ 11 Adoption
+ * C++ 11 Adoption [this is not really an option with our Python bindings (need MSVS2008)]
  * Replace Logging with Boost.Log
  * inheritance vs. composition
    * MetaValue"Interface"
@@ -12,8 +12,12 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * DefaultParamHandler, ProgressLogger, RangeManager, .. 
  * Interfaces instead of templates
    * reduce template usage (e.g., Feature in FeatureMap)
+   * switch to STL structures instead of home-grown data structures (e.g. vector<double> vs Peak1D)
+   * which interfaces should be supported? 
+   * de-entangle algorithms from the data structures
  * Implementation of mzQuantML/mzIdentML
    * The current support for mzQuantML/mzIdentML in OpenMS is far from ideal. This workgroup should discuss/evaluate what is necessary to support reading and writing of mzQuantML/mzIdentML in OpenMS
+   * Also performance aspects of the implementation should be discussed.
 
 ## Hacking Tasks
 
@@ -68,6 +72,8 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * TOPPView as editor (modification, addition of data via TOPPView)
  * TOPPView cleanup (e.g., TOPPViewBase has ~4.000 lines of code)
 
+ * Ease of getting started -> are we doing enough for new developers?
+
 ## Detailed Agenda
 
 ### Sunday, March 23rd
@@ -116,7 +122,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * Currently we spend more time on maintaining OpenMS than on adding new features
    * OpenMS continues to grow but we lack the resources to maintain all the generated code
    * Strategy to remove code 
-   * Increase focus on quality, adherence to design standards and testing guidelines to keep code maintainable
+   * Increase focus on quality, adherence to design standards and testing guidelines to keep code maintainable (a big part of this will be modularisation and removing inter-dependencies)
 
 #### Lunch break
 
@@ -129,6 +135,15 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 ### Wednesday, March 26th
 
 #### Morning session ?
+
+ * OpenMS Interfaces and modularization
+  * Define interfaces for current OpenMS data: Experiment, Spectrum, Chromatogram, MassTrace, Feature, Identification
+  * Use standard, easy containers for our data (std::vector, iterators)
+  * De-couple actual data from meta-data 
+  * Prepare path forward to de-couple algorithms from actual data structures
+  * Prepare build system to build algorithmic libraries separate from data structures to ensure de-coupling
+  * Create class-dependency graph and try to remove unnecessary dependencies and group common classes
+  * Final goal: to be able to use only parts of OpenMS and swtich to different implementations of data handling rather easily (in-memory/on-disc/3rd-party library)
 
 #### Social event ? (or another afternoon/day)
 
