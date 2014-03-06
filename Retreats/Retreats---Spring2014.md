@@ -114,6 +114,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * the OpenMS git workflow
    * Github & OpenMS
    * Advanced tips and tricks
+   * When should I rebase (Hint: as long as nobody knows about it)
  * **Happy Hacking**
 
 ***
