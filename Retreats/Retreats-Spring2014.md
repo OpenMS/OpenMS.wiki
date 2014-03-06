@@ -22,7 +22,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * splitting OpenMS into different, smaller libraries (which would those be? ANALYSIS, CHEMISTRY, DATASTRUCTURES, FORMAT/IO, KERNEL, MATH, metdadata? what is metadata?, SIMULATION)
    * communicate via interfaces
    * use forward declarations and reduce multiple inheritance
- * Requirements for 3rd party libraires
+ * Requirements for 3rd party libraries [**Timo**]
    * what are the minimal requirements for 3rd party libraries ? (build on all platforms, no conflicts with our other libraries [specifically boost], fast build (travis?) or debian-packages, BSD or Apache licence)
 
 ## Hacking Tasks
