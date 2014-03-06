@@ -43,7 +43,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * KNIME Testing [**Stephan**]
    * To be promoted to KNIME's Trusted Community Contributions we need to provide a couple of test workflows that ensure the functionality of OpenMS.
    * Come up with a handful of small workflows (ideally involving loops etc.) that test the KNIME integration. 
- * Design and implement a new concept of Residues, Modifications, AASequence [**Hannes**]
+ * Design and implement a new concept of Residues, Modifications, AASequence and theoretical spectra generation [**Hannes, Timo**]
    
 ##  OpenMS coding/discussion topics
 
