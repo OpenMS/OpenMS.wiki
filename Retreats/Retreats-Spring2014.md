@@ -123,7 +123,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
 #### Morning session
 
- * Maintenance and compatibility [** Hannes, Stephan **]
+ * Maintenance and compatibility [**Hannes, Stephan**]
    * How do we handle dependency versions (e.g., 3rd party libs, min boost, qt versions) w.r.t. to the libraries shipped with different platforms (e.g., RHEL 6 ships qt 4.6)
    * how do we handle compiler support (e.g., Visual Studio versions)
    * Currently we spend more time on maintaining OpenMS than on adding new features
