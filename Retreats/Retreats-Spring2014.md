@@ -102,6 +102,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * Tübingen (??)
    * Zürich (??)
    * Berlin (??)
+   * Sanger (**Hendrik**)
  * Future of OpenMS [**Oliver, Knut**]
    * Where are we at the moment ? 
    * What are/were the goals of OpenMS, were they achieved ?
