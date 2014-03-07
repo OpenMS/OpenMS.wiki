@@ -44,6 +44,10 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * To be promoted to KNIME's Trusted Community Contributions we need to provide a couple of test workflows that ensure the functionality of OpenMS.
    * Come up with a handful of small workflows (ideally involving loops etc.) that test the KNIME integration. 
  * Design and implement a new concept of Residues, Modifications, AASequence and theoretical spectra generation [**Hannes, Timo**]
+ * Update of the online documentation
+   * Online documentation is at some points outdated or even confusing and external developers and users heavily depend on a good and correct documentation
+   * Maintenance and compatibility discussion should bring some insides on what we want to document and where up-to-dateness is critical
+ 
    
 ##  OpenMS coding/discussion topics
 
@@ -137,6 +141,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * OpenMS continues to grow but we lack the resources to maintain all the generated code
    * Strategy to remove code 
    * Increase focus on quality, adherence to design standards and testing guidelines to keep code maintainable (a big part of this will be modularisation and removing inter-dependencies)
+   * Documentation: A maintenance issue that costs time and is critical for external developers and users. We should decide what needs to be documented (API, design concepts/decisions, user guide, quick-start guide, installation/compilation process) and what are the priorities concerning up-to-dateness.
 
 #### Lunch break
 
