@@ -5,7 +5,11 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 ## Discussion Topics
 
  * ~~C++ 11 Adoption~~ [this is not really an option with our Python bindings (need MSVS2008)]
- * Replace Logging with Boost.Log
+ * Replace Logging with Boost.Log [**Stephan**]
+   * see http://www.boost.org/doc/libs/1_55_0/libs/log/doc/html/index.html
+   * a single central logger in the library
+   * seems to not support remove of duplicates (maybe the classes should take care of this themselves)
+   * requires use of boost 1.54
  * inheritance vs. composition
    * MetaValue"Interface"
    * inheritance from std::string in OpenMS::String
