@@ -48,6 +48,13 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * To be promoted to KNIME's Trusted Community Contributions we need to provide a couple of test workflows that ensure the functionality of OpenMS.
    * Come up with a handful of small workflows (ideally involving loops etc.) that test the KNIME integration. 
  * Design and implement a new concept of Residues, Modifications, AASequence and theoretical spectra generation [**Hannes, Timo**]
+   * specificity groups
+   * support multiple neutral losses at one residue 
+   * in general: provide several implementation tailored for special usage? Hard to solve everything with one design.
+   * fast and configurable fragment mass and theoretical spectrum generation (use case: quickly get normal and all neutral loss spectra without recomputing everything)
+   * get rid of most or all static references or static initializations using elements db
+   * how to persist user created modifications (can we borrow some work done for MzTab/MzQuantML?)
+   * Use simple search engine prototype to evaluate design 
  * Update of the online documentation
    * Online documentation is at some points outdated or even confusing and external developers and users heavily depend on a good and correct documentation
    * Maintenance and compatibility discussion should bring some insides on what we want to document and where up-to-dateness is critical
