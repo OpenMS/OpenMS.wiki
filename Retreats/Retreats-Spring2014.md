@@ -58,7 +58,9 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * Update of the online documentation
    * Online documentation is at some points outdated or even confusing and external developers and users heavily depend on a good and correct documentation
    * Maintenance and compatibility discussion should bring some insides on what we want to document and where up-to-dateness is critical
- 
+ * SVN cleanup
+   * our documentation and code still contains some references to the old svn system
+   * `VersionInfo` still carries the revision flag, that isn't filled anymore 
    
 ##  OpenMS coding/discussion topics
 
