@@ -59,6 +59,9 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * SVN cleanup
    * our documentation and code still contains some references to the old svn system
    * `VersionInfo` still carries the revision flag, that isn't filled anymore 
+ * fix warnings
+   * currently clang emits tons of warnings (see #652) while mostly trivial, we still need to fix them
+   * maybe even reenable some of the disabled warnings and check them
    
 ##  OpenMS coding/discussion topics
 
