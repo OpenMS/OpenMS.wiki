@@ -26,6 +26,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * splitting OpenMS into different, smaller libraries (which would those be? ANALYSIS, CHEMISTRY, DATASTRUCTURES, FORMAT/IO, KERNEL, MATH, metdadata? what is metadata?, SIMULATION), what would be the advantage? how much work would it be? how to best start, which path forward to take?
    * communicate via interfaces
    * use forward declarations and reduce multiple inheritance
+ * Should we provide a framework for Python code developed on top of pyOpenMS (e.g. github.com/OpenMS/PythonCore or so)? If so, where should it live, how should it be tested and is there interest in a common core of classes that are useful across projects?
 
 ## Hacking Tasks
 
