@@ -114,7 +114,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * grants
    * other projects worth to keep an eye on
  * short overview of the individual divisions
-   * Tübingen (??)
+   * Tübingen (**Timo**)
    * Zürich (??)
    * Berlin (??)
    * Sanger (**Hendrik**)
