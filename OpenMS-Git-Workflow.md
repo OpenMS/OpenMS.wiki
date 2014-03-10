@@ -47,6 +47,11 @@ git fetch upstream
 git fetch origin
 ```
 
+Now you create a local develop branch.
+```
+git checkout -b develop
+```
+
 You can always call `git branch -va` to display the status of local and remote branches. You should see an output that contains all local branches, the branches on `origin` and `upstream`:
 
 ```
