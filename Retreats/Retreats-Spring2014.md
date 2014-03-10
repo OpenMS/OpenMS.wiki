@@ -26,8 +26,6 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * splitting OpenMS into different, smaller libraries (which would those be? ANALYSIS, CHEMISTRY, DATASTRUCTURES, FORMAT/IO, KERNEL, MATH, metdadata? what is metadata?, SIMULATION), what would be the advantage? how much work would it be? how to best start, which path forward to take?
    * communicate via interfaces
    * use forward declarations and reduce multiple inheritance
- * Requirements for 3rd party libraries [**Timo**]
-   * what are the minimal requirements for 3rd party libraries ? (build on all platforms, no conflicts with our other libraries [specifically boost], fast build (travis?) or debian-packages, BSD or Apache licence)
 
 ## Hacking Tasks
 
@@ -155,6 +153,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * Strategy to remove code 
    * Increase focus on quality, adherence to design standards and testing guidelines to keep code maintainable (a big part of this will be modularisation and removing inter-dependencies)
    * Documentation: A maintenance issue that costs time and is critical for external developers and users. We should decide what needs to be documented (API, design concepts/decisions, user guide, quick-start guide, installation/compilation process) and what are the priorities concerning up-to-dateness.
+   * Requirements for 3rd party libraries; what are the minimal requirements for 3rd party libraries ? (build on all platforms, no conflicts with our other libraries [specifically boost], fast build (travis?) or debian-packages, BSD or Apache licence)
 
 #### Lunch break
 
