@@ -141,8 +141,9 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
  * Breakout Session: Git Q&A [**Christian, Hannes, Stephan**]
    * wish-list: just add new topics and we will try to solve them
-     * Collaborative development using git
-     * Parallel feature development
+     * collaborative development
+     * parallel feature development
+     * when should I rebase and when should I merge?
  * **Happy Hacking**
 
 ***
