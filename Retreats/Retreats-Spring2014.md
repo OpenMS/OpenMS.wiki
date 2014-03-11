@@ -140,6 +140,9 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 #### Afternoon session
 
  * Breakout Session: Git Q&A [**Christian, Hannes, Stephan**]
+   * wish-list: just add new topics and we will try to solve them
+     * Collaborative development using git
+     * Parallel feature development
  * **Happy Hacking**
 
 ***
