@@ -44,7 +44,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
      1. ProgressLogger is the only class in OpenMS core that has dependency on QtGUI.
    * This workgroup should come up with a new concept for the ProgressLogger and (if possible) implement it. 
    * This task could/should be coordinated with the discussion group on Boost.Log as their decisions may affect also the ProgressLogger (e.g., configuration of log targets) - specifically boost progress.hpp might be good option
- * KNIME Testing [**Stephan**]
+ * KNIME Testing [**Stephan, Lars**]
    * To be promoted to KNIME's Trusted Community Contributions we need to provide a couple of test workflows that ensure the functionality of OpenMS.
    * Come up with a handful of small workflows (ideally involving loops etc.) that test the KNIME integration. 
  * Design and implement a new concept of Residues, Modifications, AASequence and theoretical spectra generation [**Hannes, Timo**]
