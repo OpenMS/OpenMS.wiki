@@ -47,7 +47,7 @@ git fetch upstream
 git fetch origin
 ```
 
-Now you create a local develop branch.
+Now you create a local develop branch (depending on your setup this branch has already been created and you will get notified).
 ```
 git checkout -b develop
 ```
