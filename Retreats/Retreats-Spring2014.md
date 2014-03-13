@@ -68,7 +68,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * fix warnings
    * currently clang emits tons of warnings (see #652) while mostly trivial, we still need to fix them
    * maybe even reenable some of the disabled warnings and check them
-   * see also #738
+   * see also #738 and http://blog.httrack.com/blog/2014/03/09/what-are-your-gcc-flags/
    
 ##  OpenMS coding/discussion topics
 
