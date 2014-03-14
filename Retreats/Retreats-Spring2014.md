@@ -6,6 +6,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
  * ~~C++ 11 Adoption~~ [this is not really an option with our Python bindings (need MSVS2008)] - why?
    * Because to use compiled Python modules directly without re-compilation, they need to be compiled with the same compiler as the Python.exe executable on the system. On Windows, the "official" Python.exe is compiled with MSVS2008 - so to offer easy access to pyOpenMS we need to support MSVS2008 
+      * Argh. Python 3.3 is using MSVS2010 (and it looks like 3.4 will stay with that). Would switching to Python 3 be an option and would MSVS2010 give us C++11 support, or do we need to wait for a Python that uses MSVS2012? It would be nice to have a plan for switching to C++11 as soon as that becomes possible.
  * Replace Logging with Boost.Log [**Stephan**]
    * see http://www.boost.org/doc/libs/1_55_0/libs/log/doc/html/index.html
    * a single central logger in the library
