@@ -66,7 +66,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * Use simple search engine prototype to evaluate design
  * Small molecules [**Fabian, Marc**]
    * Determine small molecule related classes needed in OpenMS
-   * Evaluate if it makes sense to extend current data formats (featureXML, idXML, etc.) to contain small molecules and determine changes needed
+   * Assess, how these can be serialized with the existing xml file schemata (begin with new standards)
  * Update of the online documentation [**Fabian, Marc**]
    * Online documentation is at some points outdated or even confusing and external developers and users heavily depend on a good and correct documentation
    * Maintenance and compatibility discussion should bring some insides on what we want to document and where up-to-dateness is critical
