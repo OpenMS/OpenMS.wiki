@@ -59,8 +59,11 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * fast and configurable fragment mass and theoretical spectrum generation (use case: quickly get normal and all neutral loss spectra without recomputing everything)
    * get rid of most or all static references or static initializations using elements db
    * how to persist user created modifications (can we borrow some work done for MzTab/MzQuantML?)
-   * Use simple search engine prototype to evaluate design 
- * Update of the online documentation
+   * Use simple search engine prototype to evaluate design
+ * Small molecules [**Fabian, Marc**]
+   * Determine small molecule related classes needed in OpenMS
+   * Evaluate if it makes sense to extend current data formats (featureXML, idXML, etc.) to contain small molecules and determine changes needed
+ * Update of the online documentation [**Fabian, Marc**]
    * Online documentation is at some points outdated or even confusing and external developers and users heavily depend on a good and correct documentation
    * Maintenance and compatibility discussion should bring some insides on what we want to document and where up-to-dateness is critical
  * SVN cleanup
