@@ -21,8 +21,9 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * switch to STL structures instead of home-grown data structures (e.g. vector<double> vs Peak1D)
    * which interfaces should be supported? 
    * de-entangle algorithms from the data structures
- * Implementation of mzQuantML/mzIdentML [**Mathias**]
+ * Implementation of mzQuantML/mzIdentML/mzTab [**Mathias, Timo**]
    * The current support for mzQuantML/mzIdentML in OpenMS is far from ideal. This workgroup should discuss/evaluate what is necessary to support reading and writing of mzQuantML/mzIdentML in OpenMS
+   * Determine common classes (Experimental design, etc.)
    * Also performance aspects of the implementation should be discussed.
  * Modularization of OpenMS [**Hannes**]
    * splitting OpenMS into different, smaller libraries (which would those be? ANALYSIS, CHEMISTRY, DATASTRUCTURES, FORMAT/IO, KERNEL, MATH, metdadata? what is metadata?, SIMULATION), what would be the advantage? how much work would it be? how to best start, which path forward to take?
