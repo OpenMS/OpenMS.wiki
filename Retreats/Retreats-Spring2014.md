@@ -49,6 +49,9 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
      1. ProgressLogger is the only class in OpenMS core that has dependency on QtGUI.
    * This workgroup should come up with a new concept for the ProgressLogger and (if possible) implement it. 
    * This task could/should be coordinated with the discussion group on Boost.Log as their decisions may affect also the ProgressLogger (e.g., configuration of log targets) - specifically boost progress.hpp might be good option
+ * TOPP tool for protein inference [**Hendrik?**] 
+   * factor out protein inference information from PeptideHit into dedicated class (bipartite graph)?
+   * Reuse ILP from A. Zerck?
  * KNIME Testing [**Stephan, Lars**]
    * To be promoted to KNIME's Trusted Community Contributions we need to provide a couple of test workflows that ensure the functionality of OpenMS.
    * Come up with a handful of small workflows (ideally involving loops etc.) that test the KNIME integration. 
@@ -96,7 +99,6 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * ~~small introduction to git and the targeted workflow~~
  * location of tutorials, etc. (wiki or doc)
  * ~~adoption of C++11~~
- * TOPP tool for protein inference
  * future of idXML/featureXML (replace by mzIdentML/mzQuantML?)
  * unit test clean-up: reduce long-runners, increase coverage
  * ~~support for Qt 5.X, Qt 4 updates lack behind (e.g., Mac OS X 10.9 support) and conflicts with qt5 installations~~
