@@ -133,7 +133,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * short overview of the individual divisions
    * Tübingen (**Timo**)
    * Zürich (??)
-   * Berlin (??)
+   * Berlin (**Knut**)
    * OpenMS @ Sanger (**Hendrik**)
    * OpenMS @ Freiburg (**Lars**)
    * OpenMS @ Izmir (**Jens**)
