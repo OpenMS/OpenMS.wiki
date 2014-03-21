@@ -56,6 +56,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * Furthermore it should be evaluated how the build system needs to be adapted to support Qt5 (ideally alongside Qt4)
    * References:
      * http://qt-project.org/wiki/Transition_from_Qt_4.x_to_Qt5
+   * How good is platform support for Qt5? Especially on Linux distros this could be a problem?! Windows needs to compile on its own anyway.
  * Removal of DB Support
    * OpenMS still contains the (unmaintained) DB support. This workgroup should remove all traces of the DB support (documentation, code, tests, ..) from OpenMS.
  * Rewrite of ProgressLogger
