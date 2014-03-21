@@ -2,6 +2,20 @@ Retreat Spring 2014 - Izmir
 
 Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer retreat.
 
+## Table of Contents
+
+- [Discussion Topics](#discussion-topics)
+- [Hacking Tasks](#hacking-tasks)
+- [OpenMS coding and discussion topics](#openms-coding-and-discussion-topics)
+- [Detailed Agenda](#detailed-agenda)
+  - [Sunday, March 23rd](#sunday-march-23rd)
+  - [Monday, March 24th](#monday-march-24th)
+  - [Tuesday, March 25th](#tuesday-march-25th)
+  - [Wednesday, March 26th](#wednesday-march-26th)
+  - [Thursday, March 27th](#thursday-march-27th)
+  - [Friday, March 28th](#friday-march-28th)
+  - [Saturday, March 29th](#saturday-march-29th)
+
 ## Discussion Topics
 
  * ~~C++ 11 Adoption~~ [this is not really an option with our Python bindings (need MSVS2008)] - why?
@@ -78,7 +92,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * maybe even reenable some of the disabled warnings and check them
    * see also #738 and http://blog.httrack.com/blog/2014/03/09/what-are-your-gcc-flags/
    
-##  OpenMS coding/discussion topics
+## OpenMS coding and discussion topics
 
  * inheritance vs. composition
    * MetaValue"Interface"
@@ -138,11 +152,6 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * OpenMS @ Freiburg (**Lars**)
    * OpenMS @ Izmir (**Jens**)
    * OpenMS @ Mainz (**Jennifer**)
- * Future of OpenMS [**Oliver, Knut**]
-   * Where are we at the moment ? 
-   * What are/were the goals of OpenMS, were they achieved ?
-   * Where do we want to go ? What will be future goals ? 
-   * Which scientific features should / will be added ?
  * formation of working groups
    * prioritisation of discussion topics/tasks (see top of page)
    * assignment of groups
@@ -210,7 +219,6 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 
  * **Happy Hacking**
 
-
 ***
 
 ### Friday, March 28th
@@ -222,7 +230,12 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 #### Afternoon session
 
  * **Happy Hacking**
- * Wrap-Up
+ * Future of OpenMS [**Oliver, Knut**]
+   * Where are we at the moment ? 
+   * What are/were the goals of OpenMS, were they achieved ?
+   * Where do we want to go ? What will be future goals ? 
+   * Which scientific features should / will be added ?
+ * Wrap-Up [**Oliver, Knut**]
 
 ***
 
