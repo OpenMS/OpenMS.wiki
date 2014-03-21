@@ -180,7 +180,9 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * Currently we spend more time on maintaining OpenMS than on adding new features
      * OpenMS continues to grow but we lack the resources to maintain all the generated code
      * Strategy to remove code
-   * Increase focus on quality, adherence to design standards and testing guidelines to keep code maintainable (a big part of this will be modularisation and removing inter-dependencies)
+   * Increase focus on quality
+     * adherence to design standards and testing guidelines to keep code maintainable (a big part of this will be modularisation and removing inter-dependencies)
+     * incubation mechanism for tools, classes?
    * Documentation: 
      * A maintenance issue that costs time and is critical for external developers and users. 
      * We should decide what needs to be documented (API, design concepts/decisions, user guide, quick-start guide, installation/compilation process) and what are the priorities concerning up-to-dateness.
