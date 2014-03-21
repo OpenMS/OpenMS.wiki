@@ -146,7 +146,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * other projects worth to keep an eye on
  * short overview of the individual divisions
    * Tübingen (**Timo**)
-   * Zürich (??)
+   * Zürich (**Hannes**)
    * Berlin (**Knut**)
    * OpenMS @ Sanger (**Hendrik**)
    * OpenMS @ Freiburg (**Lars**)
