@@ -165,6 +165,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
      * collaborative development
      * parallel feature development
      * when should I rebase and when should I merge?
+     * Who get's commit rights?
  * **Happy Hacking**
 
 ***
