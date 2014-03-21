@@ -123,7 +123,6 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * remove GUI tools from OpenMS_GUI  
  * TOPPView as editor (modification, addition of data via TOPPView)
  * TOPPView cleanup (e.g., TOPPViewBase has ~4.000 lines of code)
-
  * Ease of getting started -> are we doing enough for new developers?
 
    
