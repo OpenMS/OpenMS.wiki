@@ -178,10 +178,12 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * How do we handle dependency versions (e.g., 3rd party libs, min boost, qt versions) w.r.t. to the libraries shipped with different platforms (e.g., RHEL 6 ships qt 4.6)
    * how do we handle compiler support (e.g., Visual Studio versions)
    * Currently we spend more time on maintaining OpenMS than on adding new features
-   * OpenMS continues to grow but we lack the resources to maintain all the generated code
-   * Strategy to remove code 
+     * OpenMS continues to grow but we lack the resources to maintain all the generated code
+     * Strategy to remove code
    * Increase focus on quality, adherence to design standards and testing guidelines to keep code maintainable (a big part of this will be modularisation and removing inter-dependencies)
-   * Documentation: A maintenance issue that costs time and is critical for external developers and users. We should decide what needs to be documented (API, design concepts/decisions, user guide, quick-start guide, installation/compilation process) and what are the priorities concerning up-to-dateness.
+   * Documentation: 
+     * A maintenance issue that costs time and is critical for external developers and users. 
+     * We should decide what needs to be documented (API, design concepts/decisions, user guide, quick-start guide, installation/compilation process) and what are the priorities concerning up-to-dateness.
    * Requirements for 3rd party libraries; what are the minimal requirements for 3rd party libraries ? (build on all platforms, no conflicts with our other libraries [specifically boost], fast build (travis?) or debian-packages, BSD or Apache licence)
 
 #### Lunch break
