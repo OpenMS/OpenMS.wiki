@@ -102,6 +102,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * static stuff
  * ~~separate libraries - removal of circular dependencies~~
    * forward declarations
+       * check out https://code.google.com/p/include-what-you-use/
    * avoid/remove excessive use of multiple inheritance
  * automatic scan of header/sources in cmake
    * the CMake authors actually discourage such an approach, see http://www.cmake.org/cmake/help/v2.8.12/cmake.html#command:file
