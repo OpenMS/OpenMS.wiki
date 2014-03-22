@@ -166,6 +166,8 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
      * parallel feature development
      * when should I rebase and when should I merge?
    * document the found solutions and come up with a wiki page for git standards
+   * From git to installer package:
+     * Provide installers of experimental features (branches, pull requests) to collaboration partners
  * **Happy Hacking**
 
 ***
