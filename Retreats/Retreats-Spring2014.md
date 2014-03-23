@@ -17,7 +17,15 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
   - [Saturday, March 29th](#saturday-march-29th)
 
 ## Discussion Topics
-
+ * OpenMS 2.0
+   * Kernel redesign
+   * Re-modularization (OpenMS & sublibs, TOPP)
+   * New functionality
+   * Identify and address key scalability issues
+   * Coherent vision and concept for downstream stat analysis
+   * Schedule
+   * Continuous integration and continuous deployment
+   * Distribution channels (e.g., partnership/integration with vendor packages)
  * ~~C++ 11 Adoption~~ [this is not really an option with our Python bindings (need MSVS2008)] - why?
    * Because to use compiled Python modules directly without re-compilation, they need to be compiled with the same compiler as the Python.exe executable on the system. On Windows, the "official" Python.exe is compiled with MSVS2008 - so to offer easy access to pyOpenMS we need to support MSVS2008 
       * Argh. Python 3.3 is using MSVS2010 (and it looks like 3.4 will stay with that). Would switching to Python 3 be an option and would MSVS2010 give us C++11 support, or do we need to wait for a Python that uses MSVS2012? It would be nice to have a plan for switching to C++11 as soon as that becomes possible.
@@ -26,7 +34,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * a single central logger in the library
    * seems to not support remove of duplicates (maybe the classes should take care of this themselves)
    * requires use of boost 1.54
- * inheritance vs. composition
+ * Inheritance vs. composition
    * MetaValue"Interface"
    * inheritance from std::string in OpenMS::String
    * DefaultParamHandler, ProgressLogger, RangeManager, .. 
@@ -41,11 +49,14 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * Also performance aspects of the implementation should be discussed.
  * Modularization of OpenMS [**Hannes**]
    * splitting OpenMS into different, smaller libraries (which would those be? ANALYSIS, CHEMISTRY, DATASTRUCTURES, FORMAT/IO, KERNEL, MATH, metdadata? what is metadata?, SIMULATION), what would be the advantage? how much work would it be? how to best start, which path forward to take?
-   * communicate via interfaces
-   * use forward declarations and reduce multiple inheritance
+   * Communicate via interfaces
+   * Use forward declarations and reduce multiple inheritance
  * Should we provide a framework for Python code developed on top of pyOpenMS (e.g. github.com/OpenMS/PythonCore or so)? If so, where should it live, how should it be tested and is there interest in a common core of classes that are useful across projects?
  * Generic Galaxy Nodes
    * Will there be a tool that automatically generates Galaxy nodes? A GenericGalaxyNodes (GGN) tool equivalent to Stephan’s GenericKnimeNodes (GKN) tool.
+   * Yes. This is under development, will reside near the GKN repo and will be implemented in Python
+     (based on CTDopts package by Andras Szolek). Luis de la Garza has the lead on this, ETA within 
+     the next few weeks.
  * Protein Evidence Traceback [**Lars**]
    * Often biologists are not so much interested in the entire proteome but in two/three proteins that are the focus of their study. It is currently difficult to trace back the evidence of a particular protein to the original LC-MS data. We could extend ProteinQuantifier, FileFilter and IDFilter in order to make this task easier. (1) ProteinQuantifier annotates the input featureXML/consensusXML with protein IDs  the feature/consensus was used for. (2) FileFilter and IDFilter then allow to search for particular peptide sequences or protein IDs in featureXML/consensusXML or idXML/mzIdentML.
 
