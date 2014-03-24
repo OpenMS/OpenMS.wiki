@@ -26,19 +26,16 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * Schedule
    * Continuous integration and continuous deployment
    * Distribution channels (e.g., partnership/integration with vendor packages)
- * ~~C++ 11 Adoption~~ [this is not really an option with our Python bindings (need MSVS2008)] - why?
-   * Because to use compiled Python modules directly without re-compilation, they need to be compiled with the same compiler as the Python.exe executable on the system. On Windows, the "official" Python.exe is compiled with MSVS2008 - so to offer easy access to pyOpenMS we need to support MSVS2008 
-      * Argh. Python 3.3 is using MSVS2010 (and it looks like 3.4 will stay with that). Would switching to Python 3 be an option and would MSVS2010 give us C++11 support, or do we need to wait for a Python that uses MSVS2012? It would be nice to have a plan for switching to C++11 as soon as that becomes possible.
+   * Qt5 support
  * Replace Logging with Boost.Log [**Stephan**]
    * see http://www.boost.org/doc/libs/1_55_0/libs/log/doc/html/index.html
    * a single central logger in the library
    * seems to not support remove of duplicates (maybe the classes should take care of this themselves)
    * requires use of boost 1.54
- * Inheritance vs. composition
+ * Inheritance vs. composition + Interfaces instead of templates [**Hannes** + ??? ]
    * MetaValue"Interface"
    * inheritance from std::string in OpenMS::String
    * DefaultParamHandler, ProgressLogger, RangeManager, .. 
- * Interfaces instead of templates [**Hannes** + ??? ]
    * reduce template usage (e.g., Feature in FeatureMap)
    * switch to STL structures instead of home-grown data structures (e.g. vector<double> vs Peak1D)
    * which interfaces should be supported? 
@@ -47,26 +44,20 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * The current support for mzQuantML/mzIdentML in OpenMS is far from ideal. This workgroup should discuss/evaluate what is necessary to support reading and writing of mzQuantML/mzIdentML in OpenMS
    * Determine common classes (Experimental design, etc.)
    * Also performance aspects of the implementation should be discussed.
+   * Small molecule support
  * Modularization of OpenMS [**Hannes**]
    * splitting OpenMS into different, smaller libraries (which would those be? ANALYSIS, CHEMISTRY, DATASTRUCTURES, FORMAT/IO, KERNEL, MATH, metdadata? what is metadata?, SIMULATION), what would be the advantage? how much work would it be? how to best start, which path forward to take?
    * Communicate via interfaces
    * Use forward declarations and reduce multiple inheritance
  * Should we provide a framework for Python code developed on top of pyOpenMS (e.g. github.com/OpenMS/PythonCore or so)? If so, where should it live, how should it be tested and is there interest in a common core of classes that are useful across projects?
- * Generic Galaxy Nodes
-   * Will there be a tool that automatically generates Galaxy nodes? A GenericGalaxyNodes (GGN) tool equivalent to Stephan’s GenericKnimeNodes (GKN) tool.
-   * Yes. This is under development, will reside near the GKN repo and will be implemented in Python
-     (based on CTDopts package by Andras Szolek). Luis de la Garza has the lead on this, ETA within 
-     the next few weeks.
  * Protein inference
     * plans
-    *integration of other tools
+    * integration of other tools
+    * factor out protein inference information from PeptideHit into dedicated class (bipartite graph)?
  * Spectral matching
     * proteomics vs. metabolomics
     * integration of SpectraST
     * comparison
- * Protein Evidence Traceback [**Lars**]
-   * Often biologists are not so much interested in the entire proteome but in two/three proteins that are the focus of their study. It is currently difficult to trace back the evidence of a particular protein to the original LC-MS data. We could extend ProteinQuantifier, FileFilter and IDFilter in order to make this task easier. (1) ProteinQuantifier annotates the input featureXML/consensusXML with protein IDs  the feature/consensus was used for. (2) FileFilter and IDFilter then allow to search for particular peptide sequences or protein IDs in featureXML/consensusXML or idXML/mzIdentML.
- * Visualization: http://d3js.org/
 
 ## Hacking Tasks
 
@@ -76,7 +67,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * References:
      * http://qt-project.org/wiki/Transition_from_Qt_4.x_to_Qt5
    * How good is platform support for Qt5? Especially on Linux distros this could be a problem?! Windows needs to compile on its own anyway.
- * Removal of DB Support
+ * Removal of DB Support [**Xiao, Fabian**]
    * OpenMS still contains the (unmaintained) DB support. This workgroup should remove all traces of the DB support (documentation, code, tests, ..) from OpenMS.
  * Rewrite of ProgressLogger
    * Currently ProgressLogger has two problems
@@ -84,13 +75,10 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
      1. ProgressLogger is the only class in OpenMS core that has dependency on QtGUI.
    * This workgroup should come up with a new concept for the ProgressLogger and (if possible) implement it. 
    * This task could/should be coordinated with the discussion group on Boost.Log as their decisions may affect also the ProgressLogger (e.g., configuration of log targets) - specifically boost progress.hpp might be good option
- * TOPP tool / classses for protein inference [**Hendrik, David?**] 
-   * factor out protein inference information from PeptideHit into dedicated class (bipartite graph)?
-   * Reuse ILP from A. Zerck? 
- * KNIME Testing [**Stephan, Lars**]
+ * KNIME Testing [**Knut, Canan**]
    * To be promoted to KNIME's Trusted Community Contributions we need to provide a couple of test workflows that ensure the functionality of OpenMS.
    * Come up with a handful of small workflows (ideally involving loops etc.) that test the KNIME integration. 
- * Design and implement a new concept of Residues, Modifications, AASequence and theoretical spectra generation [**Hannes, Timo**]
+ * Design and implement a new concept of Residues, Modifications, AASequence and theoretical spectra generation [**Hannes, Timo, Jens, Jennifer, Hendrik**]
    * specificity groups
    * support multiple neutral losses at one residue 
    * in general: provide several implementation tailored for special usage? Hard to solve everything with one design.
@@ -98,32 +86,30 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * get rid of most or all static references or static initializations using elements db
    * how to persist user created modifications (can we borrow some work done for MzTab/MzQuantML?)
    * Use simple search engine prototype to evaluate design
- * Small molecules [**Fabian, Marc**]
-   * Determine small molecule related classes needed in OpenMS
-   * Assess, how these can be serialized with the existing xml file schemata (begin with new standards)
- * Update of the online documentation [**Fabian, Marc**]
+ * Update of the online documentation [**Fabian, Marc, Xiao, Christian, Hannes**]
    * Online documentation is at some points outdated or even confusing and external developers and users heavily depend on a good and correct documentation
    * Maintenance and compatibility discussion should bring some insides on what we want to document and where up-to-dateness is critical
- * SVN cleanup
+ * SVN cleanup [**??**]
    * our documentation and code still contains some references to the old svn system
    * `VersionInfo` still carries the revision flag, that isn't filled anymore 
- * fix warnings
+ * fix warnings [**all, each evening**]
    * currently clang emits tons of warnings (see #652) while mostly trivial, we still need to fix them
    * maybe even reenable some of the disabled warnings and check them
    * see also #738 and http://blog.httrack.com/blog/2014/03/09/what-are-your-gcc-flags/
+ * reassign tickets [**Oliver, Hendrik, Christian**]
    
 ## OpenMS coding and discussion topics
 
- * inheritance vs. composition
+ * ~~inheritance vs. composition~~
    * MetaValue"Interface"
    * inheritance from std::string in OpenMS::String
- * get rid of templates (e.g. MSExperiment)
- * static stuff
+ * ~~get rid of templates (e.g. MSExperiment)~~
+ * ~~static stuff~~
  * ~~separate libraries - removal of circular dependencies~~
    * forward declarations
        * check out https://code.google.com/p/include-what-you-use/
    * avoid/remove excessive use of multiple inheritance
- * automatic scan of header/sources in cmake
+ * ~~automatic scan of header/sources in cmake~~
    * the CMake authors actually discourage such an approach, see http://www.cmake.org/cmake/help/v2.8.12/cmake.html#command:file
 
 > (We do not recommend using GLOB to collect a list of source files from your source tree. If no CMakeLists.txt file changes when a source is added or removed then the generated build system cannot know when to ask CMake to regenerate.)
@@ -131,11 +117,11 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * header guards
  * ~~replace logging library with Boost.Log~~
  * ~~use of interfaces for spectrum, chromatogram etc.~~
- * formal process for including third-party dependencies
+ * ~~formal process for including third-party dependencies~~
  * ~~small introduction to git and the targeted workflow~~
- * location of tutorials, etc. (wiki or doc)
+ * ~~location of tutorials, etc. (wiki or doc)~~
  * ~~adoption of C++11~~
- * future of idXML/featureXML (replace by mzIdentML/mzQuantML?)
+ * ~~future of idXML/featureXML (replace by mzIdentML/mzQuantML?)~~
  * unit test clean-up: reduce long-runners, increase coverage
  * ~~support for Qt 5.X, Qt 4 updates lack behind (e.g., Mac OS X 10.9 support) and conflicts with qt5 installations~~
  * (auto) CV updating
@@ -145,7 +131,6 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
  * TOPPView as editor (modification, addition of data via TOPPView)
  * TOPPView cleanup (e.g., TOPPViewBase has ~4.000 lines of code)
  * Ease of getting started -> are we doing enough for new developers?
-
    
 ## Detailed Agenda
 
@@ -268,3 +253,20 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
 ***
 
 ### Saturday, March 29th
+
+## Postponed topics
+
+ * ~~C++ 11 Adoption~~ [this is not really an option with our Python bindings (need MSVS2008)] - why?
+   * Because to use compiled Python modules directly without re-compilation, they need to be compiled with the same compiler as the Python.exe executable on the system. On Windows, the "official" Python.exe is compiled with MSVS2008 - so to offer easy access to pyOpenMS we need to support MSVS2008 
+      * Argh. Python 3.3 is using MSVS2010 (and it looks like 3.4 will stay with that). Would switching to Python 3 be an option and would MSVS2010 give us C++11 support, or do we need to wait for a Python that uses MSVS2012? It would be nice to have a plan for switching to C++11 as soon as that becomes possible.
+ * Generic Galaxy Nodes
+   * Will there be a tool that automatically generates Galaxy nodes? A GenericGalaxyNodes (GGN) tool equivalent to Stephan’s GenericKnimeNodes (GKN) tool.
+   * Yes. This is under development, will reside near the GKN repo and will be implemented in Python
+     (based on CTDopts package by Andras Szolek). Luis de la Garza has the lead on this, ETA within 
+     the next few weeks.
+ * Protein Evidence Traceback [**Lars**]
+   * Often biologists are not so much interested in the entire proteome but in two/three proteins that are the focus of their study. It is currently difficult to trace back the evidence of a particular protein to the original LC-MS data. We could extend ProteinQuantifier, FileFilter and IDFilter in order to make this task easier. (1) ProteinQuantifier annotates the input featureXML/consensusXML with protein IDs  the feature/consensus was used for. (2) FileFilter and IDFilter then allow to search for particular peptide sequences or protein IDs in featureXML/consensusXML or idXML/mzIdentML.
+ * Visualization: http://d3js.org/
+ * Small molecules [**Fabian, Marc**]
+   * Determine small molecule related classes needed in OpenMS
+   * Assess, how these can be serialized with the existing xml file schemata (begin with new standards)
