@@ -70,7 +70,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * How good is platform support for Qt5? Especially on Linux distros this could be a problem?! Windows needs to compile on its own anyway.
  * Removal of DB Support [**Xiao, Fabian**]
    * OpenMS still contains the (unmaintained) DB support. This workgroup should remove all traces of the DB support (documentation, code, tests, ..) from OpenMS.
- * Rewrite of ProgressLogger
+ * Rewrite of ProgressLogger [**Chris, Stephan**]
    * Currently ProgressLogger has two problems
      1. All classes derive from ProgressLogger instead of holding it as a member. 
      1. ProgressLogger is the only class in OpenMS core that has dependency on QtGUI.
