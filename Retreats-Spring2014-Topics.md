@@ -27,5 +27,6 @@
 
 ## Scheduled discussions 
 
+ * Breakout Session Git Q&A [Christian, Hannes, Stephan] - Now
  * Maintenance and compatibility [Hannes, Stephan] - Tuesday Morning session
  * OpenMS Interfaces and modularisation [Hannes] - Wednesday Morning session
