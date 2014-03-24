@@ -58,6 +58,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
     * proteomics vs. metabolomics
     * integration of SpectraST
     * comparison
+ * Downstream analysis [**all**]
 
 ## Hacking Tasks
 
