@@ -1,4 +1,4 @@
-## Topics 
+## Discussions 
 
  * OpenMS 2.0
  * C++11 
