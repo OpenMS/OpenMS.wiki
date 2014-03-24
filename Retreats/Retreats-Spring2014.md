@@ -66,6 +66,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
     * comparison
  * Protein Evidence Traceback [**Lars**]
    * Often biologists are not so much interested in the entire proteome but in two/three proteins that are the focus of their study. It is currently difficult to trace back the evidence of a particular protein to the original LC-MS data. We could extend ProteinQuantifier, FileFilter and IDFilter in order to make this task easier. (1) ProteinQuantifier annotates the input featureXML/consensusXML with protein IDs  the feature/consensus was used for. (2) FileFilter and IDFilter then allow to search for particular peptide sequences or protein IDs in featureXML/consensusXML or idXML/mzIdentML.
+ * Visualization: http://d3js.org/
 
 ## Hacking Tasks
 
