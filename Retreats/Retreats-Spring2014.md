@@ -187,6 +187,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * document the found solutions and come up with a wiki page for git standards
    * From git to installer package:
      * Provide installers of experimental features (branches, pull requests) to collaboration partners
+     * We have a dedicated build server / branch in Berlin, that provides windows installers
  * **Happy Hacking**
 
 ***
