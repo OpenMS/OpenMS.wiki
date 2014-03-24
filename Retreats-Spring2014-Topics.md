@@ -27,5 +27,5 @@
 
 ## Scheduled discussions 
 
- * Maintenance and compatibility [Hannes, Stephan] -> Tuesday Morning session
- * OpenMS Interfaces and modularisation [Hannes] -> Wednesday Morning session
+ * Maintenance and compatibility [Hannes, Stephan] - Tuesday Morning session
+ * OpenMS Interfaces and modularisation [Hannes] - Wednesday Morning session
