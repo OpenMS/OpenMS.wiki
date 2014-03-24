@@ -17,7 +17,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
   - [Saturday, March 29th](#saturday-march-29th)
 
 ## Discussion Topics
- * OpenMS 2.0
+ * OpenMS 2.0 [**all**]
    * Kernel redesign
    * Re-modularization (OpenMS & sublibs, TOPP)
    * New functionality
