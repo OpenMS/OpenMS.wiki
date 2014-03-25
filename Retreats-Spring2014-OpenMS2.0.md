@@ -58,4 +58,4 @@ public:
 };
 ```
 
- * `MSExperiment` will be renamed to `MSRun`
+ * `MSExperiment` will be renamed to `MSRun`, whiteboard state ![Whiteboard state in MSRun discussion](https://raw.github.com/wiki/OpenMS/OpenMS/OpenMS2MSRunWhiteBoard.jpg)
