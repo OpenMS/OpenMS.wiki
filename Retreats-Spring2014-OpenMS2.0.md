@@ -24,3 +24,8 @@
  * Which meta information are essential and hence should be added directly to the spectrum (everybody will name his favourites)
    * check the `mzMl` standard what is mandatory for a spectrum
  * What should we use as `ID` for our spectrum and how can we make sure that is correctly mapped to the `mzML` and stays correct?
+
+## second day
+
+ * whiteboard state 
+![Whiteboard state in spectrum discussion](https://raw.github.com/wiki/OpenMS/OpenMS/OpenMS2SpectrumWhiteBoard.jpg)
