@@ -56,5 +56,6 @@ public:
   ChromatogramIterator chromatogramBegin();
   ChromatogramIterator chromatogramEnd();
 };
-
 ```
+
+ * `MSExperiment` will be renamed to `MSRun`
