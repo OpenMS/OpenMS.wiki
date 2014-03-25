@@ -60,7 +60,14 @@ public:
 
  * `MSExperiment` will be renamed to `MSRun`, whiteboard state ![Whiteboard state in MSRun discussion](https://raw.github.com/wiki/OpenMS/OpenMS/OpenMS2MSRunWhiteBoard.jpg)
  * discussion on how to proceed with features/consensusfeatures
- * should we use the mzQuantML data model
-   * too much information
- * how can we model relations between entities (e.g., RDF triple store)
- * how can we model relations between the individual experiments (or channels) 
+   * should we use the mzQuantML data model
+     * too much information
+   * how can we model relations between entities (e.g., RDF triple store)
+   * how can we model relations between the individual experiments (or channels) 
+ * we will remove consensusfeature
+   * MassTrace
+   * Feature
+   * MRMFeature
+   * Map
+ * MetaInformation discussion
+   * 
