@@ -1,5 +1,6 @@
 # Protocol of the OpenMS 2.0 discussion
 
+## monday afternoon session
  * while originally planned we will not be able to do the OpenMS 2.0 implementation in a single attempt (e.g., individual branch that is later on merged)
  * we want to collect a list of features for OpenMS 2.0 during the retreat that can afterwards be implemented one by one
    * issues in the github tracker
@@ -25,7 +26,8 @@
    * check the `mzMl` standard what is mandatory for a spectrum
  * What should we use as `ID` for our spectrum and how can we make sure that is correctly mapped to the `mzML` and stays correct?
 
-## second day
+## thursday morning session
 
- * whiteboard state 
+ * intensive discussion on spectrum interface, whiteboard state 
 ![Whiteboard state in spectrum discussion](https://raw.github.com/wiki/OpenMS/OpenMS/OpenMS2SpectrumWhiteBoard.jpg)
+ * intensive discussion on msexperiment interface
