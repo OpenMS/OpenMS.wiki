@@ -69,5 +69,6 @@ public:
    * Feature
    * MRMFeature
    * Map
+whiteboard state ![Whiteboard state in Map discussion](https://raw.github.com/wiki/OpenMS/OpenMS/OpenMS2MapDiscussion.jpg)
  * MetaInformation discussion
    * 
