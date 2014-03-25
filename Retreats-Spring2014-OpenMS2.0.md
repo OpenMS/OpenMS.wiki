@@ -19,6 +19,7 @@
     std::vector<double> int_;
 
     // + associative container for meta-data arrays (e.g., float-binary-data)
+    map<MetaDataID, MetaDataArray> meta_;
   }
 ```
  * additional data should be hold in `SpectrumSettings` objects and not directly in the spectrum
