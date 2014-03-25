@@ -12,7 +12,7 @@
    * AreaIterator = we will check it's usage but most likely remove it 
  * Peak (basically breaks the discussion on individual classes)
  * we discuss if we should switch from `class Peak` to pairs of `std::vector<double>` representing `m/z` and `intensity` [everybody agrees]
-```
+```cpp
   class ISpectrum 
   {
     std::vector<double> mz_;
@@ -32,3 +32,21 @@
  * intensive discussion on spectrum interface, whiteboard state 
 ![Whiteboard state in spectrum discussion](https://raw.github.com/wiki/OpenMS/OpenMS/OpenMS2SpectrumWhiteBoard.jpg)
  * intensive discussion on msexperiment interface
+```cpp
+class msexperiment 
+{
+public:
+  int getNrSpectra() const;
+  int getNrChromatograms() const;
+  getMetaSpectrum(int i) const;
+  const ISpectrum& getSpectrum(int i) const;
+  const IChromatogram& getChromatogram(int i) const;
+  const ExpMeta& getExperimentMeta() const;
+  // iterators for spectra
+  SpectrumIterator spectrumBegin();
+  SpectrumIterator spectrumEnd();
+  // .. and chromatograms
+  ChromatogramIterator chromatogramBegin();
+  ChromatogramIterator chromatogramEnd();
+};
+```
