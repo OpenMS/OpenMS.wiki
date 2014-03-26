@@ -17,7 +17,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
   - [Saturday, March 29th](#saturday-march-29th)
 
 ## Discussion Topics
- * OpenMS 2.0 [**all**]
+ * OpenMS 2.0 [**all**] [Protocol](Retreats-Spring2014-OpenMS2.0)
    * Kernel redesign
    * Re-modularization (OpenMS & sublibs, TOPP)
    * New functionality
@@ -50,7 +50,7 @@ Use this page to collect ideas, topics, etc. for the upcoming OpenMS developer r
    * Communicate via interfaces
    * Use forward declarations and reduce multiple inheritance
  * Should we provide a framework for Python code developed on top of pyOpenMS (e.g. github.com/OpenMS/PythonCore or so)? If so, where should it live, how should it be tested and is there interest in a common core of classes that are useful across projects?
- * Protein inference
+ * Protein inference [Protocol](Retreats-Spring2014-ProteinInference)
     * plans
     * integration of other tools
     * factor out protein inference information from PeptideHit into dedicated class (bipartite graph)?
