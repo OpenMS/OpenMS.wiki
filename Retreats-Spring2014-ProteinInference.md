@@ -9,16 +9,13 @@
 
 ## Action items
 * Hendrik will look at possible integration of Fido into OpenMS contrib.
-* Evaluation pipe
-Integrate into Evaluation
-Integrate quantitation information
-Think about labelfree vs labelled, integrate
-Can you do sth. like consensus ID?
-maxquant inference?
+* Evaluation pipeline will be coordinated between Freiburg (Lars) and Berlin (Xiao) with KNIME/Galaxy
+* Think about integrating quantitation information, when having a SILAC epxeriment.
+* Think about aopying the consenus ID approach (possible MSc thesis)
+* Look at what MaxQuant does
 
-
-Questions:
-who do we go about pepXML? (pylo, ProteinProhet, Jens (dnmso), mzIdent? )
+## Questions:
+* who do we go about pepXML? (Fido, ProteinProhet, Jens (dnmso) still need it)
 
 
 
