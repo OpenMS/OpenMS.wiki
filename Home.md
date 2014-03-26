@@ -61,6 +61,8 @@ See the documentation for the latest [release branch (Berlin)](http://ftp.mi.fu-
 ## Coding Conventions
 See the manual for proper coding style: TODO
 
+See the [manual](NewBuildUnit) for creating a new build unit (to be completed)
+
 We automatically test for common coding convention violations using a modified version of cpplint.
 Style testing can be enabled using CMake options. We also provide a configuration file for Uncrustify for automated style corrections (see "tools/uncrustify.cfg").
 
