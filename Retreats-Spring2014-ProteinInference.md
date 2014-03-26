@@ -1,6 +1,6 @@
 # Protein inference discussion (Hendrik, Lars, George, Canan, Xiao, Rabia, Jens)
 
-## Protocol:
+## Protocol
 * Knut explains Xiaos project: We want to implement a bayesain appraoch that takes into account not only peptide ID lists but additional information from the MS1 map. He mentions PIA (Bochum)
 * Hendrik: we would need a good protein inference in OpenMS now. Mentions Fido which is a C++ library with MIT license and could go into contrib.
 * Lars: mentions the Huang, He comprison paper (Knut adds Claasens paper). He thinks ProteonProhet would be a standard to beat and nice to have
@@ -14,7 +14,7 @@
 * Think about aopying the consenus ID approach (possible MSc thesis)
 * Look at what MaxQuant does
 
-## Questions:
+## Questions
 * who do we go about pepXML? (Fido, ProteinProhet, Jens (dnmso) still need it)
 
 
