@@ -6,6 +6,7 @@
 * Lars: mentions the Huang, He comprison paper (Knut adds Claasens paper). He thinks ProteonProhet would be a standard to beat and nice to have
 * George: Mayu from Claasen is more for FDR not protein inference
 * Jens: Proteoypicity has to be on the whole genome. Also in the implementation it would be nice to have a container that encapsulates all evidence for a ProteinID so other approaches could use it.
+* All: We discussed getting a possible "good" real data set. People should talk to experimental partners whether they could provide protein sets (antibodies?. commericla prtoeins (form synthesized peptides)? )
 
 ## Action items
 * Hendrik will look at possible integration of Fido into OpenMS contrib.
