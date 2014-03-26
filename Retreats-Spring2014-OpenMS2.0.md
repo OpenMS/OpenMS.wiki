@@ -71,4 +71,10 @@ public:
    * Map
 whiteboard state ![Whiteboard state in Map discussion](https://raw.github.com/wiki/OpenMS/OpenMS/OpenMS2MapDiscussion.jpg)
  * MetaInformation discussion
-   * 
+
+## wednesday morning session
+
+ * agreed on further modularisation of OpenMS
+ * support utils with more classes as an incubator for OpenMS/TOPP
+ * prepare small `libOpenMSChemistry` as a container for lightweight future developments
+whiteboard state ![Whiteboard state in modularisation discussion](https://raw.github.com/wiki/OpenMS/OpenMS/OpenMS2ModularizationWhiteBoard.jpg)
