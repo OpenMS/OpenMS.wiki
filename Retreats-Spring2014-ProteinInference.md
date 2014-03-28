@@ -13,7 +13,7 @@
 * Evaluation pipeline will be coordinated between Freiburg (Lars) and Berlin (Xiao) with KNIME/Galaxy
 * Think about integrating quantitation information, when having a labelled epxeriment.
 * Think about aopying the consenus ID approach (possible MSc thesis)
-* Look at what MaxQuant does
+* Look at what MaxQuant does => see http://bit.ly/1dz8g3S
 
 ## Questions
 * who do we go about pepXML? (Fido, ProteinProhet, Jens (dnmso) still need it)
