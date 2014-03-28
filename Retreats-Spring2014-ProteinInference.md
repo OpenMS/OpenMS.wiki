@@ -9,17 +9,17 @@
 * All: We discussed getting a possible "good" real data set. People should talk to experimental partners whether they could provide protein sets (antibodies?. commericla prtoeins (form synthesized peptides)? )
 
 ## Action items
-* Hendrik will look at possible integration of Fido into OpenMS contrib.
-* Evaluation pipeline will be coordinated between Freiburg (Lars) and Berlin (Xiao) with KNIME/Galaxy
+* Hendrik will look at possible integration of Fido into OpenMS contrib. 
+* Evaluation pipeline will be coordinated between Freiburg (Lars) and Berlin (Xiao) using one dataset from Huang/He and a dataset from Freiburg. The PIA we will test in KNIME, ProteinProphet (with pepXML generated in OpenMS) in Galaxy.
 * Think about integrating quantitation information, when having a labelled experiment. (Peptides originating from same protein expected to show similar fold changes.)
-* Think about aopying the consenus ID approach (possible MSc thesis)
 * Look at what MaxQuant does => see http://bit.ly/1dz8g3S
-
+* Comparison of Fido and ProteinProphet.
 ## Questions
 * how do we go about pepXML? (Fido, ProteinProhet, Jens (dnmso) still need it)
 * pepXML(generated from peptideProphet) doesn't go through external/TPP_ProteinProhet in TOPPAS, problem with absolut paths in pep.xml files. 
 * pepXML(converted by IDfileconverter) can not be processed in PeptideProphet (OpenMS-ms-general mailing list Feb 12)
+* Alexandra's previous work will be rechecked. 
 
 ## Misc
 * Oliver might get data of whole protein measurements that could be combined with different fragmentation technologies (ETD, HCD, CID).
- 
+* Think about aopying the consenus ID approach (possible MSc thesis)
