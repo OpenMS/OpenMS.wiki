@@ -11,7 +11,7 @@
 ## Action items
 * Hendrik will look at possible integration of Fido into OpenMS contrib.
 * Evaluation pipeline will be coordinated between Freiburg (Lars) and Berlin (Xiao) with KNIME/Galaxy
-* Think about integrating quantitation information, when having a labelled epxeriment.
+* Think about integrating quantitation information, when having a labelled experiment. Peptides originating from same protein expected to show similar fold changes.
 * Think about aopying the consenus ID approach (possible MSc thesis)
 * Look at what MaxQuant does => see http://bit.ly/1dz8g3S
 
