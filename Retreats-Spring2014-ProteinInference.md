@@ -11,12 +11,12 @@
 ## Action items
 * Hendrik will look at possible integration of Fido into OpenMS contrib.
 * Evaluation pipeline will be coordinated between Freiburg (Lars) and Berlin (Xiao) with KNIME/Galaxy
-* Think about integrating quantitation information, when having a labelled experiment. Peptides originating from same protein expected to show similar fold changes.
+* Think about integrating quantitation information, when having a labelled experiment. (Peptides originating from same protein expected to show similar fold changes.)
 * Think about aopying the consenus ID approach (possible MSc thesis)
 * Look at what MaxQuant does => see http://bit.ly/1dz8g3S
 
 ## Questions
-* who do we go about pepXML? (Fido, ProteinProhet, Jens (dnmso) still need it)
-* pepXML(generated from peptideProphet) doesn't go through external/TPP_ProteinProhet in TOPPAS 
+* how do we go about pepXML? (Fido, ProteinProhet, Jens (dnmso) still need it)
+* pepXML(generated from peptideProphet) doesn't go through external/TPP_ProteinProhet in TOPPAS, problem with absolut paths in pep.xml files. 
 * pepXML(converted by IDfileconverter) can not be processed in PeptideProphet (OpenMS-ms-general mailing list Feb 12)
  
