@@ -17,6 +17,6 @@
 
 ## Questions
 * who do we go about pepXML? (Fido, ProteinProhet, Jens (dnmso) still need it)
- - pepXML(generated from peptideProphet) doesn't go through external/TPP_ProteinProhet in TOPPAS 
- - pepXML(converted by IDfileconverter) can not be processed in PeptideProphet (OpenMS-ms-general mailing list Feb 12)
- - 
+* pepXML(generated from peptideProphet) doesn't go through external/TPP_ProteinProhet in TOPPAS 
+* pepXML(converted by IDfileconverter) can not be processed in PeptideProphet (OpenMS-ms-general mailing list Feb 12)
+ 
