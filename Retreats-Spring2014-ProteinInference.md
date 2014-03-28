@@ -19,4 +19,7 @@
 * how do we go about pepXML? (Fido, ProteinProhet, Jens (dnmso) still need it)
 * pepXML(generated from peptideProphet) doesn't go through external/TPP_ProteinProhet in TOPPAS, problem with absolut paths in pep.xml files. 
 * pepXML(converted by IDfileconverter) can not be processed in PeptideProphet (OpenMS-ms-general mailing list Feb 12)
+
+## Misc
+* Oliver might get data of whole protein measurements that could be combined with different fragmentation technologies (ETD, HCD, CID).
  
