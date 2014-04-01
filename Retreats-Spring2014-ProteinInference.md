@@ -11,7 +11,7 @@
 ## Action items
 * Hendrik will look at possible integration of Fido into OpenMS contrib. 
 * Evaluation pipeline will be coordinated between Freiburg (Lars) and Berlin (Xiao) using one dataset from Huang/He and a dataset from Freiburg. The PIA we will test in KNIME, ProteinProphet (with pepXML generated in OpenMS) in Galaxy.
-* Look at what MaxQuant does => see http://bit.ly/1dz8g3S
+* Look at what MaxQuant does => see http://books.google.com.tr/books?id=A1gUPaf3xKcC&pg=PT184&dq=maxquant+protein+inference+martens&hl=tr&sa=X&ei=xII6U8e8B4TdtAaIu4DQDQ&ved=0CC0Q6AEwAA#v=onepage&q=maxquant%20protein%20inference%20martens&f=false
 * Comparison of Fido and ProteinProphet (Maybe Alexandra's previous work will be rechecked). 
 
 ## Questions
