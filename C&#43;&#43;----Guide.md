@@ -17,12 +17,14 @@ typedef size_t Size;
 
 The correct usage is:
 
-    std::vector<String> myVec;
-    myVec.push_back("hello");
-    for (Size i=0; i<myVec.size(); ++i)
-    {
-      std::cout << "Index: " << i << " Value: " << myVec[i] << std::endl;
-    }
+```cpp
+std::vector<String> myVec;
+myVec.push_back("hello");
+for (Size i=0; i<myVec.size(); ++i)
+{
+  std::cout << "Index: " << i << " Value: " << myVec[i] << std::endl;
+}
+```
 
 Particularly do not use UInt as substitute for Size! Even though UInt and Size are equivalent on prominent 32bit systems, they are usually different types on 64bit systems, where UInt is 32bit, whereas Size is 64bit depending on the platform. Using UInt leads to warnings (at best) and might even break your code!
 
