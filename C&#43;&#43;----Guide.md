@@ -31,13 +31,15 @@ Particularly do not use UInt as substitute for Size! Even though UInt and Size a
 Size is an unsigned type! If you need a signed type (e.g. when comparing length of vectors) use SignedSize (also defined in types.h)
 Use SignedSize if you require loop variables with negative values:
 
-    std::vector<String> myVec;
-    myVec.push_back("hello");
-    for (SignedSize i=0; i<(SignedSize)myVec.size() - 1; ++i)
-    // never use Size here, because if myVec.size()==0 then Size x = 0 - 1; gives some really BIG number!
-    {
-      std::cout << "Index: " << i << " Value: " << myVec[i] << std::endl;
-    }
+```cpp
+std::vector<String> myVec;
+myVec.push_back("hello");
+for (SignedSize i=0; i<(SignedSize)myVec.size() - 1; ++i)
+// never use Size here, because if myVec.size()==0 then Size x = 0 - 1; gives some really BIG number!
+{
+  std::cout << "Index: " << i << " Value: " << myVec[i] << std::endl;
+}
+```
 
 ##Math functions
 
