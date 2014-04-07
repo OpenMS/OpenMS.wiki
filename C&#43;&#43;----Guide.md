@@ -10,9 +10,10 @@ In .C files you should not import complete namespaces to the scope either. Inste
 
 Whenever working with STL types (especially vectors), assign the return value of a .size() operation to the OpenMS type Size, which is defined as follows
 
-    // OpenMS/include/CONCEPT/Types.h
-    typedef size_t Size;
-
+```cpp
+// OpenMS/include/CONCEPT/Types.h
+typedef size_t Size;
+```
 
 The correct usage is:
 
