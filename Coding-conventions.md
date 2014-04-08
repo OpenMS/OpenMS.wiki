@@ -98,12 +98,15 @@ namespace OpenMS
 Every .h file must be accompanied by a .C file, even if is just a ``dummy''. This way a global make will stumble across errors. 
 For template classes default instances with common template arguments should be put into the .C file. The varaible names of these instances start with default_. Here an example for the DPeak class:
 
+```
 #include <OpenMS/KERNEL/DPeak.h>
 namespace OpenMS
 {
   DPeak<1> default_dpeak_1;
   DPeak<2> default_dpeak_2;
 }
+```
+
 The compiler does instanciate the template and detects errors at compile time that way. Doing this saves your time! Otherwise the error is detected much later, when the test is compiles.
 
 A note on templates: when (and why) should I write an _impl.h file?
@@ -114,6 +117,7 @@ Class requirements
 
 Each OpenMS class should provide the following interface:
 
+```
 class OPENMS_DLLAPI Test
 {
   public:
@@ -133,6 +137,8 @@ class OPENMS_DLLAPI Test
       return *this;
     }
 };
+```
+
 There are however circumstances that allow to omit these methods:
 
 default constructor 
@@ -164,6 +170,7 @@ Accessors to members
 
 Accessors to protected or private members of a class are implemented as a pair of get-method and set-method. This is necessary as accessors that return mutable references to a member cannot be wrapped with Python!
 
+```
 class Test
 {
   public:
@@ -182,10 +189,13 @@ class Test
   protected:
     UInt member_;
 };
+```
+
 For members that are too large to be read with the get-method, modified and written back with the set-method, an additional non-const get-method can be implemented!
 
 For primitive types a non-const get-method is strictly forbidden! For more complex types it should be present only when really necessary!
 
+```
 class Test
 {
   public:
@@ -207,6 +217,8 @@ class Test
   protected:
     vector<String> member_;
 };
+```
+
 Use of the STL
 
 Many OpenMS classes base on STL classes. However, only the C++ Standard Library part of the STL must be used. This means that SGI extensions like hash_set, hash_multiset, hash_map and hash_multimap are not allowed!
@@ -233,6 +245,7 @@ Catching exceptions
 
 As usual with C++, the standard way to catch an exeption should be by reference (and not by value).
 
+```
 try
 {
   // some code which might throw
@@ -242,12 +255,15 @@ catch ( Exception& e)
   // Handle the exception, then possibly re-throw it:
   // throw;  // the modified e
 }
+```
+
 Specifying exceptions
 
 Exceptions are not specified in the code using the throw statement, as this forces the compiler to check that only the specified exceptions are thrown. This check not only increases the runtime, but may prevent efficient optimization of the code by the compiler.
 
 However, thrown exceptions must be documented to tell the user which exceptions can be catched.
 
+```
 /**
   @brief Silly function
 
@@ -257,6 +273,8 @@ void myFunction()
 {
   throw Foo(__FILE__, __LINE__, __PRETTY_FUNCTION__);
 }
+```
+
 Naming conventions
 
 Reserved words of the C++ language and symbols defined e. g. in the STL or in the standard C library must not be used as names for classes or class members. Even if the compiler accepts it, such words typically mess up the syntax highlighting and are confusing for other developers, to say the least. Bad examples include: set, map, exp, log. (All developers: Add your favorites to this list whenever you stumble upon them!)
@@ -275,39 +293,49 @@ Class / type / namespace names
 
 Class names and type names always start with a capital letter. Different parts of the name are separated by capital letters at the beginning of the word. No underscores are allowed in type names and class names, except for the names of protected types and classes in classes, which are suffixed by an underscore. The same conventions apply for namespaces.
 
+```
 class Simple; //ordinary class
 class SimpleThing; //ordinary class
 class PDBFile; //using an abbreviation
 class Buffer_; //protected or private nested class
 class ForwardIteratorTraits_; //protected or private nested class
+```
+
 Variable names
 
 Variable names are all lower case letters. Distinguished parts of the name are separated using underscores ``_''. If parts of the name are derived from common acronyms (e.g. MS) they should be in upper case. Private or protected member variables of classes are suffixed by an underscore.
 
+```
 int simple; //ordinary variable
 bool is_found; //ordinary variable
 string MS_instrument; //using an abbreviation
 int counter_; //protected or private member
 int persistent_id_; //protected or private member
+```
+
 No prefixing or suffixing is allowed to identify the variable type - this leads to completely illegible documentation and overly long variable names.
 
 Function names/method names
 
 Function names (including class method names) always start with a lower case letter. Parts of the name are separated using capital letters (as are types and class names). They should be comprehensible, but as short as possible. The same variable names must be used in the declaration and in the definition. Arguments that are actually not used in the implementation of a function have to be commented out - this avoids compiler warnings. The argument of void functions (empty argument list) must omitted in both the declaration and the definition. If function arguments are pointers or references, the pointer or reference qualifier is appended to the variable type. It should not prefix the variable name.
 
+```
 void hello(); //ordinary function, no arguments
 int countPeaks(PeakArray const& p); //ordinary function
 bool ignore(string& /* name */); //ordinary function with an unused argument
 bool isAdjacentTo(Peak const * const * const & p) const; //an ordinary function
 bool doSomething_(int i, string& name); //protected or private member function
 Enums and preprocessor constants
+```
 
 Enumerated values and preprocessor constants are all upper case letters. Parts of the name are separated by underscores.
 
+```
 #define MYCLASS_SUPPORTS_MIN_MAX 0 //preprocessor constant
 enum DimensionId { DIM_MZ = 0, DIM_RT = 1 }; //enumerated values
 enum DimensionId_ { MZ = 0, RT = 1 }; //enumerated values
 (You should avoid using the preprocessor anyway. Normally, const and enum will suffice unless something very special.)
+```
 
 Parameters
 
@@ -338,6 +366,7 @@ Descriptions of classes always have a brief section!
 
 Please use the doxygen style of the following example for OpenMS:
 
+```
 /**
   @defgroup DummyClasses Dummy classes
 
@@ -407,6 +436,8 @@ class Test
   protected:
     int value;       ///< An integer value.
 };
+```
+
 The defgroup command indicates that a comment block contains documentation for a group of classes, files or namespaces. This can be used to categorize classes, files or namespaces, and document those categories. You can also use groups as members of other groups, thus building a hierarchy of groups. Using the ingroup command a comment block of a class, file or namespace will be added to the group or groups.
 
 The groups (or modules as doxygen calls them) definded by the ingroup command should contain only the classes of special interest to the OpenMS user. Helper classes and such must be omitted.
@@ -417,6 +448,7 @@ Open tasks are noted in the documentation of a header or a group using the todo 
 
 These commands should be used as well:
 
+```
 @todo Necessary todo for the the next release. Should be done as soon as possible. 
 Please add the name of the responsible person in parentheses!
 @improvement Possible improvement, but not really necessary. 
@@ -426,6 +458,7 @@ Please add the name of the responsible person in parentheses!
 @bug Decrription of a bug in the class/method. 
 Please add the name of the finder in parentheses!
 Doxygen is not hard to learn, have a look at the manual :-)
+```
 
 Commenting code
 
@@ -463,6 +496,7 @@ Structure of a test program
 
 Macros to start, finish and evaluate tests
 
+```
 START_TEST(class_name, version)
 Start of a class test file (initialization)
 END_TEST()
@@ -499,6 +533,8 @@ TEST_FILE_EQUAL(file, template_file)
 Tests if two files are identical
 TEST_FILE_SIMILAR(file, template_file)
 Tests if two files are similar - allowing numerical deviations and differing whitespaces
+```
+
 Do not use methods with side-effects inside the comparison macros i.e. *(it++). The expressions in the macro are called serveral times, so the side-effect is triggered several times as well.
 
 Temporary files
@@ -507,7 +543,10 @@ You might want to create temporary files during the tests. The following macro p
 
 All temporary files are validated using the XML schema,if the type of file can be determined by FileHandler. Therefor for each file written in a test NEW_TMP_FILE should be called. Otherwise only the last writen file is checked.
 
+```
 NEW_TMP_FILE(string)
+
+```
 Tools for testing and checking your code.
 
 There are also some PHP tools for testing other tasks in the tools/ directory. See tools/README for details!
@@ -536,10 +575,13 @@ File name conventions for TOPP tests
 
 Each test relies on a number of files. These file should be named source/TEST/TOPP/<toolname>_<nummer>_<name>.<extension>, where
 
+```
 <toolname> has the form [A-Z][a-zA-Z]*; this is the name of the TOPP tool
 <number> has the form [0-9]+; this is the running number of the test
 <name> has the form [-_a-zA-Z0-9]+; this should be a descriptive name (characters _ and - are ok here, since <toolname> and <number> must not contain them)
 <extension>; this is the extension expressing the type of the data.
+```
+
 The data files should be as small as possible, but not totally trivial.
 
 Is testing really necessary?
