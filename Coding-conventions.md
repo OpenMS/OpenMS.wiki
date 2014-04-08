@@ -113,7 +113,7 @@ A note on templates: when (and why) should I write an _impl.h file?
 
 Simply speaking, _impl.h files are for templates what .C files are for ordinary classes. Remember that the definition of a class or function template has to be known at its point of instantiation. Therefore the implementation of a template is normally contained in the .h file. (No problem so far, things are even easier than for ordinary classes, because declaration and definition are given in the same file. You may like this or not.) Things get more complicated when certain design patterns (e.g., the factory pattern) are used which lead to "circular dependencies". Of course this is only a dependency of names, but it has to be resolved by separating declarations from definitions, at least for some of the member functions. In this case, a .h file can be written that contains most of the definitions as well as the declarations of the peculiar functions. Their definition is deferred to the _impl.h file ("impl" for "implementation"). The _impl.h file is included only if the peculiar member functions have to be instantiated. Otherwise the .h file should be sufficent. No .h file should include an _impl.h file.
 
-Class requirements
+### Class requirements
 
 Each OpenMS class should provide the following interface:
 
@@ -151,13 +151,13 @@ assignment operator
 Can be omitted when it will not be used anyway, e.g. for classes that represent an anlgorithm. In this case you should declare the assignment operator private!
 The OPENMS_DLLAPI macro on the first line is required for correctly building the DLL. The correct usage of this macro is explained in the OpenMS C++ guide!
 
-General rules
+### General rules
 
-Primitive types
+### Primitive types
 
 OpenMS uses its own type names for primitive types. Use only the types defined in OpenMS/include/OpenMS/CONCEPT/Types.h!
 
-Namespaces
+### Namespaces
 
 The main OpenMS classes are implemented in the namespace OpenMS. Auxilary classes are implemented in OpenMS::Internal. There are some other namespaces e.g. for constants and exceptions.
 
@@ -166,7 +166,7 @@ Importing a whole namespace in a header files is forbidden. E.g.:
 using namespace std; //< Don't do this at home! 
 This could lead to name clashes when OpenMS is used together with other libraries. In source files (.C) it is however allowed.
 
-Accessors to members
+### Accessors to members
 
 Accessors to protected or private members of a class are implemented as a pair of get-method and set-method. This is necessary as accessors that return mutable references to a member cannot be wrapped with Python!
 
@@ -219,29 +219,29 @@ class Test
 };
 ```
 
-Use of the STL
+### Use of the STL
 
 Many OpenMS classes base on STL classes. However, only the C++ Standard Library part of the STL must be used. This means that SGI extensions like hash_set, hash_multiset, hash_map and hash_multimap are not allowed!
 
-Exception handling
+### Exception handling
 
 No OpenMS program should dump a core if an error occurs. Instead, it should attempt to die as gracefully as possible. Furthermore, as OpenMS is a framework rather than an application, it should give the programmer ways to catch and correct errors. The recommended procedure to handle - even fatal - errors is to throw an exception. Uncaught exception will result in a call to abort thereby terminating the program.
 
-Exception classes
+### Exception classes
 
 All exceptions used in OpenMS are derived from Exception::Base defined in CONCEPT/Exception.h. A default constructor should not be implemented for these exceptions. Instead, the constructor of all derived exceptions should have the following signature:
 
 AnyException(const char* file, int line, const char* function[, ...]);
 Additional arguments are possible but should provide default values (see IndexOverflow for an example).
 
-Throwing exceptions
+### Throwing exceptions
 
 The throw directive for each exception should be of the form
 
 throw AnyException(__FILE__, __LINE__, __PRETTY_FUNCTION__);
 to simplify debugging. __FILE__ and __LINE__ are standard-defined preprocessor macros. The symbol __PRETTY_FUNCTION__ works similar to a char* and contains the type signature of the function as well as its bare name, if the GNU compiler is being used. It is defined to <unknown> on other platforms. Exception::Base provides methods (getFile, getLine, getFunction) that allow the localization of the exception's cause.
 
-Catching exceptions
+### Catching exceptions
 
 As usual with C++, the standard way to catch an exeption should be by reference (and not by value).
 
@@ -257,7 +257,7 @@ catch ( Exception& e)
 }
 ```
 
-Specifying exceptions
+### Specifying exceptions
 
 Exceptions are not specified in the code using the throw statement, as this forces the compiler to check that only the specified exceptions are thrown. This check not only increases the runtime, but may prevent efficient optimization of the code by the compiler.
 
@@ -275,21 +275,21 @@ void myFunction()
 }
 ```
 
-Naming conventions
+### Naming conventions
 
 Reserved words of the C++ language and symbols defined e. g. in the STL or in the standard C library must not be used as names for classes or class members. Even if the compiler accepts it, such words typically mess up the syntax highlighting and are confusing for other developers, to say the least. Bad examples include: set, map, exp, log. (All developers: Add your favorites to this list whenever you stumble upon them!)
 
-File names
+### File names
 
 Header files and source files should be named as the classes they contain. Source files end in ".C", while header files end in ".h". File names should be capitalized exactly as the class they contain (see below). Each header/source file should contain one class only, although exceptions are possible for light-weight classes.
 
-Underscores
+### Underscores
 
 Usage of underscores in names has two different meanings: A trailing ``_'' at the end indicates that something is protected or private to a class. Apart from that, different parts of a name are sometimes separated by an underscore, and sometimes separated by capital letters. (The details are explained below.)
 
 Note that according to the C++ standard, names that start with an underscore are reserved for internal purposes of the language and its standard library (roughly speaking), so you should never use them.
 
-Class / type / namespace names
+### Class / type / namespace names
 
 Class names and type names always start with a capital letter. Different parts of the name are separated by capital letters at the beginning of the word. No underscores are allowed in type names and class names, except for the names of protected types and classes in classes, which are suffixed by an underscore. The same conventions apply for namespaces.
 
@@ -301,7 +301,7 @@ class Buffer_; //protected or private nested class
 class ForwardIteratorTraits_; //protected or private nested class
 ```
 
-Variable names
+### Variable names
 
 Variable names are all lower case letters. Distinguished parts of the name are separated using underscores ``_''. If parts of the name are derived from common acronyms (e.g. MS) they should be in upper case. Private or protected member variables of classes are suffixed by an underscore.
 
@@ -315,7 +315,7 @@ int persistent_id_; //protected or private member
 
 No prefixing or suffixing is allowed to identify the variable type - this leads to completely illegible documentation and overly long variable names.
 
-Function names/method names
+### Function names/method names
 
 Function names (including class method names) always start with a lower case letter. Parts of the name are separated using capital letters (as are types and class names). They should be comprehensible, but as short as possible. The same variable names must be used in the declaration and in the definition. Arguments that are actually not used in the implementation of a function have to be commented out - this avoids compiler warnings. The argument of void functions (empty argument list) must omitted in both the declaration and the definition. If function arguments are pointers or references, the pointer or reference qualifier is appended to the variable type. It should not prefix the variable name.
 
@@ -337,7 +337,7 @@ enum DimensionId_ { MZ = 0, RT = 1 }; //enumerated values
 (You should avoid using the preprocessor anyway. Normally, const and enum will suffice unless something very special.)
 ```
 
-Parameters
+### Parameters
 
 Parameters in .ini files and elsewhere follow these conventions:
 
@@ -346,17 +346,17 @@ For numerical parametes the range of reasonable values is given.
 Where applicable units are given in the description.
 This rule applies to all kinds of parameter strings, both keys and string-values.
 
-Data files
+### Data files
 
 The correct capitalization of all data file extensions supported by OpenMS in documented in FileHandler::NamesOfTypes[]. The convention is to use only lowercase letters for file extensions. There are three exceptions: "ML" and "XML" are written in uppercase letters and "mzData" keeps its capital "D". Please remember to keep this consistent when adding new data files or writing new TOPP tools or UTILS (use correct capitalization for file type restrictions, here).
 
-Documentation
+### Documentation
 
-UML diagrams
+### UML diagrams
 
 To generate UML diagrams use yEd and export the diagrams in png format. Do not forget to save also the corresponding .yed file.
 
-Doxygen
+### Doxygen
 
 Each OpenMS class has to be documented using Doxygen. The documentation is inserted in Doxygen format in the header file where the class is defined. Documentation includes the description of the class, of each method, type declaration, enum declaration, each constant, and each member variable.
 
@@ -460,7 +460,7 @@ Please add the name of the finder in parentheses!
 Doxygen is not hard to learn, have a look at the manual :-)
 ```
 
-Commenting code
+### Commenting code
 
 The code for each .C file has to be commented. Each piece of code in OpenMS has to contain at least 5% of comments. The use of
 
@@ -474,27 +474,27 @@ Examples
 
 Instructive programming examples can be provided in the doc/code_examples directory.
 
-Revision control
+### Revision control
 
-OpenMS uses Subversion to manage different versions of the source files. For easier identification of the responsible person each OpenMS file contains the $Maintainer:$ string in the preamble.
+OpenMS uses git to manage different versions of the source files. For easier identification of the responsible person each OpenMS file contains the $Maintainer:$ string in the preamble.
 
 Examples of .h and .C files have been given above. In non-C++ files (Makefiles, (La)TeX-Files, etc.) the C++ comments are replaced by the respective comment characters (e.g. ``#'' for Makefiles, ``'' for (La)TeX). TeX will switch to math mode after a $, but you can work around this by writing something like
 
 Latest SVN $ $Date:$ $ if you want to use it in texts; the one here expands to ``Latest SVN Date: 2007-01-19 13:47:36 +0100 (Fri, 19 Jan 2007) ''. Subversion does not turn on keyword substitution by default. See svn -h propset and svn -h proplist for details.
 
-Testing
+### Testing
 
-General
+### General
 
 Each OpenMS class has to provide a test program. This test program has to check each method of the class. The test programs reside in the directory source/TEST are usually named <classname>_test.C. The test program has to be coded using the class test macros as described in the OpenMS online reference. Special care should be taken to cover all special cases (e.g. what happens, if a method is called with empty strings, negative values, zero, null pointers etc.). Please activate the keyword substitution of '$Id$' for all tests with the following command: svn propset svn:keywords Id <file>.
 
-Suplementary files
+### Suplementary files
 
 If a test needs suplementary files, put these files in the source/TEST/data/ folder. The name of suplementary files has to begin with the name of the tested class.
 
 Structure of a test program
 
-Macros to start, finish and evaluate tests
+### Macros to start, finish and evaluate tests
 
 ```
 START_TEST(class_name, version)
@@ -537,7 +537,7 @@ Tests if two files are similar - allowing numerical deviations and differing whi
 
 Do not use methods with side-effects inside the comparison macros i.e. *(it++). The expressions in the macro are called serveral times, so the side-effect is triggered several times as well.
 
-Temporary files
+### Temporary files
 
 You might want to create temporary files during the tests. The following macro puts a temporary filename into the string argument. The file is automatically deleted after the test.
 
@@ -551,27 +551,27 @@ Tools for testing and checking your code.
 
 There are also some PHP tools for testing other tasks in the tools/ directory. See tools/README for details!
 
-Testing the TOPP programs
+### Testing the TOPP programs
 
 The abbreviation TOPP stands for The OpenMS Proteomics Pipeline, a collection of tools based upon the C++ classes in OpenMS. The TOPP tools are located in source/APPLICATIONS/TOPP.
 
-Creating a test
+### Creating a test
 
 The tests for a TOPP tool are simple commands which can be found in source/TEST/TOPP/CMakeLists.txt. To add a new test simply follow the examples given in that file. If a test needs suplementary input files, put these files in the same folder. The name of suplementary files has to begin with the name of the tested tool. All extensions but .tmp are possible.
 
-Building the tests
+### Building the tests
 
 In order to build the tests, execute the target "tests_build" (in VisualStudio based solution files, this target is available in the source/TEST/OpenMS_tests.sln solution, not in the OpenMS.sln) This will build the TOPP tools, UTILS and Unit-tests. Building the TOPP tools alone is not sufficient (you need FuzzyDiff - a UTIL to run the tests).
 
-Running the tests
+### Running the tests
 
 OpenMS uses CTest to run its tests. You can invoke the ctest executable in the OpenMS binary directory and it will run all tests (including TOPP tests). To run a specific test use the ctest -R <testname>, e.g. ctest -R TOPP_FileMerger to run all FileMerger tests. You can add -V or -VV to ctest to make the output more verbose.
 
-Numerical inaccuracy
+### Numerical inaccuracy
 
 The TOPP tests will be run on 32 bit and 64 bit platforms. Therefore a purely character-based comparison of computed and expected result files might fail although the results are in fact numerically correct - think of cases like 9.999e+3 vs. 1.0001e+4. Instead we provide a small program FuzzyDiff as a UTIL. This program steps through both inputs simultaneously and classifies each position into 3 categories: numbers, characters, whitespace. Within each line of input, numbers are compared with respect to their ratio (i.e., relative error), characters must match exactly (e.g. case is significant) and all whitespace is considered equal. Empty lines or lines containing only whitespace are skipped, but extra linebreaks 'within' lines will result in error messages. You can also define a "whitelist" of terms, which makes FuzzyDiff ignore lines where these terms occur (useful for hardcoded filepaths etc). For more details and verbosity options, see the built-in help message and the source code.
 
-File name conventions for TOPP tests
+### File name conventions for TOPP tests
 
 Each test relies on a number of files. These file should be named source/TEST/TOPP/<toolname>_<nummer>_<name>.<extension>, where
 
@@ -584,7 +584,7 @@ Each test relies on a number of files. These file should be named source/TEST/TO
 
 The data files should be as small as possible, but not totally trivial.
 
-Is testing really necessary?
+### Is testing really necessary?
 
 Yes. Testing is crucial to verify the correctness of the library - especially when using C++. But why has it to be so complicated, using all these macros and stuff? One of the biggest problems when building large class frameworks is portability. C++ compilers are strange beasts and there is not a single one that accepts the same code as any other compiler. Since one of the main concerns of OpenMS is portability, we have to ensure that every single line of code compiles on all platforms. Due to the long compilation times and the (hopefully in future) large number of different platforms, tests to verify the correct behaviour of all classes have to be carried out automatically. This implies a well defined interface for all tests, which is the reason for all these strange macros. This fixed format also enforces the writing of complete class tests. Usually a programmer writes a few lines of code to test the parts of the code he wrote for correctness. Of the methods tested after the introduction of the test macros, about a tenth of all functions/methods showed severe errors or after thorough testing. Most of these errors didn't occur an all platforms or didn't show up on trivial input.
 
