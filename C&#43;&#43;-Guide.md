@@ -2,9 +2,9 @@ This file contains general C++ guidelines that are not OpenMS-specific.
 
 ###The 'using' directive
 
-For .h files it is strictly forbidden to use using namespace OpenMS;, using namespace std; or similar. This may cause name clashes (see 'Effective C++').
+For .h files it is strictly forbidden to use `using namespace OpenMS;`, `using namespace std;` or similar. This may cause name clashes (see 'Effective C++').
 
-In .C files you should not import complete namespaces to the scope either. Instead, introduce individual symbols to the scope where you need them. E.g. you would write using std::vector; instead of using namespace std;. This immediately gives a hint to where the symbol is defined as well.
+In .C files you should not import complete namespaces to the scope either. Instead, introduce individual symbols to the scope where you need them. E.g. you would write `using std::vector;` instead of `using namespace std;`. This immediately gives a hint to where the symbol is defined as well.
 
 ###UInt is not Size!
 
@@ -26,7 +26,7 @@ for (Size i=0; i<myVec.size(); ++i)
 }
 ```
 
-Particularly do not use UInt as substitute for Size! Even though UInt and Size are equivalent on prominent 32bit systems, they are usually different types on 64bit systems, where UInt is 32bit, whereas Size is 64bit depending on the platform. Using UInt leads to warnings (at best) and might even break your code!
+Particularly do **not** use UInt as substitute for Size! Even though UInt and Size are equivalent on prominent 32bit systems, they are usually different types on 64bit systems, where UInt is 32bit, whereas Size is 64bit depending on the platform. Using UInt leads to warnings (at best) and might even break your code!
 
 Size is an unsigned type! If you need a signed type (e.g. when comparing length of vectors) use SignedSize (also defined in types.h)
 Use SignedSize if you require loop variables with negative values:
@@ -43,7 +43,7 @@ for (SignedSize i=0; i<(SignedSize)myVec.size() - 1; ++i)
 
 ###Math functions
 
-Using GCC a lot of common math functions are available (e.g. trunc(), round(), log2(), isnan() or isinf() etc). However, this is not required by the C++Standard, so Microsoft decided not to include them. You will break the windows port of OpenMS if you use them!
+Using GCC a lot of common math functions are available (e.g. trunc(), round(), log2(), isnan() or isinf() etc). However, this is **not** required by the C++Standard, so Microsoft decided not to include them. You will break the windows port of OpenMS if you use them!
 You can rely on ceil() and floor() to exist everywhere (
 
     #include cmath 
