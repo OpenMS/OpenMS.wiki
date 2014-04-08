@@ -65,3 +65,107 @@ Then use
 log()
 
 Windows does not support log2(), so use log(x)/log(2) instead.
+
+Pass-by-value versus pass-by-reference
+
+Except of primitive types (int, double, float, ....) all method arguments should be passed as non-mutable references.
+
+Return types of methods should be non-mutable references as well, where possible. Sometimes you cannot use references as the retuned value is constructed in the method. If the constructed type is large, you can save computation time like that:
+
+//Bad idea
+LargeObject someFunction()
+{
+  LargeObject tmp = ...
+  return tmp;
+}
+//Better idea
+void someFunction(LargeObject& obj)
+{
+  obj = ...
+}
+What does this OPENMS_DLLAPI in class headers do?!
+
+OPENMS_DLLAPI is a preprocessor macro and ensures that Visual Studio exports this class into the DLL when building the DLL or references the DLL when building an executable.
+
+The OPENMS_DLLAPI macro is defined empty on other platforms, but it might still confuse the syntax parsing of your text editor or IDE. If you are using the Eclipse Platform, you can fix this at: Project->Properties->C/C++ Include Paths and Symbols.
+
+When do I use OPENMS_DLLAPI?!
+
+Whenever you've written a new OpenMS class, which is not a template class insert the macro into the header like this:
+
+class Myclass
+{ ...
+becomes
+
+class OPENMS_DLLAPI Myclass
+{ ...
+It is enough to prefix the class with the macro (do not prefix the members or member functions).
+
+OPENMS_DLLAPI is also required for structs, global (including 'extern') variables and global functions, as long as they are not templates.
+Never prefix templates with OPENMS_DLLAPI!
+The only exeption to this rule is when a template is fully specialized (i.e. it can be instantiated). Additionally you need to prefix nested public structs/classes with OPENMS_DLLAPI, otherwise you cannot use them from outside the library.
+
+A prominent global function is "operator <<", which is overloaded quite often for OpenMS classes. Unless it is templatized, prefix it with OPENMS_DLLAPI. If the operator is declared a friend of some class, also make sure the friend statement also contains the OPENMS_DLLAPI keyword. Otherwise you will get inconsistent DLL-linkage, e.g use:
+
+// Adduct.h
+class OPENMS_DLLAPI Adduct
+{ 
+  ...
+  friend OPENMS_DLLAPI std::ostream& operator << (std::ostream& os, const Adduct& a);
+  ...
+}
+// Adduct.C
+namespace OpenMS
+{
+  OPENMS_DLLAPI std::ostream& operator << (std::ostream& os, const Adduct& a)
+  {
+    ...
+  }
+}
+If you forget the OPENMS_DLLAPI keyword, the DLL will have missing symbols and executables might not be able to link against it!
+
+Pointers versus references
+
+If you do not have really good reasons to do so, do not use pointers. They tend to cause segmentation faults! In 9 out of 10 cases a reference does the job as well!
+
+Iterators
+
+In simple looping constructs, iterators are generally preferable to indexed access. Prefer ``++i'' to ``i++'', because the preincrement operator can safe a copy constructor. Use const_iterators where possible to help avoiding unwanted side effects.
+
+Includes
+
+Includes in header files should be avoided and replaced by forward declarations.
+Unnecessary includes cause longer compile times after changes in OpenMS header.
+
+Reasons for includes in header files are:
+
+Headers of base classes have to be included in the header of the derived classes.
+If a class has members of type T (not T* or T&) the header has to be included.
+Headers of template classes have to be included.
+An example class could look like this:
+
+#include <QtGui/QMainWindow>
+#include <QtGui/QPainter>
+// Forward declaration in main namespace
+class QLabel;
+namespace OpenMS
+{
+  // Forward declaration in OpenMS namespace
+  class Spectrum1DWidget;
+  class Dummy
+    : public QMainWindow
+  {
+    ...
+    protected:
+      Spectrum1DWidget* parent_;
+      QLabel* label_;
+      QPainter painter_;
+  }
+}
+Note: In OpenMS, Qt headers have to be included with the library prefix!
+
+Input/Output
+
+Note that code like std::cout << "blabla" << std::endl; forces the output buffer to be flushed, i.e. written to disk immediately, which is a big nuisance. Get used to write code like std::cout << "blabla\n";. Debug output can be an exception, because the content of the stream buffer may be lost upon segfault etc..
+
+Write sufficiently many digits to avoid unnecessary rounding errors. Use the constants OpenMS::written_digits_real, OpenMS::written_digits_doublereal, etc. which are defined in <OpenMS/CONCEPT/Types.h>.
