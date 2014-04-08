@@ -2,6 +2,9 @@
 
 Some standard workflows (see image) using mzTab output of OpenMS using R/Python in KNIME/TOPPAS 
 
+## Solved issues:
+* incorporate arbitrary R scripts into a TOPP and/or TOPPAS pipeline (see https://github.com/OpenMS/OpenMS/pull/794), via the new GenericWrapper(Rscript_generic), e.g. in: mzTab + experimental design ==> out:PDF
+
 ## Current issues:
 * mzTab implementation incomplete/not based on newest version of mzTab standard
 * mzTab conversion from idXML (done already), featureXML, cXML
@@ -11,7 +14,6 @@ Some standard workflows (see image) using mzTab output of OpenMS using R/Python 
   - use a simple csv format (similar to MaxQuant)
   - KNIME workflow/input mask to enter ED (problematic since it depends on KNIME)
 * integration point of ED in OpenMS workflow (requires some work) or just at the point of downstream?
-* TOPP-GenericWrapper node with: in:mzTab, in:ED, out:PDF
 * KNIME-node (similar to TOPP-GenericWrapper)
 
 
