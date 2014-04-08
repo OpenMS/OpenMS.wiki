@@ -1,13 +1,12 @@
-Home  · Classes  · Annotated Classes  · Modules  · Members  · Namespaces  · Related Pages
-Coding conventions
-Formatting
+### Indentation / Use of tabulator
+OpenMS uses two spaces to indent. The use of tabulators is discouraged.
 
-All OpenMS files use a tab width of two. Use the command set tabstop=2 in vi or set-variable tab-width 2 if you are using emacs. For those two editors, the indentation behavior should be set automatically throught the standard file headers (see below). Due to these ugly issues with setting the tabwidth in the editor, it is perfectly ok not to use tabs at all. In emacs, you can replace all tabs with the right number of spaces by typing the following keys: C-x h (to mark the whole buffer), then M-x untabify RET.
-
-All lines in ASCII files (.C, .h, .cmake, ...) should have the svn property svn:eol-style set to native, allowing native line endings on each platform. This is desirable as Visual Studio for example will always insert CRLF even if the file is LF only, leading to a mixed line ending style for this file. Native eol style avoids this problem.
+### Line endings
+Native line endings should be allowed on each platform. This is desirable as Visual Studio for example will always insert CRLF even if the file is LF only, leading to a mixed line ending style for this file. Native eol style avoids this problem.
 
 Matching pairs of opening and closing curly braces should be set to the same column:
 
+```
 while (continue == true)
 {
   for (int i = 0; i < 10; i++)
@@ -19,17 +18,24 @@ while (continue == true)
     ....
   }
 }
-The main reason for this rule is to avoid constructions like:
+```
 
+The main reason for this rule is to avoid constructions like:
+```
 if (isValid(a))
   return 0;
+```
 which might later be changed to something like
 
+```
 if (isValid(a))
   error = 0;
   return 0;
+```
+
 The resulting errors are hard to find. There are two ways to avoid these problems: (a) always use braces around a block (b) write everyting in a single line. We recommend method (a). However, this is mainly a question of personal style, so no explicit checking is performed to enforce this rule. However, if there is an else following the if statement the braces are mandatory! One exception is several if/else statements can be written as
 
+```
 if (cond1)
 {
   ...
@@ -46,10 +52,12 @@ else
 {
   ...
 }
+```
+
 which is save, because the first statement in each else branch is used, which is itself braced by the if branch.
 
 Sample .h file
-
+```
 // -*- mode: C++; tab-width: 2; -*-
 // vi: set ts=2:
 //
@@ -85,6 +93,8 @@ namespace OpenMS
 {
    ... the actual code goes here ...
 } // namespace OpenMS
+```
+
 Every .h file must be accompanied by a .C file, even if is just a ``dummy''. This way a global make will stumble across errors. 
 For template classes default instances with common template arguments should be put into the .C file. The varaible names of these instances start with default_. Here an example for the DPeak class:
 
@@ -539,4 +549,3 @@ Yes. Testing is crucial to verify the correctness of the library - especially wh
 Writing tests for each method of a class also ensures that each line is compiled. When using class templates the compiler only compiles the methods called. Thus it is possible that a code segment contains syntactical errors but the compiler accepts the code happily - he simply ignores most of the code. This is quickly discovered in a complete test of all methods. The same is true for configuration dependend preprocessor directives that stem from platform dependencies. Often untested code also hides inside the const version of a method, when there is a non-const method with the same name and arguments (for example most of the getName) methods in OpenMS. In most cases, the non-const version is preferred by the compiler and it is usually not clear to the user which version is taken. Again, explicit testing of each single method provides help for this problem. The ideal method to tackle the problem of untested code is the complete coverage analysis of a class. Unfortunately this is only supported for very few compilers, so it is not used for testing OpenMS.
 
 One last point: writing the test program is a wonderful opportunity to verify and complete the documentation! Often enough implementation details are not clear at the time the documentation is written. A lot of side effects or special cases that were added later do not appear in the documentation. Going through the documentation and the implementation in parallel is the best way to verify the documentation for consistence and (strange coincidence?!) the best way to implement a test program, too!
-
