@@ -7,9 +7,12 @@ What should you check before you open a pull request
    * if a test that is unrelated to your changes fails, check the nightly builds (http://cdash.openms.de/index.php?project=OpenMS) if the error is also in develop. If this is the case, complain to the one who broke it to fix it.
 1. **Is your code documented?**
    * If you added new classes or new methods, make sure that they are documented. This includes all public methods, their parameters, and the class itself. While it is not explicitly required by the coding convention, documenting also non-public members and methods is always a good idea.
-1. **Is your code tested?**
+1. **Does your code introduce changes to the API?**
+    * If so, make sure that the documentation is up-to-date and that the Python bindings (pyOpenMS) still work. For each change in the C++ API you will have to make a corresponding change in the Python API wrapper, see `src/pyOpenMS/pxd/` files.
+1. **Is your code (regression) tested?**
    * All public methods of a classes need to have a corresponding test class in `src/tests/class_tests/<sub-lib>` which includes tests for all public methods. And no, "I will add tests in the next pull request is not an option".
    * All TOPP tools need to have a corresponding test in `src/tests/topp`. 
+   * If you fix a bug, make sure to add a corresponding regression test to the test suite.
 1. **Rebase before you open a pull request!**
    * You should rebase your branch on `develop` before you open a pull request to have all recent changes and to ease the merge. If you pushed your branch already to `origin` before, git will most likely tell you after the rebase that your local branch and the remote branch have diverged. This is expected! If you are sure that the remote branch does not contain any commits you don't have in your local, rebased version, you can safely push using `git push -f origin <branch-name>` to enforce overwrite. If not, contact your local git expert on how to get the changes into your local branch. 
    * Each commit should represent one logical unit. Consolidate multiple commits (squash them) if they belong logically together or split single commits if they are unrelated. For example: do not commit code formatting together with a one-line fix, this makes it very hard later on to figure out what the fix was and which changes were inconsequential). It is ok if your history shows how the code was generated and the history does not need to be *perfect* but it needs to be *useable* in the sense that others can go back later and understand the individual steps you took to arrive at your solution.
