@@ -50,20 +50,20 @@ You can rely on ceil() and floor() to exist everywhere (
     #include cmath 
 ). If you are not sure whats available try http://www.cplusplus.com/ or for VisualStudio specific problems: MSDN (http://msdn.microsoft.com/en-us/visualc/default.aspx).
 
-round()
+**round()**
 
 OpenMS provides a Math::round() function for convenience (see MATH/MISC/MathFunctions.h).
 
-isnan(), isinf()
+**isnan()**, **isinf()**
 
 Use the boost library for those. You need to include
 
-    #include <boost/math/special_functions/fpclassify.hpp> 
+`#include <boost/math/special_functions/fpclassify.hpp>` 
 Then use
 
-    boost::math::isinf(myNumber) and boost::math::isnan(myNumber).
+`boost::math::isinf(myNumber)` and `boost::math::isnan(myNumber)`.
 
-log()
+**log()**
 
 Windows does not support log2(), so use log(x)/log(2) instead.
 
