@@ -138,7 +138,7 @@ git push origin feature/your-cool-new-feature
 
 Followed by opening the pull request via the GitHub web site. Please note that `origin` is your fork and **not** the OpenMS repository.
 
-Please open pull requests only if everything is tested and documented and all tests pass. Pull requests that do not fulfil those requirements will be rejected in favour of a maintainable and stable code base. 
+Please open pull requests only if everything is tested and documented and all tests pass. Pull requests that do not fulfil those requirements will be rejected in favour of a maintainable and stable code base. A more detailed description of the requirements can be found [here](Pull-Request-Checklist).
 
 # The release cycle 
 
