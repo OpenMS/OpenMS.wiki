@@ -29,6 +29,7 @@ for (Size i=0; i<myVec.size(); ++i)
 Particularly do **not** use UInt as substitute for Size! Even though UInt and Size are equivalent on prominent 32bit systems, they are usually different types on 64bit systems, where UInt is 32bit, whereas Size is 64bit depending on the platform. Using UInt leads to warnings (at best) and might even break your code!
 
 Size is an unsigned type! If you need a signed type (e.g. when comparing length of vectors) use SignedSize (also defined in types.h)
+
 Use SignedSize if you require loop variables with negative values:
 
 ```cpp
