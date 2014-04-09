@@ -15,4 +15,4 @@ What should you check before you open a pull request
 1. **Describe what you changed in the pull request!**
   * When opening the pull request you should give a detailed description of what you changed and why. In some cases the individual commit messages are enough, but in most cases it is more convenient for the reviewers to have an overview of what has changed and what you intended with the changes. 
 
-Most of the stuff above is also documented (sometimes also in more detail) in the [OpenMS documentation](http://ftp.mi.fu-berlin.de/OpenMS/documentation/html/index.html). So if you are not sure, have a look at the documentation.
+Most of the stuff above is also documented (sometimes also in more detail) in the [OpenMS documentation](http://ftp.mi.fu-berlin.de/OpenMS/documentation/html/index.html) or here in the wiki (e.g., [C++ Guide](C&%2343;&%2343;-Guide)). So if you are not sure, have a look at the documentation.
