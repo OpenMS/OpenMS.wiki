@@ -146,9 +146,10 @@ Unnecessary includes cause longer compile times after changes in OpenMS header.
 
 Reasons for includes in header files are:
 
-Headers of base classes have to be included in the header of the derived classes.
-If a class has members of type T (not T* or T&) the header has to be included.
-Headers of template classes have to be included.
+* Headers of base classes have to be included in the header of the derived classes.
+* If a class has members of type T (not T* or T&) the header has to be included.
+* Headers of template classes have to be included.
+
 An example class could look like this:
 
 ```cpp
