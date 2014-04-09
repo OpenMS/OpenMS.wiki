@@ -66,7 +66,7 @@ log()
 
 Windows does not support log2(), so use log(x)/log(2) instead.
 
-Pass-by-value versus pass-by-reference
+###Pass-by-value versus pass-by-reference
 
 Except of primitive types (int, double, float, ....) all method arguments should be passed as non-mutable references.
 
@@ -83,13 +83,14 @@ void someFunction(LargeObject& obj)
 {
   obj = ...
 }
-What does this OPENMS_DLLAPI in class headers do?!
+
+###What does this OPENMS_DLLAPI in class headers do?!
 
 OPENMS_DLLAPI is a preprocessor macro and ensures that Visual Studio exports this class into the DLL when building the DLL or references the DLL when building an executable.
 
 The OPENMS_DLLAPI macro is defined empty on other platforms, but it might still confuse the syntax parsing of your text editor or IDE. If you are using the Eclipse Platform, you can fix this at: Project->Properties->C/C++ Include Paths and Symbols.
 
-When do I use OPENMS_DLLAPI?!
+###When do I use OPENMS_DLLAPI?!
 
 Whenever you've written a new OpenMS class, which is not a template class insert the macro into the header like this:
 
@@ -124,15 +125,15 @@ namespace OpenMS
 }
 If you forget the OPENMS_DLLAPI keyword, the DLL will have missing symbols and executables might not be able to link against it!
 
-Pointers versus references
+###Pointers versus references
 
 If you do not have really good reasons to do so, do not use pointers. They tend to cause segmentation faults! In 9 out of 10 cases a reference does the job as well!
 
-Iterators
+###Iterators
 
 In simple looping constructs, iterators are generally preferable to indexed access. Prefer ``++i'' to ``i++'', because the preincrement operator can safe a copy constructor. Use const_iterators where possible to help avoiding unwanted side effects.
 
-Includes
+###Includes
 
 Includes in header files should be avoided and replaced by forward declarations.
 Unnecessary includes cause longer compile times after changes in OpenMS header.
@@ -164,7 +165,7 @@ namespace OpenMS
 }
 Note: In OpenMS, Qt headers have to be included with the library prefix!
 
-Input/Output
+###Input/Output
 
 Note that code like std::cout << "blabla" << std::endl; forces the output buffer to be flushed, i.e. written to disk immediately, which is a big nuisance. Get used to write code like std::cout << "blabla\n";. Debug output can be an exception, because the content of the stream buffer may be lost upon segfault etc..
 
