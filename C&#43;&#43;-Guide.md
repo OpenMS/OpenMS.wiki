@@ -137,7 +137,7 @@ If you do not have really good reasons to do so, do not use pointers. They tend 
 
 ###Iterators
 
-In simple looping constructs, iterators are generally preferable to indexed access. Prefer ``++i'' to ``i++'', because the preincrement operator can safe a copy constructor. Use const_iterators where possible to help avoiding unwanted side effects.
+In simple looping constructs, iterators are generally preferable to indexed access. Prefer `++i` to `i++`, because the preincrement operator can safe a copy constructor. Use const_iterators where possible to help avoiding unwanted side effects.
 
 ###Includes
 
@@ -151,6 +151,7 @@ If a class has members of type T (not T* or T&) the header has to be included.
 Headers of template classes have to be included.
 An example class could look like this:
 
+```cpp
 #include <QtGui/QMainWindow>
 #include <QtGui/QPainter>
 // Forward declaration in main namespace
@@ -169,10 +170,12 @@ namespace OpenMS
       QPainter painter_;
   }
 }
-Note: In OpenMS, Qt headers have to be included with the library prefix!
+```
+
+**Note**: In OpenMS, Qt headers have to be included with the library prefix!
 
 ###Input/Output
 
-Note that code like std::cout << "blabla" << std::endl; forces the output buffer to be flushed, i.e. written to disk immediately, which is a big nuisance. Get used to write code like std::cout << "blabla\n";. Debug output can be an exception, because the content of the stream buffer may be lost upon segfault etc..
+Note that code like `std::cout << "blabla" << std::endl;` forces the output buffer to be flushed, i.e. written to disk *immediately*, which is a big nuisance. Get used to write code like `std::cout << "blabla\n";`. Debug output can be an exception, because the content of the stream buffer may be lost upon segfault etc..
 
 Write sufficiently many digits to avoid unnecessary rounding errors. Use the constants OpenMS::written_digits_real, OpenMS::written_digits_doublereal, etc. which are defined in <OpenMS/CONCEPT/Types.h>.
