@@ -4,7 +4,7 @@ This file contains general C++ guidelines that are not OpenMS-specific.
 
 For .h files it is strictly forbidden to use `using namespace OpenMS;`, `using namespace std;` or similar. This may cause name clashes (see 'Effective C++').
 
-In .C files you should not import complete namespaces to the scope either. Instead, introduce individual symbols to the scope where you need them. E.g. you would write `using std::vector;` instead of `using namespace std;`. This immediately gives a hint to where the symbol is defined as well.
+In .cpp files you should not import complete namespaces to the scope either. Instead, introduce individual symbols to the scope where you need them. E.g. you would write `using std::vector;` instead of `using namespace std;`. This immediately gives a hint to where the symbol is defined as well.
 
 ###UInt is not Size!
 
