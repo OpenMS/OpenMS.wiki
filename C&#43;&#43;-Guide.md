@@ -73,6 +73,7 @@ Except of primitive types (int, double, float, ....) all method arguments should
 
 Return types of methods should be non-mutable references as well, where possible. Sometimes you cannot use references as the retuned value is constructed in the method. If the constructed type is large, you can save computation time like that:
 
+```cpp
 //Bad idea
 LargeObject someFunction()
 {
@@ -84,7 +85,7 @@ void someFunction(LargeObject& obj)
 {
   obj = ...
 }
-
+```
 ###What does this OPENMS_DLLAPI in class headers do?!
 
 OPENMS_DLLAPI is a preprocessor macro and ensures that Visual Studio exports this class into the DLL when building the DLL or references the DLL when building an executable.
