@@ -1,3 +1,5 @@
+## Style
+
 ### Indentation / Use of tabulator
 OpenMS uses two spaces to indent. The use of tabulators is discouraged.
 
@@ -350,7 +352,7 @@ This rule applies to all kinds of parameter strings, both keys and string-values
 
 The correct capitalization of all data file extensions supported by OpenMS in documented in FileHandler::NamesOfTypes[]. The convention is to use only lowercase letters for file extensions. There are three exceptions: "ML" and "XML" are written in uppercase letters and "mzData" keeps its capital "D". Please remember to keep this consistent when adding new data files or writing new TOPP tools or UTILS (use correct capitalization for file type restrictions, here).
 
-### Documentation
+## Documentation
 
 ### UML diagrams
 
@@ -470,11 +472,11 @@ instead of C style comments
 /* Comment text */ 
 is recommended to avoid problems arising from nested comments. Comments should be written in plain english and describe the functionality of the next few lines.
 
-Examples
+### Examples
 
 Instructive programming examples can be provided in the doc/code_examples directory.
 
-### Revision control
+## Revision control
 
 OpenMS uses git to manage different versions of the source files. For easier identification of the responsible person each OpenMS file contains the $Maintainer:$ string in the preamble.
 
@@ -482,7 +484,7 @@ Examples of .h and .C files have been given above. In non-C++ files (Makefiles, 
 
 Latest SVN $ $Date:$ $ if you want to use it in texts; the one here expands to ``Latest SVN Date: 2007-01-19 13:47:36 +0100 (Fri, 19 Jan 2007) ''. Subversion does not turn on keyword substitution by default. See svn -h propset and svn -h proplist for details.
 
-### Testing
+## Testing
 
 ### General
 
