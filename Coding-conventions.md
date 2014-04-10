@@ -6,7 +6,7 @@ Native line endings should be allowed on each platform. This is desirable as Vis
 
 Matching pairs of opening and closing curly braces should be set to the same column:
 
-```
+```c++
 while (continue == true)
 {
   for (int i = 0; i < 10; i++)
@@ -21,13 +21,13 @@ while (continue == true)
 ```
 
 The main reason for this rule is to avoid constructions like:
-```
+```c++
 if (isValid(a))
   return 0;
 ```
 which might later be changed to something like
 
-```
+```c++
 if (isValid(a))
   error = 0;
   return 0;
@@ -35,7 +35,7 @@ if (isValid(a))
 
 The resulting errors are hard to find. There are two ways to avoid these problems: (a) always use braces around a block (b) write everyting in a single line. We recommend method (a). However, this is mainly a question of personal style, so no explicit checking is performed to enforce this rule. However, if there is an else following the if statement the braces are mandatory! One exception is several if/else statements can be written as
 
-```
+```c++
 if (cond1)
 {
   ...
@@ -57,7 +57,7 @@ else
 which is save, because the first statement in each else branch is used, which is itself braced by the if branch.
 
 Sample .h file
-```
+```c++
 // -*- mode: C++; tab-width: 2; -*-
 // vi: set ts=2:
 //
@@ -98,7 +98,7 @@ namespace OpenMS
 Every .h file must be accompanied by a .C file, even if is just a ``dummy''. This way a global make will stumble across errors. 
 For template classes default instances with common template arguments should be put into the .C file. The varaible names of these instances start with default_. Here an example for the DPeak class:
 
-```
+```c++
 #include <OpenMS/KERNEL/DPeak.h>
 namespace OpenMS
 {
@@ -117,7 +117,7 @@ Simply speaking, _impl.h files are for templates what .C files are for ordinary 
 
 Each OpenMS class should provide the following interface:
 
-```
+```c++
 class OPENMS_DLLAPI Test
 {
   public:
@@ -170,7 +170,7 @@ This could lead to name clashes when OpenMS is used together with other librarie
 
 Accessors to protected or private members of a class are implemented as a pair of get-method and set-method. This is necessary as accessors that return mutable references to a member cannot be wrapped with Python!
 
-```
+```c++
 class Test
 {
   public:
@@ -195,7 +195,7 @@ For members that are too large to be read with the get-method, modified and writ
 
 For primitive types a non-const get-method is strictly forbidden! For more complex types it should be present only when really necessary!
 
-```
+```c++
 class Test
 {
   public:
@@ -245,7 +245,7 @@ to simplify debugging. __FILE__ and __LINE__ are standard-defined preprocessor m
 
 As usual with C++, the standard way to catch an exeption should be by reference (and not by value).
 
-```
+```c++
 try
 {
   // some code which might throw
@@ -263,7 +263,7 @@ Exceptions are not specified in the code using the throw statement, as this forc
 
 However, thrown exceptions must be documented to tell the user which exceptions can be catched.
 
-```
+```c++
 /**
   @brief Silly function
 
@@ -293,7 +293,7 @@ Note that according to the C++ standard, names that start with an underscore are
 
 Class names and type names always start with a capital letter. Different parts of the name are separated by capital letters at the beginning of the word. No underscores are allowed in type names and class names, except for the names of protected types and classes in classes, which are suffixed by an underscore. The same conventions apply for namespaces.
 
-```
+```c++
 class Simple; //ordinary class
 class SimpleThing; //ordinary class
 class PDBFile; //using an abbreviation
@@ -305,7 +305,7 @@ class ForwardIteratorTraits_; //protected or private nested class
 
 Variable names are all lower case letters. Distinguished parts of the name are separated using underscores ``_''. If parts of the name are derived from common acronyms (e.g. MS) they should be in upper case. Private or protected member variables of classes are suffixed by an underscore.
 
-```
+```c++
 int simple; //ordinary variable
 bool is_found; //ordinary variable
 string MS_instrument; //using an abbreviation
@@ -319,7 +319,7 @@ No prefixing or suffixing is allowed to identify the variable type - this leads 
 
 Function names (including class method names) always start with a lower case letter. Parts of the name are separated using capital letters (as are types and class names). They should be comprehensible, but as short as possible. The same variable names must be used in the declaration and in the definition. Arguments that are actually not used in the implementation of a function have to be commented out - this avoids compiler warnings. The argument of void functions (empty argument list) must omitted in both the declaration and the definition. If function arguments are pointers or references, the pointer or reference qualifier is appended to the variable type. It should not prefix the variable name.
 
-```
+```c++
 void hello(); //ordinary function, no arguments
 int countPeaks(PeakArray const& p); //ordinary function
 bool ignore(string& /* name */); //ordinary function with an unused argument
@@ -366,7 +366,7 @@ Descriptions of classes always have a brief section!
 
 Please use the doxygen style of the following example for OpenMS:
 
-```
+```c++
 /**
   @defgroup DummyClasses Dummy classes
 
@@ -448,7 +448,7 @@ Open tasks are noted in the documentation of a header or a group using the todo 
 
 These commands should be used as well:
 
-```
+```c++
 @todo Necessary todo for the the next release. Should be done as soon as possible. 
 Please add the name of the responsible person in parentheses!
 @improvement Possible improvement, but not really necessary. 
@@ -496,7 +496,7 @@ Structure of a test program
 
 ### Macros to start, finish and evaluate tests
 
-```
+```c++
 START_TEST(class_name, version)
 Start of a class test file (initialization)
 END_TEST()
@@ -543,7 +543,7 @@ You might want to create temporary files during the tests. The following macro p
 
 All temporary files are validated using the XML schema,if the type of file can be determined by FileHandler. Therefor for each file written in a test NEW_TMP_FILE should be called. Otherwise only the last writen file is checked.
 
-```
+```c++
 NEW_TMP_FILE(string)
 
 ```
