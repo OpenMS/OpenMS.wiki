@@ -551,3 +551,25 @@ _Hint_: add `-test` to the call of your TOPP tool and also create the expected o
  * Add your tool to `getUtilList()` in `src/openms/source/APPLICATIONS/ToolHandler.cpp` This creates a doxygen page with the –help output of the tool (using TOPPDocumenter).  This page must be included at the end of the doxygen documentation of your tool (see other tools for an example).
  * Add it to the UTILS docu page (in `doc/doxygen/public/UTILS.doxygen`)
  * Write a test (this is optional for UTILS). See TOPP tools above and add the test to the bottom of `src/tests/topp/CMakeLists.txt`.
+
+### I have written a class for OpenMS I want to contribute. What should I do?
+
+Basically, you must conform to the OpenMS Coding conventions :
+
+Coding style (brackets, variable names, etc.) must conform to the conventions.
+ * The class and all the members must be documented thoroughly.
+ * You can check your code with the tool tools/checker.php. Call php tools/checker.php for detailed instructions.
+
+Please open a pull request and follow the [checklist](Pull-Request-Checklist)
+
+### I want to implement a new file adapter. What is to be done?
+
+First you should add a file adapter class to the include/OpenMS/FORMAT/ and source/FORMAT/ folders. The file adapter should implement a default constructor, a load method and a store method. Make sure your code conforms to the OpenMS Coding conventions.
+For automatic file type recognition, you need to
+register your new file type at the Type enum in /include/OpenMS/FORMAT/FileTypes.h,
+flag the file type as supported in the isSupported method of /source/FORMAT/FileHandler.C and
+register the file extension in the getTypeByFileName method of /source/FORMAT/FileHandler.C.
+If the new file is a peak or feature file format you should also add it to loadExperiment or loadFeatures, respectively, of the FileHandler class.
+To add the file format to the TOPPView open dialog, you have to modify the file /source/APPLICATIONS/TOPPViewBase.C. Add the file extensions to the filter_all and filter_single variables of the getFileList_ method.
+To add your format to TOPP applications, add the file extension to the extensions list of the respective parameter:
+e.g. setValidStrings_("in_type", StringList::create("mzData,mzXML,mzML")); in FileInfo
