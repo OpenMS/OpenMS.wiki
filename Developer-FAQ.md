@@ -566,10 +566,16 @@ Please open a pull request and follow the [checklist](Pull-Request-Checklist)
 
 First you should add a file adapter class to the include/OpenMS/FORMAT/ and source/FORMAT/ folders. The file adapter should implement a default constructor, a load method and a store method. Make sure your code conforms to the OpenMS Coding conventions.
 For automatic file type recognition, you need to
-register your new file type at the Type enum in /include/OpenMS/FORMAT/FileTypes.h,
-flag the file type as supported in the isSupported method of /source/FORMAT/FileHandler.C and
-register the file extension in the getTypeByFileName method of /source/FORMAT/FileHandler.C.
+* register your new file type at the Type enum in /include/OpenMS/FORMAT/FileTypes.h,
+* flag the file type as supported in the isSupported method of /source/FORMAT/FileHandler.C
+* register the file extension in the getTypeByFileName method of /source/FORMAT/FileHandler.C.
+
 If the new file is a peak or feature file format you should also add it to loadExperiment or loadFeatures, respectively, of the FileHandler class.
-To add the file format to the TOPPView open dialog, you have to modify the file /source/APPLICATIONS/TOPPViewBase.C. Add the file extensions to the filter_all and filter_single variables of the getFileList_ method.
-To add your format to TOPP applications, add the file extension to the extensions list of the respective parameter:
+To add the file format to the TOPPView open dialog, you have to modify the file /source/APPLICATIONS/TOPPViewBase.C. 
+* Add the file extensions to the filter_all and filter_single variables of the getFileList_ method.
+
+To add your format to TOPP applications: 
+* add the file extension to the extensions list of the respective parameter:
+```
 e.g. setValidStrings_("in_type", StringList::create("mzData,mzXML,mzML")); in FileInfo
+```
