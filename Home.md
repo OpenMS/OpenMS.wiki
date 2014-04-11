@@ -59,7 +59,8 @@ See the documentation for [HEAD (Berlin)](http://www.openms.de/current_doxygen/h
 See the documentation for the latest [release branch (Berlin)](http://ftp.mi.fu-berlin.de/OpenMS/release-documentation/) ([doxygen log](http://ftp.mi.fu-berlin.de/OpenMS/release-documentation/doxygen/doxygen-error.log)).
 
 ## Coding Conventions
-See the manual for proper coding style: TODO
+See the manual for proper coding style: [Coding conventions](Coding-conventions)
+also see: [C++ Guide](C&%2343;&%2343;-Guide)
 
 See the [manual](NewBuildUnit) for creating a new build unit (to be completed)
 
