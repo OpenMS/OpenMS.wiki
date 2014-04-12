@@ -8,7 +8,7 @@ What should you check before you open a pull request
 1. **Is your code documented?**
    * If you added new classes or new methods, make sure that they are documented. This includes all public methods, their parameters, and the class itself. While it is not explicitly required by the coding convention, documenting also non-public members and methods is always a good idea.
 1. **Does your code introduce changes to the API?**
-    * If so, make sure that the documentation is up-to-date and that the Python bindings (pyOpenMS) still work. For each change in the C++ API you will have to make a corresponding change in the Python API wrapper, see `src/pyOpenMS/pxd/` files.
+    * If so, make sure that the documentation is up-to-date and that the Python bindings (pyOpenMS) still work. For each change in the C++ API you will have to make a corresponding change in the Python API wrapper, see `pyOpenMS/pxds/` files.
 1. **Is your code (regression) tested?**
    * All public methods of a classes need to have a corresponding test class in `src/tests/class_tests/<sub-lib>` which includes tests for all public methods. And no, "I will add tests in the next pull request is not an option".
    * All TOPP tools need to have a corresponding test in `src/tests/topp`. 
