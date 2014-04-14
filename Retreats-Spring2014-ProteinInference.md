@@ -8,7 +8,7 @@ For the urgent demand of protein inference tools in OpenMS, one of the feasible 
 * [ProteinProphet:](http://tools.proteomecenter.org/wiki/index.php?title=Software:ProteinProphet) the most widely used tool which has been used for comparison in most of the new algorithms. Using an EM-like algorithm, it learns‘degenerate peptide weight’. Such degenerate peptide weight corresponds to the probability of one protein being present conditional on the presence of a given peptide.
 * [PIA:](http://www.medizinisches-proteom-center.de/index.php/en/dept-proteomics-bioanalytics-en/bioinformatics-en/software-en/165-protein-inference-algorithms-pia) Protein Inference Algorithms (PIA) combine PSMs from different experiments and/or search engines, and reports consistent and thus comparable results on the PSM, peptide and protein level. The algorithm suite is written in Java, including a fully parametrisable web interface, supporting format: idXML, mzIdentML, mzTab, pepXML.
 * [MaxQuant:](http://www.maxquant.org/) 
-* [ProteinLP 2012:](http://bioinformatics.oxfordjournals.org/content/28/22/2956.short) A linear programming model with an optimization model based on only joint probabilities.
+* [ProteinLP 2012:](http://bioinformatics.oxfordjournals.org/content/28/22/2956.short) A linear programming model with an optimization based on only joint probabilities (avoiding conditional probabilities).
 
 ## Protein inference discussion (Hendrik, Lars, George, Canan, Xiao, Rabia, Jens)
 * Knut explains Xiaos project: We want to implement a bayesain appraoch that takes into account not only peptide ID lists but additional information from the MS1 map. He mentions PIA (Bochum)
