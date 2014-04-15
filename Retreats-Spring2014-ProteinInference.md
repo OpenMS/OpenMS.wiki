@@ -23,7 +23,7 @@ For the urgent demand of protein inference tools in OpenMS, one of the feasible 
 * Evaluation pipeline will be coordinated between Freiburg (Lars) and Berlin (Xiao) using one dataset (ground truth dataset Sigma49) from Huang/He and a dataset from Freiburg. The PIA we will test in KNIME, ProteinProphet (with pepXML generated in OpenMS) in Galaxy.
 * Look at what MaxQuant does and further discussion is needed.
 * Compare the tools mentioned above: PIA, Fido and ProteinProphet. The key is to find an appropriate way to compare the difference of protein lists and true positives. 
-
+* Xiao is going to fix the compatibility problem of OpenMS pepXML for ProteinProphet.
 ## Questions
 * How do we go about pepXML? (Fido, ProteinProhet, Jens (dnmso) still need it)
 * pepXML(generated from peptideProphet) doesn't go through external/TPP_ProteinProhet in TOPPAS, problem with absolut paths in pep.xml files. 
