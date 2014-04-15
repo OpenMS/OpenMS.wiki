@@ -1,4 +1,5 @@
 # White Paper on OpenMS Protein Inference  
+
 ## Problems
 Currently there is no good protein inference tool available in OpenMS. TPP_ProteinProphet adapter was written before and added in TOPPAS/External section, however it has been reported not working. 
 For the urgent demand of protein inference tools in OpenMS, one of the feasible solutions would be to integrate existing tools. 
@@ -24,6 +25,7 @@ For the urgent demand of protein inference tools in OpenMS, one of the feasible 
 * Look at what MaxQuant does and further discussion is needed.
 * Compare the tools mentioned above: PIA, Fido and ProteinProphet. The key is to find an appropriate way to compare the difference of protein lists and true positives. 
 * Xiao is going to fix the compatibility problem of OpenMS pepXML for ProteinProphet.
+
 ## Questions
 * How do we go about pepXML? (Fido, ProteinProhet, Jens (dnmso) still need it)
 * pepXML(generated from peptideProphet) doesn't go through external/TPP_ProteinProhet in TOPPAS, problem with absolut paths in pep.xml files. 
