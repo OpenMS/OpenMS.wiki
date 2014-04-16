@@ -59,20 +59,34 @@ This will generate the source code of the OpenMS plugin in the directory `~/Deve
 
 Before we can compile and test the OpenMS KNIME plugin we have to install some additional plugins necessary for building the OpenMS nodes. For this we start the previously downloaded KNIME SDK and click on `Help -> Install New Software...`. In the now open dialog we select the `KNIME Desktop Update Site`
 
-IMAGE
+![Select KNIME Update Site](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/1_use_update_site.png)
 
 From the list below we select the `KNIME File Handling Nodes`, the `KNIME Build System`, and the `KNIME Testing Framework`. 
 
-IMAGES
+![Select File Handling Nodes](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/2_select_filehandling_for_install.png)
+
+![Select KNIME Build System and Testframework](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/3_select_testing_for_install.png)
 
 Now follow the installation procedure by clicking on `Next`. 
 
 Now that your KNIME SDK is properly setup you can import the GenericKNIMENodes plugin and the generated OpenMS plugin by clicking on `File -> Import...`. First select `Existing Projects into Workspace` and select the GenericKNIMENodes directory (`~/Development/knime/GenericKnimeNodes`). Repeat those steps with the OpenMS plugin directory (`~/Development/knime/openms_plugin/`). 
 
-IMAGE
+![Import Existing Projects into Workspace](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/4_import_first_step.png)
+
+![Import plugins](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/5_import_select_root.png)
 
 This should add the base plugin and the OpenMS plugin to your build environment. 
 
-Now you can simply start a KNIME instance from within the SDK by clicking on `Run -> Run Configurations...`. Double click on `Eclipse Application` to create a new run configuration. Rename the run configuration (e.g., KNIME Testing) and select `org.knime.product.KNIME_PRODUCT` in `Run a product`. To ensure that KNIME runs correctly please add the following VM arguments by clicking on the `Arguments` tab `-ea -Xmx512M -XX:MaxPermSize=192m`. Please check also the [KNIME developer guide](http://tech.knime.org/test-your-node) for more details.
+Now you can simply start a KNIME instance from within the SDK by clicking on `Run -> Run Configurations...`. Double click on `Eclipse Application` to create a new run configuration. 
+
+![Create new Run Configuration](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/6_new_run_configuration.png)
+
+Rename the run configuration (e.g., KNIME Testing) and select `org.knime.product.KNIME_PRODUCT` in `Run a product`. 
+
+![Customise Run Configuration](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/7_run_configuration_select_product.png)
+
+To ensure that KNIME runs correctly please add the following VM arguments by clicking on the `Arguments` tab `-ea -Xmx512M -XX:MaxPermSize=192m`. Please check also the [KNIME developer guide](http://tech.knime.org/test-your-node) for more details.
+
+![Customise VM Arguments of the Run Configuration](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/8_run_configuration_add_vm_args.png)
 
 After clicking `Run` a new KNIME instance should start containing the OpenMS KNIME nodes.
