@@ -1,0 +1,78 @@
+Preparing your own KNIME package is quite involved. The following guidelines should help in preparing the package. If you still encounter any errors, please contact the developer mailing list.
+
+## Prerequisites 
+
+ * **KNIME SDK** You can download it from the [KNIME Download Site](http://www.knime.org/downloads/overview) (at the end of the page). We will use Version 2.9.2 (We assume that you have installed it to `~/Development/knime/eclipse_knime_2.9.2` but it could be anywhere).
+ * **Apache Ant** The Generic KNIME Plugins project uses Apache Ant as the build system. On Linux and Mac, you should be able to install it through your package manager. For Windows, see the [Apache Ant Downloads](http://ant.apache.org/bindownload.cgi).
+ * A clone of OpenMS and a compiled contrib should be available on your system. Please check the OpenMS documentation for instructions how to compile OpenMS. For simplicity we will assume that OpenMS the OpenMS build tree is located in `~/Development/OpenMS/build`.
+
+## Prepare you build environment and create the plugin directory
+
+Before we can generate the source code of the OpenMS KNIME plugin, we need to prepare our build environment. For this, we have to download a recent version of the search engines distributed with OpenMS. You can checkout the tested versions of the binaries matching your system from the OpenMS subversion repository at sourceforge. We will assume that the search engines are located in `~/Development/knime/SEARCHENGINES/`
+
+```
+$ svn checkout https://svn.code.sf.net/p/open-ms/code/THIRDPARTY/SEARCHENGINES/<PLATFORM>/<ARCHITECTURE>bit/ SEARCHENGINES
+``` 
+
+e.g., 
+
+```
+$ svn checkout https://svn.code.sf.net/p/open-ms/code/THIRDPARTY/SEARCHENGINES/MacOS/64bit/ SEARCHENGINES
+``` 
+
+to get the search engines for 64bit mac osx build. Just check the [repository](https://sourceforge.net/p/open-ms/code/HEAD/tree/THIRDPARTY/SEARCHENGINES/) to know what is available.
+
+After downloading the search engines we can activate the knime preparation in the OpenMS build system by calling cmake with some specific arguments in the build directory. 
+
+```
+$ cd ~/Development/OpenMS/build
+$ cmake -D SEARCH_ENGINES_DIRECTORY=$HOME/Development/knime/SEARCHENGINES/ -D ENABLE_PREPARE_KNIME_PACKAGE=On . 
+```
+
+now you can execute the `prepare_knime_package` target, e.g., 
+
+```
+$ make prepare_knime_package
+```
+
+if you used the Makefile Generator. This should recompile OpenMS and construct all the necessary input files for the KNIME plugin generation in the directory `~/Development/OpenMS/build/ctds`.
+
+## Generate the plugin source code
+
+Based on the files generated in the previous step we can now generate the source code of the KNIME plugin using the GenericKNIMENodes NodeGenerator tool. We start by cloning the latest version of the GenericKNIMENodes into the directory `~/Development/knime/GenericKnimeNodes`
+
+```
+$ cd ~/Development/knime 
+$ git clone git://github.com/genericworkflownodes/GenericKnimeNodes.git
+```
+
+The node generator can easily be called using `ant`.
+
+```
+$ cd ~/Development/knime/GenericKnimeNodes
+$ ant -Dplugin.dir=$HOME/Development/OpenMS/build/ctds -Dcustom.plugin.generator.target=$HOME/Development/knime/openms_plugin/
+```
+
+This will generate the source code of the OpenMS plugin in the directory `~/Development/knime/openms_plugin/`.
+
+## Compiling and running the OpenMS plugin 
+
+Before we can compile and test the OpenMS KNIME plugin we have to install some additional plugins necessary for building the OpenMS nodes. For this we start the previously downloaded KNIME SDK and click on `Help -> Install New Software...`. In the now open dialog we select the `KNIME Desktop Update Site`
+
+IMAGE
+
+From the list below we select the `KNIME File Handling Nodes`, the `KNIME Build System`, and the `KNIME Testing Framework`. 
+
+IMAGES
+
+Now follow the installation procedure by clicking on `Next`. 
+
+Now that your KNIME SDK is properly setup you can import the GenericKNIMENodes plugin and the generated OpenMS plugin by clicking on `File -> Import...`. First select `Existing Projects into Workspace` and select the GenericKNIMENodes directory (`~/Development/knime/GenericKnimeNodes`). Repeat those steps with the OpenMS plugin directory (`~/Development/knime/openms_plugin/`). 
+
+IMAGE
+
+This should add the base plugin and the OpenMS plugin to your build environment. 
+
+Now you can simply start a KNIME instance from within the SDK by clicking on `Run -> Run Configurations...`. Double click on `Eclipse Application` to create a new run configuration. Rename the run configuration (e.g., KNIME Testing) and select `org.knime.product.KNIME_PRODUCT` in `Run a product`. To ensure that KNIME runs correctly please add the following VM arguments by clicking on the `Arguments` tab `-ea -Xmx512M -XX:MaxPermSize=192m`. Please check also the [KNIME developer guide](http://tech.knime.org/test-your-node) for more details.
+
+After clicking `Run` a new KNIME instance should start containing the OpenMS KNIME nodes.
