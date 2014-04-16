@@ -1,4 +1,4 @@
-Preparing your own KNIME package is quite involved. The following guidelines should help in preparing the package. If you still encounter any errors, please contact the developer mailing list.
+_Preparing your own KNIME package is quite involved. The following guidelines should help in preparing the package. If you still encounter any errors, please contact the developer mailing list._
 
 ## Prerequisites 
 
