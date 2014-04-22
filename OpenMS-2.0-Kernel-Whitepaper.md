@@ -21,17 +21,82 @@ This benchmark suite should enable us to assess the changes in memory consumptio
 
 TODO: some more on benchmarks (Chris?)
 
-## Spectrum interface
+## Spectrum/Chromatogram interface
 
-The first decision reached during the discussion was to abandon the Peak data structure. 
-It will be replaced by a tuple of `double`s such that a spectrum is a combination of two `std::vector<double>` 
+The first decision reached during the discussion was to abandon the `Peak` data structure. 
+It will be replaced by a pair of `double`s such that a spectrum/chromatogram is a combination of two `std::vector<double>` 
 
 ```cpp
-class ISpectrum
+class RawDataArray
 {
-  std::vector<double> intensities;
-  std::vector<double> positions;
-}
+  std::vector<double> intensities_;
+  std::vector<double> positions_;
+};
 ```
 
-with invariant `intensities.size() == positions.size()`.
+with invariant `intensities.size() == positions.size()`. This data structure will be augmented with a container to hold position-wise meta data (see for instance `FloatDataArray`).
+
+```cpp
+class RawDataArray
+{
+  typedef std::vector<DataValue> MetaDataArray;
+  typedef std::string MetaDataID;
+
+  std::vector<double> intensities_;
+  std::vector<double> positions_;
+  std::map<MetaDataID, MetaDataArray> meta_;
+};
+```
+
+Given this base class `Spectrum` and `Chromatogram` can be derived from this class, redefining `position_` to either `m/z` or `rt`.
+Additionally the `Spectrum` and `Chromatogram` will add relevant members (e.g., MS-level for `Spectrum`) that should not be stored as meta data.
+
+```cpp
+class Spectrum : public RawDataArray
+{
+  int ms_level_;
+  Precursor precursor_;
+  double rt_;
+  int scan_id_;
+};
+```
+
+## MSExperiment 
+
+`MSExperiment` will be renamed to `MSRun`. 
+On top of MSRun we will define an interface that hides the actual implementation of `MSRun` from the user allowing the use of cached, on-disc, or full in-memory implementations. 
+Direct access to chromatograms will be hidden behind the `ISpectrumAccess` and `IChromatogramAccess` interfaces.
+
+```cpp
+class ISpectrumAccess 
+{
+public:
+  int getNrSpectra() const;
+  getMetaSpectrum(int i) const;
+  const ISpectrum& getSpectrum(int i) const;
+  const ExpMeta& getExperimentMeta() const;
+  // iterators for spectra
+  SpectrumIterator spectrumBegin();
+  SpectrumIterator spectrumEnd();
+};
+
+class IChromatogramAccess 
+{
+public:
+  int getNrChromatograms() const;
+  getMetaSpectrum(int i) const;
+  const IChromatogram& getChromatogram(int i) const;
+  const ExpMeta& getExperimentMeta() const;
+  // iterators for chromatograms
+  ChromatogramIterator chromatogramBegin();
+  ChromatogramIterator chromatogramEnd();
+};
+```
+
+## Modularisation 
+
+We decided that the OpenMS library has to be modularised. 
+Starting with SuperHirn as a proof of concept we will identify other parts of the library that should be an independent module and move them into a separate library. 
+Additionally we will add a new library `libOpenMSChemistry` that should implement light-weight alternatives to the existing chemistry data structures.
+
+To avoid the direct integration of classes associated to UTILS into OpenMS, we will additionally support multi-file UTILS compared to the existing TOPP like utils, that should consist of only one file.
