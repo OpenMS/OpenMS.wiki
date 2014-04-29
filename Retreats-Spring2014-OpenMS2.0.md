@@ -4,7 +4,7 @@
  * while originally planned we will not be able to do the OpenMS 2.0 implementation in a single attempt (e.g., individual branch that is later on merged)
  * we want to collect a list of features for OpenMS 2.0 during the retreat that can afterwards be implemented one by one
    * issues in the github tracker
- * a crucial part will be benchmarking of the changes (do we improve anything beyond design, or does it goes worse)
+ * a crucial part will be benchmarking of the changes (do we improve anything beyond design, or does it get worse)
   * what should we measure (cpu time, memory consumption)
   * automatic vs. manually
   * we will define a benchmark suite for specific algorithms and data structures that can be run easily 
