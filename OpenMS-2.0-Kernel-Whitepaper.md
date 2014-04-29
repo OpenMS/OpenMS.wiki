@@ -61,7 +61,11 @@ class Spectrum : public RawDataArray
 };
 ```
 
-## MSExperiment 
+The overall design is summarised in the following figure. 
+
+![Spectrum and Chromatogram Design](https://raw.github.com/wiki/OpenMS/OpenMS/OpenMS2_RawDataArray.png)
+
+## MSRun (was MSExperiment)
 
 `MSExperiment` will be renamed to `MSRun`. 
 On top of MSRun we will define an interface that hides the actual implementation of `MSRun` from the user allowing the use of cached, on-disc, or full in-memory implementations. 
@@ -92,6 +96,10 @@ public:
   ChromatogramIterator chromatogramEnd();
 };
 ```
+
+The overall design is summarised in the following figure. 
+
+![Spectrum and Chromatogram Design](https://raw.github.com/wiki/OpenMS/OpenMS/OpenMS2_MSRun.png)
 
 ## Modularisation 
 
