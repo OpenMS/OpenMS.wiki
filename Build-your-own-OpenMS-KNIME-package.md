@@ -6,7 +6,7 @@ _Preparing your own KNIME package is quite involved. The following guidelines sh
  * **Apache Ant** The Generic KNIME Plugins project uses Apache Ant as the build system. On Linux and Mac, you should be able to install it through your package manager. For Windows, see the [Apache Ant Downloads](http://ant.apache.org/bindownload.cgi).
  * A clone of OpenMS and a compiled contrib should be available on your system. Please check the OpenMS documentation for instructions how to compile OpenMS. For simplicity we will assume that OpenMS the OpenMS build tree is located in `~/Development/OpenMS/build`.
 
-## Prepare you build environment and create the plugin directory
+## Prepare your build environment and create the plugin directory
 
 Before we can generate the source code of the OpenMS KNIME plugin, we need to prepare our build environment. For this, we have to download a recent version of the search engines distributed with OpenMS. You can checkout the tested versions of the binaries matching your system from the OpenMS subversion repository at sourceforge. We will assume that the search engines are located in `~/Development/knime/SEARCHENGINES/`
 
