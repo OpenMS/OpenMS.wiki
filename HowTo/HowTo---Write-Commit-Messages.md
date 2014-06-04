@@ -31,10 +31,10 @@ Fixes #42
  * **INTERNAL**
    * Changes in the implementation. These changes do not influence the public the API, e.g. renaming of variable names, simplification of code
  * **FEATURE**
-   * A user-visible feature, e.g. extension of an interface, measurable performance improvement If the change is also API breaking the classes FEATURE and API must be used.
-   * If this fixes a ticket from the issue tracker, please add "Closes #7" to the text message  (this will automatically close the issue on the github issue tracker).
+   * A user-visible feature, e.g. extension of an interface, measurable performance improvement. If the change is also API breaking the classes FEATURE and API must be used.
+   * If this fixes a ticket from the issue tracker, please add "Closes #7" to the text message (this will automatically close the issue on the GitHub issue tracker).
  * **FIX**
-   * Bug removal. If one or more bugs from the ticket tracker are removed then this should be written as `[FIXED-#7,#35]` where `#7` and `#35` are ticket numbers. Please also add the text "Fixes #7 and fixes #35" to the commit message (this will automatically close the issue on the github issue tracker).
+   * Bug removal. If one or more bugs from the ticket tracker are removed then this should be written as `[FIX-#7,#35]` where `#7` and `#35` are ticket numbers. Please also add the text "Fixes #7 and fixes #35" to the commit message (this will automatically close the issue on the GitHub issue tracker).
  * **TEST**
    * Addition or changes of tests. All code changes that are accompanied with tests must provide the original and the TEST class. Don't consider this as a coercion but as a privilege to use both classes!
  * **FORMAT**
