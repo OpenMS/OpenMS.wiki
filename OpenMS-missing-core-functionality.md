@@ -11,6 +11,9 @@ high resolution data:
 filtering:
 * MS2 devoncolution / decharging
 
+Experimental design:
+* basic classes to support experimental design
+
 data formats:
 * mzTab
 * mzQuantML
