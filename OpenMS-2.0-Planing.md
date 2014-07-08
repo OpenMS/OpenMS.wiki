@@ -68,3 +68,4 @@ A short summary of the Discussion on the OpenMS retreat about 2.0
   * is the MSExperiment a collection of Spectra and chromatograms or is more?  -> store lineage in MS^n and chromatograms graph => look into mzML how this is implemented there
   * MSExperiment should implement two different interfaces: one for Spectra access and one for metadata access (and chrom access of course)
 
+see also [OpenMS-missing-core-functionality](OpenMS-missing-core-functionality) for a list of algorithms OpenMS should provide.
