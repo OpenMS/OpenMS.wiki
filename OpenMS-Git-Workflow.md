@@ -47,6 +47,11 @@ git fetch upstream
 git fetch origin
 ```
 
+or shorter:
+```
+git fetch --all
+```
+
 Now you create a local develop branch (depending on your setup this branch has already been created and you will get notified).
 ```
 git checkout -b develop
@@ -74,10 +79,10 @@ You can always call `git branch -va` to display the status of local and remote b
 
 It is advisable to keep your fork (`origin`) in sync with the OpenMS repository (`upstream`) (see [here](https://help.github.com/articles/syncing-a-fork)).
 
-Quick reference for syncing: You typically fetch changes from (`upstream`) and update your local develop branch. Then you push your updated develop branch to your fork (`origin`).
+Quick reference for syncing: You typically fetch changes from (`upstream`) and update your local develop branch. Then you push your updated develop branch to your fork (`origin`). Instead of fetching only upstream we assume that you might additionally track other peoples repository so we use `get fetch --all --prune` to update them as well. The option '--prune' tells git to automatically remove tracked branches if they got removed in the remote repository. This means you don't need to manually remove them in your local repository if they have been e.g. merged and deleted by their creator.
 
 ```
-git fetch upstream
+git fetch --all --prune
 git checkout develop
 git merge --ff-only upstream/develop
 git push origin develop
