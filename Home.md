@@ -80,6 +80,9 @@ We perform nightly test runs on different platforms. Even if everything compiled
 
 Nightly tests: [CDASH](http://cdash.openms.de/index.php?project=OpenMS)
 
+## Guidelines for addition of new dependency libraries
+See [FAQ](https://github.com/OpenMS/OpenMS/wiki/Developer-NewDepLibraries).
+
 ## Experimental Installers
 We automatically build installers for different platforms. These usually contain unstable or partially untested code - so use them at your own risk.
 
