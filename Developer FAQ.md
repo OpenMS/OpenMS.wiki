@@ -6,8 +6,6 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [How to update the openms.de website?](#website_update)
 
-[Can I use QT designer to create GUI widgets?](#gui_qtdesigner)
-
 [Can the START_SECTION-macro not handle template methods that have two or more arguments?](#macro_startsection)
 
 [Are there binary installers created?](#binary_installers)
@@ -51,12 +49,6 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [How do I run a single test?](#runsingletest)
 
-[How do I debug uncaught exceptions?](#debug_uncaughtexception)
-
-[(Linux) Why is no core dumped, although a fatal error occured?](#debug_nocoredumped)
-
-[(Linux) How can I set breakpoints in gdb to debug OpenMS?](#debug_breakpointgdb)
-
 [How can I find out which shared libraries are used by an application?](#misc_whichlibs)
 
 [How can I get a list of the symbols defined in a (shared) library or object file?](#misc_symbols)
@@ -71,8 +63,6 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [What are the important files for adding a new tutorial section?](#tutorial_files)
 
-[What is to do for a bugfix?](#bugfix_workflow)
-
 [What has the release manager to do for a release?](#release_manager)
 
 [What has each developer to do for a release?](#release_developer)
@@ -80,10 +70,6 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 [How is a major release done?](#release_major)
 
 [How are the binary release packages for different Linux distributions created?](#release_package)
-
-[How can I profile my code?](#debug_profile)
-
-[(Linux) How do I check my code for memory leaks?](#debug_leaks)
 
 [How to create an icon file for a TOPP tool under Windows?](#misc_icon)
 
@@ -93,17 +79,31 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 ### Working in IDE's
 
+[Can I use QT designer to create GUI widgets?](#gui_qtdesigner)
+
 ### Debugging
+
+[How do I debug uncaught exceptions?](#debug_uncaughtexception)
+
+[How can I profile my code?](#debug_profile)
+
+[(Linux) How do I check my code for memory leaks?](#debug_leaks)
+
+[(Linux) Why is no core dumped, although a fatal error occured?](#debug_nocoredumped)
+
+[(Linux) How can I set breakpoints in gdb to debug OpenMS?](#debug_breakpointgdb)
 
 ### Cross-platform thoughts
 
 ### Doxygen documentation
 
-### Bug fixes
+### Bugs and Issues
+
+[How to contribute a bugfix?](#bugfix_workflow)
 
 ### Release preparations
 
-### Random stuff
+### Misc
 
 ***
 
@@ -404,7 +404,7 @@ OpenMS/doc/doxygen/public/TOPP_Tutorial_html.doxygen (for html tutorials)
 
 # Bug fixes
 
-### What is to do for a bugfix?
+### How to contribute a bugfix?
 
 1. Submit the bug as a github issue
 1. Create a feature branch (e.g. feature/fix_missing_filename_issue_615) from your (up-to-date) develop branch in your fork of OpenMS
