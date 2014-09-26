@@ -92,7 +92,7 @@ OPENMS_DLLAPI is a preprocessor macro and ensures that Visual Studio exports thi
 
 The OPENMS_DLLAPI macro is defined empty on other platforms, but it might still confuse the syntax parsing of your text editor or IDE. If you are using the Eclipse Platform, you can fix this at: Project->Properties->C/C++ Include Paths and Symbols.
 
-###When do I use OPENMS_DLLAPI?!
+###When do I use OPENMS_DLLAPI?! and it's 
 
 Whenever you've written a new OpenMS class, which is not a template class insert the macro into the header like this:
 
@@ -107,11 +107,11 @@ class OPENMS_DLLAPI Myclass
 ```
 It is enough to prefix the class with the macro (do not prefix the members or member functions).
 
-OPENMS_DLLAPI is also required for structs, global (including 'extern') variables and global functions, as long as they are not templates.
-Never prefix templates with OPENMS_DLLAPI!
-The only exeption to this rule is when a template is fully specialized (i.e. it can be instantiated). Additionally you need to prefix nested public structs/classes with OPENMS_DLLAPI, otherwise you cannot use them from outside the library.
+`OPENMS_DLLAPI` is also required for structs, global (including 'extern') variables and global functions, as long as they are not templates.
+Never prefix templates with `OPENMS_DLLAPI`!
+The only exeption to this rule is when a template is fully specialized (i.e. it can be instantiated). Additionally you need to prefix nested public structs/classes with `OPENMS_DLLAPI`, otherwise you cannot use them from outside the library.
 
-A prominent global function is "operator <<", which is overloaded quite often for OpenMS classes. Unless it is templatized, prefix it with OPENMS_DLLAPI. If the operator is declared a friend of some class, also make sure the friend statement also contains the OPENMS_DLLAPI keyword. Otherwise you will get inconsistent DLL-linkage, e.g use:
+A prominent global function is "operator <<", which is overloaded quite often for OpenMS classes. Unless it is templatized, prefix it with `OPENMS_DLLAPI`. If the operator is declared a friend of some class, also make sure the friend statement also contains the `OPENMS_DLLAPI` keyword. Otherwise you will get inconsistent DLL-linkage, e.g use:
 ```cpp
 // Adduct.h
 class OPENMS_DLLAPI Adduct
@@ -129,7 +129,7 @@ namespace OpenMS
   }
 }
 ```
-If you forget the OPENMS_DLLAPI keyword, the DLL will have missing symbols and executables might not be able to link against it!
+If you forget the `OPENMS_DLLAPI` keyword, the DLL will have missing symbols and executables might not be able to link against it! When compiled with gcc you will get `.. undefined reference to ..` errors.
 
 ###Pointers versus references
 
