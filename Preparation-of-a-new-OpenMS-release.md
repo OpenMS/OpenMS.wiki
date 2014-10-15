@@ -1,0 +1,126 @@
+[What has the release manager to do for a release?](#release_manager)
+
+[What has each developer to do for a release?](#release_developer)
+
+[How is a major release done?](#release_major)
+
+[How are the binary release packages for different Linux distributions created?](#release_package)
+
+<a name="release_manager"></a>
+### What has the release manager to do for a release?
+
+1. Create release branch
+2. Add release branch to CDASH
+3. Distribute tasks among developers:
+4. Fix automatic tests
+5. Fix release critical bugs
+6. Fix compile warnings
+7. Fix checker violations
+8. Fix code analysis (e.g. cpplint, cppcheck) violations
+9. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
+10. Declare release candidate and distribute tasks:
+installation on target platforms
+check if all installed tools can be executed
+check if documentation is available and correct (e.g. version numbers)
+check if pipelines run
+check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
+KNIME installation on target platforms
+check if automatic update in KNIME works
+
+11. Organise packaging
+
+<a name="release_developer"></a>
+### What has each developer to do for a release?
+
+Each maintainer must check his/her classes and TOPP tools. Keep in mind that missing documention scares off potential users!
+
+Here is a list of what is to do:
+
+* Remove classes not ready for release from the release branch.
+* Update the CHANGELOG file (also document all parameter names of TOPP tools which have changed!
+the easiest way to do this: take all INI files from previous release and call: "<tool> -write_ini bla.ini -ini <previous.ini>" and look at output)
+* Check the test builds of the latest gcc/cl version for compiler warnings (32 and 64 bit)
+* Check if all examples in OpenMS/doc/code_examples/ compile.
+* Make sure the binary packages can be compiled for all platforms (see below). Between releases, the build system usually catches a bug, and you need to fix this!
+* Correct errors found by tools/checker.php.
+The option -u <maintainer> restricts the output to one maintainer
+More options are given with –help
+
+* Documentation:
+
+OpenMS
+
+Write / correct tutorial
+
+Write / correct class documentation
+
+Complete method documentation
+
+TOPP
+
+Write / correct tutorial
+
+Check if each TOPP/UTIL is listed on the TOPP/UTIL documentation page
+
+Write / correct doxygen documentation of each tool
+
+Proof-read the output of <TOPP-tool> –help
+
+Check if all parameters and sections are documented in INI files (-write_ini and INIFileEditor).
+
+<a name="release_major"></a>
+### How is a major release done?
+
+* Create the binary/source release packages (see below)
+* Upload the Source and Binary packages to SourceForge:
+* Go to the OpenMS' sourceforge site & log in
+* Create a new folder for the release, e.g., OpenMS-1.9 and upload files to this folder
+* Copy the HTML documentation and PDF tutorials of the release to your own FTP server (e.g., 
+http://ftp.mi.fu-berlin.de/OpenMS/doc-1.9-official).
+* Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation
+* Check the function of the public search engine at http://www-bs2.informatik.uni-tuebingen.de/services/OpenMS-release/search.php
+* Update the website (news, changelog, XML schema files, links for docu and download)
+* Send a mail notification to the announcements mailing list and the general mailing list
+* How is the platform-independent source release package created?
+
+* Year numbers update in:
+<OpenMS>/source/COPYRIGHT
+All headers and C files and License.txt (adapt years accordingly) cd <OpenMS> find . -name "*.h" -o -name "*.C" -o -name "*.txt" | xargs sed -i 's/(C) 2003-2011/(C) 2003-2012/g'
+Version Number update in:
+CMakeLists.txt of contrib.
+CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
+source/TEST/VersionInfo_test.C
+TOPPView and TOPPAS splash screen source/VISUAL/ICONS/.
+The GIMP/PhotoShop files can be found in the images SVN module.
+Run cmake
+Make sure that the tutorial examples in doc/code_examples/ can be compiled and executed (target 'Tutorials_build' and 'Tutorials_exec')
+Commit the changes to the SVN repository
+Build the documentation that is needed for the release
+Check out a fresh working copy of OpenMS
+Build the library, and build the documentation using make doc (not doc_internal!).
+Build the PDF tutorials using make doc_tutorials.
+Make sure that the Parameter documentation was created (see TOPP documentation of a arbitrary TOPP tool).
+Make sure the include paths in the documentation are correct.
+Run the script tools/make_source_package.sh according to the help shown when executed.
+Test installation of contrib and OpenMS from release package
+How is the Windows binary release package created?
+
+* Check out the Windows installer scripts from https://open-ms.svn.sourceforge.net/svnroot/open-ms/win_installer
+see win_installer/README for further instructions
+
+### How are the binary release packages for different Linux distributions created?
+
+Prerequisites: make sure the 'rpm' or respective package creation utilities are installed.
+Check out the release branch and contrib
+Build the contrib libraries
+Configure OpenMS using 
+> cmake -D INSTALL_PREFIX=/usr -D PACKAGE_TYPE=rpm/deb ...
+Set the environment variable 'OPENMS_DATA_PATH' to your OpenMS share directory, e.g. /home/myusername/binary_release/OpenMS/share/OpenMS.
+Explanation follows (just read if interested): When using INSTALL_PREFIX, running any OpenMS executable before installation will result in an error because the SHARE/OpenMS directory will not be found (it is already hardcoded to the future install directory). As 'make doc' etc require OpenMS executables (TOPPDocumenter,...) this step is required.
+Build OpenMS: make TOPP UTILS doc doc_tutorials
+Build the package using make package
+Rename the package to this naming schema: 
+OpenMS-<version>-<package-nr>_<dist>-<dist-version>_<dist-arch>.<rpm/deb>
+Profiling and memory leaks and strange behaviour
+
+First check that the executable you are calling actually is the correct one (in case you have multiple OpenMS version installed), and also that it uses the correct OpenMS library (check PATH (Win) or LD_LIBRARY_PATH (Linux)). Otherwise you might get the strangest access violations, pointing to arbitrary code.
