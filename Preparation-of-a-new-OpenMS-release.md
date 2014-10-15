@@ -103,7 +103,7 @@ Run the script tools/make_source_package.sh according to the help shown when exe
 Test installation of contrib and OpenMS from release package
 How is the Windows binary release package created?
 
-1. Check out the Windows installer scripts from https://open-ms.svn.sourceforge.net/svnroot/open-ms/win_installer
+1. Check out the Windows installer scripts from https://github.com/OpenMS/windows-installer
 see win_installer/README for further instructions
 
 ### How are the binary release packages for different Linux distributions created?
