@@ -10,6 +10,10 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [Are there binary installers created?](#binary_installers)
 
+### Release:
+
+[How to prepare a new OpenMS release?](#release_prepare)
+
 ### Builds system:
 [What is cmake?](#cmake_whatisit)
 
@@ -62,8 +66,6 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 [How is the command line documentation for TOPP/UTILS tools created?](#doc_commandline)
 
 [What are the important files for adding a new tutorial section?](#tutorial_files)
-
-[How to prepare a new OpenMS release?](#release_prepare)
 
 [How to create an icon file for a TOPP tool under Windows?](#misc_icon)
 
