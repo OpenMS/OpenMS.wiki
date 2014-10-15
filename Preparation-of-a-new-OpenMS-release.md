@@ -125,7 +125,3 @@ OpenMS-<version>-<package-nr>_<dist>-<dist-version>_<dist-arch>.<rpm/deb>
 Profiling and memory leaks and strange behaviour
 
 First check that the executable you are calling actually is the correct one (in case you have multiple OpenMS version installed), and also that it uses the correct OpenMS library (check PATH (Win) or LD_LIBRARY_PATH (Linux)). Otherwise you might get the strangest access violations, pointing to arbitrary code.
-
-<a name="release_cd"></a>
-# How are compound discoverer releases done?]
-TODO
