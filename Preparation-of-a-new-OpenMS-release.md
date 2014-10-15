@@ -10,80 +10,73 @@
 ### What has the release manager to do for a release?
 
 1. Create release branch
-2. Add release branch to CDASH
-3. Distribute tasks among developers:
-4. Fix automatic tests
-5. Fix release critical bugs
-6. Fix compile warnings
-7. Fix checker violations
-8. Fix code analysis (e.g. cpplint, cppcheck) violations
-9. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
-10. Declare release candidate and distribute tasks:
-installation on target platforms
-check if all installed tools can be executed
-check if documentation is available and correct (e.g. version numbers)
-check if pipelines run
-check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
-KNIME installation on target platforms
-check if automatic update in KNIME works
-
-11. Organise packaging
+1. Add release branch to CDASH
+1. Distribute tasks among developers:
+1. Fix automatic tests
+1. Fix release critical bugs
+1. Fix compile warnings
+1. Fix checker violations
+1. Fix code analysis (e.g. cpplint, cppcheck) violations
+1. Run coverty, communicate result and fix critical bugs
+1. Update the CHANGELOG file based on pull request information
+1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
+1. Declare release candidate and distribute tasks:
+1. Installation on target platforms
+1. Check if all examples in OpenMS/doc/code_examples/ compile.
+1. check if all installed tools can be executed
+1. check if documentation is available and correct (e.g. version numbers)
+1. check if tutorial pipelines run
+1. check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
+1. check KNIME installation on target platforms
+1. check if automatic update in KNIME works
+1. Organise packaging
 
 <a name="release_developer"></a>
 ### What has each developer to do for a release?
 
-Each maintainer must check his/her classes and TOPP tools. Keep in mind that missing documention scares off potential users!
+Each maintainer must check his/her classes and TOPP tools. Keep in mind that missing documentation scares off potential users!
 
 Here is a list of what is to do:
 
-* Remove classes not ready for release from the release branch.
-* Update the CHANGELOG file (also document all parameter names of TOPP tools which have changed!
+1. Remove classes not ready for release from the release branch.
+1. Update the CHANGELOG file with information not contained in pull request messages (also document all parameter names of TOPP tools which have changed!
 the easiest way to do this: take all INI files from previous release and call: "<tool> -write_ini bla.ini -ini <previous.ini>" and look at output)
-* Check the test builds of the latest gcc/cl version for compiler warnings (32 and 64 bit)
-* Check if all examples in OpenMS/doc/code_examples/ compile.
-* Make sure the binary packages can be compiled for all platforms (see below). Between releases, the build system usually catches a bug, and you need to fix this!
-* Correct errors found by tools/checker.php.
-The option -u <maintainer> restricts the output to one maintainer
-More options are given with –help
+1. Check the test builds of the **latest** gcc/cl version for compiler warnings (32 and 64 bit)
+1. Make sure the binary packages can be compiled for all platforms (see below). Between releases, the build system usually catches a bug, and you need to fix this!
+1. Correct errors found by tools/checker.php. The option -u <maintainer> restricts the output to one maintainer. More options are given with –help
 
 * Documentation:
 
-OpenMS
+**OpenMS**
 
-Write / correct tutorial
+1. Write / correct tutorial
+1. Write / correct class documentation
+1. Complete method documentation
 
-Write / correct class documentation
+**TOPP**
 
-Complete method documentation
-
-TOPP
-
-Write / correct tutorial
-
-Check if each TOPP/UTIL is listed on the TOPP/UTIL documentation page
-
-Write / correct doxygen documentation of each tool
-
-Proof-read the output of <TOPP-tool> –help
-
-Check if all parameters and sections are documented in INI files (-write_ini and INIFileEditor).
+1. Write / correct tutorial
+1. Check if each TOPP/UTIL is listed on the TOPP/UTIL documentation page
+1. Write / correct doxygen documentation of each tool
+1. Proof-read the output of <TOPP-tool> –help
+1. Check if all parameters and sections are documented in INI files (-write_ini and INIFileEditor).
 
 <a name="release_major"></a>
 ### How is a major release done?
 
-* Create the binary/source release packages (see below)
-* Upload the Source and Binary packages to SourceForge:
-* Go to the OpenMS' sourceforge site & log in
-* Create a new folder for the release, e.g., OpenMS-1.9 and upload files to this folder
-* Copy the HTML documentation and PDF tutorials of the release to your own FTP server (e.g., 
+1. Create the binary/source release packages (see below)
+1. Upload the Source and Binary packages to SourceForge:
+1. Go to the OpenMS' sourceforge site & log in
+1. Create a new folder for the release, e.g., OpenMS-1.9 and upload files to this folder
+1. Copy the HTML documentation and PDF tutorials of the release to your own FTP server (e.g., 
 http://ftp.mi.fu-berlin.de/OpenMS/doc-1.9-official).
-* Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation
-* Check the function of the public search engine at http://www-bs2.informatik.uni-tuebingen.de/services/OpenMS-release/search.php
-* Update the website (news, changelog, XML schema files, links for docu and download)
-* Send a mail notification to the announcements mailing list and the general mailing list
-* How is the platform-independent source release package created?
+1. Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation
+1. Check the function of the public search engine at http://www-bs2.informatik.uni-tuebingen.de/services/OpenMS-release/search.php
+1. Update the website (news, changelog, XML schema files, links for docu and download)
+1. Send a mail notification to the announcements mailing list and the general mailing list
+1. How is the platform-independent source release package created?
 
-* Year numbers update in:
+1. Year numbers update in:
 <OpenMS>/source/COPYRIGHT
 All headers and C files and License.txt (adapt years accordingly) cd <OpenMS> find . -name "*.h" -o -name "*.C" -o -name "*.txt" | xargs sed -i 's/(C) 2003-2011/(C) 2003-2012/g'
 Version Number update in:
@@ -105,7 +98,7 @@ Run the script tools/make_source_package.sh according to the help shown when exe
 Test installation of contrib and OpenMS from release package
 How is the Windows binary release package created?
 
-* Check out the Windows installer scripts from https://open-ms.svn.sourceforge.net/svnroot/open-ms/win_installer
+1. Check out the Windows installer scripts from https://open-ms.svn.sourceforge.net/svnroot/open-ms/win_installer
 see win_installer/README for further instructions
 
 ### How are the binary release packages for different Linux distributions created?
