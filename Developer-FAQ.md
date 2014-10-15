@@ -412,6 +412,7 @@ OpenMS/doc/doxygen/public/TOPP_Tutorial_html.doxygen (for html tutorials)
 1. Create a pull request for your branch.
 1. After approval and merge make sure the issue is closed
 
+<a name="release_manager"></a>
 ### What has the release manager to do for a release?
 
 1. Create release branch
@@ -434,6 +435,7 @@ check if automatic update in KNIME works
 
 11. Organise packaging
 
+<a name="release_developer"></a>
 ### What has each developer to do for a release?
 
 Each maintainer must check his/her classes and TOPP tools. Keep in mind that missing documention scares off potential users!
@@ -472,6 +474,7 @@ Proof-read the output of <TOPP-tool> –help
 
 Check if all parameters and sections are documented in INI files (-write_ini and INIFileEditor).
 
+<a name="release_major"></a>
 ### How is a major release done?
 
 * Create the binary/source release packages (see below)
