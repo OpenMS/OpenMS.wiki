@@ -97,8 +97,6 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [How to contribute a bugfix?](#bugfix_workflow)
 
-### Release preparations
-
 ### Misc
 
 ***
@@ -258,6 +256,10 @@ Build with several threads.
 If you have several pocessors/cores you can build OpenMS classes/tests and TOPP tools in in several threads. On Linux use the make option -j: make -j8 OpenMS TOPP test_build
 
 On Windows, Visual Studio solution files are automatically build with the /MP flag, such that VS uses all available cores of the machine.
+
+<a name="release_prepare"></a>
+# Release
+see [Preparation-of-a-new-OpenMS-release](Preparation-of-a-new-OpenMS-release)
 
 # Working in IDE's
 
