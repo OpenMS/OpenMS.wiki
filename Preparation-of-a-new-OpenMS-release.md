@@ -6,8 +6,6 @@
 
 [How are the binary release packages for different Linux distributions created?](#release_package)
 
-[How are compound discoverer releases done?](#release_cd)
-
 <a name="release_manager"></a>
 ### What has the release manager to do for a release?
 
