@@ -9,40 +9,45 @@
 <a name="release_manager"></a>
 ### What has the release manager to do for a release?
 
+The release manager is responsible for the organization of an OpenMS release.
+
+1. In general: distribute tasks among developers
 1. Create release branch
 1. Add release branch to CDASH
-1. Distribute tasks among developers:
-1. Fix automatic tests
-1. Fix release critical bugs
-1. Fix compile warnings
-1. Fix checker violations
-1. Fix code analysis (e.g. cpplint, cppcheck) violations
+1. Check and fix automatic tests pass on all platforms
+1. Check for and fix release critical/blocker issues on github
+1. Check and fix compile warnings
+1. Check the test builds of the **latest** gcc/cl version for compiler warnings (32 and 64 bit)
+1. Check and fix checker violations
+1. Check and fix static code and style analysis (e.g. cpplint, cppcheck)
+1. Make sure the binary packages can be compiled for all platforms
 1. Run coverty, communicate result and fix critical bugs
 1. Update the CHANGELOG file based on pull request information
 1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
-1. Declare release candidate and distribute tasks:
-1. Installation on target platforms
+1. Declare git revision as release candidate
+1. Check OpenMS installation on target platforms
 1. Check if all examples in OpenMS/doc/code_examples/ compile.
-1. check if all installed tools can be executed
-1. check if documentation is available and correct (e.g. version numbers)
-1. check if tutorial pipelines run
-1. check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
-1. check KNIME installation on target platforms
-1. check if automatic update in KNIME works
+1. Check if all installed tools can be executed
+1. Check if documentation is available and correct (e.g. version numbers)
+1. Check if tutorial pipelines run
+1. Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
+1. Check KNIME installation on target platforms
+1. Check if automatic update in KNIME works
 1. Organise packaging
 
 <a name="release_developer"></a>
 ### What has each developer to do for a release?
 
-Each maintainer must check his/her classes and TOPP tools. Keep in mind that missing documentation scares off potential users!
+OpenMS developers are responsible for the tasks assigned by the release manager. 
 
-Here is a list of what is to do:
+Additionally, he should determine tasks that might be not obvious to the release manager.
 
-1. Remove classes not ready for release from the release branch.
+For instance:
+
+1. Communicate and remove his classes not ready for release from the release branch.
 1. Update the CHANGELOG file with information not contained in pull request messages (also document all parameter names of TOPP tools which have changed!
 the easiest way to do this: take all INI files from previous release and call: "<tool> -write_ini bla.ini -ini <previous.ini>" and look at output)
-1. Check the test builds of the **latest** gcc/cl version for compiler warnings (32 and 64 bit)
-1. Make sure the binary packages can be compiled for all platforms (see below). Between releases, the build system usually catches a bug, and you need to fix this!
+1. Check his/her classes and TOPP tools. Keep in mind that missing documentation scares off potential users!
 1. Correct errors found by tools/checker.php. The option -u <maintainer> restricts the output to one maintainer. More options are given with –help
 
 * Documentation:
