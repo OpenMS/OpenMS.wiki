@@ -6,6 +6,8 @@
 
 [How are the binary release packages for different Linux distributions created?](#release_package)
 
+[How are compound discoverer releases done?](#release_cd)
+
 <a name="release_manager"></a>
 ### What has the release manager to do for a release?
 
@@ -123,3 +125,7 @@ OpenMS-<version>-<package-nr>_<dist>-<dist-version>_<dist-arch>.<rpm/deb>
 Profiling and memory leaks and strange behaviour
 
 First check that the executable you are calling actually is the correct one (in case you have multiple OpenMS version installed), and also that it uses the correct OpenMS library (check PATH (Win) or LD_LIBRARY_PATH (Linux)). Otherwise you might get the strangest access violations, pointing to arbitrary code.
+
+<a name="release_cd"></a>
+# How are compound discoverer releases done?]
+TODO
