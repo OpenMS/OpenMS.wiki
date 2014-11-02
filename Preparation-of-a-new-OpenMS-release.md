@@ -6,6 +6,8 @@
 
 [How are the binary release packages for different Linux distributions created?](#release_package)
 
+[How are the binary release packages for Mac OS X created?](#release_mac_package)
+
 <a name="release_manager"></a>
 ### What has the release manager to do for a release?
 
@@ -113,13 +115,33 @@ Prerequisites: make sure the 'rpm' or respective package creation utilities are 
 Check out the release branch and contrib
 Build the contrib libraries
 Configure OpenMS using 
-> cmake -D INSTALL_PREFIX=/usr -D PACKAGE_TYPE=rpm/deb ...
-Set the environment variable 'OPENMS_DATA_PATH' to your OpenMS share directory, e.g. /home/myusername/binary_release/OpenMS/share/OpenMS.
-Explanation follows (just read if interested): When using INSTALL_PREFIX, running any OpenMS executable before installation will result in an error because the SHARE/OpenMS directory will not be found (it is already hardcoded to the future install directory). As 'make doc' etc require OpenMS executables (TOPPDocumenter,...) this step is required.
-Build OpenMS: make TOPP UTILS doc doc_tutorials
-Build the package using make package
-Rename the package to this naming schema: 
-OpenMS-<version>-<package-nr>_<dist>-<dist-version>_<dist-arch>.<rpm/deb>
-Profiling and memory leaks and strange behaviour
+
+```cmake -D CMAKE_INSTALL_PREFIX=/usr -D PACKAGE_TYPE=rpm/deb ..```
+
+ * Build OpenMS: make TOPP UTILS doc doc_tutorials
+ * Build the package using make package
+ * Rename the package to this naming schema: OpenMS-<version>-<package-nr>_<dist>-<dist-version>_<dist-arch>.<rpm/deb>
+ * Profiling and memory leaks and strange behaviour
 
 First check that the executable you are calling actually is the correct one (in case you have multiple OpenMS version installed), and also that it uses the correct OpenMS library (check PATH (Win) or LD_LIBRARY_PATH (Linux)). Otherwise you might get the strangest access violations, pointing to arbitrary code.
+
+<a name="release_mac_package"></a>
+### How are the binary release packages for Mac OS X created?
+
+ * Get the search engine executables from the sourceforge SVN
+```
+svn checkout https://svn.code.sf.net/p/open-ms/code/THIRDPARTY/SEARCHENGINES/MacOS/64bit/ SEARCHENGINES
+```
+ * Build the contrib and configure OpenMS according to the build instructions but add the following extra flags
+```
+cmake -DCMAKE_OSX_DEPLOYMENT_TARGET=10.7 -DCMAKE_OSX_SYSROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk -DSEARCH_ENGINES_DIRECTORY=<path-to-searchengines>  [regular flags]
+```
+Note that you may have to customize the `CMAKE_OSX_SYSROOT` according to your setup.
+ * Compile and test OpenMS 
+ * Reconfigure OpenMS with 
+```
+cmake -DPACKAGE_TYPE=dmg .
+```
+ * execute `make final_package`
+```
+ * rename and upload the generated dog
