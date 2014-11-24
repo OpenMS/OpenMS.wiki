@@ -30,6 +30,7 @@ The release manager is responsible for the organization of an OpenMS release.
 1. Check OpenMS installation on target platforms
 1. Check if all examples in OpenMS/doc/code_examples/ compile.
 1. Check if all installed tools can be executed
+1. Check that no third party executables (e.g. search/inference engines) are forgotten or remove them if deprecated
 1. Check if third party executables (search engines) work
 1. Check if documentation is available and correct (e.g. version numbers)
 1. Check if tutorial pipelines run
