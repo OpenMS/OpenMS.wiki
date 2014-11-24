@@ -28,6 +28,7 @@ The release manager is responsible for the organization of an OpenMS release.
 1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
 1. Declare git revision as release candidate
 1. Check OpenMS installation on target platforms
+1. check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools (e.g. MyriMatch)
 1. Check if all examples in OpenMS/doc/code_examples/ compile.
 1. Check if all installed tools can be executed
 1. Check that no third party executables (e.g. search/inference engines) are forgotten or remove them if deprecated
