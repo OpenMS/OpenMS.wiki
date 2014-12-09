@@ -54,6 +54,15 @@ The release manager is responsible for the organization of an OpenMS release.
         1. Check KNIME installation on target platforms
         1. Check if automatic update in KNIME works
 
+1. Deploy and Announce the release
+    1. Upload the Source and Binary packages to SourceForge:
+    1. Go to the OpenMS' sourceforge site & log in
+    1. Create a new folder for the release, e.g., OpenMS-1.0 and upload files to this folder
+    1. Copy the HTML documentation and PDF tutorials of the release to your own FTP server (e.g.,  http://ftp.mi.fu-berlin.de/OpenMS/doc-1.0-official).
+    1. Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation
+    1. Update the website (news, changelog, XML schema files, links for docu and download)
+    1. Send a mail notification to the announcements mailing list and the general mailing list
+
 <a name="release_developer"></a>
 ### What has each developer to do for a release?
 
@@ -87,15 +96,6 @@ the easiest way to do this: take all INI files from previous release and call: "
 <a name="release_major"></a>
 ### How is a major release done?
 
-1. Create the binary/source release packages (see below)
-1. Upload the Source and Binary packages to SourceForge:
-1. Go to the OpenMS' sourceforge site & log in
-1. Create a new folder for the release, e.g., OpenMS-1.0 and upload files to this folder
-1. Copy the HTML documentation and PDF tutorials of the release to your own FTP server (e.g., 
-http://ftp.mi.fu-berlin.de/OpenMS/doc-1.9-official).
-1. Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation
-1. Update the website (news, changelog, XML schema files, links for docu and download)
-1. Send a mail notification to the announcements mailing list and the general mailing list
 1. How is the platform-independent source release package created?
 
 Run cmake
