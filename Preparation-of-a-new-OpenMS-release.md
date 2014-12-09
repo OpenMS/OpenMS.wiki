@@ -17,7 +17,9 @@ The release manager is responsible for the organization of an OpenMS release.
 1. Preparing the release candidate
     1. Check and fix automatic tests on all platforms
     1. Check for and fix release critical/blocker issues on github
-    1. Check and fix compile warnings
+    1. Check and fix compile warnings in CDASH
+    1. Check and fix compile warnings/erros for the **latest** gcc/cl version (32 and 64 bit)
+    1. Check if all examples in OpenMS/doc/code_examples/ compile.
     1. Check and fix checker violations
     1. Check and fix static code and style analysis 
         1. cpplint violations (can be fixed with uncrustify)
@@ -28,22 +30,21 @@ The release manager is responsible for the organization of an OpenMS release.
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
     1. Create release branch
     1. Add release branch to CDASH
-1. Check the test builds of the **latest** gcc/cl version for compiler warnings (32 and 64 bit)
-1. Make sure the binary packages can be compiled for all platforms
-1. Declare git revision as release candidate
-1. Organise packaging
-1. Check OpenMS installation on target platforms
-1. check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools (e.g. MyriMatch)
-1. Check if all examples in OpenMS/doc/code_examples/ compile.
-1. Check if all installed tools can be executed
-1. Check that no third party executables (e.g. search/inference engines) are forgotten or remove them if deprecated
-1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated)
-1. Check if third party executables (search engines, proteowizard) work
-1. Check if documentation is available and correct (e.g. version numbers)
-1. Check if tutorial pipelines run
-1. Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
-1. Check KNIME installation on target platforms
-1. Check if automatic update in KNIME works
+    1. Declare this git revision as release candidate 1
+
+1. Organise packaging/installers
+    1. Make sure the binary installer/packages are build for all platforms
+    1. Check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools (e.g. MyriMatch)
+    1. Check OpenMS installation on target platforms
+        1. Check if documentation is available and correct (e.g. version numbers)
+        1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated)
+        1. Check if all installed tools can be executed
+        1. Check that no third party executables (e.g. search/inference engines) are forgotten or remove them if deprecated
+        1. Check if all third party executables (search engines, proteowizard) work
+        1. Check if tutorial pipelines run
+        1. Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
+        1. Check KNIME installation on target platforms
+        1. Check if automatic update in KNIME works
 
 <a name="release_developer"></a>
 ### What has each developer to do for a release?
