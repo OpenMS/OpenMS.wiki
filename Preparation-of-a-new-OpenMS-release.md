@@ -134,7 +134,7 @@ First check that the executable you are calling actually is the correct one (in 
 <a name="release_mac_package"></a>
 ### How are the binary release packages for Mac OS X created?
 
- * Get the search engine executables from the sourceforge SVN
+ * Get all third party executables from the sourceforge SVN e.g. for the search engines
 ```
 svn checkout https://svn.code.sf.net/p/open-ms/code/THIRDPARTY/SEARCHENGINES/MacOS/64bit/ SEARCHENGINES
 ```
