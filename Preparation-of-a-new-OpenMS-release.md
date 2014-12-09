@@ -2,11 +2,11 @@
 
 [What has each developer to do for a release?](#release_developer)
 
-[How is a major release done?](#release_major)
+[How are the binary release packages for windows created?](#release_windows_installer)
 
-[How are the binary release packages for different Linux distributions created?](#release_package)
+[How are the binary release packages for different Linux distributions created?](#release_linux_installer)
 
-[How are the binary release packages for Mac OS X created?](#release_mac_package)
+[How are the binary release packages for Mac OS X created?](#release_mac_installer)
 
 <a name="release_manager"></a>
 ### What has the release manager to do for a release?
@@ -106,6 +106,7 @@ Run the script tools/make_source_package.sh according to the help shown when exe
 Test installation of contrib and OpenMS from release package
 
 ### How is the Windows binary release package created? ###
+
 1. Check out the Windows installer scripts from https://github.com/OpenMS/windows-installer
 see win_installer/README for further instructions
 
