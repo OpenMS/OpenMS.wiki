@@ -20,10 +20,10 @@ The release manager is responsible for the organization of an OpenMS release.
     1. Check and fix compile warnings in CDASH
     1. Check and fix compile warnings/erros for the **latest** gcc/cl version (32 and 64 bit)
     1. Check if all examples in OpenMS/doc/code_examples/ compile.
-    1. Check and fix checker violations
     1. Check and fix static code and style analysis 
         1. cpplint violations (can be fixed with uncrustify)
         1. cppcheck (in general manually fixed, check if newer version of tool exists)
+        1. Check and fix checker.php script violations
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check at least critical bugs
     1. Update the CHANGELOG file based on pull request information
