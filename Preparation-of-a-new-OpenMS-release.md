@@ -14,18 +14,22 @@
 The release manager is responsible for the organization of an OpenMS release.
 
 1. In general: distribute tasks among developers
-1. Create release branch
-1. Add release branch to CDASH
-1. Check and fix automatic tests pass on all platforms
-1. Check for and fix release critical/blocker issues on github
-1. Check and fix compile warnings
+1. Preparing the release candidate
+    1. Check and fix automatic tests on all platforms
+    1. Check for and fix release critical/blocker issues on github
+    1. Check and fix compile warnings
+    1. Check and fix checker violations
+    1. Check and fix static code and style analysis 
+        1. cpplint violations (can be fixed with uncrustify)
+        1. cppcheck (in general manually fixed)
+        1. spelling (use spell checker script in tools)
+        1. Run coverty, communicate result and fix / check at least critical bugs
+    1. Update the CHANGELOG file based on pull request information
+    1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
+    1. Create release branch
+    1. Add release branch to CDASH
 1. Check the test builds of the **latest** gcc/cl version for compiler warnings (32 and 64 bit)
-1. Check and fix checker violations
-1. Check and fix static code and style analysis (e.g. cpplint, cppcheck)
 1. Make sure the binary packages can be compiled for all platforms
-1. Run coverty, communicate result and fix critical bugs
-1. Update the CHANGELOG file based on pull request information
-1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
 1. Declare git revision as release candidate
 1. Check OpenMS installation on target platforms
 1. check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools (e.g. MyriMatch)
