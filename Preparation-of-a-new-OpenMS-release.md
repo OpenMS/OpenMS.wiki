@@ -92,11 +92,7 @@ the easiest way to do this: take all INI files from previous release and call: "
 1. Proof-read the output of <TOPP-tool> –help
 1. Check if all parameters and sections are documented in INI files (-write_ini and INIFileEditor).
 
-<a name="release_major"></a>
-### How is a major release done?
-
 1. How is the platform-independent source release package created?
-
 Run cmake
 Make sure that the tutorial examples in doc/code_examples/ can be compiled and executed (target 'Tutorials_build' and 'Tutorials_exec')
 Commit the changes to the SVN repository
@@ -108,8 +104,8 @@ Make sure that the Parameter documentation was created (see TOPP documentation o
 Make sure the include paths in the documentation are correct.
 Run the script tools/make_source_package.sh according to the help shown when executed.
 Test installation of contrib and OpenMS from release package
-How is the Windows binary release package created?
 
+### How is the Windows binary release package created? ###
 1. Check out the Windows installer scripts from https://github.com/OpenMS/windows-installer
 see win_installer/README for further instructions
 
