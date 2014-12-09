@@ -55,11 +55,10 @@ Additionally, he should determine tasks that might be not obvious to the release
 
 For instance:
 
-1. Communicate and remove his classes not ready for release from the release branch.
+1. Communicate if his classes not ready for release
 1. Update the CHANGELOG file with information not contained in pull request messages (also document all parameter names of TOPP tools which have changed!
 the easiest way to do this: take all INI files from previous release and call: "<tool> -write_ini bla.ini -ini <previous.ini>" and look at output)
 1. Check his/her classes and TOPP tools. Keep in mind that missing documentation scares off potential users!
-1. Correct errors found by tools/checker.php. The option -u <maintainer> restricts the output to one maintainer. More options are given with –help
 
 * Documentation:
 
@@ -83,11 +82,10 @@ the easiest way to do this: take all INI files from previous release and call: "
 1. Create the binary/source release packages (see below)
 1. Upload the Source and Binary packages to SourceForge:
 1. Go to the OpenMS' sourceforge site & log in
-1. Create a new folder for the release, e.g., OpenMS-1.9 and upload files to this folder
+1. Create a new folder for the release, e.g., OpenMS-1.0 and upload files to this folder
 1. Copy the HTML documentation and PDF tutorials of the release to your own FTP server (e.g., 
 http://ftp.mi.fu-berlin.de/OpenMS/doc-1.9-official).
 1. Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation
-1. Check the function of the public search engine at http://www-bs2.informatik.uni-tuebingen.de/services/OpenMS-release/search.php
 1. Update the website (news, changelog, XML schema files, links for docu and download)
 1. Send a mail notification to the announcements mailing list and the general mailing list
 1. How is the platform-independent source release package created?
