@@ -21,7 +21,7 @@ The release manager is responsible for the organization of an OpenMS release.
     1. Check and fix checker violations
     1. Check and fix static code and style analysis 
         1. cpplint violations (can be fixed with uncrustify)
-        1. cppcheck (in general manually fixed)
+        1. cppcheck (in general manually fixed, check if newer version of tool exists)
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check at least critical bugs
     1. Update the CHANGELOG file based on pull request information
@@ -31,6 +31,7 @@ The release manager is responsible for the organization of an OpenMS release.
 1. Check the test builds of the **latest** gcc/cl version for compiler warnings (32 and 64 bit)
 1. Make sure the binary packages can be compiled for all platforms
 1. Declare git revision as release candidate
+1. Organise packaging
 1. Check OpenMS installation on target platforms
 1. check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools (e.g. MyriMatch)
 1. Check if all examples in OpenMS/doc/code_examples/ compile.
@@ -43,7 +44,6 @@ The release manager is responsible for the organization of an OpenMS release.
 1. Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
 1. Check KNIME installation on target platforms
 1. Check if automatic update in KNIME works
-1. Organise packaging
 
 <a name="release_developer"></a>
 ### What has each developer to do for a release?
