@@ -11,9 +11,8 @@
 <a name="release_manager"></a>
 ### What has the release manager to do for a release?
 
-The release manager is responsible for the organization of an OpenMS release.
+The release manager is responsible for the organization of an OpenMS release. In general: he distributes tasks among developers, uploads and announces the release.
 
-1. In general: distribute tasks among developers
 1. Preparing the release candidate
     1. Check and fix automatic tests on all platforms
     1. Check for and fix release critical/blocker issues on github
