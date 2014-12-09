@@ -27,6 +27,14 @@ The release manager is responsible for the organization of an OpenMS release.
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check at least critical bugs
     1. Update the CHANGELOG file based on pull request information
+    1. Update year numbers in:
+        1. <OpenMS>/source/COPYRIGHT
+        1. All headers and C files and License.txt (e.g. cd <OpenMS> find . -name "*.h" -o -name "*.C" -o -name "*.txt" | xargs sed -i 's/(C) **2003-2011**/(C) **2003-2012**/g')
+    1. Update Version Number in:
+        1. CMakeLists.txt of contrib.
+        1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
+          source/TEST/VersionInfo_test.C
+        1. TOPPView and TOPPAS splash screen source/VISUAL/ICONS/. (The GIMP/PhotoShop files can be found in the images SVN module.)
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
     1. Create release branch
     1. Add release branch to CDASH
@@ -90,15 +98,6 @@ http://ftp.mi.fu-berlin.de/OpenMS/doc-1.9-official).
 1. Send a mail notification to the announcements mailing list and the general mailing list
 1. How is the platform-independent source release package created?
 
-1. Year numbers update in:
-<OpenMS>/source/COPYRIGHT
-All headers and C files and License.txt (adapt years accordingly) cd <OpenMS> find . -name "*.h" -o -name "*.C" -o -name "*.txt" | xargs sed -i 's/(C) 2003-2011/(C) 2003-2012/g'
-Version Number update in:
-CMakeLists.txt of contrib.
-CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
-source/TEST/VersionInfo_test.C
-TOPPView and TOPPAS splash screen source/VISUAL/ICONS/.
-The GIMP/PhotoShop files can be found in the images SVN module.
 Run cmake
 Make sure that the tutorial examples in doc/code_examples/ can be compiled and executed (target 'Tutorials_build' and 'Tutorials_exec')
 Commit the changes to the SVN repository
