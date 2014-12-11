@@ -23,6 +23,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. cpplint violations (can be fixed with uncrustify)
         1. cppcheck (in general manually fixed, check if newer version of tool exists)
         1. Check and fix checker.php script violations
+        1. Check and fix pyOpenMS errors
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check at least critical bugs
     1. Update the CHANGELOG file based on pull request information
