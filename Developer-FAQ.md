@@ -2,6 +2,10 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 **TODO: add anchors and links, find better structure of document**
 
+### Troubleshooting
+
+[OpenMS complains about boost not being found but I'm sure its there!](#boost_not_found)
+
 ### General information:
 
 [How to update the openms.de website?](#website_update)
@@ -100,6 +104,11 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 ### Misc
 
 ***
+
+# Troubleshooting
+<a name="boost_not_found"></a>
+### OpenMS complains about boost not being found but I'm sure its there!
+CMake got confused. Set up a new build directory and try again. If you build in-source (not recommended), deleting the CMakeCache.txt and cmake directory might help. 
 
 # General Information
 
