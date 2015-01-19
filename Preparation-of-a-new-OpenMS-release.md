@@ -34,7 +34,9 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. CMakeLists.txt of contrib.
         1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
           source/TEST/VersionInfo_test.C
-        1. TOPPView and TOPPAS splash screen source/VISUAL/ICONS/. (The GIMP/PhotoShop files can be found in the images SVN module.)
+        1. TOPPView and TOPPAS splash screen source/VISUAL/ICONS/. (The GIMP/PhotoShop files can be found in the 
+images SVN module.)
+        1. Cfg_Version in the NSIS windows install script
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
     1. Create release branch
     1. Add release branch to CDASH
