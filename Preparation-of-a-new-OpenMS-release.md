@@ -39,22 +39,22 @@ The release manager is responsible for the organization of an OpenMS release. In
 images SVN module.)
         1. Cfg_Version in the NSIS windows install script
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
-    1. Create release branch
-    1. Add release branch to CDASH
-    1. Declare this git revision as release candidate 1
 
 1. Organise packaging/installers
-    1. Make sure the binary installer/packages are build for all platforms
-    1. Check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools (e.g. MyriMatch)
-    1. Check OpenMS installation on target platforms
+    1. Check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools
+    1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated)
+    1. Make sure the binary installer/packages are build for all platforms, including KNIME
+(e.g. MyriMatch)
+    1. Declare this git revision as **release candidate 1**
+    1. Check OpenMS installation on target platforms and KNIME
         1. Check if documentation is available and correct (e.g. version numbers)
-        1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated)
+        1. Check if displayed license text on installation is correct (e.g. date)
         1. Check if all installed tools can be executed
         1. Check that no third party executables (e.g. search/inference engines) are forgotten or remove them if deprecated
+        1. Check if splash screens of visual tools have correct version number
         1. Check if all third party executables (search engines, proteowizard) work
         1. Check if tutorial pipelines run
         1. Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
-        1. Check KNIME installation on target platforms
         1. Check if automatic update in KNIME works
 
 1. Deploy and Announce the release
