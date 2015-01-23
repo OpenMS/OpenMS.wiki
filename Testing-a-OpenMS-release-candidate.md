@@ -12,3 +12,5 @@ For every platform, architecture and KNIME please check:
 * Please keep the updated tutorial workflows so we can use them in the next user meeting.
 * Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
 * Check if automatic update in KNIME works
+
+Please report bugs as an issue in github and label it with the appropriate version e.g. "OpenMS 2.0.0 RC1"
