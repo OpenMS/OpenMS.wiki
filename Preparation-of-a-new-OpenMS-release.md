@@ -55,6 +55,7 @@ images SVN module.)
         1. Check if all third party executables (search engines, proteowizard) work
         1. Check if tutorial pipelines run. This includes.
           1. Convert several raw files (ideally different instruments and the ones used for our tutorials) using the proteowizard version. 
+          1. Keep the updated tutorial workflows so we can use them in the next user meeting! 
         1. Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
         1. Check if automatic update in KNIME works
 
