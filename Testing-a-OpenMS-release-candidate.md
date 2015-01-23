@@ -7,11 +7,13 @@ For every platform, architecture and KNIME please check:
 * Check if displayed license text on installation is correct (e.g. version, copyright year)
 * Check if all installed tools can be executed
 * Check that no third party executables (e.g. search/inference engines) are forgotten
-* Check if all third party executables (search engines, proteowizard) work
+* Check if all third party executables (search engines, proteowizard) shipped for your platform work
 * Check if tutorial pipelines run. This includes.
   * Converting several raw files (ideally different instruments and the ones used for our tutorials) using the * proteowizard version. (windows only)
-  * Please keep the updated tutorial workflows so we can use them in the next user meeting.
 * Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
-* Check if automatic update in KNIME works
+
+If you test the KIME installation:
+* Please keep the updated tutorial workflows so we can use them in the next user meeting.
+* Additionally check if automatic update in KNIME works
 
 Please report bugs as an issue in github and label it with the appropriate version e.g. "**OpenMS 2.0.0 RC1**"
