@@ -53,7 +53,8 @@ images SVN module.)
         1. Check that no third party executables (e.g. search/inference engines) are forgotten or remove them if deprecated
         1. Check if splash screens of visual tools have correct version number
         1. Check if all third party executables (search engines, proteowizard) work
-        1. Check if tutorial pipelines run
+        1. Check if tutorial pipelines run. This includes.
+          1. Convert several raw files (ideally different instruments and the ones used for our tutorials) using the proteowizard version. 
         1. Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
         1. Check if automatic update in KNIME works
 
