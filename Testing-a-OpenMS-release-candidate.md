@@ -3,7 +3,7 @@ At least once:
 * Check if splash screens of visual tools have correct version number
 
 For every platform, architecture and KNIME please check:
-* Check if displayed license text on installation is correct (e.g. date)
+* Check if displayed license text on installation is correct (e.g. version, copyright year)
 * Check if all installed tools can be executed
 * Check that no third party executables (e.g. search/inference engines) are forgotten or remove them if deprecated
 * Check if all third party executables (search engines, proteowizard) work
