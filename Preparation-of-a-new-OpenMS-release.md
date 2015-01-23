@@ -57,6 +57,8 @@ images SVN module.)
         1. Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
         1. Check if automatic update in KNIME works
 
+1. Fix bugs and declare release candidate N until stabilization
+
 1. Deploy and Announce the release
     1. Upload the Source and Binary packages to SourceForge:
     1. Go to the OpenMS' sourceforge site & log in
