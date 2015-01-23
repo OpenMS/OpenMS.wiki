@@ -3,6 +3,7 @@ At least once:
 * Check if splash screens of visual tools have correct version number
 
 For every platform, architecture and KNIME please check:
+* Check that you use a plain installation (e.g. in a virtual machine) as missing dependencies (e.g. to runtime libraries) are not properly detected otherwise
 * Check if displayed license text on installation is correct (e.g. version, copyright year)
 * Check if all installed tools can be executed
 * Check that no third party executables (e.g. search/inference engines) are forgotten or remove them if deprecated
