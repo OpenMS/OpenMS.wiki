@@ -1,0 +1,1 @@
+Please refert to the typo free wiki page: https://github.com/OpenMS/OpenMS/wiki/Testing-an-OpenMS-release-candidate
