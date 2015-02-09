@@ -20,7 +20,7 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Check and fix compile warnings/erros for the **latest** gcc/cl version (32 and 64 bit)
     1. Check if all examples in OpenMS/doc/code_examples/ compile.
     1. Check and fix static code and style analysis 
-        1. cpplint violations (can be fixed with uncrustify)
+        1. cpplint violations (can be fixed with uncrustify, check if new version of tool exists)
         1. cppcheck (in general manually fixed, check if newer version of tool exists)
         1. Check and fix checker.php script violations
         1. Check and fix pyOpenMS failed tests
