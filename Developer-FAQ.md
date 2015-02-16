@@ -10,6 +10,8 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [How to update the openms.de website?](#website_update)
 
+[What is the difference between a tool and a util in OpenMS?](#difference_tool_util)
+
 [Can the START_SECTION-macro not handle template methods that have two or more arguments?](#macro_startsection)
 
 [Are there binary installers created?](#binary_installers)
@@ -121,6 +123,10 @@ CMake got confused. Set up a new build directory and try again. If you build in-
 * Create a GitHub account
 * Register to the open-ms-general and open-ms-developers mailing list.
 (You can see the developers list only if you are logged in to Sourceforge and if you are a OpenMS developer).
+
+<a name="#difference_tool_util"></a>
+### What is the difference between an OpenMS tool and util?
+A tool starts its lifecycle in UTILS and may exist without beeing thoroughly tested. Tools may be promoted from UTILS to TOOLS if they are stable enough, are fully tested, fully documented and a test workflow exists.
 
 <a name="website_update"></a>
 ### How do I update the www.openms.de website?
