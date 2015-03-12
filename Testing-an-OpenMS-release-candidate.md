@@ -5,7 +5,7 @@ At least once:
 For every platform, architecture and KNIME please check:
 * Ensure that you use a **clean installation of your operating system** (e.g. in a virtual machine) as missing dependencies (e.g. runtime libraries) are not properly detected otherwise
 * Check if displayed license text on installation is correct (e.g. version, copyright year)
-* Check if that (ideally all) installed tools can be executed
+* Check that (ideally all) installed tools can be executed
 * Check that all third party executables (e.g. search/inference engines) are installed
 * Check if all third party executables (search engines, proteowizard) shipped for your platform work
 * Check if tutorial pipelines run. This includes.
