@@ -6,11 +6,12 @@ For every platform, architecture and KNIME please check:
 * Ensure that you use a **clean installation of your operating system** (e.g. in a virtual machine) as missing dependencies (e.g. runtime libraries) are not properly detected otherwise
 * Check if displayed license text on installation is correct (e.g. version, copyright year)
 * Check if all installed tools can be executed
-* Check that no third party executables (e.g. search/inference engines) are forgotten
+* Check that all third party executables (e.g. search/inference engines) are installed
 * Check if all third party executables (search engines, proteowizard) shipped for your platform work
 * Check if tutorial pipelines run. This includes.
   * Converting several raw files (ideally different instruments and the ones used for our tutorials) using the * proteowizard version. (windows only)
 * Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
+* In TOPPAS, check if "Open containing folder" on the resulting files work
 
 If you test the KIME installation:
 * Please keep the updated tutorial workflows so we can use them in the next user meeting.
