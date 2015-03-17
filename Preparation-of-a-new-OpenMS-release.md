@@ -42,6 +42,7 @@ images SVN module.)
 
 1. Organise packaging/installers
     1. Check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools
+    1. Check if prerequisites installer used by KNIME to fetch missing packages bundles the correct VC distributables
     1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated)
     1. Make sure the binary installer/packages are build for all platforms, including KNIME
 (e.g. MyriMatch)
