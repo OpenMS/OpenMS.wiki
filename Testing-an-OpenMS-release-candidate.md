@@ -11,7 +11,7 @@ For every platform, architecture and KNIME please check:
 * Check if tutorial pipelines run. This includes.
   * Converting several raw files (ideally different instruments and the ones used for our tutorials) using the * proteowizard version. (windows only)
 * Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
-* In TOPPAS, check if "Open containing folder" on the resulting files work
+* In TOPPAS, check if "Open containing folder" on the resulting files work (This tests for a regression where this functionality did not work on mac if OpenMS was installed from the install package)
 
 If you test the KIME installation:
 * Please keep the updated tutorial workflows so we can use them in the next user meeting.
