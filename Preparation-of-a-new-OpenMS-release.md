@@ -8,6 +8,8 @@
 
 [How are the binary release packages for Mac OS X created?](#release_mac_installer)
 
+[How are the source packages created?](#release_source_package)
+
 <a name="release_manager"></a>
 ### What has the release manager to do for a release?
 
@@ -143,3 +145,7 @@ cmake -DPACKAGE_TYPE=dmg .
  * execute `make final_package`
 ```
  * rename and upload the generated dog
+
+<a name="release_source_package"></a>
+### How are the source packages created??
+Source packages contain the contrib sources for the libraries not available in package repositories (e.g. WildMagic) as well as the OpenMS source code of the release revision. A script is provided in the tools folder. 
