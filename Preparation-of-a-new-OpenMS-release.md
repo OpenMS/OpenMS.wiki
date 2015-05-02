@@ -146,6 +146,7 @@ cmake -DPACKAGE_TYPE=dmg .
 ```
  * rename and upload the generated dog
 
+
 <a name="release_source_package"></a>
 ### How are the source packages created?
 
