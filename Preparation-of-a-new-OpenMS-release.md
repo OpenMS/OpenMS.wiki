@@ -147,5 +147,6 @@ cmake -DPACKAGE_TYPE=dmg .
  * rename and upload the generated dog
 
 <a name="release_source_package"></a>
-### How are the source packages created??
+### How are the source packages created?
+
 Source packages contain the contrib sources for the libraries not available in package repositories (e.g. WildMagic) as well as the OpenMS source code of the release revision. A script is provided in the tools folder. 
