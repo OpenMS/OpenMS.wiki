@@ -143,9 +143,9 @@ Note that you may have to customize the `CMAKE_OSX_SYSROOT` according to your se
 cmake -DPACKAGE_TYPE=dmg .
 ```
  * execute `make final_package`
-```
- * rename and upload the generated dog
 
+ * rename and upload the generated dog
+```
 
 <a name="release_source_package"></a>
 ### How are the source packages created?
