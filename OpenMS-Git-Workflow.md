@@ -147,6 +147,7 @@ Please open pull requests only if everything is tested and documented and all te
 
 # The release cycle 
 
-## Starting a new release 
+## Starting a new release
+After feature freeze merge develop into master and declare the RC1. After bug fixes, several RCs and stabilization the revision of the release is tagged.
 
 ## Starting a bugfix release
