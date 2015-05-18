@@ -41,6 +41,7 @@ The release manager is responsible for the organization of an OpenMS release. In
 images SVN module.)
         1. Cfg_Version in the NSIS windows install script
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
+    1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
 
 1. Organise packaging/installers
     1. Check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools
