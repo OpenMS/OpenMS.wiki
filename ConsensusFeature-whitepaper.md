@@ -3,7 +3,7 @@ In recent time and experience gained from development of other standard formats 
 
 This whitepaper, when finished, should be used to describe the function and application of a reworked ConsensusFeature. Until we are at the point it is used to discuss alternative designs.
 
-ConsensusFeature outline prior to rework (stripped down to eseential design e.g. iterators hidden):
+ConsensusFeature outline prior to rework (stripped down to essential design e.g. iterators hidden):
 
 ```
    65   class OPENMS_DLLAPI ConsensusFeature :
@@ -40,10 +40,9 @@ ConsensusFeature outline prior to rework (stripped down to eseential design e.g.
   245     void computeConsensus();
   256     void computeMonoisotopicConsensus();
   271     void computeDechargeConsensus(const FeatureMap& fm, bool intensity_weighted_averaging = false);
+
   280     void addRatio(const Ratio& r);
-  289     void setRatios(std::vector<Ratio>& rs);
-  294     std::vector<Ratio> getRatios() const;
-  299     std::vector<Ratio>& getRatios();
+
   303     Size size() const;
   326 private:
   327     HandleSetType handles_;
