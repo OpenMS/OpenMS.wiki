@@ -1,7 +1,7 @@
 ConsensusFeature has originally been designed to model linked features from multiple feature maps.
 In recent time and experience gained from development of other standard formats some limitations of the primary scope (label-free) have become aparent. OpenMS is moving from PSM and peptide centric workflows to include protein identification and quantification. In addition OpenMS will focus on more complex multi-run experimental designs (including e.g. fractions). These larger changes must be reflected in our internal structures. To minimize documentation overhead, ambiguities and implementation time as well as ensuring compatibility with existing standard formats these changes should be harmonized with concepts in mzTab and mzQuantML.
 
-This whitepaper, when finished, should be used to describe the function and application of a reworked ConsensusFeature. Until we are at the point it is used to discuss alternative designs.
+This whitepaper, when finished, should be used to describe the function and application of a potentially reworked ConsensusFeature. Until we are at the point it is used to discuss alternative designs.
 
 ConsensusFeature outline prior to rework (stripped down to essential design e.g. iterators hidden):
 
