@@ -60,3 +60,6 @@ Missing concepts not well supported by ConsensusFeature:
 1. Quantification of proteins
 1. Quantification of StudyVariables (mzTab jargon for grouped assays)
 
+Taking a closer look at the source code it seems a bit unlikely that we are able to encode all this information in ConsensusMap + ConsensusFeature without bending the format too much.
+
+It might potentially be a better idea to spent more work on mzQuantML and MSQuantitation.
