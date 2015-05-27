@@ -53,9 +53,11 @@ ConsensusFeature outline prior to rework (stripped down to eseential design e.g.
 ```
 
 Concept well supported by ConsensusFeature:
+
 1. Quantification of assays (peptide level) with attached identification
 
 Missing concepts not well supported by ConsensusFeature:
+
 1. Quantification of proteins
 1. Quantification of StudyVariables (mzTab jargon for grouped assays)
 
