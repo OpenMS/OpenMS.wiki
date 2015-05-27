@@ -3,7 +3,7 @@ In recent time and experience gained from development of other standard formats 
 
 This whitepaper, when finished, should be used to describe the function and application of a reworked ConsensusFeature.
 
-ConsensusFeature outline prior to rework:
+ConsensusFeature outline prior to rework (stripped down to eseential design e.g. iterators hidden):
 
 ```
    65   class OPENMS_DLLAPI ConsensusFeature :
@@ -26,8 +26,6 @@ ConsensusFeature outline prior to rework:
   162     explicit ConsensusFeature(const BaseFeature& feature);
   170     ConsensusFeature(UInt64 map_index, const Peak2D& element, UInt64 element_index);
   178     ConsensusFeature(UInt64 map_index, const BaseFeature& element);
-  181     ConsensusFeature& operator=(const ConsensusFeature& rhs);
-  184     virtual ~ConsensusFeature();
 
   194     void insert(const ConsensusFeature& cf);
   202     void insert(const FeatureHandle& handle);
@@ -47,16 +45,6 @@ ConsensusFeature outline prior to rework:
   294     std::vector<Ratio> getRatios() const;
   299     std::vector<Ratio>& getRatios();
   303     Size size() const;
-  305     const_iterator begin() const;
-  307     iterator begin();
-  309     const_iterator end() const;
-  311     iterator end();
-  313     const_reverse_iterator rbegin() const;
-  315     reverse_iterator rbegin();
-  317     const_reverse_iterator rend() const;
-  319     reverse_iterator rend();
-  321     void clear();
-  323     bool empty() const;
   326 private:
   327     HandleSetType handles_;
   328     std::vector<Ratio> ratios_;
