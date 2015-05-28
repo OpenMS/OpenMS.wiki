@@ -42,7 +42,7 @@ If you would like to contribute to OpenMS, this is how to best get started:
 
 - Familiarize yourself with our online documentation.
 
-- Learn how to build OpenMS (by reading the building instructions at the online documentation).
+- Learn how to build OpenMS (by reading the [building instructions at the online documentation](http://www.openms.de/current_doxygen/index.html)).
 
 - Start reading the OpenMS tutorial for developers.
 
