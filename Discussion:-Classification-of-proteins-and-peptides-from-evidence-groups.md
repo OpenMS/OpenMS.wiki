@@ -25,7 +25,7 @@ current state:
 ### Proteins (aka ProteinHit):
 1. Conclusive (have at least one unqiue peptide)
 1. Indistinguishable (have the same peptides and at least one discriminating peptide)
-1. Ambiguity member
+1. Ambiguity member (differ in peptides)
 
 current state:
 ```
