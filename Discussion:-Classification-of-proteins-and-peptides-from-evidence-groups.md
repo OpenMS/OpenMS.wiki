@@ -7,6 +7,18 @@
 1. Conclusive (have at least one unqiue peptide)
 1. Indistinguishable (have the same peptides and at least one discriminating peptide)
 1. Ambiguity member
+```
+  class OPENMS_DLLAPI ProteinHit :
+    public MetaInfoInterface
+  {
+    ...
+    protected:
+      float score_; //< the score of the protein hit
+      UInt rank_; ///< the position(rank) where the hit appeared in the hit list
+      String accession_; ///< the protein identifier
+      String sequence_; ///< the amino acid sequence of the protein hit
+      double coverage_; ///< coverage of the protein based upon the matched peptide sequences
+```
 
 ### Protein Group (aka ProteinGroup):
 1. Conclusive (single conclusive protein)
