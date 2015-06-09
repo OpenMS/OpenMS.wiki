@@ -72,3 +72,9 @@ current state:
       double protein_significance_threshold_;
     };
 ```
+
+### Possible implementation path:
+* Add MetaInfoInterface to ProteinGroup
+* Remove indistinguishable_proteins_ from ProteinIdentification
+* Meta value in ProteinGroup (CV term?) used to determine type of group
+* Fix all dependencies
