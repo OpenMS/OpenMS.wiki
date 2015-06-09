@@ -57,17 +57,12 @@ current state:
     public MetaInfoInterface
   {
     protected:
-      ///@name General information (search engine, parameters and database)
-      //@{
       String id_;
       String search_engine_;
       String search_engine_version_;
       SearchParameters search_parameters_;
       DateTime date_;
-      //@}
 
-      ///@name Protein hit information (protected members)
-      //@{
       String protein_score_type_;
       bool higher_score_better_;
       std::vector<ProteinHit> protein_hits_;
@@ -75,6 +70,5 @@ current state:
       /// Indistinguishable proteins: @p accessions[0] is "group leader", @p probability is meaningless
       std::vector<ProteinGroup> indistinguishable_proteins_;
       double protein_significance_threshold_;
-      //@}
     };
 ```
