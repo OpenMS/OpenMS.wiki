@@ -3,7 +3,7 @@ As this topic also involves data formats like mzIdentML and mzTab some discussio
 Aim of this wiki page is to document the current state and possible implementations.
 
 ### Peptides (aka PeptideHit):
-1. Unique
+1. Unique (peptide that is not shared)
 1. Non-discriminating (peptides shared between groups)
 1. Discriminating (peptides shared only in a group)
 
