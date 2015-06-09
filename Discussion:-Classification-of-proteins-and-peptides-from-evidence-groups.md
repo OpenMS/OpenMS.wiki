@@ -4,8 +4,8 @@ Aim of this wiki page is to document the current state and possible implementati
 
 ### Peptides (aka PeptideHit):
 1. Unique
-1. Non-discriminating
-1. Discriminating (note that a peptide might be discriminating while shared between protein in a indistinguishable group)
+1. Non-discriminating (peptides shared between groups)
+1. Discriminating (peptides shared only in a group)
 
 current state:
 ```
