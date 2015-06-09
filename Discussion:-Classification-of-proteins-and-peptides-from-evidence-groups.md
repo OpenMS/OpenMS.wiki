@@ -1,4 +1,4 @@
-Peptides (aka PeptideHit):
+### Peptides (aka PeptideHit):
 
 1. Unique
 
@@ -6,7 +6,7 @@ Peptides (aka PeptideHit):
 
 1. Discriminating (note that a peptide might be discriminating while shared between protein in a indistinguishable group)
 
-Proteins (aka ProteinHit):
+### Proteins (aka ProteinHit):
 
 1. Conclusive (have at least one unqiue peptide)
 
@@ -14,7 +14,7 @@ Proteins (aka ProteinHit):
 
 1. Ambiguity member
 
-Protein Group (aka ProteinGroup):
+### Protein Group (aka ProteinGroup):
 
 1. Conclusive (single conclusive protein)
 
