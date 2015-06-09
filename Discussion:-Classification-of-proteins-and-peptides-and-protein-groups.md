@@ -83,7 +83,7 @@ current state:
 ```
 
 ### Possible implementation path:
-Solution: store information in meta values using CV terms were possible. As not all classes provide this mechanism some must be extended first:
+Solution: store information in meta values using CV terms where possible. For our problems, so far only ProteinGroup needs this information. ProteinGroup must therefor be extended first:
 
 * Add MetaInfoInterface to ProteinGroup
 * Remove indistinguishable_proteins_ from ProteinIdentification
