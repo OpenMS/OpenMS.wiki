@@ -2,6 +2,8 @@ Currently OpenMS lacks some internal representation of protein groups and associ
 As this topic also involves data formats like mzIdentML and mzTab some discussion might be needed.
 Aim of this wiki page is to document the current state and possible implementations.
 
+For reference see e.g. http://www.biomedcentral.com/1471-2105/13/288/figure/F1
+
 ### Peptides (aka PeptideHit):
 1. Unique (peptide that is not shared)
 1. Non-discriminating (peptides shared between groups)
