@@ -1,3 +1,7 @@
+Currently OpenMS lacks some internal representation of protein groups and associated meta information.
+As this topic also involves data formats like mzIdentML and mzTab some discussion might be needed.
+Aim of this wiki page is to document the current state and possible implementations.
+
 ### Peptides (aka PeptideHit):
 1. Unique
 1. Non-discriminating
@@ -77,6 +81,8 @@ current state:
 ```
 
 ### Possible implementation path:
+Solution: store information in meta values using CV terms were possible. As not all classes provide this mechanism some must be extended first:
+
 * Add MetaInfoInterface to ProteinGroup
 * Remove indistinguishable_proteins_ from ProteinIdentification
 * Meta value in ProteinGroup (CV term?) used to determine type of group
