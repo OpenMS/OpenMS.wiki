@@ -34,7 +34,10 @@ protected:
     char aa_after_;
   };
 ```
+Peptide status not implicitly known at identification time. PeptideIndexer could get us those. But question is whether this should be stored as part of the peptide rather than a part of the assembly/inference. Depending on the considered db sequences (i.e. PeptideIndexer input) the  peptide status is due to change.
 
+Peptide structure in mzid for reference in brief:
+There is a peptide, a db sequence and peptide evidences just linking these together. But depending on the considered db sequences the peptide status is due to change. SpectrumIdentificationItems in a SpectrumIdentificationResult are the PSMs to one spectrum and reference a peptide and a peptide evidence. 
 
 ### Proteins (aka ProteinHit):
 1. Conclusive (have at least one unqiue peptide)
