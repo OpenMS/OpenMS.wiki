@@ -35,6 +35,7 @@ protected:
   };
 ```
 
+
 ### Proteins (aka ProteinHit):
 1. Conclusive (have at least one unqiue peptide)
 1. Indistinguishable (have the same peptides and at least one discriminating peptide)
@@ -73,7 +74,7 @@ current datastructures:
 ```
 
 ### ProteinIdentification:
-current state:
+current datastructure:
 ```
   class OPENMS_DLLAPI ProteinIdentification :
     public MetaInfoInterface
@@ -102,3 +103,61 @@ Solution: store information in meta values using CV terms where possible. For ou
 * Remove indistinguishable_proteins_ from ProteinIdentification
 * Meta value in ProteinGroup (CV term?) used to determine type of group
 * Fix all dependencies
+
+```
+[Term]
+id: MS:1001127
+name: peptide sharing details
+def: "Accessions Containing Sequence - Accessions for each protein containing this peptide." [PSI:PI]
+is_a: MS:1001105 ! peptide result details
+
+[Term]
+id: MS:1001363
+name: peptide unique to one protein
+def: "A peptide matching only one." [PSI:PI]
+is_a: MS:1001127 ! peptide sharing details
+
+[Term]
+id: MS:1001175
+name: peptide shared in multiple proteins
+def: "A peptide matching multiple proteins." [PSI:PI]
+is_a: MS:1001127 ! peptide sharing details
+
+[Term]
+id: MS:1002213
+name: PAnalyzer:conclusive protein
+def: "A protein identified by at least one unique (distinct, discrete) peptide (peptides are considered different only if they can be distinguished by evidence in mass spectrum)." [PSI:PI]
+xref: value-type:xsd\:string "The allowed value-type for this CV term."
+is_a: MS:1001600 ! protein inference confidence category
+
+[Term]
+id: MS:1002214
+name: PAnalyzer:indistinguishable protein
+def: "A member of a group of proteins sharing all peptides that are exclusive to the group (peptides are considered different only if they can be distinguished by evidence in mass spectrum)." [PSI:PI]
+xref: value-type:xsd\:string "The allowed value-type for this CV term."
+is_a: MS:1001600 ! protein inference confidence category
+
+[Term]
+id: MS:1002215
+name: PAnalyzer:non-conclusive protein
+def: "A protein sharing all its matched peptides with either conclusive or indistinguishable proteins (peptides are considered different only if they can be distinguished by evidence in mass spectrum)." [PSI:PI]
+xref: value-type:xsd\:string "The allowed value-type for this CV term."
+is_a: MS:1001600 ! protein inference confidence category
+
+[Term]
+id: MS:1002216
+name: PAnalyzer:ambiguous group member
+def: "A protein sharing at least one peptide not matched to either conclusive or indistinguishable proteins (peptides are considered different only if they can be distinguished by evidence in mass spectrum)." [PSI:PI]
+xref: value-type:xsd\:string "The allowed value-type for this CV term."
+is_a: MS:1001600 ! protein inference confidence category
+
+[Term]
+id: MS:1002409
+name: marginally distinguished protein
+def: "Assigned to a non-leading protein that has some independent evidence to support its presence relative to the leading protein(s), e.g. the protein may have a unique peptide but not sufficient to be promoted as a leading protein of another group." [PSI:PI]
+is_a: MS:1001101 ! protein group or subset relationship
+
+a lot more in 'protein group or subset relationship'
+
+
+```
