@@ -99,6 +99,7 @@ current datastructure:
     };
 ```
 ProteinIdentification serves other than the name implies as a container for an identification 'run'. Such are strictly segregated in mzid and can be combined in one file and even be a mutual source for ProteinAmbiguityGroups (see below) by referencing. We probably wont have the luxury of referencing. 
+Worse, if we'd have more than one ProteinIdentification with ProteinGroups, this connection will be lost in mzid, as there may be several identification runs (SpectrumIdentificationLists) but only one ProteinDetectionList.
 ___
 For reference, here what is representable in mzid:
 We have list of ProteinAmbiguityGroups, where each PAG can be either represent one protein or several. A protein (correctly called protein detection hypothesis) has peptide evidences referenced and can and should define the peptide hypothesis (see Peptides section). Same goes for the PAG.
