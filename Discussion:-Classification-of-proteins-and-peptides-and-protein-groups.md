@@ -2,14 +2,15 @@ Currently OpenMS lacks some internal representation of protein groups and associ
 As this topic also involves data formats like mzIdentML and mzTab some discussion might be needed.
 Aim of this wiki page is to document the current state and possible implementations.
 
-For reference see e.g. http://www.biomedcentral.com/1471-2105/13/288/figure/F1
+For reference see e.g. http://www.biomedcentral.com/1471-2105/13/288
 
 ### Peptides (aka PeptideHit):
 1. Unique (peptide that is not shared)
 1. Non-discriminating (peptides shared between groups)
 1. Discriminating (peptides shared only in a group)
+![peptide hits](http://www.biomedcentral.com/content/figures/1471-2105-13-288-1.jpg)
 
-current state:
+current datastructures:
 ```
   class OPENMS_DLLAPI PeptideHit :
     public MetaInfoInterface
@@ -20,6 +21,18 @@ current state:
       UInt rank_;    /// the position(rank) where the hit appeared in the hit list
       Int charge_;    /// the charge of the peptide
       std::vector<PeptideEvidence> peptide_evidences_;     /// information on the potential peptides observed through this PSM.
+};
+```
+```
+class OPENMS_DLLAPI PeptideEvidence
+  {
+protected:
+    String accession_;
+    Int start_;
+    Int end_;
+    char aa_before_;
+    char aa_after_;
+  };
 ```
 
 ### Proteins (aka ProteinHit):
@@ -27,7 +40,7 @@ current state:
 1. Indistinguishable (have the same peptides and at least one discriminating peptide)
 1. Ambiguity member (member of an ambiguity group)
 
-current state:
+current datastructures:
 ```
   class OPENMS_DLLAPI ProteinHit :
     public MetaInfoInterface
@@ -47,7 +60,7 @@ current state:
 1. Indistinguishable group (only indistinguishable proteins)
 1. Ambigous group (member of an ambigous group share discriminating peptides but differ by non-disrciminating peptides)
 
-current state:
+current datastructures:
 ```
     struct OPENMS_DLLAPI ProteinGroup
     {
