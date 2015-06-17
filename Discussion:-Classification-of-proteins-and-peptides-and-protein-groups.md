@@ -75,6 +75,7 @@ current datastructures:
       ...
     };
 ```
+A vector<PeptideEvidence> might be more appropriate than a vector<String> with accessions ?!
 
 ### ProteinIdentification:
 current datastructure:
