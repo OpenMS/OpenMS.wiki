@@ -98,6 +98,8 @@ current datastructure:
       double protein_significance_threshold_;
     };
 ```
+For reference, here what is representable in mzid:
+We have list of ProteinAmbiguityGroups, where each PAG can be either represent one protein or several. A protein (correctly called protein detection hypothesis) has peptide evidences referenced and can and should define the peptide hypothesis (see Peptides section). Same goes for the PAG.
 
 ### Possible implementation path:
 Solution: store information in meta values using CV terms where possible. For our problems, so far only ProteinGroup needs this information. ProteinGroup must therefor be extended first:
@@ -107,6 +109,7 @@ Solution: store information in meta values using CV terms where possible. For ou
 * Meta value in ProteinGroup (CV term?) used to determine type of group
 * Fix all dependencies
 
+Some cv terms available:
 ```
 [Term]
 id: MS:1001127
