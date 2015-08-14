@@ -52,8 +52,9 @@ images SVN module.)
     1. Declare this git revision as **release candidate 1**
     1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate
 1. Fix bugs and declare release candidate N until stabilization
-1. Checkout and sync master branch with current release revision. Create a git tag for the release revision (e.g. git tag Release2.0.0) of OpenMS (call git tag to see the format of previous tags) and push it to master (git push upstream Release2.0.0). (OpenMS installer are build from master)
-1. Switch to knime genericworkflownodes (https://github.com/genericworkflownodes/de.openms.knime). Checkout and sync master branch with current develop branch. Create a git tag for the release revision (e.g. git tag Release2.0.0) and push it back to the de.openms.knime genericworkflownodes (git push upstream Release2.0.0). (All OpenMS stable KNIME packages are build from this master and the OpenMS master)
+1. Checkout and sync master branch with current release revision. Create a git tag for the release revision (e.g. git tag Release2.0.0) of OpenMS (call git tag to see the format of previous tags) and push it to master (git push upstream Release2.0.0). (OpenMS installer are build from master). On github you should see your tag listed under "release" (right to the list of "branches")
+1. Switch to knime genericworkflownodes (https://github.com/genericworkflownodes/de.openms.knime). Checkout and sync master branch with current develop branch. Create a git tag for the release revision (e.g. git tag Release2.0.0) and push it back to the de.openms.knime genericworkflownodes (git push upstream Release2.0.0). (All OpenMS stable KNIME packages are build from this master and the OpenMS master). On github you should see your tag listed under "release" (right to the list of "branches")
+
 
 1. Deploy and Announce the release
     1. Upload the Source and Binary packages to SourceForge:
