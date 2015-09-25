@@ -1,3 +1,9 @@
+### Sciex, TripleTOF 6600
+
+* [SILAC Lys8 Arg10 labelled peptide quantification, Sciex TripleTOF 6600, 25/09/2015](https://gist.github.com/lars20070/ed03a8873d2ba416fd2e)
+
+    Workflow for the detection of peptide feature pairs in SILAC data. It can be used as a component in a complete SILAC workflow.
+
 ### Thermo, LTQ Orbitrap XL
 
 *  [Leu3 labelled quantification, Thermo LTQ Orbitrap XL, 21/09/2015](https://gist.github.com/lars20070/040478d88904ffe895ba)
