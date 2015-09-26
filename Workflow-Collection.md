@@ -1,3 +1,9 @@
+### misc
+
+* [generates shuffled target-decoy database, 26/09/2015](https://gist.github.com/lars20070/ee494fc836dcf4a224d7)
+
+    Workflow for the generation of a target-decoy database. Protein sequences in the input target fasta database are shuffled and appended as decoys. These decoys sequences are denoted by a prefix "dec_". Databases of this form are being used in all workflows below.
+
 ### Sciex, TripleTOF 6600
 
 * [SILAC Lys8 Arg10 labelled peptide quantification, Sciex TripleTOF 6600, 25/09/2015](https://gist.github.com/lars20070/ed03a8873d2ba416fd2e)
