@@ -14,7 +14,7 @@ The main contributors of OpenMS are currently Eberhard-Karls Universität in Tü
 ## Getting Started with OpenMS
 The current stable version of OpenMS can be downloaded from the [OpenMS download site](http://open-ms.de/downloads/)
 
-Novice users should start by reading the OpenMS documentation (especially for TOPP) available from the [OpenMS documentation site](http://www.openms.de/current_doxygen/) or in the folder doc/index.html of stable releases. Some example workflows can be downloaded from the [repository](https://github.com/OpenMS/OpenMS/wiki/Workflow-Collection) with optimised parameters for specific mass spectrometry machines.
+Novice users should start by reading the OpenMS documentation (especially for TOPP) available from the [OpenMS documentation site](http://www.openms.de/current_doxygen/) or in the folder doc/index.html of stable releases. Some example workflows with optimised parameter settings can be downloaded from the [repository](https://github.com/OpenMS/OpenMS/wiki/Workflow-Collection).
 
 ## Getting in Contact
 For general usage problems, bug reports and questions, please contact the mailing list [open-ms-general](https://lists.sourceforge.net/lists/listinfo/open-ms-general/).
