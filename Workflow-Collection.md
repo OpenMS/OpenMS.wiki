@@ -23,3 +23,7 @@
 * [label free quantification, Thermo Q Exactive, 23/09/2015](https://gist.github.com/lars20070/a4b3c2e738082dd7963c)
 
     Workflow for the analysis of label free data.
+
+* [double dimethyl labelled quantification, Thermo Q Exactive, 07/07/2015](https://gist.github.com/lars20070/ec8437364315aeb61a86)
+
+    Workflow for the analysis of double dimethyl laballed data, +28 Da and +34 Da.
