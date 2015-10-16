@@ -24,7 +24,7 @@
 
     Workflow for the analysis of label free data.
 
-* [label free quantification with multiple fractions, Thermo Q Exactive, 1/10/2015](https://gist.github.com/lars20070/682842c46d1a26b1247f)
+* [label free quantification with multiple fractions, Thermo Q Exactive, 16/10/2015](https://gist.github.com/lars20070/c32229e5bcddd9c8f215)
 
     Workflow for the analysis of label free data with four fractions for each sample.
 
