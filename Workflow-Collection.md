@@ -4,6 +4,10 @@
 
     Workflow for the generation of target-decoy databases. Protein sequences from the input target fasta database are shuffled and appended as decoys. These decoys sequences are denoted by a prefix `dec_`. Databases of this form are being used in all of the workflows below.
 
+* [Quality Control workflow, 4/11/2015](https://gist.github.com/lars20070/37288f4f1ea7ecb6bba9)
+
+    Workflow for the generation of a [`qcML`](https://code.google.com/p/qcml/) report. Required inputs are `mzML` as well as `idXML` and `featureXML` from a previous OpenMS analysis.
+
 ### Sciex, TripleTOF 6600
 
 * [SILAC Lys8 Arg10 labelled peptide quantification, Sciex TripleTOF 6600, 25/09/2015](https://gist.github.com/lars20070/ed03a8873d2ba416fd2e)
