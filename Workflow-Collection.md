@@ -24,6 +24,10 @@
 
 ### Thermo, Orbitrap Velos
 
+* [Quality Control workflow, 6/11/2015](https://gist.github.com/lars20070/710934016cc4ee0c6f48)
+
+    Workflow for the generation of a [`qcML`](https://code.google.com/p/qcml/) report requiring `mzML` as input.
+
 ### Thermo, Q Exactive
 
 * [label free quantification, Thermo Q Exactive, 15/10/2015](https://gist.github.com/lars20070/aacf8eea5f198cd9600a)
