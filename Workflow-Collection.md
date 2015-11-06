@@ -22,6 +22,8 @@
 
     [1] J. M. Pratt et al., Mol Cell Proteomics, 2002 vol. 1 (8) pp. 579-591.
 
+### Thermo, Orbitrap Velos
+
 ### Thermo, Q Exactive
 
 * [label free quantification, Thermo Q Exactive, 15/10/2015](https://gist.github.com/lars20070/aacf8eea5f198cd9600a)
