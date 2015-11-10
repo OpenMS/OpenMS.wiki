@@ -1,4 +1,4 @@
-To download any of the workflows below, please follow the links and press **[Download ZIP]**.
+For downloading the workflows, please follow the links and press **[Download ZIP]**.
 
 ### misc
 
