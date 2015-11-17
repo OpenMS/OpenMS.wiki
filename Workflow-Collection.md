@@ -30,7 +30,7 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
 ### Thermo, Orbitrap Velos
 
-* [Quality Control workflow, Orbitrap Velos, 6/11/2015](https://gist.github.com/lars20070/710934016cc4ee0c6f48)
+* [Quality Control workflow, Thermo Orbitrap Velos, 6/11/2015](https://gist.github.com/lars20070/710934016cc4ee0c6f48)
 
     Workflow for the generation of a [`qcML`](https://code.google.com/p/qcml/) report requiring `mzML` as input.
 
