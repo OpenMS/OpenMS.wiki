@@ -43,3 +43,7 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 * [double dimethyl labelled quantification, Thermo Q Exactive, 07/07/2015](https://gist.github.com/lars20070/ec8437364315aeb61a86)
 
     Workflow for the analysis of double dimethyl laballed data, +28 Da and +34 Da.
+
+* [triple dimethyl labelled quantification, Thermo Q Exactive, 15/11/2015](https://gist.github.com/lars20070/99a71a76d135b9aaa681)
+
+    Workflow for the analysis of triple dimethyl laballed data, +28 Da, +32Da and +36 Da.
