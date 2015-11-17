@@ -30,6 +30,10 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
 ### Thermo, Orbitrap Velos
 
+* [iTRAQ 4-plex quantification, Thermo Orbitrap Velos, 16/11/2015](https://gist.github.com/lars20070/69d0eb25861c528ab838)
+
+    Workflow for the analysis of iTRAQ 4-plex labelled data.
+
 * [Quality Control workflow, Thermo Orbitrap Velos, 6/11/2015](https://gist.github.com/lars20070/710934016cc4ee0c6f48)
 
     Workflow for the generation of a [`qcML`](https://code.google.com/p/qcml/) report requiring `mzML` as input.
