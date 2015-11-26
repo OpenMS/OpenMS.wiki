@@ -48,13 +48,13 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     Workflow for the analysis of label free data with four fractions for each sample.
 
-* [double dimethyl labelled quantification, Thermo Q Exactive, 07/07/2015](https://gist.github.com/lars20070/ec8437364315aeb61a86)
-
-    Workflow for the analysis of double dimethyl laballed data, +28 Da and +34 Da.
-
 * [SILAC Arg6 Lys6 labelled quantification, Thermo Q Exactive, 26/11/2015](https://gist.github.com/lars20070/8cd08e82b9e835e4093d)
 
     Workflow for the analysis of SILAC laballed data, Arg6 and Lys6.
+
+* [double dimethyl labelled quantification, Thermo Q Exactive, 07/07/2015](https://gist.github.com/lars20070/ec8437364315aeb61a86)
+
+    Workflow for the analysis of double dimethyl laballed data, +28 Da and +34 Da.
 
 * [triple dimethyl labelled quantification, Thermo Q Exactive, 15/11/2015](https://gist.github.com/lars20070/99a71a76d135b9aaa681)
 
