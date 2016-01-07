@@ -42,7 +42,7 @@ images SVN module.)
         1. Cfg_Version in the NSIS windows install script
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
-    1. Update the openms.bib file on our wordpress instance with novel publications by login in with: ssh -t YOURUSERNAME,open-ms@shell.sourceforge.net create
+    1. Update the openms.bib file on our wordpress instance with novel publications by login in with: ssh -t YOURUSERNAME,open-ms@shell.sourceforge.net create and edit /home/project-web/open-ms/htdocs/wp-content/papercite-data/openms.bib
 
 1. Organise packaging/installers
     1. Check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools
