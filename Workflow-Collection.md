@@ -1,3 +1,5 @@
+The workflows require the current [developer version of OpenMS](http://ftp.mi.fu-berlin.de/pub/OpenMS/nightly_binaries/).
+
 For downloading the workflows, please follow the links and press **[Download ZIP]**.
 
 ### misc
