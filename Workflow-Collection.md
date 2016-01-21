@@ -14,11 +14,11 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
 ### Sciex, TripleTOF 6600
 
-* [peptide feature detection, Sciex TripleTOF 6600, 21/01/2016](https://gist.github.com/lars20070/47f55691b6e0709986d1)
+* [peptide feature detection, Sciex TripleTOF 6600 (profile mode), 21/01/2016](https://gist.github.com/lars20070/47f55691b6e0709986d1)
 
     Workflow for the detection of individual peptide features. It can be used as a component in a complete label-free workflow.
 
-* [SILAC Lys8 Arg10 labelled peptide quantification, Sciex TripleTOF 6600, 25/09/2015](https://gist.github.com/lars20070/ed03a8873d2ba416fd2e)
+* [SILAC Lys8 Arg10 labelled peptide quantification, Sciex TripleTOF 6600 (profile mode), 25/09/2015](https://gist.github.com/lars20070/ed03a8873d2ba416fd2e)
 
     Workflow for the detection of peptide feature pairs in SILAC data. It can be used as a component in a complete SILAC workflow.
 
