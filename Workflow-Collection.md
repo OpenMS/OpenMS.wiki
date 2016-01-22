@@ -18,13 +18,13 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     Workflow for the analysis of label free data.
 
-* [peptide feature detection, Sciex TripleTOF 6600 (profile mode), 21/01/2016](https://gist.github.com/lars20070/47f55691b6e0709986d1)
-
-    Workflow for the detection of individual peptide features in profile spectra. It can be used as a component in a complete label-free workflow.
-
 * [peptide feature detection, Sciex TripleTOF 6600 (centroid mode), 21/01/2016](https://gist.github.com/lars20070/63f120326586933dbb10)
 
     Workflow for the detection of individual peptide features in centroided spectra. It can be used as a component in a complete label-free workflow.
+
+* [peptide feature detection, Sciex TripleTOF 6600 (profile mode), 21/01/2016](https://gist.github.com/lars20070/47f55691b6e0709986d1)
+
+    Workflow for the detection of individual peptide features in profile spectra. It can be used as a component in a complete label-free workflow.
 
 * [SILAC Lys8 Arg10 labelled peptide quantification, Sciex TripleTOF 6600 (profile mode), 25/09/2015](https://gist.github.com/lars20070/ed03a8873d2ba416fd2e)
 
