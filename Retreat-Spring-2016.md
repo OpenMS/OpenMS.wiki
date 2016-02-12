@@ -1,4 +1,8 @@
 # Developer meeting (retreat) in Northumbria, UK, 11-18 March 2016
 
 List of topics to discuss:
-* ...
+* How to create a complete PRIDE submission with OpenMS (issue: [#1655](https://github.com/OpenMS/OpenMS/issues/1655))
+* How to generate an mzTab with quantitative results from ProteinQuantifier (issue: [#1443](https://github.com/OpenMS/OpenMS/issues/1443))
+* Replace idXML with mzid as the main format for ID data in OpenMS (related issue: [#1671](https://github.com/OpenMS/OpenMS/issues/1671))
+* What happened to the proposed changes to the kernel discussed at the Izmir meeting (e.g. represent spectra/chromatograms as two double vectors rather than vectors of 2D points)?
+* Migrate OpenMS to C++11 (issue: [#980](https://github.com/OpenMS/OpenMS/issues/980))
