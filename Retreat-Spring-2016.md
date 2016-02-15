@@ -8,3 +8,4 @@ List of topics to discuss:
 * Replace idXML with mzid as the main format for ID data in OpenMS (related issue: [#1671](https://github.com/OpenMS/OpenMS/issues/1671))
 * What happened to the proposed changes to the kernel discussed at the Izmir meeting (e.g. represent spectra/chromatograms as two double vectors rather than vectors of 2D points)?
 * Migrate OpenMS to C++11 (issue: [#980](https://github.com/OpenMS/OpenMS/issues/980))
+* Migrate OpenMS to Qt5
