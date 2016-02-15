@@ -9,3 +9,4 @@ List of topics to discuss:
 * What happened to the proposed changes to the kernel discussed at the Izmir meeting (e.g. represent spectra/chromatograms as two double vectors rather than vectors of 2D points)?
 * Migrate OpenMS to C++11 (issue: [#980](https://github.com/OpenMS/OpenMS/issues/980))
 * Migrate OpenMS to Qt5
+* Semantic versioning
