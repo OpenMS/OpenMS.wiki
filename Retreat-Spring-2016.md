@@ -10,4 +10,5 @@ List of topics to discuss:
 * Migrate OpenMS to C++11 (issue: [#980](https://github.com/OpenMS/OpenMS/issues/980))
 * Migrate OpenMS to Qt5
 * Semantic versioning
-* Quantitative workflows with experimental design 
+* Quantitative workflows with experimental design
+* new QC terms for PTXQC (Chris and Mathias)
