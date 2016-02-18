@@ -12,4 +12,4 @@ List of topics to discuss:
 * Semantic versioning
 * Quantitative workflows with experimental design
 * new QC terms for PTXQC (Chris and Mathias)
-* Combining identification from different search engines (issue: [#1823](https://github.com/OpenMS/OpenMS/issues/1823))
+* Combining identifications from different search engines (issue: [#1823](https://github.com/OpenMS/OpenMS/issues/1823))
