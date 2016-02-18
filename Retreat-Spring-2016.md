@@ -14,3 +14,4 @@ List of topics to discuss:
 * new QC terms for PTXQC (Chris and Mathias)
 * Combining identifications from different search engines (issue: [#1823](https://github.com/OpenMS/OpenMS/issues/1823))
 * New workflow tests? (issue: [#1827](https://github.com/OpenMS/OpenMS/issues/1827))
+* Define build matrix (e.g. compilers, platforms etc.) for new Jenkins builds
