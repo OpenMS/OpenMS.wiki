@@ -3,9 +3,9 @@
 List of topics to discuss:
 * Modularization of OpenMS / separate versioning of tools
 * Tracking of de.NBI user statistics
-* How to create a complete PRIDE submission with OpenMS / complete mzid(issue: [#1655](https://github.com/OpenMS/OpenMS/issues/1655))
-* How to generate an mzTab with quantitative results from ProteinQuantifier (issue: [#1443](https://github.com/OpenMS/OpenMS/issues/1443))
-* new data structures for protein identification and quantification (related to the two points above: complete mzid and complete mzTab)
+* How to create a complete PRIDE submission with OpenMS (using complete `mzIdentML`) (issue: [#1655](https://github.com/OpenMS/OpenMS/issues/1655))
+* How to generate a complete `mzTab` with quantitative results from ProteinQuantifier (issue: [#1443](https://github.com/OpenMS/OpenMS/issues/1443))
+* new data structures for protein identification and quantification (related to the two points above: complete `mzid` and complete `mzTab`)
 * Replace idXML with mzid as the main format for ID data in OpenMS (related issues: [#1671](https://github.com/OpenMS/OpenMS/issues/1671) [])
 * What happened to the proposed changes to the kernel discussed at the Izmir meeting (e.g. represent spectra/chromatograms as two double vectors rather than vectors of 2D points)?
 * Migrate OpenMS to C++11 (issue: [#980](https://github.com/OpenMS/OpenMS/issues/980))
