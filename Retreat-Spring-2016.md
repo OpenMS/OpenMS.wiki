@@ -15,3 +15,4 @@ List of topics to discuss:
 * Combining identifications from different search engines (issue: [#1823](https://github.com/OpenMS/OpenMS/issues/1823))
 * New workflow tests? (issue: [#1827](https://github.com/OpenMS/OpenMS/issues/1827))
 * Define build matrix (e.g. compilers, platforms, when [PR, nightly, release] to run which tests [WF, coverage, packaging] etc.) for new Jenkins builds
+* new data structures for protein identification and quantification (related to complete mzTab output and complete mzid output / PRIDE)
