@@ -1,18 +1,24 @@
 # Developer meeting (retreat) in Northumbria, UK, 11-18 March 2016
 
-List of topics to discuss:
-* Modularization of OpenMS / separate versioning of tools
-* Tracking of de.NBI user statistics
-* How to create a complete PRIDE submission with OpenMS (using complete `mzIdentML`) (issue: [#1655](https://github.com/OpenMS/OpenMS/issues/1655))
-* How to generate a complete `mzTab` with quantitative results from ProteinQuantifier (issue: [#1443](https://github.com/OpenMS/OpenMS/issues/1443))
-* new data structures for protein identification and quantification (related to the two points above: complete `mzid` and complete `mzTab`)
-* Replace `idXML` with `mzid` as the main format for ID data in OpenMS (related issues: [#1671](https://github.com/OpenMS/OpenMS/issues/1671))
-* What happened to the proposed changes to the kernel discussed at the Izmir meeting (e.g. represent spectra/chromatograms as two double vectors rather than vectors of 2D points)?
-* Migrate OpenMS to C++11 (issue: [#980](https://github.com/OpenMS/OpenMS/issues/980))
-* Migrate OpenMS to Qt5
-* Semantic versioning
-* Quantitative workflows with experimental design
-* new QC terms for PTXQC (Chris and Mathias)
-* Combining identifications from different search engines (issue: [#1823](https://github.com/OpenMS/OpenMS/issues/1823))
-* New workflow tests? (issue: [#1827](https://github.com/OpenMS/OpenMS/issues/1827))
-* Define build matrix (e.g. compilers, platforms, when [PR, nightly, release] to run which tests [WF, coverage, packaging] etc.) for new Jenkins builds
+## List of topics to discuss:
+* Missing functionality:
+  * How to create a complete PRIDE submission with OpenMS (using complete `mzIdentML`) (issue: [#1655](https://github.com/OpenMS/OpenMS/issues/1655))
+  * How to generate a complete `mzTab` with quantitative results from ProteinQuantifier (issue: [#1443](https://github.com/OpenMS/OpenMS/issues/1443))
+  * new data structures for protein identification and quantification (related to the two points above: complete `mzid` and complete `mzTab`)
+  * Quantitative workflows with experimental design
+* Migration issues:
+  * Replace `idXML` with `mzid` as the main format for ID data in OpenMS (related issues: [#1671](https://github.com/OpenMS/OpenMS/issues/1671))
+  * Migrate OpenMS to C++11 (issue: [#980](https://github.com/OpenMS/OpenMS/issues/980))
+  * Migrate OpenMS to Qt5
+  * Move to SeqAn 2.1 (issue: [#1313](https://github.com/OpenMS/OpenMS/issues/1313); see also [#1824](https://github.com/OpenMS/OpenMS/issues/1824))
+* Building and testing:
+  * New workflow tests? (issue: [#1827](https://github.com/OpenMS/OpenMS/issues/1827))
+  * Define build matrix (e.g. compilers, platforms, when [PR, nightly, release] to run which tests [WF, coverage, packaging] etc.) for new Jenkins builds
+* Releases:
+  * Modularization of OpenMS / separate versioning of tools
+  * Semantic versioning
+  * Tracking of de.NBI user statistics
+* Other topics:
+  * What happened to the proposed changes to the kernel discussed at the Izmir meeting (e.g. represent spectra/chromatograms as two double vectors rather than vectors of 2D points)?
+  * new QC terms for PTXQC (Chris and Mathias)
+  * Combining identifications from different search engines (issue: [#1823](https://github.com/OpenMS/OpenMS/issues/1823))
