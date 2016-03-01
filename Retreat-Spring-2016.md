@@ -8,7 +8,7 @@
   * Quantitative workflows with experimental design
 * Migration issues:
   * Replace `idXML` with `mzid` as the main format for ID data in OpenMS (related issues: [#1671](https://github.com/OpenMS/OpenMS/issues/1671))
-  * Migrate OpenMS to C++11 (issue: [#980](https://github.com/OpenMS/OpenMS/issues/980))
+  * Migrate OpenMS to C++11/14/17 (issue: [#980](https://github.com/OpenMS/OpenMS/issues/980))
   * Migrate OpenMS to Qt5
   * Move to SeqAn 2.1 (issue: [#1313](https://github.com/OpenMS/OpenMS/issues/1313); see also [#1824](https://github.com/OpenMS/OpenMS/issues/1824))
 * Building and testing:
