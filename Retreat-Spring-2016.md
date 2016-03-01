@@ -4,7 +4,7 @@
 * Missing functionality:
   * How to create a complete PRIDE submission with OpenMS (using complete `mzIdentML`) (issue: [#1655](https://github.com/OpenMS/OpenMS/issues/1655))
   * How to generate a complete `mzTab` with quantitative results from ProteinQuantifier (issue: [#1443](https://github.com/OpenMS/OpenMS/issues/1443))
-  * new data structures for protein identification and quantification (related to the two points above: complete `mzid` and complete `mzTab`)
+  * new data structures for protein / compound identification and quantification (related to the two points above: complete `mzid` and complete `mzTab`)
   * Quantitative workflows with experimental design
 * Migration issues:
   * Evaluate how well `idXML` can be replaced with `mzid` as the main format for ID data in OpenMS (related issues: [#1671](https://github.com/OpenMS/OpenMS/issues/1671), problems: we need to support small molecules, awkward format if created by hand)
