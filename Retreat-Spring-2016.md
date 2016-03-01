@@ -7,7 +7,7 @@
   * new data structures for protein identification and quantification (related to the two points above: complete `mzid` and complete `mzTab`)
   * Quantitative workflows with experimental design
 * Migration issues:
-  * Replace `idXML` with `mzid` as the main format for ID data in OpenMS (related issues: [#1671](https://github.com/OpenMS/OpenMS/issues/1671))
+  * Evaluate how well `idXML` can be replaced with `mzid` as the main format for ID data in OpenMS (related issues: [#1671](https://github.com/OpenMS/OpenMS/issues/1671), problems: we need to support small molecules, awkward format if created by hand)
   * Migrate OpenMS to C++11/14/17 (issue: [#980](https://github.com/OpenMS/OpenMS/issues/980))
   * Migrate OpenMS to Qt5
   * Move to SeqAn 2.1 (issue: [#1313](https://github.com/OpenMS/OpenMS/issues/1313); see also [#1824](https://github.com/OpenMS/OpenMS/issues/1824))
