@@ -32,9 +32,9 @@
 We propose a relatively fixed schedule of discussion and coding sessions. The details will be filled in as we go along based on above list.
 In general we propose:
 * Breakfast
-* Work 9-12
-* Lunch break 12-14
-* Afternoon session 14-18:30
+* 09:00-12:00 : Work session
+* 12:00-14:00 : Lunch break
+* 13:00-18:30 : Afternoon session 
 * Evening: Social time, drinking, leisure coding, etc. (no commits > 0.5 promille)
 
 # Day 1: Saturday 03/12/2016
