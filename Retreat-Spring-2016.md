@@ -40,17 +40,21 @@ In general we propose:
 ## Day 1: Saturday 03/12/2016 (kitchen helper: Xiao and Julianus)
 * Morning
   * Discussion of all topics and formation of work groups (can be proposed beforehand) 
-  * WG 1: peptide indexer and requirements for SeqAn (Reinert, ??)
-  * WG 2: 
+  * WG: peptide indexer and requirements for SeqAn (Reinert, ??)
+  * WG: protein inference plans 
+  * WG homepage
+  * Kernel redesign
 * Afternoon
-  *
+  * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
 
 ## Day 2: Sunday 04/12/2016 (kitchen helper: Sandro and Chris)
 * Morning
   * Discussion of all topics and formation of work groups. 
-  * WG 3: Phoning home (Reinert, Kohlbacher, Sachsenberg..)
+  * WG: Phoning home (Reinert, Kohlbacher, Sachsenberg..)
+  * 
 * Afternoon
+  * Discussion of afternoon plans (30 minutes)
   *
   * 18:00 Wrap up for the day
 
@@ -59,6 +63,7 @@ In general we propose:
   * Discussion of all topics and formation of work groups. 
   * 
 * Afternoon
+  * Discussion of afternoon plans (30 minutes)
   *
   * 18:00 Wrap up for the day
 
@@ -67,7 +72,7 @@ In general we propose:
   * Discussion of all topics and formation of work groups. 
   * 
 * Afternoon
-  *
+  * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
 
 ## Day 5: Wednesday 07/12/2016 (DEPENDING ON WEATHER THIS MIGHT BE THE OUTING DAY)  (kitchen helper: Eugen and Mathias)
@@ -76,6 +81,7 @@ In general we propose:
   * Discussion of all topics and formation of work groups. 
   * 
 * Afternoon
+  * Discussion of afternoon plans (30 minutes)
   *
   * 18:00 Wrap up for the day
 
@@ -84,6 +90,7 @@ In general we propose:
   * Discussion of all topics and formation of work groups. 
   * 
 * Afternoon
+  * Discussion of afternoon plans (30 minutes)
   *
   * 18:00 Wrap up for the day
 
