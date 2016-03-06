@@ -35,7 +35,7 @@ In general we propose:
 * Work 9-12
 * Lunch break 12-14
 * Afternoon session 14-18:30
-* Evening: Social time, drinking, leisure coding, etc.
+* Evening: Social time, drinking, leisure coding, etc. (no commits > 0.5 promille)
 
 # Day 1: Saturday 03/12/2016
 * Morning (9-12)
