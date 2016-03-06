@@ -95,8 +95,4 @@ In general we propose:
   * 18:00 Wrap up for the day
 
 ## Day 7: Friday 09/12/2016 (kitchen helper: Lars and Shao)
-* Morning
-  * Discussion of all topics and formation of work groups. 
-  * Wrap up
-* Afternoon
-  * travel
+* breakfast and vacate premises
