@@ -29,3 +29,14 @@
   * Migation from sourceforge - what to do with information in https://sourceforge.net/p/open-ms/wiki/Home/
 
 ## Schedule:
+We propose a relatively fixed schedule of discussion and coding sessions. The details will be filled in as we go along based on above list.
+In general we propose:
+* Breakfast
+* Work 9-12
+* Lunch break 12-14
+* Afternoon session 14-18:30
+* Evening: Social time, drinking, leisure coding, etc.
+
+# Day 1: Saturday 03/12/2016
+* Morning (9-12)
+* Afternoon (2pm- 
