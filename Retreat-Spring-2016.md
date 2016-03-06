@@ -32,15 +32,16 @@
 We propose a relatively fixed schedule of discussion and coding sessions. The details will be filled in as we go along based on above list.
 In general we propose:
 * Breakfast
-* 09:00-12:00 : Work session
+* 09:00-12:00 : Work session (except for 2 people for the kitchen team helping from 11 on)
 * 12:00-14:00 : Lunch break
 * 13:00-18:30 : Afternoon session 
-* Evening: Social time, drinking, leisure coding, etc. (no commits > 0.5 promille)
+* Evening: Social time, drinking, leisure coding, etc. (no commits > 1.0 promille)
 
 ## Day 1: Saturday 03/12/2016
 * Morning
-  * Discussion of all topics and formation of work groups. 
-  * 
+  * Discussion of all topics and formation of work groups (can be proposed beforehand) 
+  * WG 1: peptide indexer and requirements for SeqAn (Reinert, ??)
+  * WG 2: 
 * Afternoon
   *
   * 18:00 Wrap up for the day
@@ -48,7 +49,7 @@ In general we propose:
 ## Day 2: Sunday 04/12/2016
 * Morning
   * Discussion of all topics and formation of work groups. 
-  * 
+  * WG 3: Phoning home (Reinert, Kohlbacher, Sachsenberg..)
 * Afternoon
   *
   * 18:00 Wrap up for the day
@@ -61,7 +62,7 @@ In general we propose:
   *
   * 18:00 Wrap up for the day
 
-## Day 4: Tuesday 06/12/2016
+## Day 4: Tuesday 06/12/2016 (DEPENDING ON WEATHER THIS MIGHT BE THE OUTING DAY)
 * Morning
   * Discussion of all topics and formation of work groups. 
   * 
@@ -69,7 +70,8 @@ In general we propose:
   *
   * 18:00 Wrap up for the day
 
-## Day 5: Wednesday 07/12/2016
+## Day 5: Wednesday 07/12/2016 (DEPENDING ON WEATHER THIS MIGHT BE THE OUTING DAY)
+
 * Morning
   * Discussion of all topics and formation of work groups. 
   * 
@@ -91,4 +93,3 @@ In general we propose:
   * Wrap up
 * Afternoon
   * travel
-
