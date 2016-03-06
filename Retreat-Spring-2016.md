@@ -37,7 +37,7 @@ In general we propose:
 * 13:00-18:30 : Afternoon session 
 * Evening: Social time, drinking, leisure coding, etc. (no commits > 1.0 promille)
 
-## Day 1: Saturday 03/12/2016
+## Day 1: Saturday 03/12/2016 (kitchen helper: Xiao and Julianus)
 * Morning
   * Discussion of all topics and formation of work groups (can be proposed beforehand) 
   * WG 1: peptide indexer and requirements for SeqAn (Reinert, ??)
@@ -46,7 +46,7 @@ In general we propose:
   *
   * 18:00 Wrap up for the day
 
-## Day 2: Sunday 04/12/2016
+## Day 2: Sunday 04/12/2016 (kitchen helper: Sandro and Chris)
 * Morning
   * Discussion of all topics and formation of work groups. 
   * WG 3: Phoning home (Reinert, Kohlbacher, Sachsenberg..)
@@ -54,7 +54,7 @@ In general we propose:
   *
   * 18:00 Wrap up for the day
 
-## Day 3: Monday 05/12/2016
+## Day 3: Monday 05/12/2016 (kitchen helper: Marc and Fabian)
 * Morning
   * Discussion of all topics and formation of work groups. 
   * 
@@ -62,7 +62,7 @@ In general we propose:
   *
   * 18:00 Wrap up for the day
 
-## Day 4: Tuesday 06/12/2016 (DEPENDING ON WEATHER THIS MIGHT BE THE OUTING DAY)
+## Day 4: Tuesday 06/12/2016 (DEPENDING ON WEATHER THIS MIGHT BE THE OUTING DAY) (kitchen helper: Hendrik and Isabelle)
 * Morning
   * Discussion of all topics and formation of work groups. 
   * 
@@ -70,7 +70,7 @@ In general we propose:
   *
   * 18:00 Wrap up for the day
 
-## Day 5: Wednesday 07/12/2016 (DEPENDING ON WEATHER THIS MIGHT BE THE OUTING DAY)
+## Day 5: Wednesday 07/12/2016 (DEPENDING ON WEATHER THIS MIGHT BE THE OUTING DAY)  (kitchen helper: Eugen and Mathias)
 
 * Morning
   * Discussion of all topics and formation of work groups. 
@@ -79,7 +79,7 @@ In general we propose:
   *
   * 18:00 Wrap up for the day
 
-## Day 6: Thursday 08/12/2016
+## Day 6: Thursday 08/12/2016 (kitchen helper: Yasset and Petra)
 * Morning
   * Discussion of all topics and formation of work groups. 
   * 
@@ -87,7 +87,7 @@ In general we propose:
   *
   * 18:00 Wrap up for the day
 
-## Day 7: Friday 09/12/2016
+## Day 7: Friday 09/12/2016 (kitchen helper: Lars and Shao)
 * Morning
   * Discussion of all topics and formation of work groups. 
   * Wrap up
