@@ -28,7 +28,7 @@
   * Combining identifications from different search engines (issue: [#1823](https://github.com/OpenMS/OpenMS/issues/1823))
   * Migation from sourceforge - what to do with information in https://sourceforge.net/p/open-ms/wiki/Home/
 
-## Schedule:
+# Schedule:
 We propose a relatively fixed schedule of discussion and coding sessions. The details will be filled in as we go along based on above list.
 In general we propose:
 * Breakfast
@@ -37,6 +37,8 @@ In general we propose:
 * 13:00-18:30 : Afternoon session 
 * Evening: Social time, drinking, leisure coding, etc. (no commits > 0.5 promille)
 
-# Day 1: Saturday 03/12/2016
-* Morning (9-12)
-* Afternoon (2pm- 
+## Day 1: Saturday 03/12/2016
+* Morning
+  * Discussion of all topics and formation of work groups. 
+  * 
+* Afternoon
