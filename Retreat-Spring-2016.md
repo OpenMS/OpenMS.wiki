@@ -27,3 +27,5 @@
   * new QC terms for PTXQC (Chris and Mathias)
   * Combining identifications from different search engines (issue: [#1823](https://github.com/OpenMS/OpenMS/issues/1823))
   * Migation from sourceforge - what to do with information in https://sourceforge.net/p/open-ms/wiki/Home/
+
+## Schedule:
