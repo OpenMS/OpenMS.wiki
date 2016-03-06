@@ -4,7 +4,7 @@
 * Missing functionality:
   * How to create a complete PRIDE submission with OpenMS (using complete `mzIdentML`) (issue: [#1655](https://github.com/OpenMS/OpenMS/issues/1655))
   * How to generate a complete `mzTab` with quantitative results from ProteinQuantifier (issue: [#1443](https://github.com/OpenMS/OpenMS/issues/1443))
-  * new data structures for protein / compound identification and quantification (related to the two points above: complete `mzid` and complete `mzTab`)
+  * new data structures for protein / compound identification and quantification (related to the two points above: complete `mzid` and complete `mzTab`, also see https://github.com/OpenMS/OpenMS/pull/1659 for a proposal for small molecule data we need to track)
   * Quantitative workflows with experimental design
   * Proper mass recalibration (MS1 and MS2) and estimation of calibration function
 * Migration issues:
