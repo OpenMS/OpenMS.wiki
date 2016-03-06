@@ -44,6 +44,7 @@ In general we propose:
 * Afternoon
   *
   * 18:00 Wrap up for the day
+
 ## Day 2: Sunday 04/12/2016
 * Morning
   * Discussion of all topics and formation of work groups. 
@@ -51,35 +52,40 @@ In general we propose:
 * Afternoon
   *
   * 18:00 Wrap up for the day
-## Day 2: Monday 05/12/2016
+
+## Day 3: Monday 05/12/2016
 * Morning
   * Discussion of all topics and formation of work groups. 
   * 
 * Afternoon
   *
   * 18:00 Wrap up for the day
-## Day 2: Tuesday 06/12/2016
+
+## Day 4: Tuesday 06/12/2016
 * Morning
   * Discussion of all topics and formation of work groups. 
   * 
 * Afternoon
   *
   * 18:00 Wrap up for the day
-## Day 2: Wednesday 07/12/2016
+
+## Day 5: Wednesday 07/12/2016
 * Morning
   * Discussion of all topics and formation of work groups. 
   * 
 * Afternoon
   *
   * 18:00 Wrap up for the day
-## Day 2: Thursday 08/12/2016
+
+## Day 6: Thursday 08/12/2016
 * Morning
   * Discussion of all topics and formation of work groups. 
   * 
 * Afternoon
   *
   * 18:00 Wrap up for the day
-## Day 2: Friday 09/12/2016
+
+## Day 7: Friday 09/12/2016
 * Morning
   * Discussion of all topics and formation of work groups. 
   * Wrap up
