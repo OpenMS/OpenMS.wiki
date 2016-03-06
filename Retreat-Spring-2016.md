@@ -22,6 +22,7 @@
   * Tracking of de.NBI user statistics
 * Other topics:
   * What happened to the proposed changes to the kernel discussed at the Izmir meeting (e.g. represent spectra/chromatograms as two double vectors rather than vectors of 2D points)?
+  * AASequence/ResidueDB/ModificationsDB/ResidueModification performance and thread safety issues
   * Tighter semantics integration (CV in enzymesdb style replacement for customary metadata tags, related to workflows with experimental design and #1716,#1409,#1468,...)
   * new QC terms for PTXQC (Chris and Mathias)
   * Combining identifications from different search engines (issue: [#1823](https://github.com/OpenMS/OpenMS/issues/1823))
