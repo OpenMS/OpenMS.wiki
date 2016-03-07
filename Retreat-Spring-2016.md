@@ -12,6 +12,7 @@
   * Migrate OpenMS to C++11/14/17 (issue: [#980](https://github.com/OpenMS/OpenMS/issues/980))
   * Migrate OpenMS to Qt5
   * Move to SeqAn 2.1 (issue: [#1313](https://github.com/OpenMS/OpenMS/issues/1313); see also [#1824](https://github.com/OpenMS/OpenMS/issues/1824))
+  * tool for the conversion of TOPPAS and KNIME workflows [#1865](https://github.com/OpenMS/OpenMS/issues/1865)
 * Building and testing:
   * New workflow tests? (issue: [#1827](https://github.com/OpenMS/OpenMS/issues/1827))
   * Define build matrix (e.g. compilers, platforms, when [PR, nightly, release] to run which tests [WF, coverage, packaging] etc.) for new Jenkins builds
