@@ -18,7 +18,7 @@
   * Define build matrix (e.g. compilers, platforms, when [PR, nightly, release] to run which tests [WF, coverage, packaging] etc.) for new Jenkins builds
   * Automated docker images (e.g. directly via Jenkins)?
 * Releases:
-  * Modularization of OpenMS / separate versioning of tools
+  * Modularization of OpenMS
   * Semantic versioning
   * Tracking of de.NBI user statistics
 * Other topics:
