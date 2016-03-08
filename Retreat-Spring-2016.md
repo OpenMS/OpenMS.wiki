@@ -47,7 +47,7 @@ In general we propose:
   * ?
 * Afternoon
   * Discussion of all topics and formation of work groups (can be proposed beforehand) 
-  * WG: peptide indexer and requirements for SeqAn (Reinert, ??)
+  * WG: peptide indexer and requirements for SeqAn (Reinert, Andreotti, ??)
   * WG: protein inference plans 
   * WG homepage
   * Kernel redesign
