@@ -40,13 +40,17 @@ In general we propose:
 
 ## Day 1: Saturday 03/12/2016 (kitchen helper: Xiao and Julianus)
 * Morning
+  * Who is working on what? Short talks of participants (if applicable):
+  * Xiao and Julianus: Protein inference (20 min)
+  * ?
+  * ?
+  * ?
+* Afternoon
   * Discussion of all topics and formation of work groups (can be proposed beforehand) 
   * WG: peptide indexer and requirements for SeqAn (Reinert, ??)
   * WG: protein inference plans 
   * WG homepage
   * Kernel redesign
-* Afternoon
-  * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
 
 ## Day 2: Sunday 04/12/2016 (kitchen helper: Sandro and Chris)
