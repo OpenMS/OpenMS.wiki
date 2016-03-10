@@ -43,7 +43,7 @@ In general we propose:
   * Who is working on what? Short talks of participants (if applicable):
     * Xiao and Julianus: Protein inference (20 min)
     * Petra: phosphoproteomics (10 min)
-    * ?
+    * Hendrik: proteogenomics (10 min)
     * ?
     * ?
 * Afternoon
