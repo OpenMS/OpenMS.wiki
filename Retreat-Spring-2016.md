@@ -64,16 +64,10 @@ In general we propose:
   *
   * 18:00 Wrap up for the day
 
-## Day 3: Monday 05/12/2016 (kitchen helper: Marc and Fabian)
-* Morning
-  * Discussion of all topics and formation of work groups. 
-  * 
-* Afternoon
-  * Discussion of afternoon plans (30 minutes)
-  *
-  * 18:00 Wrap up for the day
+## Day 3: Monday 05/12/2016 THIS WAS THE OUTING DAY
 
-## Day 4: Tuesday 06/12/2016 (DEPENDING ON WEATHER THIS MIGHT BE THE OUTING DAY) (kitchen helper: Hendrik and Isabelle)
+
+## Day 4: Tuesday 06/12/2016
 * Morning
   * Discussion of all topics and formation of work groups. 
   * 
@@ -81,7 +75,7 @@ In general we propose:
   * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
 
-## Day 5: Wednesday 07/12/2016 (DEPENDING ON WEATHER THIS MIGHT BE THE OUTING DAY)  (kitchen helper: Eugen and Mathias)
+## Day 5: Wednesday 07/12/2016 
 
 * Morning
   * Discussion of all topics and formation of work groups. 
