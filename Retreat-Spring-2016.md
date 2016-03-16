@@ -79,11 +79,17 @@ In general we propose:
 
 * Morning
   * Discussion of all topics and formation of work groups. 
-* Results:
+* Result discussion:
   * Fixed Protein coverage computation (Lars)
   * Adapted OpenMS to use latest version of SeqAn (2.1). It worked with C++-11. (Sandro)
-  * Sketched internal data formats roadmap (Matthias)
+  * Sketched internal data formats roadmap (Matthias, made a Google doc), will start implementation
+  * Idea for ProteinIndexer was discussed, will formulate BSc thesis content (Knut)
+  * Trying to make imputation work (Tjeerd, Isabel, Wengquang)
+  * Working on MSGF+ adapter problem
+  * C++ inference work (Xiao)
+  * Extending the content of the tutorial (in Doxygen) (Petra)
   * 
+
 
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
