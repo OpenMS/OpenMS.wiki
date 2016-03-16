@@ -79,10 +79,15 @@ In general we propose:
 
 * Morning
   * Discussion of all topics and formation of work groups. 
+* Results:
+  * Fixed Protein coverage computation (Lars)
+  * Adapted OpenMS to use latest version of SeqAn (2.1). It worked with C++-11. (Sandro)
+  * Sketched internal data formats roadmap (Matthias)
   * 
+
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
-  *
+  
   * 18:00 Wrap up for the day
 
 ## Day 6: Thursday 08/12/2016 (kitchen helper: Yasset and Petra)
