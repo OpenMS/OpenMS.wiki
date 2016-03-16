@@ -75,7 +75,7 @@ In general we propose:
   * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
 
-## Day 5: Wednesday 07/12/2016 
+## Day 5: Wednesday 07/12/2016 (Isabel and Eugen)
 
 * Morning
   * Discussion of all topics and formation of work groups. 
