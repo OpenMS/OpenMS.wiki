@@ -75,7 +75,7 @@ In general we propose:
   * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
 
-## Day 5: Wednesday 07/12/2016 (Isabel and Eugen)
+## Day 5: Wednesday 07/12/2016 (Isabel and Eugen and Lars)
 
 * Morning
   * Discussion of all topics and formation of work groups. 
@@ -103,5 +103,5 @@ In general we propose:
   *
   * 18:00 Wrap up for the day
 
-## Day 7: Friday 09/12/2016 (kitchen helper: Lars and Shao)
+## Day 7: Friday 09/12/2016 
 * breakfast and vacate premises
