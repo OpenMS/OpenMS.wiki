@@ -88,12 +88,10 @@ In general we propose:
   * Working on MSGF+ adapter problem
   * C++ inference work (Xiao)
   * Extending the content of the tutorial (in Doxygen) (Petra)
-  * 
-
 
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
-  
+
   * 18:00 Wrap up for the day
 
 ## Day 6: Thursday 08/12/2016 (kitchen helper: Yasset and Petra)
