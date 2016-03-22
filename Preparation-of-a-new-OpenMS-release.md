@@ -29,7 +29,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check at least critical bugs
     1. Update the CHANGELOG file based on pull request information
-        1. ```git log | grep "pull request" -A3 ```
+        1. ```git log --pretty=format:'%aD %s %b' | grep "pull request" | sed 's/Merge pull request //g' | sed 's/from //' ``` gives a good starting point for manual editing.
     1. Update year numbers in:
         1. <OpenMS>/source/COPYRIGHT
         1. All headers and C files and License.txt
