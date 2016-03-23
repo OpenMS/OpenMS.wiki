@@ -37,11 +37,15 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Update Version Number in:
         1. CMakeLists.txt of contrib.
         1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
-          source/TEST/VersionInfo_test.C
+          
            ```
               set(OPENMS_PACKAGE_VERSION_MAJOR "2")
               set(OPENMS_PACKAGE_VERSION_MINOR "0")
               set(OPENMS_PACKAGE_VERSION_PATCH "1")
+           ```
+        1. In /src/tests/class_tests/openms/source/VersionInfo_test.cpp the method test:    
+           ```
+              START_SECTION((static VersionDetails getVersionStruct()))
            ```
         1. TOPPView and TOPPAS splash screen source/VISUAL/ICONS/. (The GIMP/PhotoShop files can be found in the 
 images SVN module.)
