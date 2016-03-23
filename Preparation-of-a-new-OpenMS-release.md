@@ -33,12 +33,11 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
     1. Update year numbers in:
         1. <OpenMS>/source/COPYRIGHT
-        1. All headers and C files and License.txt
+        1. All headers and cpp files and License.txt ```e.g. from OpenMS root: find . -name "\*.h" -o -name "*.doxygen" -o -name "\*.txt" -o -name "\*.cpp" | xargs sed -i 's/and Freie Universitaet Berlin 2002-2014/and Freie Universitaet Berlin 2002-2016/g' (see the update_header_dates.sh script in the tools folder) ```
     1. Update Version Number in:
         1. CMakeLists.txt of contrib.
         1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
           source/TEST/VersionInfo_test.C
-        1. e.g. from OpenMS root: find . -name "\*.h" -o -name "*.doxygen" -o -name "\*.txt" -o -name "\*.cpp" | xargs sed -i 's/and Freie Universitaet Berlin 2002-2014/and Freie Universitaet Berlin 2002-2015/g' (see the update_header_dates.sh script in the tools folder)
         1. TOPPView and TOPPAS splash screen source/VISUAL/ICONS/. (The GIMP/PhotoShop files can be found in the 
 images SVN module.)
         1. Cfg_Version in the NSIS windows install script
@@ -50,7 +49,7 @@ images SVN module.)
 1. Organise packaging/installers
     1. Check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools
     1. Check if prerequisites installer used by KNIME to fetch missing packages bundles the correct VC distributables
-    1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated)
+    1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated) 
     1. Make sure the binary installer/packages are build for all platforms, including KNIME
 (e.g. MyriMatch)
     1. Declare this git revision as **release candidate 1**
