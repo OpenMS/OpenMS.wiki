@@ -17,9 +17,9 @@ The release manager is responsible for the organization of an OpenMS release. In
 
 1. Preparing the release candidate
     1. Check and fix automatic tests on all platforms
-    1. Check for and fix release critical/blocker issues on github
+    1. Check for and fix release critical/blocker issues on GitHub
     1. Check and fix compile warnings in CDASH
-    1. Check and fix compile warnings/erros for the **latest** gcc/cl version (32 and 64 bit)
+    1. Check and fix compile warnings/errors for the **latest** gcc/cl version (32 and 64 bit)
     1. Check if all examples in OpenMS/doc/code_examples/ compile.
     1. Check and fix static code and style analysis 
         1. cpplint violations (can be fixed with uncrustify, check if new version of tool exists - report as issue if so)
@@ -27,7 +27,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. Check and fix checker.php script violations
         1. Check and fix pyOpenMS failed tests
         1. spelling (use spell checker script in tools)
-        1. Run coverty, communicate result and fix / check at least critical bugs
+        1. Run coverty, communicate result and fix / check, at least, critical bugs
     1. Update the CHANGELOG file based on pull request information
         1. ```git log --pretty=format:'%aD %s %b' | grep "pull request" | sed 's/Merge pull request //g' | sed 's/from //' ``` gives a good starting point for manual editing.
     1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
@@ -55,17 +55,17 @@ images SVN module.)
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
     1. Update the openms.bib file on our wordpress instance with novel publications by login in with: ssh -t YOURUSERNAME,open-ms@shell.sourceforge.net create and edit /home/project-web/open-ms/htdocs/wp-content/papercite-data/bib/openms.bib
 
-1. Organise packaging/installers
+1. Organize packaging/installers
     1. Check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools
     1. Check if prerequisites installer used by KNIME to fetch missing packages bundles the correct VC distributables
     1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated) 
-    1. Make sure the binary installer/packages are build for all platforms, including KNIME
+    1. Make sure the binary installer/packages are built for all platforms, including KNIME
 (e.g. MyriMatch)
     1. Declare this git revision as **release candidate 1**
     1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate
 1. Fix bugs and declare release candidate N until stabilization
-1. Checkout and sync master branch with current release revision. Create a git tag for the release revision (e.g. git tag Release2.0.0) of OpenMS (call git tag to see the format of previous tags) and push it to master (git push upstream Release2.0.0). (OpenMS installer are build from master). On github you should see your tag listed under "release" (right to the list of "branches")
-1. Switch to knime genericworkflownodes (https://github.com/genericworkflownodes/de.openms.knime). Checkout and sync master branch with current develop branch. Create a git tag for the release revision (e.g. git tag Release2.0.0) and push it back to the de.openms.knime genericworkflownodes (git push upstream Release2.0.0). (All OpenMS stable KNIME packages are build from this master and the OpenMS master). On github you should see your tag listed under "release" (right to the list of "branches")
+1. Checkout and sync master branch with current release revision. Create a git tag for the release revision (e.g. git tag Release2.0.0) of OpenMS (call git tag to see the format of previous tags) and push it to master (git push upstream Release2.0.0). (OpenMS installer is build from master). On github, you should see your tag listed under "release" (right to the list of "branches")
+1. Switch to knime genericworkflownodes (https://github.com/genericworkflownodes/de.openms.knime). Checkout and sync master branch with current develop branch. Create a git tag for the release revision (e.g. git tag Release2.0.0) and push it back to the de.openms.knime genericworkflownodes (git push upstream Release2.0.0). (All OpenMS stable KNIME packages are build from this master and the OpenMS master). On github, you should see your tag listed under "release" (right to the list of "branches")
 1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/) to label the build as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated.
 
 
@@ -116,7 +116,7 @@ Build the documentation that is needed for the release
 Check out a fresh working copy of OpenMS
 Build the library, and build the documentation using make doc (not doc_internal!).
 Build the PDF tutorials using make doc_tutorials.
-Make sure that the Parameter documentation was created (see TOPP documentation of a arbitrary TOPP tool).
+Make sure that the Parameter documentation was created (see TOPP documentation of an arbitrary TOPP tool).
 Make sure the include paths in the documentation are correct.
 Run the script tools/make_source_package.sh according to the help shown when executed.
 Test installation of contrib and OpenMS from release package
@@ -140,7 +140,7 @@ Configure OpenMS using
  * Rename the package to this naming schema: OpenMS-<version>-<package-nr>_<dist>-<dist-version>_<dist-arch>.<rpm/deb>
  * Profiling and memory leaks and strange behaviour
 
-First check that the executable you are calling actually is the correct one (in case you have multiple OpenMS version installed), and also that it uses the correct OpenMS library (check PATH (Win) or LD_LIBRARY_PATH (Linux)). Otherwise you might get the strangest access violations, pointing to arbitrary code.
+First, check that the executable you are calling actually is the correct one (in case you have multiple OpenMS version installed), and also that it uses the correct OpenMS library (check PATH (Win) or LD_LIBRARY_PATH (Linux)). Otherwise, you might get the strangest access violations, pointing to arbitrary code.
 
 <a name="release_mac_package"></a>
 ### How are the binary release packages for Mac OS X created?
