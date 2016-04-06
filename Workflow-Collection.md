@@ -36,7 +36,7 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     Workflow for the analysis of label free data.
 
-*  [Leu3 labelled quantification, Thermo LTQ Orbitrap XL (profile mode), 21/09/2015](https://gist.github.com/lars20070/040478d88904ffe895ba)
+*  [Leu3 labelled quantification, Thermo LTQ Orbitrap XL (profile mode), 6/04/2016](https://gist.github.com/lars20070/d42a41740d98020c4d2ef0f8dde943f5)
 
     Workflow for the analysis of Leucine D3 labelled data, Unimod #262 [1]. For species which are Lysine and Argine autoptroph but Leucine auxotroph, such as yeast.
 
