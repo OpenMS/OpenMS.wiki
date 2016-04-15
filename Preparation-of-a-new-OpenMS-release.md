@@ -169,7 +169,7 @@ cmake -DPACKAGE_TYPE=dmg .
 A source package contains:
 * The full contrib sources from our Git subrepo https://github.com/OpenMS/contrib.
 * The OpenMS source code of the release/master branch.
-* And a fully built documentation with tutorials and class descriptions.
+* And a fully built documentation (`make doc && make doc_tutorials`) with tutorials and class descriptions.
 
 The tarball should be called OpenMS-$VER-sources.tar.gz and contain an OpenMS-$VER folder.
 Inside that folder you have the usual structure of the Git repository plus a "contrib" subfolder. Documentation should be copied into the already existent "doc" folder. A script for doing this automatically (on Mac or Linux) is provided in the tools folder (make_source_package.sh). Look inside for the few command line options.
