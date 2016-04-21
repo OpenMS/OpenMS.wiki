@@ -28,12 +28,10 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. Check and fix pyOpenMS failed tests
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check, at least, critical bugs
-    1. Update the CHANGELOG file based on pull request information
-        1. ```git log --pretty=format:'%aD %s %b' | grep "pull request" | sed 's/Merge pull request //g' | sed 's/from //' ``` gives a good starting point for manual editing.
     1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
     1. Update year numbers in:
         1. <OpenMS>/source/COPYRIGHT
-        1. All headers and cpp files and License.txt ```e.g. from OpenMS root: find . -name "\*.h" -o -name "*.doxygen" -o -name "\*.txt" -o -name "\*.cpp" | xargs sed -i 's/and Freie Universitaet Berlin 2002-2014/and Freie Universitaet Berlin 2002-2016/g' (see the update_header_dates.sh script in the tools folder) ```
+        1. All headers and cpp files and License.txt (see the update_header_dates.sh script in the tools folder) ```
     1. Update Version Number in:
         1. CMakeLists.txt of contrib.
         1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
