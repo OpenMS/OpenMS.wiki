@@ -72,7 +72,7 @@ images SVN module.)
     1. Go to the OpenMS' sourceforge site & log in
     1. Create a new folder for the release, e.g., OpenMS-1.0 and upload files to this folder
     1. Copy the HTML documentation and PDF tutorials of the release to your own FTP server (e.g.,  http://ftp.mi.fu-berlin.de/OpenMS/doc-1.0-official).
-    1. Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation
+    1. Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation (also update the softlink http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/index.html on the ftp server at FU-Berlin; used in the KNIME help for nodes)
     1. Update the website (news, changelog, XML schema files, links for docu and download)
     1. Send a mail notification to the announcements mailing list and the general mailing list
 
