@@ -3,7 +3,7 @@
 <a name="this_is_topp"></a>
 ###The OpenMS proteomics pipeline (TOPP)
 
-Any tool that is written with the OpenMS library can easily be made into a TOPP tool by simply using the OpenMS command line parser which is able to parse ParamXML, a powerful XML based description of the tool. Hence most analysis algorithms in OpenMS are available as a stand-alone tool which can be called on the command line or integrated into workflow engines via the CTD mechanism. A current list of TOPP tools can be found here.
+Any tool that is written with the OpenMS library can easily be made into a TOPP tool by simply using the OpenMS command line parser which is able to parse ParamXML, a powerful XML based description of the tool. Hence most analysis algorithms in OpenMS are available as a stand-alone tool which can be called on the command line or integrated into workflow engines via the CTD mechanism. A current list of TOPP tools can be found [in the documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/index.html).
 
 <a name="add_tool"></a>
 ### What do I have to do to add a new TOPP tool?
