@@ -1,7 +1,13 @@
-## TOPP/UTILS
+## What is TOPP/UTILS?
+
+<a name="this_is_topp"></a>
+###The OpenMS proteomics pipeline (TOPP)
+
+Any tool that is written with the OpenMS library can easily be made into a TOPP tool by simply using the OpenMS command line parser which is able to parse ParamXML, a powerful XML based description of the tool. Hence most analysis algorithms in OpenMS are available as a stand-alone tool which can be called on the command line or integrated into workflow engines via the CTD mechanism. A current list of TOPP tools can be found here.
 
 <a name="add_tool"></a>
 ### What do I have to do to add a new TOPP tool?
+The recommended way is to inherit from the class TOPPBase as in existing TOPP tools (sources available in /src/topp/). This will add command line parsing functionality to your tool as described in the TOPP section of this page.
 
  * Add the code to `src/topp/` and register it in `src/topp/executables.cmake`
  * Add your tool (with the correct category) to `getTOPPToolList()` in `src/openms/source/APPLICATIONS/ToolHandler.cpp` This creates a doxygen page with the `–help` output of the tool (using `TOPPDocumenter`). This page must be included at the end of the doxygen documentation of your tool (see other tools for an example).
@@ -61,3 +67,8 @@ Insert the following line:
 Put both files in OpenMS/source/APPLICATIONS/TOPP/ (you should find some similar files for other TOPP tools already present).
 Re-run cmake and re-link your TOPP tool.
 Voila. You should have an iconized TOPP tool.
+
+<a name="add_external"></a>
+### Develop your Tool in an external project using OpenMS
+
+If you want to include the OpenMS library in one of your projects, we recommend to have a look at a small emulated external project in our repository. We strongly suggest to use CMake for building your project together with OpenMS so that you can make use of the macros and environment information generated during the build of the OpenMS library.
