@@ -73,3 +73,33 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 * [triple dimethyl labelled quantification, Thermo Q Exactive, 15/11/2015](https://gist.github.com/lars20070/99a71a76d135b9aaa681)
 
     Workflow for the analysis of triple dimethyl laballed data, +28 Da, +32Da and +36 Da.
+
+
+### From old OpenMS.de website
+please see the gist comments for further description from the old website
+
+* [SILACquantitationOrbiXL_MascotIdentification.toppas](https://gist.github.com/mwalzer/28f9136a4828b8547f9a3dcb5f3b53e1)
+
+* [SILACquantitationOrbiXL_TPPidentification.toppas](https://gist.github.com/mwalzer/f470b1b4b895307c0407b4f765b47783)
+
+* [SILACquantitationOrbiXL_TPPidentification_plusLightOnlyHeavyOnly.toppas](https://gist.github.com/mwalzer/d363f51127551a1b35838bbe93a6b1c6)
+
+* [label-free_JPR_1.10.toppas](https://gist.github.com/mwalzer/08ed94363220ade93e6fc286cfe2af96)
+
+* [Ecoli_Identification.toppas](https://gist.github.com/mwalzer/9d19088a900a3039b0dc1664ba3d2112)
+
+* [BSA_Quantitation.toppas](https://gist.github.com/mwalzer/aa71d7eceac90c470f901d2ad4b3c355)
+
+* [MetaboliteQuantitationPipeline.toppas](https://gist.github.com/mwalzer/5f81a6f646e4ccbe5a7e92e36f81b8db)
+
+* [FFM_DNA_heteroconjugates.toppas](https://gist.github.com/mwalzer/413c73e6213b6a509d8b70b4019e56d3)
+
+* [peakpicker_tutorial.toppas](https://gist.github.com/mwalzer/a0aa4fca46e12793ca5bce4ceabe7565)
+
+* [Labelfree_Quant_and_ID_mzTab.toppas](https://gist.github.com/mwalzer/87dc96b207c1e70ecc4436a75fcb55ce)
+
+For workflows:
+ * iTRAQ_Quantation_and_ID.toppas
+ * SILACquantitationQToF.toppas
+ * SILACquantitationExQ_MascotIdentification.toppas
+please see updated workflows (:point_up: :arrow_heading_up:)
