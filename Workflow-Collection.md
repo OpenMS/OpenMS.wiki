@@ -102,4 +102,5 @@ For workflows:
  * iTRAQ_Quantation_and_ID.toppas
  * SILACquantitationQToF.toppas
  * SILACquantitationExQ_MascotIdentification.toppas
+ * Labelfree_Quant_and_ID.toppas
 please see updated workflows (:point_up: :arrow_heading_up:)
