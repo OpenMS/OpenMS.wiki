@@ -74,15 +74,8 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     Workflow for the analysis of triple dimethyl laballed data, +28 Da, +32Da and +36 Da.
 
-
-### From old OpenMS.de website
-please see the gist comments for further description from the old website
-
-* [SILACquantitationOrbiXL_MascotIdentification.toppas](https://gist.github.com/mwalzer/28f9136a4828b8547f9a3dcb5f3b53e1)
-
-* [SILACquantitationOrbiXL_TPPidentification.toppas](https://gist.github.com/mwalzer/f470b1b4b895307c0407b4f765b47783)
-
-* [SILACquantitationOrbiXL_TPPidentification_plusLightOnlyHeavyOnly.toppas](https://gist.github.com/mwalzer/d363f51127551a1b35838bbe93a6b1c6)
+### legacy workflows from old website OpenMS.de
+please see the gist comments for further descriptions
 
 * [label-free_JPR_1.10.toppas](https://gist.github.com/mwalzer/08ed94363220ade93e6fc286cfe2af96)
 
@@ -100,9 +93,4 @@ please see the gist comments for further description from the old website
 
 For workflows:
  * iTRAQ_Quantation_and_ID.toppas
- * SILACquantitationQToF.toppas
- * SILACquantitationExQ_MascotIdentification.toppas
  * Labelfree_Quant_and_ID.toppas
-
-
-please see updated workflows (:point_up: :arrow_heading_up:)
