@@ -90,7 +90,3 @@ please see the gist comments for further descriptions
 * [peakpicker_tutorial.toppas](https://gist.github.com/mwalzer/a0aa4fca46e12793ca5bce4ceabe7565)
 
 * [Labelfree_Quant_and_ID_mzTab.toppas](https://gist.github.com/mwalzer/87dc96b207c1e70ecc4436a75fcb55ce)
-
-For workflows:
- * iTRAQ_Quantation_and_ID.toppas
- * Labelfree_Quant_and_ID.toppas
