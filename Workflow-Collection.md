@@ -76,11 +76,11 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
 * [TAILS protease analysis, Thermo Q Exactive, 9/06/2016](https://gist.github.com/lars20070/a3f80737e89af02d260ddb86108531cb)
 
-    Workflow for the analysis of Terminal Amine Isotope Labeling of Substrates (TAILS) data [2].
+    Workflow for the analysis of Terminal Amine Isotope Labeling of Substrates (TAILS) data [2,3].
 
     [2] Lai, Z. W. et al. (2016). Formalin-Fixed, Paraffin-Embedded Tissues as a Robust Source for the Profiling of Native and Protease-Generated Protein Amino Termini. Molecular & Cellular Proteomics, 15(6), mcp.O115.056515–2213. http://doi.org/10.1074/mcp.O115.056515
 
-    Data available at PRIDE PXD002847 http://www.ebi.ac.uk/pride/archive/projects/PXD002847
+    [3] Data available at PRIDE PXD002847 http://www.ebi.ac.uk/pride/archive/projects/PXD002847
 
 ### legacy workflows from old website OpenMS.de
 please see the gist comments for further descriptions
