@@ -82,8 +82,10 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     [3] Data available at PRIDE PXD002847 http://www.ebi.ac.uk/pride/archive/projects/PXD002847
 
-### legacy workflows from old website OpenMS.de
-please see the gist comments for further descriptions
+
+***
+
+### legacy workflows from old website openms.de
 
 * [label-free_JPR_1.10.toppas](https://gist.github.com/mwalzer/08ed94363220ade93e6fc286cfe2af96)
 
