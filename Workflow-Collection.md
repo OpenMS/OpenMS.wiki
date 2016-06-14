@@ -50,7 +50,7 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     [2] Subbannayya, Y. et al. (2015). Identification of differentially expressed serum proteins in gastric adenocarcinoma. Journal of Proteomics, 127(Pt A), 80–88. http://doi.org/10.1016/j.jprot.2015.04.021
 
-    [3] Data available at PRIDE PXD002847 http://www.ebi.ac.uk/pride/archive/projects/PXD001265
+    [3] Data available at PRIDE [PXD001265](http://www.ebi.ac.uk/pride/archive/projects/PXD001265)
 
 * [Quality Control workflow, Thermo Orbitrap Velos, 6/11/2015](https://gist.github.com/lars20070/710934016cc4ee0c6f48)
 
@@ -84,7 +84,7 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     [4] Lai, Z. W. et al. (2016). Formalin-Fixed, Paraffin-Embedded Tissues as a Robust Source for the Profiling of Native and Protease-Generated Protein Amino Termini. Molecular & Cellular Proteomics, 15(6), mcp.O115.056515–2213. http://doi.org/10.1074/mcp.O115.056515
 
-    [5] Data available at PRIDE PXD002847 http://www.ebi.ac.uk/pride/archive/projects/PXD002847
+    [5] Data available at PRIDE [PXD002847](http://www.ebi.ac.uk/pride/archive/projects/PXD002847)
 
 
 ***
