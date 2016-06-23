@@ -2,7 +2,7 @@ The workflows require the current [developer version of OpenMS](http://ftp.mi.fu
 
 For downloading the workflows, please follow the links and press **[Download ZIP]**.
 
-### misc
+### Misc
 
 * [generates shuffled target-decoy database, 26/09/2015](https://gist.github.com/lars20070/ee494fc836dcf4a224d7)
 
@@ -92,7 +92,7 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
 ***
 
-### legacy workflows from old website openms.de
+### Legacy workflows from the old website (openms.de)
 
 * [label-free_JPR_1.10.toppas](https://gist.github.com/mwalzer/08ed94363220ade93e6fc286cfe2af96)
 
