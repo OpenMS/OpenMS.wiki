@@ -70,6 +70,10 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     Workflow for the analysis of SILAC laballed data, Arg6 and Lys6.
 
+* [SILAC Lys4/Arg6 Lys8/Arg10 labelled quantification, Thermo Q Exactive, 27/06/2015](https://gist.github.com/lars20070/bee1d5a10577b50594b55d1ea9638cbf)
+
+    Workflow for the analysis of triple SILAC laballed data, Lys4/Arg6 and Lys8/Arg10.
+
 * [double dimethyl labelled quantification, Thermo Q Exactive, 07/07/2015](https://gist.github.com/lars20070/ec8437364315aeb61a86)
 
     Workflow for the analysis of double dimethyl labelled data, +28 Da and +34 Da.
