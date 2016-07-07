@@ -2,10 +2,10 @@ Github issues are tagged and assigned to people.
 
 We triage tickets into the following categories:
 
-- defect
-- enhancement
+- [defect](https://github.com/OpenMS/OpenMS/labels/defect) A current defect / bug in OpenMS (high priority)
+- [enhancement](https://github.com/OpenMS/OpenMS/labels/enhancement) An idea to enhance the current OpenMS code (medium priority)
 - good idea for the future
-- task
+- [task](https://github.com/OpenMS/OpenMS/labels/task) A single task that can be tackled by any developer (medium priority)
 - refactoring
 
 each ticket should get one of these and they should be of the same color. In addition, defects may either get major/minor or none of these.
