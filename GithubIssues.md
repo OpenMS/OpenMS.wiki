@@ -4,7 +4,7 @@ We triage tickets into the following categories:
 
 - [defect](https://github.com/OpenMS/OpenMS/labels/defect) A current defect / bug in OpenMS (high priority)
 - [enhancement](https://github.com/OpenMS/OpenMS/labels/enhancement) An idea to enhance the current OpenMS code (medium priority)
-- good idea for the future
+- [good idea for the future](https://github.com/OpenMS/OpenMS/labels/Good%20Ideas%20for%20upcoming%20releases) Ideas and algorithms that could be added to OpenMS (usually larger work tasks, low to medium priority)
 - [task](https://github.com/OpenMS/OpenMS/labels/task) A single task that can be tackled by any developer (medium priority)
 - refactoring
 
