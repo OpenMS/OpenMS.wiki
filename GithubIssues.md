@@ -2,10 +2,6 @@ Github issues are tagged and assigned to people.
 
 We triage tickets into the following categories:
 
-
-Maybe we should set up a wikipage where we discuss this. I suggest
-some triage for the labels:
-
 - defect
 - enhancement
 - good idea for the future
