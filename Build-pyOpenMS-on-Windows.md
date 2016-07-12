@@ -44,6 +44,8 @@ note that the configure command is from the [Windows build instructions](http://
 
 To build the contrib libs, go to the openms build folder (e.g. `C:\openms\`) where you also have the 2.0.1 sources in a folder (e.g. in `C:\openms\OpenMS-2.0.1`):
 
+- NOTE: before you do that, you have to patch `C:\openms\OpenMS-2.0.1\contrib\CMakeLists.txt` line 266 and remove the fatal error, replace it with `set(TMP_MSVC_VERSION "9")`
+
 ```
 cd C:\openms\contrib_build
 cmake -DBUILD_TYPE=LIST ..\OpenMS-2.0.1\contrib
@@ -85,3 +87,18 @@ C:\Python27\Scripts\pip.exe install nose
 C:\Python27\Scripts\pip.exe install numpy
 C:\Python27\Scripts\pip.exe install wheel
 ```
+
+### Patch the source
+
+For some reason, the `OpenMS-2.0.1-sources.tar.gz` release is broken. You have to apply the following patches
+
+- https://github.com/OpenMS/OpenMS/pull/2040 which fixes the Wm5 build system (may not be necessary after manually creating the debug and release dlls)
+- https://github.com/OpenMS/OpenMS/pull/2041 which adds a flag for incremental linking, necessary on Win 32bit with small memory
+- https://github.com/OpenMS/OpenMS/pull/2046 fixes some compile bugs where MSVS 2008 complains
+- download and copy these three files into your source folder (e.g. `C:\openms\OpenMS-2.0.1\src\pyOpenMS\pxds`:
+    - https://raw.githubusercontent.com/OpenMS/OpenMS/Release2.0.1/src/pyOpenMS/pxds/TransformationModelBSpline.pxd
+    - https://raw.githubusercontent.com/OpenMS/OpenMS/Release2.0.1/src/pyOpenMS/pxds/ConsensusMapNormalizerAlgorithmThreshold.pxd
+    - https://raw.githubusercontent.com/OpenMS/OpenMS/Release2.0.1/src/pyOpenMS/pxds/ConsensusMapNormalizerAlgorithmMedian.pxd
+
+### Build OpenMS
+
