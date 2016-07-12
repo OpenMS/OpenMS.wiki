@@ -113,3 +113,29 @@ copy src\openswathalgo\OpenSwathAlgo.lib bin\
 copy src\superhirn\SuperHirn.lib bin\
 nmake pyopenms
 ```
+
+now you need to copy some files into the pyopenms folder
+
+```
+cd pyOpenMS\build\lib.win32-2.7\pyopenms
+copy C:\openms\win32_contrib_build\lib\xerces-c_3_1.dll .
+copy C:\openms\win32_contrib_build\lib\libbz2.dll .
+
+copy C:\openms\openms_build\bin\OpenMS.dll .
+copy C:\openms\openms_build\bin\OpenSwathAlgo.dll .
+copy C:\openms\openms_build\bin\SuperHirn.dll .
+
+copy C:\qtbuild\build\lib\QtCore4.dll .
+copy C:\qtbuild\build\lib\QtNetwork4.dll .
+```
+
+and now you can re-build the wheels and eggs
+
+```
+cd ..\..\..
+setup.py build_ext
+setup.py bdist_egg
+setup.py bdist_wheel
+setup.py bdist --format=zip
+setup.py build_ext --inplace
+```
