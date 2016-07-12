@@ -40,9 +40,9 @@ Please provide files that we need to reproduce the bug (e.g. TOPP INI files, dat
 ## Developing with OpenMS
 If you would like to contribute to OpenMS, this is how to best get started: 
 
-- Familiarize yourself with our online documentation.
+- Familiarize yourself with our [online documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/index.html).
 
-- Learn how to build OpenMS (by reading the [building instructions at the online documentation](http://www.openms.de/current_doxygen/index.html)).
+- Learn how to [[build OpenMS|Building OpenMS]].
 
 - Start reading the OpenMS tutorial for developers.
 
