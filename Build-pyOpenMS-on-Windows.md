@@ -38,3 +38,40 @@ nmake install
 ```
 
 note that the configure command is from the [Windows build instructions](http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html).
+
+
+### Build contrib
+
+To build the contrib libs, go to the openms build folder (e.g. `C:\openms\`) where you also have the 2.0.1 sources in a folder (e.g. in `C:\openms\OpenMS-2.0.1`):
+
+```
+cd C:\openms\contrib_build
+cmake -DBUILD_TYPE=LIST ..\OpenMS-2.0.1\contrib
+cmake -DBUILD_TYPE=ALL ..\OpenMS-2.0.1\contrib
+copy lib\libboost_regex-mt.lib lib\libboost_regex-vc90-mt-1_52.lib
+```
+
+This will not produce the release dlls yet for all OpenMS dependencies. Some of them you have to build yourself:
+
+```
+:: create release dlls for Wildmagic
+cd src\WildMagic5\build
+cmake -DCMAKE_BUILD_TYPE=Release -G "NMake Makefiles" ..\
+nmake
+:: then copy these to ./lib (probably as below)
+copy LibCore\Wm5Core.lib ..\..\..\lib
+copy LibMathematics\Wm5Mathematics.lib ..\..\..\lib
+cd ..\..\..
+:: for libSVM 
+cd src\libsvm-3.12
+cmake -DCMAKE_BUILD_TYPE=Release -G "NMake Makefiles" 
+nmake
+copy libsvm.lib ..\..\lib
+:: do the same for BZIP2 
+cd src\bzip2-1.0.5\
+cmake -DCMAKE_BUILD_TYPE=Release -G "NMake Makefiles" 
+nmake
+copy libbz2.lib ..\..\lib
+copy libbz2.dll ..\..\lib
+copy libbz2.exp ..\..\lib
+```
