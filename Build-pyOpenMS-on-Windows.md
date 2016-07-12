@@ -25,3 +25,16 @@ Building pyOpenMS on Microsoft Windows is generally no easy task. You will first
 ```
     "C:\Program Files\Microsoft Visual Studio 9.0\VC\vcvarsall.bat"
 ```
+### Build Qt
+
+10. First we will build qt (as we cannot use the binary installer). For this, unpack the qt zip file somewhere, for example in `C:\qtbuild\src\` and then build it, this generally goes well:
+
+```
+cd C:\qtbuild\src\qt-everywhere-opensource-src-4.8.4
+mkdir C:\qtbuild\build
+configure.exe -opensource -nomake demos -nomake examples -no-script -webkit -prefix C:\qtbuild\build
+nmake
+nmake install
+```
+
+note that the configure command is from the [Windows build instructions](http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html).
