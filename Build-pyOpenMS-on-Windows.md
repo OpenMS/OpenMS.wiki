@@ -75,3 +75,13 @@ copy libbz2.lib ..\..\lib
 copy libbz2.dll ..\..\lib
 copy libbz2.exp ..\..\lib
 ```
+### Prepare Python
+Install the following
+
+```
+C:\Python27\Scripts\pip.exe install autowrap
+C:\Python27\Scripts\pip.exe install -U setuptools 
+C:\Python27\Scripts\pip.exe install nose
+C:\Python27\Scripts\pip.exe install numpy
+C:\Python27\Scripts\pip.exe install wheel
+```
