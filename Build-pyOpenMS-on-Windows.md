@@ -1,0 +1,27 @@
+Building pyOpenMS on Microsoft Windows is generally no easy task. You will first of all need MSVS 2008 to build Python 2.7 extensions (as this is the compiler used for the official Python 2.7 binary) and in general follow the [Windows build instructions](http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html). Here is a short write up of one such build:
+
+## 32 bit Windows 7 (MSVS 2008 Express)
+
+1. Open up in a web browser (this will come in handy) http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html
+
+2. Obtain the Python headers from https://www.microsoft.com/en-us/download/details.aspx?id=44266
+
+3. Download MSVS 2008 Express edition (install the C++ edition), get the ISO from one of the links, e.g. 
+  - http://stackoverflow.com/questions/17108102/download-and-install-visual-studio-2008#answer-37018436
+  - http://download.microsoft.com/download/E/8/E/E8EEB394-7F42-4963-A2D8-29559B738298/VS2008ExpressWithSP1ENUX1504728.iso
+
+4. Download cmake 
+
+5. Download 7zip 
+
+6. Install "GNU patch"
+
+7. Install Qt (use fox example 4.8.4 from http://download.qt.io/archive/qt/4.8/4.8.4/ ). While it may be tempting to use the pre-build version for MSVS 2008 (qt-win-opensource-4.8.4-vs2008.exe), these did not work and do not contain `.dll` files which are required later on. So therefore download qt-everywhere-opensource-src-4.8.4.zip and unzip it somewhere
+
+8. Download OpenMS sources (should contain contrib), (we will use 2.0.1 as our example): http://sourceforge.net/projects/open-ms/files/OpenMS/OpenMS-2.0.1/
+
+9. start the "Visual Studio 2008 Command Prompt" (thats the one you got with MSVS 2008 Express Edition) as admin, and source `vcvarsall.bat`
+
+```
+    "C:\Program Files\Microsoft Visual Studio 9.0\VC\vcvarsall.bat"
+```
