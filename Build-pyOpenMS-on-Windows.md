@@ -47,6 +47,7 @@ To build the contrib libs, go to the openms build folder (e.g. `C:\openms\`) whe
 - NOTE: before you do that, you have to patch `C:\openms\OpenMS-2.0.1\contrib\CMakeLists.txt` line 266 and remove the fatal error, replace it with `set(TMP_MSVC_VERSION "9")`
 
 ```
+mkdir C:\openms\contrib_build
 cd C:\openms\contrib_build
 cmake -DBUILD_TYPE=LIST ..\OpenMS-2.0.1\contrib
 cmake -DBUILD_TYPE=ALL ..\OpenMS-2.0.1\contrib
@@ -102,3 +103,35 @@ For some reason, the `OpenMS-2.0.1-sources.tar.gz` release is broken. You have t
 
 ### Build OpenMS
 
+To build OpenMS, go to the openms build folder (e.g. `C:\openms\`) where you also have the 2.0.1 sources in a folder (e.g. in `C:\openms\OpenMS-2.0.1`):
+
+
+```
+mkdir C:\openms\openms_build
+cd C:\openms\openms_build
+"C:\Program Files\CMake 2.8\bin\cmake.exe" -D CMAKE_PREFIX_PATH="C:\openms\contrib_build" -G "NMake Makefiles" -DQT_QMAKE_EXECUTABLE=C:\qtbuild\build\bin\qmake.exe -DCMAKE_BUILD_TYPE=Release -DPYOPENMS=On -DMT_ENABLE_OPENMP=Off ..\OpenMS-2.0.1
+```
+
+this should work and all libs / Python executables etc should be found (hopefully).
+
+then start building
+
+```
+nmake pyopenms
+:: here it will fail when copying OpenSwathAlgo.dll after linking, with "Error copying file". No problem, just restart
+nmake pyopenms
+:: here it will fail when copying OpenMS.dll after linking, just restart
+:: you can also look at the link command and check that all is well (the right libs are selected, just delete bin/OpenMS.dll and rerun with VERBOSE=1)
+nmake pyopenms
+:: here it will fail when copying SuperHirn.dll after linking
+```
+In the second step, when linking OpenMS, make sure it really links to the Release `dll`s and not the debug ones. 
+
+now you should have 3 dlls in `./bin`: `OpenSwathAlgo.dll OpenMS.dll SuperHirn.dll` and we can go on and really build pyopenms:
+
+```
+copy src\openms\OpenMS.lib bin\
+copy src\openswathalgo\OpenSwathAlgo.lib bin\
+copy src\superhirn\SuperHirn.lib bin\
+nmake pyopenms
+```
