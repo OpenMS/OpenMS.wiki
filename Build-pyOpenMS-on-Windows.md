@@ -74,17 +74,10 @@ For some reason, the `OpenMS-2.0.1-sources.tar.gz` release is broken. You have t
 - https://github.com/OpenMS/OpenMS/pull/2040 which fixes the Wm5 build system (may not be necessary after manually creating the debug and release dlls)
 - https://github.com/OpenMS/OpenMS/pull/2041 which adds a flag for incremental linking, necessary on Win 32bit with small memory
 - https://github.com/OpenMS/OpenMS/pull/2046 fixes some compile bugs where MSVS 2008 complains
-- download and copy these three files into your source folder (e.g. `C:\openms\OpenMS-2.0.1\src\pyOpenMS\pxds`:
-    - https://raw.githubusercontent.com/OpenMS/OpenMS/Release2.0.1/src/pyOpenMS/pxds/TransformationModelBSpline.pxd
-    - https://raw.githubusercontent.com/OpenMS/OpenMS/Release2.0.1/src/pyOpenMS/pxds/ConsensusMapNormalizerAlgorithmThreshold.pxd
-    - https://raw.githubusercontent.com/OpenMS/OpenMS/Release2.0.1/src/pyOpenMS/pxds/ConsensusMapNormalizerAlgorithmMedian.pxd
-
-- patch CMakeLists.txt and set version to 2.0.1 (line 101)
 
 ### Build OpenMS
 
 To build OpenMS, go to the openms build folder (e.g. `C:\openms\`) where you also have the 2.0.1 sources in a folder (e.g. in `C:\openms\OpenMS-2.0.1`):
-
 
 ```
 mkdir C:\openms\openms_build
@@ -92,7 +85,7 @@ cd C:\openms\openms_build
 "C:\Program Files\CMake 2.8\bin\cmake.exe" -D CMAKE_PREFIX_PATH="C:\openms\contrib_build" -G "NMake Makefiles" -DQT_QMAKE_EXECUTABLE=C:\qtbuild\build\bin\qmake.exe -DCMAKE_BUILD_TYPE=Release -DPYOPENMS=On -DMT_ENABLE_OPENMP=Off ..\OpenMS-2.0.1
 ```
 
-this should work and all libs / Python executables etc should be found (hopefully).
+this should work and all libs / Python executables etc should be found (hopefully). If you forgot the patches to the source above, then there may be an error regarding WildMagic.
 
 then start building
 
