@@ -125,10 +125,12 @@ setup.py build_ext --inplace
 
 ## 32 bit Windows (MSVS 2010)
 
-Get the MSVS 2010 and the redistributable binaries
+Get the MSVS 2010 (the redistributable binaries are probably not needed)
 - http://stackoverflow.com/questions/3061811/how-to-get-download-link-to-vs2010-express-for-use-in-a-download-manager
 - http://download.microsoft.com/download/1/E/5/1E5F1C0A-0D5B-426A-A603-1798B951DDAE/VS2010Express1.iso
-- https://www.microsoft.com/en-US/download/details.aspx?id=5555
+- we may need this at it installs the runtime libraries https://www.microsoft.com/en-US/download/details.aspx?id=5555 
+
+we may need `MSVCR100.DLL` for Python 3.3 / 3.4: http://stackoverflow.com/questions/30643564/py2exe-python-3-4-what-dll
 
 ### Install Python
 
