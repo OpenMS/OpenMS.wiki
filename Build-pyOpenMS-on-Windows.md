@@ -16,7 +16,7 @@ Building pyOpenMS on Microsoft Windows is generally no easy task. You will first
 
 6. Install "GNU patch"
 
-7. Install Qt (use fox example 4.8.4 from http://download.qt.io/archive/qt/4.8/4.8.4/ ). While it may be tempting to use the pre-build version for MSVS 2008 (qt-win-opensource-4.8.4-vs2008.exe), these did not work and do not contain `.dll` files which are required later on. So therefore download qt-everywhere-opensource-src-4.8.4.zip and unzip it somewhere
+7. Install Qt (use fox example 4.8.4 from http://download.qt.io/archive/qt/4.8/4.8.4/ ). While it may be tempting to use the pre-built version for MSVS 2008 (qt-win-opensource-4.8.4-vs2008.exe), these did not work and do not contain `.dll` files which are required later on. So therefore download qt-everywhere-opensource-src-4.8.4.zip and unzip it somewhere
 
 8. Download OpenMS sources https://github.com/OpenMS/OpenMS/archive/Release2.0.1.zip and https://github.com/OpenMS/contrib/archive/master.zip (do not use the sourceforge version, it is badly broken) and move to build folder. For a specific version of contrib that worked here, use https://github.com/OpenMS/contrib/archive/5e94cfab56e8c06ea2ac94bf1c4713ccf1714f3c.zip
 
@@ -32,7 +32,7 @@ Building pyOpenMS on Microsoft Windows is generally no easy task. You will first
 ```
 cd C:\qtbuild\src\qt-everywhere-opensource-src-4.8.4
 mkdir C:\qtbuild\build
-configure.exe -opensource -nomake demos -nomake examples -no-script -webkit -prefix C:\qtbuild\build
+configure.exe -opensource -nomake demos -platform= -nomake examples -no-script -webkit -prefix C:\qtbuild\build
 nmake
 nmake install
 ```
@@ -121,3 +121,11 @@ setup.py bdist_wheel
 setup.py bdist --format=zip
 setup.py build_ext --inplace
 ```
+
+
+## 32 bit Windows (MSVS 2010)
+
+
+### Install Python
+
+https://www.python.org/downloads/release/python-343/
