@@ -132,11 +132,25 @@ Get the MSVS 2010 (the redistributable binaries are probably not needed)
 
 we may need `MSVCR100.DLL` for Python 3.3 / 3.4: http://stackoverflow.com/questions/30643564/py2exe-python-3-4-what-dll
 
+### Build QT
+
+You have to be very careful here as Qt by default uses the _lower_ compiler if it finds two compilers on your system. Thus make sure you use the Visual Studio 2010 command prompt for everything. Also, do _not_ use the same sources that you already used for another install, rather extract the qt zip file to a new location and then configure with the new compiler.
+
+```
+configure.exe -opensource -nomake demos -nomake examples -no-script -webkit -platform win32-msvc2010 -prefix C:\qtbuild\build_vs2010
+nmake
+nmake install
+```
+
+Make sure during configuration that the correct compiler was selected!
+
 ### Install Python
 
-https://www.python.org/downloads/release/python-343/
+Download and install Python 3.3 and 3.4
+- https://www.python.org/downloads/release/python-343/
+- https://www.python.org/downloads/release/python-335/
 
-
+then install all the Python packages:
 ```
 :: make sure it install Cython <= 0.23
 C:\Python34\Scripts\pip.exe install autowrap
@@ -144,4 +158,35 @@ C:\Python34\Scripts\pip.exe install -U setuptools
 C:\Python34\Scripts\pip.exe install nose
 C:\Python34\Scripts\pip.exe install numpy
 C:\Python34\Scripts\pip.exe install wheel
+```
+
+### Install contrib
+
+```
+cmake -DBUILD_TYPE=ALL -G "Visual Studio 10 2010"  ..\OpenMS-2.0.1\contrib
+copy lib\libboost_regex-mt.lib lib\libboost_regex-vc100-mt-1_52.lib
+``
+note that in my run, Eigen refused to work with MSVS 2010 but since it is header-only you can simply copy the headers from another contrib (e.g. from MSVS 2008) and then it should work. 
+
+Also, you will need to copy and rename all boost math libs that have vc90 in them and change it to vc100.
+
+### Build OpenMS
+
+first, edit `src/pyOpenMS/CMakeLists.txt` and remove the fatal error on line 70.
+
+Next remove the search for `InstallRequiredSystemLibraries` and set the two dll variables to `set(MSVCP90DLL "C:/openms/dummy.txt")` and `set(MSVCR90DLL "C:/openms/dummy.txt")`
+
+Then configure and build
+```
+"C:\Program Files\CMake 2.8\bin\cmake.exe" -DCMAKE_PREFIX_PATH="C:\openms\win32_msvc2010_contrib1" -G "NMake Makefiles" -DQT_QMAKE_EXECUTABLE=C:\qtbuild\build_vs2010\bin\qmake.exe -DPYTHON_EXECUTABLE:FILEPATH=C:\Python34\python.exe -DCMAKE_BUILD_TYPE=Release -DPYOPENMS=On -DMT_ENABLE_OPENMP=Off ..\src_2.0.1\OpenMS-Release2.0.1
+:: repeat until pyopenms is built
+nmake pyopenms
+```
+
+Then copy the right dlls and re-build
+```
+copy C:\Windows\System32\msvcp100.dll pyOpenMS\build\lib.win32-3.4\pyopenms
+copy C:\Windows\System32\msvcr100.dll pyOpenMS\build\lib.win32-3.4\pyopenms
+del pyOpenMS\build\lib.win32-3.4\pyopenms\dummy.txt
+cd pyOpeMS
 ```
