@@ -18,7 +18,7 @@ Building pyOpenMS on Microsoft Windows is generally no easy task. You will first
 
 7. Install Qt (use fox example 4.8.4 from http://download.qt.io/archive/qt/4.8/4.8.4/ ). While it may be tempting to use the pre-build version for MSVS 2008 (qt-win-opensource-4.8.4-vs2008.exe), these did not work and do not contain `.dll` files which are required later on. So therefore download qt-everywhere-opensource-src-4.8.4.zip and unzip it somewhere
 
-8. Download OpenMS sources (should contain contrib), (we will use 2.0.1 as our example): http://sourceforge.net/projects/open-ms/files/OpenMS/OpenMS-2.0.1/
+8. Download OpenMS sources https://github.com/OpenMS/OpenMS/archive/Release2.0.1.zip and https://github.com/OpenMS/contrib/archive/master.zip (do not use the sourceforge version, it is badly broken) and move to build folder
 
 9. start the "Visual Studio 2008 Command Prompt" (thats the one you got with MSVS 2008 Express Edition) as admin, and source `vcvarsall.bat`
 
