@@ -160,6 +160,8 @@ C:\Python34\Scripts\pip.exe install numpy
 C:\Python34\Scripts\pip.exe install wheel
 ```
 
+for Python 3.3., first get pip: http://stackoverflow.com/questions/4750806/how-do-i-install-pip-on-windows by downloading and installing get-pip.py https://bootstrap.pypa.io/get-pip.py
+
 ### Install contrib
 
 ```
@@ -182,6 +184,15 @@ Then configure and build
 :: repeat until pyopenms is built
 nmake pyopenms
 ```
+
+You will still be missing the libs:
+```
+copy src\openms\OpenMS.lib bin\
+copy src\openswathalgo\OpenSwathAlgo.lib bin\
+copy src\superhirn\SuperHirn.lib bin\
+nmake pyopenms
+```
+
 
 Then copy the right dlls and re-build
 ```
