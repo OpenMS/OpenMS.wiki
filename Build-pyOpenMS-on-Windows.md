@@ -108,25 +108,13 @@ copy src\superhirn\SuperHirn.lib bin\
 nmake pyopenms
 ```
 
-now you need to copy some files into the pyopenms folder which will allow you to perform the final build:
+now you can perform the final build of the wheels and eggs
 
 ```
-cd pyOpenMS\build\lib.win32-2.7\pyopenms
-copy C:\openms\win32_contrib_build\lib\xerces-c_3_1.dll .
-copy C:\openms\win32_contrib_build\lib\libbz2.dll .
-
-copy C:\openms\openms_build\bin\OpenMS.dll .
-copy C:\openms\openms_build\bin\OpenSwathAlgo.dll .
-copy C:\openms\openms_build\bin\SuperHirn.dll .
-
-copy C:\qtbuild\build\lib\QtCore4.dll .
-copy C:\qtbuild\build\lib\QtNetwork4.dll .
-```
-
-and now you can re-build the wheels and eggs
-
-```
-cd ..\..\..
+cd pyOpenMS
+:: potentially save some space
+del pyopenms\QtGui4.dll
+del pyopenms\QtSql4.dll
 setup.py build_ext
 setup.py bdist_egg
 setup.py bdist_wheel
