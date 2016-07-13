@@ -79,6 +79,8 @@ For some reason, the `OpenMS-2.0.1-sources.tar.gz` release is broken. You have t
     - https://raw.githubusercontent.com/OpenMS/OpenMS/Release2.0.1/src/pyOpenMS/pxds/ConsensusMapNormalizerAlgorithmThreshold.pxd
     - https://raw.githubusercontent.com/OpenMS/OpenMS/Release2.0.1/src/pyOpenMS/pxds/ConsensusMapNormalizerAlgorithmMedian.pxd
 
+- patch CMakeLists.txt and set version to 2.0.1 (line 101)
+
 ### Build OpenMS
 
 To build OpenMS, go to the openms build folder (e.g. `C:\openms\`) where you also have the 2.0.1 sources in a folder (e.g. in `C:\openms\OpenMS-2.0.1`):
