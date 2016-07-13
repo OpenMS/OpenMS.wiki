@@ -167,7 +167,8 @@ for Python 3.3., first get pip: http://stackoverflow.com/questions/4750806/how-d
 ```
 cmake -DBUILD_TYPE=ALL -G "Visual Studio 10 2010"  ..\OpenMS-2.0.1\contrib
 copy lib\libboost_regex-mt.lib lib\libboost_regex-vc100-mt-1_52.lib
-``
+```
+
 note that in my run, Eigen refused to work with MSVS 2010 but since it is header-only you can simply copy the headers from another contrib (e.g. from MSVS 2008) and then it should work. 
 
 Also, you will need to copy and rename all boost math libs that have vc90 in them and change it to vc100.
