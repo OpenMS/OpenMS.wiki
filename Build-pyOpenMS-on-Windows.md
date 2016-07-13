@@ -125,7 +125,21 @@ setup.py build_ext --inplace
 
 ## 32 bit Windows (MSVS 2010)
 
+Get the MSVS 2010 and the redistributable binaries
+- http://stackoverflow.com/questions/3061811/how-to-get-download-link-to-vs2010-express-for-use-in-a-download-manager
+- http://download.microsoft.com/download/1/E/5/1E5F1C0A-0D5B-426A-A603-1798B951DDAE/VS2010Express1.iso
+- https://www.microsoft.com/en-US/download/details.aspx?id=5555
 
 ### Install Python
 
 https://www.python.org/downloads/release/python-343/
+
+
+```
+:: make sure it install Cython <= 0.23
+C:\Python34\Scripts\pip.exe install autowrap
+C:\Python34\Scripts\pip.exe install -U setuptools 
+C:\Python34\Scripts\pip.exe install nose
+C:\Python34\Scripts\pip.exe install numpy
+C:\Python34\Scripts\pip.exe install wheel
+```
