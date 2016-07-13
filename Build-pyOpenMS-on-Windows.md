@@ -200,5 +200,19 @@ Then copy the right dlls and re-build
 copy C:\Windows\System32\msvcp100.dll pyOpenMS\build\lib.win32-3.4\pyopenms
 copy C:\Windows\System32\msvcr100.dll pyOpenMS\build\lib.win32-3.4\pyopenms
 del pyOpenMS\build\lib.win32-3.4\pyopenms\dummy.txt
-cd pyOpeMS
+```
+
+
+now you can perform the final build of the wheels and eggs
+
+```
+cd pyOpenMS
+:: potentially save some space
+del pyopenms\QtGui4.dll
+del pyopenms\QtSql4.dll
+setup.py build_ext
+setup.py bdist_egg
+setup.py bdist_wheel
+setup.py bdist --format=zip
+setup.py build_ext --inplace
 ```
