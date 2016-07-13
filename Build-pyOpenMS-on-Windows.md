@@ -102,6 +102,9 @@ nmake pyopenms
 In the second step, when linking OpenMS, make sure it really links to the Release `dll`s and not the debug ones. Specifically, there should be no warning regarding wrong runtime libraries. We can go on and really build pyopenms:
 
 ```
+copy src\openms\OpenMS.lib bin\
+copy src\openswathalgo\OpenSwathAlgo.lib bin\
+copy src\superhirn\SuperHirn.lib bin\
 nmake pyopenms
 ```
 
