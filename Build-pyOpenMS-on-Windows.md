@@ -74,7 +74,7 @@ For some reason, the `OpenMS-2.0.1-sources.tar.gz` release is broken. You have t
 - https://github.com/OpenMS/OpenMS/pull/2040 which fixes the Wm5 build system (may not be necessary after manually creating the debug and release dlls)
 - https://github.com/OpenMS/OpenMS/pull/2041 which adds a flag for incremental linking, necessary on Win 32bit with small memory
 - https://github.com/OpenMS/OpenMS/pull/2046 fixes some compile bugs where MSVS 2008 complains
-- https://github.com/OpenMS/OpenMS/pull/2047 patches MANIFEST.in to make smaller egg / wheel files
+- https://github.com/OpenMS/OpenMS/pull/2047 patches MANIFEST.in to make smaller egg / wheel files and to adopt the paths of dlls in the `bin` folder
 
 ### Build OpenMS
 
@@ -99,18 +99,13 @@ nmake pyopenms
 nmake pyopenms
 :: here it will fail when copying SuperHirn.dll after linking
 ```
-In the second step, when linking OpenMS, make sure it really links to the Release `dll`s and not the debug ones. 
-
-now you should have 3 dlls in `./bin`: `OpenSwathAlgo.dll OpenMS.dll SuperHirn.dll` and we can go on and really build pyopenms:
+In the second step, when linking OpenMS, make sure it really links to the Release `dll`s and not the debug ones. Specifically, there should be no warning regarding wrong runtime libraries. We can go on and really build pyopenms:
 
 ```
-copy src\openms\OpenMS.lib bin\
-copy src\openswathalgo\OpenSwathAlgo.lib bin\
-copy src\superhirn\SuperHirn.lib bin\
 nmake pyopenms
 ```
 
-now you need to copy some files into the pyopenms folder
+now you need to copy some files into the pyopenms folder which will allow you to perform the final build:
 
 ```
 cd pyOpenMS\build\lib.win32-2.7\pyopenms
