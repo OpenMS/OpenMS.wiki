@@ -218,3 +218,42 @@ setup.py bdist_wheel
 setup.py bdist --format=zip
 setup.py build_ext --inplace
 ```
+
+
+
+
+
+## 64 bit Windows 7 (MSVS 2008 Express)
+
+This is next to impossible to do with MSVS 2008 Express as this is specifically not designed to do this. One of the major caveats is that you accidentially will build 32bit files. To check what you built, use `dumpbin /headers myfile.dll` which should tell you `x64` somewhere.
+
+Install the following:
+
+1. Open up in a web browser (this will come in handy) http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html
+
+2. Obtain the Python headers from https://www.microsoft.com/en-us/download/details.aspx?id=44266
+
+3. Download MSVS and other fixes
+- get MSVS 2010 SP1 https://www.microsoft.com/de-ch/download/details.aspx?id=23691
+- get SDK 7.1 https://www.microsoft.com/en-us/download/details.aspx?id=8279
+- get fix for SDK 7.1  https://www.microsoft.com/en-us/download/details.aspx?id=4422
+
+4. get cmake / GNU / Qt / Python as above
+
+
+## 64 bit Windows 7 (MSVS 2010 Express)
+
+This does not seem as much impossible but still hard. After installing SDK 7.1 etc, you can
+
+```
+CALL "C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\SetEnv.cmd" /x64
+```
+
+which should then say that you are all set up for 64 bit builds.
+
+### Build qt
+
+### Build contrib
+```
+cmake -DBUILD_TYPE=ALL -G "Visual Studio 10 Win64" ..\contrib-master
+```
