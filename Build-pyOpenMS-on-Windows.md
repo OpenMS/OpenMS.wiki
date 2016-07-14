@@ -20,7 +20,9 @@ Building pyOpenMS on Microsoft Windows is generally no easy task. You will first
 
 8. Download OpenMS sources https://github.com/OpenMS/OpenMS/archive/Release2.0.1.zip and https://github.com/OpenMS/contrib/archive/master.zip (do not use the sourceforge version, it is badly broken) and move to build folder. For a specific version of contrib that worked here, use https://github.com/OpenMS/contrib/archive/5e94cfab56e8c06ea2ac94bf1c4713ccf1714f3c.zip
 
-9. start the "Visual Studio 2008 Command Prompt" (thats the one you got with MSVS 2008 Express Edition) as admin, and source `vcvarsall.bat`
+9. Download Python 2.7 from https://www.python.org/downloads/
+
+10. start the "Visual Studio 2008 Command Prompt" (thats the one you got with MSVS 2008 Express Edition) as admin, and source `vcvarsall.bat`
 
 ```
     "C:\Program Files\Microsoft Visual Studio 9.0\VC\vcvarsall.bat"
