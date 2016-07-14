@@ -32,7 +32,7 @@ Building pyOpenMS on Microsoft Windows is generally no easy task. You will first
 ```
 cd C:\qtbuild\src\qt-everywhere-opensource-src-4.8.4
 mkdir C:\qtbuild\build
-configure.exe -opensource -nomake demos -platform= -nomake examples -no-script -webkit -prefix C:\qtbuild\build
+configure.exe -opensource -nomake demos -nomake examples -no-script -webkit -prefix C:\qtbuild\build
 nmake
 nmake install
 ```
