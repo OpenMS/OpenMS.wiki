@@ -10,10 +10,11 @@
     * [Python 3.3 and 3.4 (MSVS 2010)](#64bit_2010)
 
 
-## Introduction
+# Introduction
 
 Building pyOpenMS on Microsoft Windows is generally no easy task. You will first of all need MSVS 2008 to build Python 2.7 extensions (as this is the compiler used for the official Python 2.7 binary) and in general follow the [Windows build instructions](http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html). Here is a short write up of one such build:
-### <a name="general_setup"></a> General setup
+
+## <a name="general_setup"></a> General setup
 
 1. Open up in a web browser (this will come in handy) http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html
 
@@ -31,7 +32,7 @@ Building pyOpenMS on Microsoft Windows is generally no easy task. You will first
 
 8. Download Python 2.7, 3.3 and 3.4 from https://www.python.org/downloads/
 
-### <a name="patch"></a> Patch the source
+## <a name="patch"></a> Patch the source
 
 For some reason, the `OpenMS-2.0.1-sources.tar.gz` release is broken. You have to apply the following patches
 
@@ -39,6 +40,8 @@ For some reason, the `OpenMS-2.0.1-sources.tar.gz` release is broken. You have t
 - https://github.com/OpenMS/OpenMS/pull/2041 which adds a flag for incremental linking, necessary on Win 32bit with small memory
 - https://github.com/OpenMS/OpenMS/pull/2046 fixes some compile bugs where MSVS 2008 complains
 - https://github.com/OpenMS/OpenMS/pull/2047 patches MANIFEST.in to make smaller egg / wheel files and to adopt the paths of dlls in the `bin` folder
+
+# 32 bit builds
 
 ## <a name="32bit_2008"></a> 32 bit Windows 7 (MSVS 2008 Express)
 
@@ -145,7 +148,7 @@ setup.py build_ext --inplace
 
 ## <a name="32bit_2010"></a> 32 bit Windows (MSVS 2010)
 
-Follow the [Python 2.7 (General setup from above)](#general_setup)
+Follow the [General setup from above](#general_setup)
 
 Get the MSVS 2010 (the redistributable binaries are probably not needed)
 - http://stackoverflow.com/questions/3061811/how-to-get-download-link-to-vs2010-express-for-use-in-a-download-manager
@@ -174,7 +177,7 @@ Download and install Python 3.3 and 3.4
 
 then install all the Python packages:
 ```
-:: make sure it install Cython <= 0.23
+:: make sure it installs Cython <= 0.23
 C:\Python34\Scripts\pip.exe install autowrap
 C:\Python34\Scripts\pip.exe install -U setuptools 
 C:\Python34\Scripts\pip.exe install nose
@@ -239,29 +242,26 @@ setup.py bdist --format=zip
 setup.py build_ext --inplace
 ```
 
+# 64 bit builds
 
 ## <a name="64bit_2008"></a> 64 bit Windows 7 (MSVS 2008 Express)
 
 This is next to impossible to do with MSVS 2008 Express as this is specifically not designed to do this. One of the major caveats is that you accidentially will build 32bit files. To check what you built, use `dumpbin /headers myfile.dll` which should tell you `x64` somewhere.
 
+Follow the [General setup from above](#general_setup)
+
 Install the following:
 
-1. Open up in a web browser (this will come in handy) http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html
-
-2. Obtain the Python headers from https://www.microsoft.com/en-us/download/details.aspx?id=44266
-
-3. Download MSVS and other fixes
+Download MSVS and other fixes
 - get MSVS 2010 SP1 https://www.microsoft.com/de-ch/download/details.aspx?id=23691
 - get SDK 7.1 https://www.microsoft.com/en-us/download/details.aspx?id=8279
 - get fix for SDK 7.1  https://www.microsoft.com/en-us/download/details.aspx?id=4422
-
-4. get cmake / GNU / Qt / Python as above
 
 if we are really unlucky, we have to do this: https://github.com/enGits/engrid/wiki/Configure-Microsoft-Visual-Studio-2008-Express-to-also-build-for-Windows-x64
 
 ## <a name="64bit_2010"></a> 64 bit Windows 7 (MSVS 2010 Express)
 
-This does not seem as much impossible but still hard. After installing SDK 7.1 etc, you can
+This is still hard, especially as Windows will always try to create 32bit builds and you have to be very careful to check that it really builds 64bit. After installing SDK 7.1 etc, you can
 
 ```
 CALL "C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\SetEnv.cmd" /x64
