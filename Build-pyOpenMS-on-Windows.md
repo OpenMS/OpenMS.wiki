@@ -169,7 +169,7 @@ nmake install
 
 Make sure during configuration that the correct compiler was selected!
 
-### Install Python
+###  <a name="pyinstall_3"></a>Install Python
 
 Download and install Python 3.3 and 3.4
 - https://www.python.org/downloads/release/python-343/
@@ -270,8 +270,48 @@ CALL "C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\SetEnv.cmd" /x64
 which should then say that you are all set up for 64 bit builds.
 
 ### Build qt
+```
+configure.exe -opensource -nomake demos -nomake examples -no-script -webkit -prefix C:\qtbuild\build_vs2010_64
+nmake
+nmake install
+```
+
+Make sure during configuration that the correct compiler was selected!
+
+###  Install Python
+Follow the [Install instructions for Python 3 as above](#pyinstall_3)
 
 ### Build contrib
 ```
-cmake -DBUILD_TYPE=ALL -G "Visual Studio 10 Win64" ..\contrib-master
+"C:\Program Files (x86)\CMake 2.8\bin\cmake.exe" -DBUILD_TYPE=ALL  -G "Visual Studio 10 Win64" ..\contrib-master
 ```
+
+### Build OpenMS
+First, edit `src/pyOpenMS/CMakeLists.txt` and remove the fatal error on line 70.
+
+Next remove the search for `InstallRequiredSystemLibraries` and set the two dll variables to `set(MSVCP90DLL "C:/openms/dummy.txt")` and `set(MSVCR90DLL "C:/openms/dummy.txt")`
+
+Then configure and build
+
+```
+"C:\Program Files (x86)\CMake 2.8\bin\cmake.exe" -D CMAKE_PREFIX_PATH="C:\openms\contrib_build_2010_64" -G "NMake Makefiles" -DQT_QMAKE_EXECUTABLE=C:\qt\qtbuild2010_x64\bin\qmake.exe -DCMAKE_BUILD_TYPE=Release -DPYOPENMS=On -DMT_ENABLE_OPENMP=Off ..\OpenMS-Release2.0.1
+nmake pyopenms
+nmake pyopenms
+nmake pyopenms
+copy src\openms\OpenMS.lib bin\
+copy src\openswathalgo\OpenSwathAlgo.lib bin\
+copy src\superhirn\SuperHirn.lib bin\
+nmake pyopenms
+```
+
+now you will have to go to the contrib lib folder and rename all `vc90` to `vc100` files and create one for regex (copy `libboost_regex-mt.lib` to `libboost_regex-vc100-mt-1_52.lib`).
+
+
+Then copy the right dlls and re-build
+```
+copy C:\Windows\SysWOW64\msvcp100.dll pyOpenMS\pyopenms
+copy C:\Windows\SysWOW64\msvcr100.dll pyOpenMS\pyopenms
+del pyOpenMS\build\lib.win32-3.4\pyopenms\dummy.txt
+nmake pyopenms
+```
+
