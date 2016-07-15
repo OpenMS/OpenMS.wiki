@@ -1,12 +1,16 @@
+* 32 Bit builds
+    * [Python 2.7 (MSVS 2008)](#32bit_2008)
+    * [Python 3.3 and 3.4 (MSVS 2010)](#32bit_2010)
 * 64 Bit builds
     * [Python 2.7 (MSVS 2008)](#64bit_2008)
     * [Python 3.3 and 3.4 (MSVS 2010)](#64bit_2010)
 
 
+## Introduction
 
 Building pyOpenMS on Microsoft Windows is generally no easy task. You will first of all need MSVS 2008 to build Python 2.7 extensions (as this is the compiler used for the official Python 2.7 binary) and in general follow the [Windows build instructions](http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html). Here is a short write up of one such build:
 
-## 32 bit Windows 7 (MSVS 2008 Express)
+## <a name="32bit_2008"></a> 32 bit Windows 7 (MSVS 2008 Express)
 
 1. Open up in a web browser (this will come in handy) http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html
 
@@ -131,7 +135,7 @@ setup.py build_ext --inplace
 ```
 
 
-## 32 bit Windows (MSVS 2010)
+## <a name="32bit_2010"></a> 32 bit Windows (MSVS 2010)
 
 Get the MSVS 2010 (the redistributable binaries are probably not needed)
 - http://stackoverflow.com/questions/3061811/how-to-get-download-link-to-vs2010-express-for-use-in-a-download-manager
