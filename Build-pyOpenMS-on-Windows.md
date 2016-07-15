@@ -1,3 +1,7 @@
+## Table of Contents 
+
+* Introduction
+    * [Setup](#general_setup)
 * 32 Bit builds
     * [Python 2.7 (MSVS 2008)](#32bit_2008)
     * [Python 3.3 and 3.4 (MSVS 2010)](#32bit_2010)
@@ -9,30 +13,43 @@
 ## Introduction
 
 Building pyOpenMS on Microsoft Windows is generally no easy task. You will first of all need MSVS 2008 to build Python 2.7 extensions (as this is the compiler used for the official Python 2.7 binary) and in general follow the [Windows build instructions](http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html). Here is a short write up of one such build:
-
-## <a name="32bit_2008"></a> 32 bit Windows 7 (MSVS 2008 Express)
+### <a name="general_setup"></a> General setup
 
 1. Open up in a web browser (this will come in handy) http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html
 
 2. Obtain the Python headers from https://www.microsoft.com/en-us/download/details.aspx?id=44266
 
-3. Download MSVS 2008 Express edition (install the C++ edition), get the ISO from one of the links, e.g. 
+3. Download cmake 
+
+4. Download 7zip 
+
+5. Install "GNU patch"
+
+6. Install Qt (use fox example 4.8.4 from http://download.qt.io/archive/qt/4.8/4.8.4/ ). While it may be tempting to use the pre-built version for MSVS 2008 (qt-win-opensource-4.8.4-vs2008.exe), these did not work and do not contain `.dll` files which are required later on. So therefore download qt-everywhere-opensource-src-4.8.4.zip and unzip it somewhere
+
+7. Download OpenMS sources https://github.com/OpenMS/OpenMS/archive/Release2.0.1.zip and https://github.com/OpenMS/contrib/archive/master.zip (do not use the sourceforge version, it is badly broken) and move to build folder. For a specific version of contrib that worked here, use https://github.com/OpenMS/contrib/archive/5e94cfab56e8c06ea2ac94bf1c4713ccf1714f3c.zip
+
+8. Download Python 2.7, 3.3 and 3.4 from https://www.python.org/downloads/
+
+### <a name="patch"></a> Patch the source
+
+For some reason, the `OpenMS-2.0.1-sources.tar.gz` release is broken. You have to apply the following patches
+
+- https://github.com/OpenMS/OpenMS/pull/2040 which fixes the Wm5 build system (may not be necessary after manually creating the debug and release dlls)
+- https://github.com/OpenMS/OpenMS/pull/2041 which adds a flag for incremental linking, necessary on Win 32bit with small memory
+- https://github.com/OpenMS/OpenMS/pull/2046 fixes some compile bugs where MSVS 2008 complains
+- https://github.com/OpenMS/OpenMS/pull/2047 patches MANIFEST.in to make smaller egg / wheel files and to adopt the paths of dlls in the `bin` folder
+
+## <a name="32bit_2008"></a> 32 bit Windows 7 (MSVS 2008 Express)
+
+
+### Setup for build
+
+1. Download MSVS 2008 Express edition (install the C++ edition), get the ISO from one of the links, e.g. 
   - http://stackoverflow.com/questions/17108102/download-and-install-visual-studio-2008#answer-37018436
   - http://download.microsoft.com/download/E/8/E/E8EEB394-7F42-4963-A2D8-29559B738298/VS2008ExpressWithSP1ENUX1504728.iso
 
-4. Download cmake 
-
-5. Download 7zip 
-
-6. Install "GNU patch"
-
-7. Install Qt (use fox example 4.8.4 from http://download.qt.io/archive/qt/4.8/4.8.4/ ). While it may be tempting to use the pre-built version for MSVS 2008 (qt-win-opensource-4.8.4-vs2008.exe), these did not work and do not contain `.dll` files which are required later on. So therefore download qt-everywhere-opensource-src-4.8.4.zip and unzip it somewhere
-
-8. Download OpenMS sources https://github.com/OpenMS/OpenMS/archive/Release2.0.1.zip and https://github.com/OpenMS/contrib/archive/master.zip (do not use the sourceforge version, it is badly broken) and move to build folder. For a specific version of contrib that worked here, use https://github.com/OpenMS/contrib/archive/5e94cfab56e8c06ea2ac94bf1c4713ccf1714f3c.zip
-
-9. Download Python 2.7 from https://www.python.org/downloads/
-
-10. start the "Visual Studio 2008 Command Prompt" (thats the one you got with MSVS 2008 Express Edition) as admin, and source `vcvarsall.bat`
+2. start the "Visual Studio 2008 Command Prompt" (thats the one you got with MSVS 2008 Express Edition) as admin, and source `vcvarsall.bat`
 
 ```
     "C:\Program Files\Microsoft Visual Studio 9.0\VC\vcvarsall.bat"
@@ -78,15 +95,6 @@ C:\Python27\Scripts\pip.exe install wheel
 C:\Python27\Scripts\pip.exe install nose
 C:\Python27\Scripts\pip.exe install numpy
 ```
-
-### Patch the source
-
-For some reason, the `OpenMS-2.0.1-sources.tar.gz` release is broken. You have to apply the following patches
-
-- https://github.com/OpenMS/OpenMS/pull/2040 which fixes the Wm5 build system (may not be necessary after manually creating the debug and release dlls)
-- https://github.com/OpenMS/OpenMS/pull/2041 which adds a flag for incremental linking, necessary on Win 32bit with small memory
-- https://github.com/OpenMS/OpenMS/pull/2046 fixes some compile bugs where MSVS 2008 complains
-- https://github.com/OpenMS/OpenMS/pull/2047 patches MANIFEST.in to make smaller egg / wheel files and to adopt the paths of dlls in the `bin` folder
 
 ### Build OpenMS
 
@@ -136,6 +144,8 @@ setup.py build_ext --inplace
 
 
 ## <a name="32bit_2010"></a> 32 bit Windows (MSVS 2010)
+
+Follow the [Python 2.7 (General setup from above)](#general_setup)
 
 Get the MSVS 2010 (the redistributable binaries are probably not needed)
 - http://stackoverflow.com/questions/3061811/how-to-get-download-link-to-vs2010-express-for-use-in-a-download-manager
