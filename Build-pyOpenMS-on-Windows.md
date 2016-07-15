@@ -64,9 +64,9 @@ Install the following
 ```
 C:\Python27\Scripts\pip.exe install autowrap
 C:\Python27\Scripts\pip.exe install -U setuptools 
+C:\Python27\Scripts\pip.exe install wheel
 C:\Python27\Scripts\pip.exe install nose
 C:\Python27\Scripts\pip.exe install numpy
-C:\Python27\Scripts\pip.exe install wheel
 ```
 
 ### Patch the source
@@ -240,6 +240,7 @@ Install the following:
 
 4. get cmake / GNU / Qt / Python as above
 
+if we are really unlucky, we have to do this: https://github.com/enGits/engrid/wiki/Configure-Microsoft-Visual-Studio-2008-Express-to-also-build-for-Windows-x64
 
 ## 64 bit Windows 7 (MSVS 2010 Express)
 
