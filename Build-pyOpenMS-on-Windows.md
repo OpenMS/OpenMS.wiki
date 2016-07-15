@@ -244,11 +244,11 @@ setup.py build_ext --inplace
 
 # 64 bit builds
 
+Follow the [General setup from above](#general_setup) and patch the sources
+
 ## <a name="64bit_2008"></a> 64 bit Windows 7 (MSVS 2008 Express)
 
 This is next to impossible to do with MSVS 2008 Express as this is specifically not designed to do this. One of the major caveats is that you accidentially will build 32bit files. To check what you built, use `dumpbin /headers myfile.dll` which should tell you `x64` somewhere.
-
-Follow the [General setup from above](#general_setup)
 
 Install the following:
 
