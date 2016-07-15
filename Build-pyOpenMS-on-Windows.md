@@ -259,6 +259,10 @@ Download MSVS and other fixes
 
 if we are really unlucky, we have to do this: https://github.com/enGits/engrid/wiki/Configure-Microsoft-Visual-Studio-2008-Express-to-also-build-for-Windows-x64
 
+Get MSVS 2010 instead (Trial version):
+- http://download.microsoft.com/download/8/1/d/81d3f35e-fa03-485b-953b-ff952e402520/VS2008ProEdition90dayTrialENUX1435622.iso
+
+
 ## <a name="64bit_2010"></a> 64 bit Windows 7 (MSVS 2010 Express)
 
 This is still hard, especially as Windows will always try to create 32bit builds and you have to be very careful to check that it really builds 64bit. After installing SDK 7.1 etc, you can
