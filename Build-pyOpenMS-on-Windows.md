@@ -324,3 +324,9 @@ del pyOpenMS\build\lib.win32-3.4\pyopenms\dummy.txt
 nmake pyopenms
 ```
 
+actually, this may be wrong: you may potentially have to use
+```
+copy C:\Windows\System32\msvcp100.dll pyOpenMS\pyopenms
+copy C:\Windows\System32\msvcr100.dll pyOpenMS\pyopenms
+```
+, see http://stackoverflow.com/questions/949959/why-do-64-bit-dlls-go-to-system32-and-32-bit-dlls-to-syswow64-on-64-bit-windows
