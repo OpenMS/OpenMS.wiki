@@ -252,16 +252,21 @@ This is next to impossible to do with MSVS 2008 Express as this is specifically 
 
 Install the following:
 
+Get MSVS 2008 Pro instead of Express (Trial version):
+- http://download.microsoft.com/download/8/1/d/81d3f35e-fa03-485b-953b-ff952e402520/VS2008ProEdition90dayTrialENUX1435622.iso
+- Get MSVS 2010 Express edition 
+
 Download MSVS and other fixes
-- get MSVS 2010 SP1 https://www.microsoft.com/de-ch/download/details.aspx?id=23691
 - get SDK 7.1 https://www.microsoft.com/en-us/download/details.aspx?id=8279
 - get fix for SDK 7.1  https://www.microsoft.com/en-us/download/details.aspx?id=4422
 
-if we are really unlucky, we have to do this: https://github.com/enGits/engrid/wiki/Configure-Microsoft-Visual-Studio-2008-Express-to-also-build-for-Windows-x64
+note that multiple sources on the internet say that using MSVS 2008 Express edition for 64 bit builds will very likely not work (see for yourself: https://github.com/enGits/engrid/wiki/Configure-Microsoft-Visual-Studio-2008-Express-to-also-build-for-Windows-x64 ).
 
-Get MSVS 2010 instead (Trial version):
-- http://download.microsoft.com/download/8/1/d/81d3f35e-fa03-485b-953b-ff952e402520/VS2008ProEdition90dayTrialENUX1435622.iso
+Now open the MSVS 2008 Pro Command line for 64 bit:
 
+- install qt
+- build contrib using the "MSVS 2008 Win64" generator
+- build OpenMS as above
 
 ## <a name="64bit_2010"></a> 64 bit Windows 7 (MSVS 2010 Express)
 
