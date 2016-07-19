@@ -330,3 +330,12 @@ copy C:\Windows\System32\msvcp100.dll pyOpenMS\pyopenms
 copy C:\Windows\System32\msvcr100.dll pyOpenMS\pyopenms
 ```
 , see http://stackoverflow.com/questions/949959/why-do-64-bit-dlls-go-to-system32-and-32-bit-dlls-to-syswow64-on-64-bit-windows
+
+
+### Run the tests
+
+To ensure that all modules were built correctly and can be imported, run
+```
+cd pyOpenMS
+C:\Python33\Scripts\nosetests.exe tests
+```
