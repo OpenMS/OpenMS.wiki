@@ -10,8 +10,6 @@
     * [Tutorial for developers](#tutorial_for_developers)
     * [Developer Documentation](#technical_docu)
     * [Development Model](#model)
-    * [Coding conventions](#coding_conventions)
-    * [Commit messages](#commit)
     * [Further developer resources (FAQ etc)](#further_dev)
 
 # <a name="about"></a> About
@@ -80,7 +78,7 @@ OpenMS follows the Gitflow development workflow which is excellently described [
 
 Some more details and tips are collected [here](OpenMS-Git-Workflow).
 
-##<a name="coding_conventions"></a> Coding Conventions
+####<a name="coding_conventions"></a> Coding Conventions
 See the manual for proper coding style: [Coding conventions](Coding-conventions)
 also see: [C++ Guide](C&%2343;&%2343;-Guide)
 
@@ -89,25 +87,26 @@ See the [manual](NewBuildUnit) for creating a new build unit (to be completed)
 We automatically test for common coding convention violations using a modified version of cpplint.
 Style testing can be enabled using CMake options. We also provide a configuration file for Uncrustify for automated style corrections (see "tools/uncrustify.cfg").
 
-##<a name="commit"></a> Commit Messages
+####<a name="commit"></a> Commit Messages
 In order to ease the creation of a CHANGELOG we use a defined format for our commit messages.
 
 See the manual for proper commit messages: [How to write commit messages](https://github.com/OpenMS/OpenMS/wiki/HowTo---Write-Commit-Messages)
 
-##<a name="further_dev"></a> Further developer resources 
-
-###<a name="tests"></a> Automated Unit Tests
+####<a name="tests"></a> Automated Unit Tests
 We perform nightly test runs on different platforms. Even if everything compiled well on your machine and all tests passed, please check if you broke another platform on the next day.
 
 Nightly tests: [CDASH](http://cdash.openms.de/index.php?project=OpenMS)
 
-### Guidelines for addition of new dependency libraries
+
+##<a name="further_dev"></a> Further developer resources 
+
+#### Guidelines for addition of new dependency libraries
 See [here](https://github.com/OpenMS/OpenMS/wiki/Developer-Guidelines-for-adding-new-dependent-libraries).
 
-### Experimental Installers
+#### Experimental Installers
 We automatically build installers for different platforms. These usually contain unstable or partially untested code - so use them at your own risk.
 
 The nightly (unstable) installers are available [here](http://ftp.mi.fu-berlin.de/OpenMS/nightly_binaries/).
 
-### Developer FAQ (formerly Internal FAQ)
+#### Developer FAQ (formerly Internal FAQ)
 The [FAQ](https://github.com/OpenMS/OpenMS/wiki/Developer-FAQ) for developers is currently expanded and might contain answers to your questions.
