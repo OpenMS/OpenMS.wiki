@@ -6,12 +6,12 @@
     * [Getting help](#contact)
     * [Reporting Bugs and Issues](#bugs)
 * [For Developers](#for_developers)
-    * [Developing](#developing)
-    * [Development Model](#model)
+    * [Overview](#developing)
+    * [Tutorial for developers](#tutorial_for_developers)
     * [Developer Documentation](#technical_docu)
+    * [Development Model](#model)
     * [Coding conventions](#coding_conventions)
     * [Commit messages](#commit)
-    * [Tutorial for developers](#tutorial_for_developers)
     * [Further developer resources (FAQ etc)](#further_dev)
 
 # <a name="about"></a> About
@@ -60,19 +60,25 @@ If you would like to contribute to OpenMS, this is how to best get started:
 
 - Learn how to [[build OpenMS|Building OpenMS]].
 
-- Start reading the OpenMS tutorial for developers.
+- Start reading the [OpenMS tutorial for developers](ftp://ftp.imp.fu-berlin.de/pub/OpenMS/develop-documentation/html/OpenMS_tutorial.html).
 
 - Any questions can be directed at the mailing list.
 
-##<a name="model"></a> Development model
-OpenMS follows the Gitflow development workflow which is excellently described [here](http://nvie.com/posts/a-successful-git-branching-model/). Additionally we encourage every developer (even if he is eligible to push directly to OpenMS) to create his own fork (e.g. @username). The GitHub people provide superb documentation on [forking](https://help.github.com/articles/fork-a-repo) and how to keep your fork [up-to-date](https://help.github.com/articles/syncing-a-fork). With your own fork you can follow the Gitflow development model directly, but instead of merging into "develop" in your own fork you can open a [pull request](https://help.github.com/articles/using-pull-requests). Before opening the pull request, please check the [checklist](Pull-Request-Checklist)
-
-Some more details and tips are collected [here](OpenMS-Git-Workflow).
+##<a name="tutorial_for_developers"></a> OpenMS tutorial for developers
+Please read the [OpenMS tutorial for developers](ftp://ftp.imp.fu-berlin.de/pub/OpenMS/develop-documentation/html/OpenMS_tutorial.html)
+which contains general information about the structure of OpenMS, the concepts
+behind it and example code.
 
 ##<a name="technical_docu"></a> Technical Documentation
 See the documentation for [HEAD (Berlin)](http://www.openms.de/current_doxygen/html/) ([doxygen log](http://ftp.mi.fu-berlin.de/OpenMS/documentation/doxygen/doxygen-error.log)).
 
 See the documentation for the latest [release branch (Berlin)](http://ftp.mi.fu-berlin.de/OpenMS/release-documentation/) ([doxygen log](http://ftp.mi.fu-berlin.de/OpenMS/release-documentation/doxygen/doxygen-error.log)).
+
+
+##<a name="model"></a> Development model
+OpenMS follows the Gitflow development workflow which is excellently described [here](http://nvie.com/posts/a-successful-git-branching-model/). Additionally we encourage every developer (even if he is eligible to push directly to OpenMS) to create his own fork (e.g. @username). The GitHub people provide superb documentation on [forking](https://help.github.com/articles/fork-a-repo) and how to keep your fork [up-to-date](https://help.github.com/articles/syncing-a-fork). With your own fork you can follow the Gitflow development model directly, but instead of merging into "develop" in your own fork you can open a [pull request](https://help.github.com/articles/using-pull-requests). Before opening the pull request, please check the [checklist](Pull-Request-Checklist)
+
+Some more details and tips are collected [here](OpenMS-Git-Workflow).
 
 ##<a name="coding_conventions"></a> Coding Conventions
 See the manual for proper coding style: [Coding conventions](Coding-conventions)
@@ -87,9 +93,6 @@ Style testing can be enabled using CMake options. We also provide a configuratio
 In order to ease the creation of a CHANGELOG we use a defined format for our commit messages.
 
 See the manual for proper commit messages: [How to write commit messages](https://github.com/OpenMS/OpenMS/wiki/HowTo---Write-Commit-Messages)
-
-##<a name="tutorial_for_developers"></a> OpenMS tutorial for developers
-Example code can be found in our [OpenMS tutorial for developers](http://www.openms.de/current_doxygen/html/OpenMS_tutorial.html).
 
 ##<a name="further_dev"></a> Further developer resources 
 
