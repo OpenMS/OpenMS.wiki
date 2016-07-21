@@ -1,4 +1,20 @@
-# About
+# Contents
+
+* [About OpenMS](#about)
+* [For Users](#for_users)
+    * [Getting started](#getting_started)
+    * [Getting help](#contact)
+    * [Reporting Bugs and Issues](#bugs)
+* [For Developers](#for_developers)
+    * [Developing](#developing)
+    * [Development Model](#model)
+    * [Developer Documentation](#technical_docu)
+    * [Coding conventions](#coding_conventions)
+    * [Commit messages](#commit)
+    * [Tutorial for developers](#tutorial_for_developers)
+    * [Further developer resources (FAQ etc)](#further_dev)
+
+# <a name="about"></a> About
 OpenMS is an open-source C++ library for mass spectrometry (MS) data management and analysis. It offers an infrastructure for the rapid development of mass spectrometry-related software. OpenMS is free software available under the three-clause BSD license. It runs under Windows, Mac OS X and Linux.
 
 OpenMS comes with a vast variety of pre-built and ready-to-use tools for proteomics and metabolomics data analysis (TOPP tools) and powerful 2D and 3D visualization (TOPPView). It supports analyses for various quantification protocols, including label-free shotgun, SILAC, iTRAQ, SRM, SWATH, …. It also provides built-in algorithms for peptide/protein identification, both de-novo and via database searching, as well as adapters to state-of-the art tools like X! Tandem,  Mascot, OMSSA and others.
@@ -9,19 +25,19 @@ With PyOpenMS, OpenMS offers Python bindings to a large part of the API to enabl
 OpenMS supports the Proteomics Standard Initiative (PSI) file formats for MS data.
 The main contributors of OpenMS are currently Eberhard-Karls Universität in Tübingen, Freie Universität Berlin and ETH Zurich.
 
-# For Users
+#<a name="for_users"></a>  For Users
 
-## Getting Started with OpenMS
+##<a name="getting_started"></a> Getting Started with OpenMS
 The current stable version of OpenMS can be downloaded from the [OpenMS download site](http://open-ms.de/downloads/).
 
 Novice users should start by reading the OpenMS documentation (especially for TOPP) available from the [OpenMS documentation site](http://www.openms.de/current_doxygen/) or in the folder doc/index.html of stable releases. Some example workflows with optimised parameter settings can be downloaded from the [repository](https://github.com/OpenMS/OpenMS/wiki/Workflow-Collection).
 
-## Getting in Contact
+##<a name="contact"></a> Getting in Contact
 For general usage problems, bug reports and questions, please contact the mailing list [open-ms-general](https://lists.sourceforge.net/lists/listinfo/open-ms-general/).
 
 If you only want to be informed of new versions of OpenMS, please subscribe to the mailing list [open-ms-announcements](https://lists.sourceforge.net/lists/listinfo/open-ms-announcements).
 
-## Reporting Bugs/Issues
+##<a name="bugs"></a> Reporting Bugs/Issues
 A list of known issues in the current OpenMS release can be found here. Please check if your OpenMS version matches the current version and if the bug has already been reported.
 
 In order to report a new bug, please use either our [GitHub issues system](https://github.com/OpenMS/OpenMS/wiki/GithubIssues) or contact us through the general OpenMS mailing list.
@@ -35,9 +51,9 @@ Please include the following information into your bug report:
 
 Please provide files that we need to reproduce the bug (e.g. TOPP INI files, data files – usually mzML) via a download link, via the mailing list or by directly contacting one of the developers.
 
-# For Developers
+#<a name="for_developers"></a> For Developers
 
-## Developing with OpenMS
+## <a name="developing"></a>Developing with OpenMS
 If you would like to contribute to OpenMS, this is how to best get started: 
 
 - Familiarize yourself with our [online documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/index.html).
@@ -48,17 +64,17 @@ If you would like to contribute to OpenMS, this is how to best get started:
 
 - Any questions can be directed at the mailing list.
 
-## Development model
+##<a name="model"></a> Development model
 OpenMS follows the Gitflow development workflow which is excellently described [here](http://nvie.com/posts/a-successful-git-branching-model/). Additionally we encourage every developer (even if he is eligible to push directly to OpenMS) to create his own fork (e.g. @username). The GitHub people provide superb documentation on [forking](https://help.github.com/articles/fork-a-repo) and how to keep your fork [up-to-date](https://help.github.com/articles/syncing-a-fork). With your own fork you can follow the Gitflow development model directly, but instead of merging into "develop" in your own fork you can open a [pull request](https://help.github.com/articles/using-pull-requests). Before opening the pull request, please check the [checklist](Pull-Request-Checklist)
 
 Some more details and tips are collected [here](OpenMS-Git-Workflow).
 
-## Technical Documentation
+##<a name="technical_docu"></a> Technical Documentation
 See the documentation for [HEAD (Berlin)](http://www.openms.de/current_doxygen/html/) ([doxygen log](http://ftp.mi.fu-berlin.de/OpenMS/documentation/doxygen/doxygen-error.log)).
 
 See the documentation for the latest [release branch (Berlin)](http://ftp.mi.fu-berlin.de/OpenMS/release-documentation/) ([doxygen log](http://ftp.mi.fu-berlin.de/OpenMS/release-documentation/doxygen/doxygen-error.log)).
 
-## Coding Conventions
+##<a name="coding_conventions"></a> Coding Conventions
 See the manual for proper coding style: [Coding conventions](Coding-conventions)
 also see: [C++ Guide](C&%2343;&%2343;-Guide)
 
@@ -67,26 +83,28 @@ See the [manual](NewBuildUnit) for creating a new build unit (to be completed)
 We automatically test for common coding convention violations using a modified version of cpplint.
 Style testing can be enabled using CMake options. We also provide a configuration file for Uncrustify for automated style corrections (see "tools/uncrustify.cfg").
 
-## Commit Messages
+##<a name="commit"></a> Commit Messages
 In order to ease the creation of a CHANGELOG we use a defined format for our commit messages.
 
 See the manual for proper commit messages: [How to write commit messages](https://github.com/OpenMS/OpenMS/wiki/HowTo---Write-Commit-Messages)
 
-## OpenMS tutorial for developers
+##<a name="tutorial_for_developers"></a> OpenMS tutorial for developers
 Example code can be found in our [OpenMS tutorial for developers](http://www.openms.de/current_doxygen/html/OpenMS_tutorial.html).
 
-## Automated Unit Tests
+##<a name="further_dev"></a> Further developer resources 
+
+###<a name="tests"></a> Automated Unit Tests
 We perform nightly test runs on different platforms. Even if everything compiled well on your machine and all tests passed, please check if you broke another platform on the next day.
 
 Nightly tests: [CDASH](http://cdash.openms.de/index.php?project=OpenMS)
 
-## Guidelines for addition of new dependency libraries
+### Guidelines for addition of new dependency libraries
 See [here](https://github.com/OpenMS/OpenMS/wiki/Developer-Guidelines-for-adding-new-dependent-libraries).
 
-## Experimental Installers
+### Experimental Installers
 We automatically build installers for different platforms. These usually contain unstable or partially untested code - so use them at your own risk.
 
 The nightly (unstable) installers are available [here](http://ftp.mi.fu-berlin.de/OpenMS/nightly_binaries/).
 
-## Developer FAQ (formerly Internal FAQ)
+### Developer FAQ (formerly Internal FAQ)
 The [FAQ](https://github.com/OpenMS/OpenMS/wiki/Developer-FAQ) for developers is currently expanded and might contain answers to your questions.
