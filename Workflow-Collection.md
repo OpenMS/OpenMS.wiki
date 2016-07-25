@@ -40,7 +40,7 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     Workflow for the analysis of Leucine D3 labelled data, Unimod #262 [1]. For species which are Lysine and Argine autoptroph but Leucine auxotroph, such as yeast.
 
-    [1] Nilse, L., Avci, D., Heisterkamp, P., Serang, O., Lemberg, M. K., & Schilling, O. (2016). Yeast membrane proteomics using leucine metabolic labelling: Bioinformatic data processing and exemplary application to the ER-intramembrane protease Ypf1. Biochimica Et Biophysica Acta, 1864(10), 1363–1371. http://doi.org/10.1016/j.bbapap.2016.07.002
+    [1] Nilse, L. et al. (2016). Yeast membrane proteomics using leucine metabolic labelling: Bioinformatic data processing and exemplary application to the ER-intramembrane protease Ypf1. Biochimica Et Biophysica Acta, 1864(10), 1363–1371. http://doi.org/10.1016/j.bbapap.2016.07.002
 
     [2] Data available at PRIDE [PXD003052](http://www.ebi.ac.uk/pride/archive/projects/PXD003052)
 
