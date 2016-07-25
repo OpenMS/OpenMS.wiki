@@ -40,17 +40,19 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     Workflow for the analysis of Leucine D3 labelled data, Unimod #262 [1]. For species which are Lysine and Argine autoptroph but Leucine auxotroph, such as yeast.
 
-    [1] J. M. Pratt et al., Mol Cell Proteomics, 2002 vol. 1 (8) pp. 579-591.
+    [1] Nilse, L., Avci, D., Heisterkamp, P., Serang, O., Lemberg, M. K., & Schilling, O. (2016). Yeast membrane proteomics using leucine metabolic labelling: Bioinformatic data processing and exemplary application to the ER-intramembrane protease Ypf1. Biochimica Et Biophysica Acta, 1864(10), 1363–1371. http://doi.org/10.1016/j.bbapap.2016.07.002
+
+    [2] Data available at PRIDE [PXD003052](http://www.ebi.ac.uk/pride/archive/projects/PXD003052)
 
 ### Thermo, Orbitrap Velos
 
 * [iTRAQ 4-plex quantification, Thermo Orbitrap Velos, 16/11/2015](https://gist.github.com/lars20070/69d0eb25861c528ab838)
 
-    Workflow for the analysis of iTRAQ 4-plex labelled data [2,3].
+    Workflow for the analysis of iTRAQ 4-plex labelled data [3,4].
 
-    [2] Subbannayya, Y. et al. (2015). Identification of differentially expressed serum proteins in gastric adenocarcinoma. Journal of Proteomics, 127(Pt A), 80–88. http://doi.org/10.1016/j.jprot.2015.04.021
+    [3] Subbannayya, Y. et al. (2015). Identification of differentially expressed serum proteins in gastric adenocarcinoma. Journal of Proteomics, 127(Pt A), 80–88. http://doi.org/10.1016/j.jprot.2015.04.021
 
-    [3] Data available at PRIDE [PXD001265](http://www.ebi.ac.uk/pride/archive/projects/PXD001265)
+    [4] Data available at PRIDE [PXD001265](http://www.ebi.ac.uk/pride/archive/projects/PXD001265)
 
 * [Quality Control workflow, Thermo Orbitrap Velos, 6/11/2015](https://gist.github.com/lars20070/710934016cc4ee0c6f48)
 
@@ -84,11 +86,11 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
 * [TAILS protease analysis (double dimethyl labelling), Thermo Q Exactive, 9/06/2016](https://gist.github.com/lars20070/a3f80737e89af02d260ddb86108531cb)
 
-    Workflow for the analysis of Terminal Amine Isotope Labeling of Substrates (TAILS) data [4,5].
+    Workflow for the analysis of Terminal Amine Isotope Labeling of Substrates (TAILS) data [5,6].
 
-    [4] Lai, Z. W. et al. (2016). Formalin-Fixed, Paraffin-Embedded Tissues as a Robust Source for the Profiling of Native and Protease-Generated Protein Amino Termini. Molecular & Cellular Proteomics, 15(6), mcp.O115.056515–2213. http://doi.org/10.1074/mcp.O115.056515
+    [5] Lai, Z. W. et al. (2016). Formalin-Fixed, Paraffin-Embedded Tissues as a Robust Source for the Profiling of Native and Protease-Generated Protein Amino Termini. Molecular & Cellular Proteomics, 15(6), mcp.O115.056515–2213. http://doi.org/10.1074/mcp.O115.056515
 
-    [5] Data available at PRIDE [PXD002847](http://www.ebi.ac.uk/pride/archive/projects/PXD002847)
+    [6] Data available at PRIDE [PXD002847](http://www.ebi.ac.uk/pride/archive/projects/PXD002847)
 
 * [TAILS protease analysis (triple dimethyl labelling), Thermo Q Exactive, 15/06/2016](https://gist.github.com/lars20070/176a2cb5d7260993af04bd3cc499aacb)
 
