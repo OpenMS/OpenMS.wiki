@@ -48,7 +48,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. TOPPView and TOPPAS splash screen in (src/openms_gui/source/VISUAL/ICONS/). The original GIMP/PhotoShop files can be found in the github OpenMS/images repository.
         1. Cfg_Version in the NSIS windows install script
         1. The OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
-    1. Create an update versions.txt file used by the REST server during update checks (use tools/rest_server_update_helper.sh)
+    1. Create an update versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
     1. Update the list of authors in AUTHORS
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
