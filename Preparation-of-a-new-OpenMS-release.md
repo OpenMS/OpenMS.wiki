@@ -46,8 +46,7 @@ The release manager is responsible for the organization of an OpenMS release. In
            ```
         1. TOPPView and TOPPAS splash screen in (src/openms_gui/source/VISUAL/ICONS/). The original GIMP/PhotoShop files can be found in the github OpenMS/images repository.
         1. Cfg_Version in the NSIS windows install script
-        1. The OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
-    1. Create an update versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
+
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
     1. Update the list of authors in AUTHORS
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
@@ -75,8 +74,11 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation (also update the softlink http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/index.html on the ftp server at FU-Berlin; used in the KNIME help for nodes)
     1. Update the website (news, changelog, XML schema files, links for docu and download)
     1. Send a mail notification to the announcements mailing list and the general mailing list
+    1. Update the OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
+    1. Create an update versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
 
 <a name="release_developer"></a>
+
 ### What has each developer to do for a release?
 
 OpenMS developers are responsible for the tasks assigned by the release manager. 
