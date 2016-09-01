@@ -46,7 +46,7 @@ The release manager is responsible for the organization of an OpenMS release. In
               START_SECTION((static VersionDetails getVersionStruct()))
            ```
         1. TOPPView and TOPPAS splash screen source/VISUAL/ICONS/. (The GIMP/PhotoShop files can be found in the 
-images SVN module.)
+github OpenMS/images repository)
         1. Cfg_Version in the NSIS windows install script
         1. The OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
     1. Create an update versions.txt file used by the REST server during update checks (use tools/rest_server_update_helper.sh)
