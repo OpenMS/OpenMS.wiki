@@ -44,7 +44,7 @@ The release manager is responsible for the organization of an OpenMS release. In
            ```
               START_SECTION((static VersionDetails getVersionStruct()))
            ```
-        1. In source/src/tests/topp/WRITE_INI_OUT.ini
+        1. In source/src/tests/topp/WRITE_INI_OUT.ini, src/tests/topp/INIUpdater_1_noupdate.toppas aand src/tests/topp/INIUpdater_3_old_out.toppas
         1. TOPPView and TOPPAS splash screen in (src/openms_gui/source/VISUAL/ICONS/). The original GIMP/PhotoShop files can be found in the github OpenMS/images repository.
         1. Cfg_Version in the NSIS windows install script (Cfg_Version.nsh)
 
