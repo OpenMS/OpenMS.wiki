@@ -45,8 +45,7 @@ The release manager is responsible for the organization of an OpenMS release. In
            ```
               START_SECTION((static VersionDetails getVersionStruct()))
            ```
-        1. TOPPView and TOPPAS splash screen source/VISUAL/ICONS/. (The GIMP/PhotoShop files can be found in the 
-github OpenMS/images repository)
+        1. TOPPView and TOPPAS splash screen in (src/openms_gui/source/VISUAL/ICONS/). The original GIMP/PhotoShop files can be found in the github OpenMS/images repository.
         1. Cfg_Version in the NSIS windows install script
         1. The OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
     1. Create an update versions.txt file used by the REST server during update checks (use tools/rest_server_update_helper.sh)
@@ -55,8 +54,8 @@ github OpenMS/images repository)
     1. Update the openms.bib file on our wordpress instance with novel publications by login in with: ssh -t YOURUSERNAME,open-ms@shell.sourceforge.net create and edit /home/project-web/open-ms/htdocs/wp-content/papercite-data/bib/openms.bib
 
 1. Organize packaging/installers
-    1. Check if all bundled VC distributables match the visual studio version of OpenMS AND third party tools
-    1. Check if prerequisites installer used by KNIME to fetch missing packages bundles the correct VC distributables
+    1. Check if all bundled VC redistributables match the visual studio version of OpenMS AND third party tools
+    1. Check if prerequisites installer used by KNIME to fetch missing packages bundles the correct VC redistributables
     1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated) 
     1. Make sure the binary installer/packages are built for all platforms, including KNIME
 (e.g. MyriMatch)
