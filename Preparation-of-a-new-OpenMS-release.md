@@ -44,18 +44,20 @@ The release manager is responsible for the organization of an OpenMS release. In
            ```
               START_SECTION((static VersionDetails getVersionStruct()))
            ```
-        1. In source/src/tests/topp/WRITE_INI_OUT.ini, src/tests/topp/INIUpdater_1_noupdate.toppas aand src/tests/topp/INIUpdater_3_old_out.toppas
+        1. In source/src/tests/topp/WRITE_INI_OUT.ini, src/tests/topp/INIUpdater_1_noupdate.toppas and src/tests/topp/INIUpdater_3_old_out.toppas
         1. TOPPView and TOPPAS splash screen in (src/openms_gui/source/VISUAL/ICONS/). The original GIMP/PhotoShop files can be found in the github OpenMS/images repository.
         1. Cfg_Version in the NSIS windows install script (Cfg_Version.nsh)
+        1. Optionally in the ini files of the tests in OpenMS/src/tests/topp/ (gets rid of warnings during tests. Might use a script in the future)
+
 
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
     1. Update the list of authors in AUTHORS
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
-    1. Update the openms.bib file on our wordpress instance with novel publications by login in with: ssh -t YOURUSERNAME,open-ms@shell.sourceforge.net create and edit /home/project-web/open-ms/htdocs/wp-content/papercite-data/bib/openms.bib
+    1. Update the openms.bib file on our wordpress instance with novel publications by logging in, clicking on OpenMS in the upper left, selecting Media (on the left), searching for ${CURRENTYEAR}.bib, saving and deleting it if present and reuploading an updated version.
 
 1. Organize packaging/installers
     1. Check if all bundled VC redistributables match the visual studio version of OpenMS AND third party tools
-    1. Check if prerequisites installer used by KNIME to fetch missing packages bundles the correct VC redistributables
+    1. Check if prerequisites installer used by KNIME (http://sourceforge.net/projects/open-ms/files/OpenMS/OpenMS-1.10/OpenMS-1.10-win32-prerequisites-installer.exe/download ; YES still svn and 1.10) to fetch missing packages bundles the correct VC redistributables
     1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated) 
     1. Make sure the binary installer/packages are built for all platforms, including KNIME
 (e.g. MyriMatch)
@@ -68,9 +70,7 @@ The release manager is responsible for the organization of an OpenMS release. In
 
 
 1. Deploy and Announce the release
-    1. Upload the Source and Binary packages to SourceForge:
-    1. Go to the OpenMS' sourceforge site & log in
-    1. Create a new folder for the release, e.g., OpenMS-1.0 and upload files to this folder
+    1. Create a new GitHub Release and attach the installers
     1. Copy the HTML documentation and PDF tutorials of the release to your own FTP server (e.g.,  http://ftp.mi.fu-berlin.de/OpenMS/doc-1.0-official).
     1. Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation (also update the softlink http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/index.html on the ftp server at FU-Berlin; used in the KNIME help for nodes)
     1. Update the website (news, changelog, XML schema files, links for docu and download)
@@ -124,13 +124,16 @@ Test installation of contrib and OpenMS from release package
 
 ### How is the Windows binary release package created? ###
 
+1. Check out Thirdparty binaries from https://github.com/OpenMS/THIRDPARTY and flatten the directories to only have
+the versions for your platform/architecture as direct subfolders.
 1. Check out the Windows installer scripts from https://github.com/OpenMS/windows-installer
 see win_installer/README for further instructions
+
 
 ### How are the binary release packages for different Linux distributions created?
 
 Prerequisites: make sure the 'rpm' or respective package creation utilities are installed.
-Check out the release branch and contrib
+Check out the release branch/tag and contrib
 Build the contrib libraries
 Configure OpenMS using 
 
@@ -146,11 +149,12 @@ First, check that the executable you are calling actually is the correct one (in
 <a name="release_mac_package"></a>
 ### How are the binary release packages for Mac OS X created?
 
- * Get all third party executables from the sourceforge SVN e.g. for the search engines
+ * Get all third party executables from git into a flat folder hierarchy (e.g. using svn export functionality):
 ```
-svn checkout https://svn.code.sf.net/p/open-ms/code/THIRDPARTY/SEARCHENGINES/MacOS/64bit/ SEARCHENGINES
+svn export --force https://github.com/OpenMS/THIRDPARTY/branches/master/All $THIRDPARTY_PATH
+svn export --force https://github.com/OpenMS/THIRDPARTY/branches/master/MacOS/$ARCH $THIRDPARTY_PATH
 ```
- * Build the contrib and configure OpenMS according to the build instructions but add the following extra flags
+ * Clone and build the contrib and configure OpenMS according to the build instructions but add the following extra flags
 ```
 cmake -DCMAKE_OSX_DEPLOYMENT_TARGET=10.7 -DCMAKE_OSX_SYSROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk -DSEARCH_ENGINES_DIRECTORY=<path-to-searchengines>  [regular flags]
 ```
