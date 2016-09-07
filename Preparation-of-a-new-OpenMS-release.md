@@ -73,6 +73,7 @@ The release manager is responsible for the organization of an OpenMS release. In
 1. Deploy and Announce the release
     1. Create a new GitHub Release and attach the installers
     1. Copy the HTML documentation and PDF tutorials of the release to your own FTP server (e.g.,  http://ftp.mi.fu-berlin.de/OpenMS/doc-1.0-official).
+    1. Create a release of the OpenMS/Tutorial for the current version
     1. Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation (also update the softlink http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/index.html on the ftp server at FU-Berlin; used in the KNIME help for nodes)
     1. Update the website (news, changelog, XML schema files, links for docu and download)
     1. Send a mail notification to the announcements mailing list and the general mailing list
