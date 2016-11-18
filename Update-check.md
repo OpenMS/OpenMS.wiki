@@ -1,4 +1,4 @@
 Starting with OpenMS 2.1 all TOPP tools will check for updated versions of the tools online and will print an information message if a newer version is available. This version check occurs only once per day and tool. Information on which tools are executed will be collected anonymously to identify which tools are no longer used and to optimally distribute development resources. If the feature causes problems or concerns, it can be disabled both at build time as well as run time.
 
-* Build time: If you want to disable the update check while compiling your own version of OpenMS you can set the cmake variable ENABLE_USAGE_STATISTICS to OFF
+* Build time: If you want to disable the update check while compiling your own version of OpenMS you can set the cmake variable ENABLE_UPDATE_CHECK to OFF
 * Run time: If you want to disable the update check at run time you can set the environment variable  "OPENMS_DISABLE_UPDATE_CHECK=ON"
