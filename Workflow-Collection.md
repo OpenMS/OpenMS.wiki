@@ -92,7 +92,7 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     [6] Data available at PRIDE [PXD002847](http://www.ebi.ac.uk/pride/archive/projects/PXD002847)
 
-* [TAILS protease analysis (triple dimethyl labelling), Thermo Q Exactive, 14/09/2016](https://gist.github.com/lars20070/16a17148b5825c9305669c02a6c08d1b)
+* [TAILS protease analysis (triple dimethyl labelling), Thermo Q Exactive, 27/11/2016](https://gist.github.com/lars20070/f9e19ede685d9d4247c78fbccea9463a)
 
     Workflow for the analysis of Terminal Amine Isotope Labeling of Substrates (TAILS) data (triple dimethyl labelling).
 
