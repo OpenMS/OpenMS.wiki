@@ -41,6 +41,8 @@ For some reason, the `OpenMS-2.0.1-sources.tar.gz` release is broken. You have t
 - https://github.com/OpenMS/OpenMS/pull/2046 fixes some compile bugs where MSVS 2008 complains
 - https://github.com/OpenMS/OpenMS/pull/2047 patches MANIFEST.in to make smaller egg / wheel files and to adopt the paths of dlls in the `bin` folder
 
+Furthermore, you should change the places where `OPEN_MS_LIB`, `OPEN_SWATH_ALGO_LIB` and `SUPERHIRN_LIB` are set if you use nmake as it will not create a Debug and Release directory.
+
 # 32 bit builds
 
 ## <a name="32bit_2008"></a> 32 bit Windows 7 (MSVS 2008 Express)
@@ -122,7 +124,7 @@ nmake pyopenms
 nmake pyopenms
 :: here it will fail when copying SuperHirn.dll after linking
 ```
-In the second step, when linking OpenMS, make sure it really links to the Release `dll`s and not the debug ones. Specifically, there should be no warning regarding wrong runtime libraries. We can go on and really build pyopenms:
+In the second step, when linking OpenMS, make sure it really links to the Release `dll`s and not the debug ones. Check with `VERBOSE=1` what gets linked Specifically, there should be no warning regarding wrong runtime libraries. If you do get such warnings (e.g. "LINK : warning LNK4098: defaultlib ..." or similar, you cannot proceed as there is likely a mixup between default and release libraries. In this case, go back and make sure qt and contrib is correctly built). Also, at this point you should check the `pyOpenMS/env.py` file and make sure the paths to the libraries are correct.  We can go on and really build pyopenms:
 
 ```
 copy src\openms\OpenMS.lib bin\
