@@ -14,19 +14,19 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
 ### Sciex, TripleTOF 6600
 
-*  label free quantification, Sciex TripleTOF 6600 (centroid mode), 11/01/2017 [toppas](https://gist.github.com/lars20070/df277c86691e1851f24542f3cb8af7e3) [knwf](https://gateway.ipfs.io/ipfs/QmbiiLEUzXkUPArAFRX4GuFp5ZNAcgUseHKGdJfSnVh47h)
+*  **label free quantification, Sciex TripleTOF 6600 (centroid mode), 11/01/2017** [toppas](https://gist.github.com/lars20070/df277c86691e1851f24542f3cb8af7e3) [knwf](https://gateway.ipfs.io/ipfs/QmbiiLEUzXkUPArAFRX4GuFp5ZNAcgUseHKGdJfSnVh47h)
 
     Workflow for the analysis of label free data.
 
-* peptide feature detection, Sciex TripleTOF 6600 (centroid mode), 9/01/2017 [toppas](https://gist.github.com/lars20070/abd40e1d35c1b2abfc7f0f90902e1eca) [knwf](https://gateway.ipfs.io/ipfs/QmSP6jH5iHxa91hLeGz9iGoe8d6Kcv8FJL3RrRWh7f5KAF)
+* **peptide feature detection, Sciex TripleTOF 6600 (centroid mode), 9/01/2017** [toppas](https://gist.github.com/lars20070/abd40e1d35c1b2abfc7f0f90902e1eca) [knwf](https://gateway.ipfs.io/ipfs/QmSP6jH5iHxa91hLeGz9iGoe8d6Kcv8FJL3RrRWh7f5KAF)
 
     Workflow for the detection of individual peptide features in centroided spectra. It can be used as a component in a complete label-free workflow.
 
-* peptide feature detection, Sciex TripleTOF 6600 (profile mode), 7/01/2017 [toppas](https://gist.github.com/lars20070/c5719b437e2291f1ac4d7c3600a4459e) [knwf](https://gateway.ipfs.io/ipfs/Qmf9zV1sHbMrZUQ8FKjPvg8dxqXFpGJCVY8cHMv2aLSmtV)
+* **peptide feature detection, Sciex TripleTOF 6600 (profile mode), 7/01/2017** [toppas](https://gist.github.com/lars20070/c5719b437e2291f1ac4d7c3600a4459e) [knwf](https://gateway.ipfs.io/ipfs/Qmf9zV1sHbMrZUQ8FKjPvg8dxqXFpGJCVY8cHMv2aLSmtV)
 
     Workflow for the detection of individual peptide features in profile spectra. It can be used as a component in a complete label-free workflow.
 
-* SILAC Lys8 Arg10 labelled peptide quantification, Sciex TripleTOF 6600 (profile mode), 7/01/2017 [toppas](https://gist.github.com/lars20070/c053b11f8223b639f6e22f710599e6a2) [knwf](https://gateway.ipfs.io/ipfs/QmU8qArg4spspAZN3EeWgij69ivhhjbjPvKSvotjJDMo8W)
+* **SILAC Lys8 Arg10 labelled peptide quantification, Sciex TripleTOF 6600 (profile mode), 7/01/2017** [toppas](https://gist.github.com/lars20070/c053b11f8223b639f6e22f710599e6a2) [knwf](https://gateway.ipfs.io/ipfs/QmU8qArg4spspAZN3EeWgij69ivhhjbjPvKSvotjJDMo8W)
 
     Workflow for the detection of peptide feature pairs in SILAC data. It can be used as a component in a complete SILAC workflow.
 
