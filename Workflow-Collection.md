@@ -26,7 +26,7 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     Workflow for the detection of individual peptide features in profile spectra. It can be used as a component in a complete label-free workflow.
 
-* [SILAC Lys8 Arg10 labelled peptide quantification, Sciex TripleTOF 6600 (profile mode), 7/01/2017](https://gist.github.com/lars20070/c053b11f8223b639f6e22f710599e6a2)
+* SILAC Lys8 Arg10 labelled peptide quantification, Sciex TripleTOF 6600 (profile mode), 7/01/2017 [toppas](https://gist.github.com/lars20070/c053b11f8223b639f6e22f710599e6a2) [knwf](https://gateway.ipfs.io/ipfs/QmU8qArg4spspAZN3EeWgij69ivhhjbjPvKSvotjJDMo8W)
 
     Workflow for the detection of peptide feature pairs in SILAC data. It can be used as a component in a complete SILAC workflow.
 
