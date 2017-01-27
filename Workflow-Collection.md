@@ -14,7 +14,7 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
 ### Sciex, TripleTOF 6600
 
-*  [label free quantification, Sciex TripleTOF 6600 (centroid mode), 11/01/2017](https://gist.github.com/lars20070/df277c86691e1851f24542f3cb8af7e3)
+*  label free quantification, Sciex TripleTOF 6600 (centroid mode), 11/01/2017 [toppas](https://gist.github.com/lars20070/df277c86691e1851f24542f3cb8af7e3) [knwf](https://gateway.ipfs.io/ipfs/QmbiiLEUzXkUPArAFRX4GuFp5ZNAcgUseHKGdJfSnVh47h)
 
     Workflow for the analysis of label free data.
 
