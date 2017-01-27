@@ -14,11 +14,11 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
 ### Sciex, TripleTOF 6600
 
-*  label free quantification, Sciex TripleTOF 6600 (centroid mode), 11/01/2017 [toppas](https://gist.github.com/lars20070/df277c86691e1851f24542f3cb8af7e3) [knwf](https://gateway.ipfs.io/ipfs/QmbiiLEUzXkUPArAFRX4GuFp5ZNAcgUseHKGdJfSnVh47h)
+*  label free quantification, Sciex TripleTOF 6600 (centroid mode), 11/01/2017   [toppas](https://gist.github.com/lars20070/df277c86691e1851f24542f3cb8af7e3)   [knwf](https://gateway.ipfs.io/ipfs/QmbiiLEUzXkUPArAFRX4GuFp5ZNAcgUseHKGdJfSnVh47h)
 
     Workflow for the analysis of label free data.
 
-* [peptide feature detection, Sciex TripleTOF 6600 (centroid mode), 9/01/2017](https://gist.github.com/lars20070/abd40e1d35c1b2abfc7f0f90902e1eca)
+* peptide feature detection, Sciex TripleTOF 6600 (centroid mode), 9/01/2017   [toppas](https://gist.github.com/lars20070/abd40e1d35c1b2abfc7f0f90902e1eca)   [knwf](https://gateway.ipfs.io/ipfs/QmSP6jH5iHxa91hLeGz9iGoe8d6Kcv8FJL3RrRWh7f5KAF)
 
     Workflow for the detection of individual peptide features in centroided spectra. It can be used as a component in a complete label-free workflow.
 
