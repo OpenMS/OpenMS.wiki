@@ -248,7 +248,7 @@ The throw directive for each exception should be of the form
 throw AnyException(__FILE__, __LINE__, OPENMS_PRETTY_FUNCTION);
 ```
 
-to simplify debugging. `__FILE__` and `__LINE__` are standard-defined preprocessor macros. The macro `OPENMS_PRETTY_FUNCTION` wraps Boost's version of a platform independent __PRETTY_FUNCTION__ macro, that works similar to a `char*` and contains the type signature of the function as well as its bare name, if the GNU compiler is being used. It might differ on other platforms. `Exception::Base` provides methods (`getFile`, `getLine`, `getFunction`) that allow the localisation of the exception's cause.
+to simplify debugging. `__FILE__` and `__LINE__` are standard-defined preprocessor macros. The macro `OPENMS_PRETTY_FUNCTION` wraps Boost's version of a platform independent `__PRETTY_FUNCTION__` macro, that works similar to a `char*` and contains the type signature of the function as well as its bare name, if the GNU compiler is being used. It might differ on other platforms. `Exception::Base` provides methods (`getFile`, `getLine`, `getFunction`) that allow the localisation of the exception's cause.
 
 ### Catching exceptions
 
@@ -280,7 +280,7 @@ However, thrown exceptions must be documented to tell the user which exceptions 
 */
 void myFunction()
 {
-  throw Foo(__FILE__, __LINE__, __PRETTY_FUNCTION__);
+  throw Foo(__FILE__, __LINE__, OPENMS_PRETTY_FUNCTION);
 }
 ```
 
