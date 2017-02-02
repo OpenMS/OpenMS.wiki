@@ -32,7 +32,7 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
 ### Thermo, LTQ Orbitrap XL
 
-*  **label free quantification, Thermo LTQ Orbitrap XL (profile mode), 16/11/2015** [toppas](https://gist.github.com/lars20070/7be588a46b2d823ff8b84544e9f21108) [knwf](https://gateway.ipfs.io/ipfs/QmVbYLFDA1wQPu2V8XYJwRy4Y6NRnyxZ33itStkiYBc2xx)
+*  **label free quantification, Thermo LTQ Orbitrap XL (profile mode), 26/01/2017** [toppas](https://gist.github.com/lars20070/7be588a46b2d823ff8b84544e9f21108) [knwf](https://gateway.ipfs.io/ipfs/QmVbYLFDA1wQPu2V8XYJwRy4Y6NRnyxZ33itStkiYBc2xx)
 
     Workflow for the analysis of label free data.
 
