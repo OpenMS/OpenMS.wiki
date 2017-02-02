@@ -1,5 +1,9 @@
 # OpenMS Developer Meeting 2017 near Lisbon
 
+## Native support for fractionated data
+
+## Versioning of workflows
+
 ## QT5 Hackathon
 - finishing https://github.com/OpenMS/OpenMS/tree/feature/qt5
 
