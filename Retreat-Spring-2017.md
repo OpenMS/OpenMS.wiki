@@ -13,3 +13,7 @@
 ## Small Molecule internal data structures
 - continue work on https://github.com/OpenMS/OpenMS/pull/1659
 
+## Protein Quantification results to `mzTab` output
+- continue work on https://github.com/OpenMS/OpenMS/issues/1443
+- During the 2016 retreat Julianus, Mathias and Lars discussed the necessary data structure changes.
+
