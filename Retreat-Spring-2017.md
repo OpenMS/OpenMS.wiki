@@ -1,5 +1,8 @@
 # OpenMS Developer Meeting 2017 near Lisbon
 
+## TOPPAS and KNIME
+- which features of TOPPAS are not yet supported by KNIME, how could they be added? (e.g. adding user-defined PTMs, easy wrapping of tools via GenericWrapper)
+
 ## Native support for fractionated data
 
 ## Versioning of workflows
