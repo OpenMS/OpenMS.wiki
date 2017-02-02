@@ -9,6 +9,7 @@
 
 ## QT5 Hackathon
 - finishing https://github.com/OpenMS/OpenMS/tree/feature/qt5
+- see also https://github.com/OpenMS/OpenMS/issues/2241
 
 ## Small molecule internal data structures
 - continue work on https://github.com/OpenMS/OpenMS/pull/1659
