@@ -18,4 +18,4 @@
 - During the 2016 retreat Julianus, Mathias and Lars discussed the necessary data structure changes.
 
 ## Representation of amino acid-specific terminal mods
-- assign them to the terminus or to the amino acid?
+- assign them to the terminus or to the amino acid? (see https://github.com/OpenMS/OpenMS/pull/2254#issuecomment-257292297)
