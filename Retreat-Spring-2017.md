@@ -20,3 +20,8 @@
 
 ## Representation of amino acid-specific terminal mods
 - assign them to the terminus or to the amino acid? (see https://github.com/OpenMS/OpenMS/pull/2254#issuecomment-257292297)
+
+## Removing all links/data to Sourceforge. Mailing List must stay?
+
+## Hackathon
+ - discuss/close/fix current PRs and Issues
