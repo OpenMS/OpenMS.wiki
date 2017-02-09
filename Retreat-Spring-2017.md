@@ -25,3 +25,6 @@
 
 ## Hackathon
  - discuss/close/fix current PRs and Issues
+
+## Adoption of C++11/14/etc.
+- how does the situation look now?
