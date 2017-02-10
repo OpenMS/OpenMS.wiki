@@ -27,6 +27,6 @@
  - discuss/close/fix current PRs and Issues
 
 ## Adoption of C++11/14/etc.
-- how does the situation look now?
+- how does the situation look now? (see https://github.com/OpenMS/OpenMS/issues/980)
 
 ## our new Website -- improve wording/categories?
