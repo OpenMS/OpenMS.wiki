@@ -3,7 +3,10 @@
 ## TOPPAS and KNIME
 - which features of TOPPAS are not yet supported by KNIME, how could they be added? (e.g. adding user-defined PTMs, easy wrapping of tools via GenericWrapper)
 
-## Native support for fractionated data
+## Support for data types
+ - classical fractionated data
+ - ion mobility data
+
 
 ## Versioning of workflows
 
