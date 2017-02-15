@@ -2,13 +2,18 @@
 
 ## TOPPAS and KNIME
 - which features of TOPPAS are not yet supported by KNIME, how could they be added? (e.g. adding user-defined PTMs, easy wrapping of tools via GenericWrapper)
+- continue integration of TOPPView as a node
 
-## Support for data types
+## Discuss and finalize supported OS/compiler/version matrix
+- what do we need for CI
+- what for nightlies
+- what to release (reactivate linux packages?)
+
+## Support for new data types and more advanced experimental designs
  - classical fractionated data
  - ion mobility data
 
-
-## Versioning of workflows
+## Versioning and storage of workflows
 
 ## QT5 Hackathon
 - finishing https://github.com/OpenMS/OpenMS/tree/feature/qt5
