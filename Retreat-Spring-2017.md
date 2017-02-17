@@ -37,6 +37,6 @@
 ## Adoption of C++11/14/etc.
 - how does the situation look now? (see https://github.com/OpenMS/OpenMS/issues/980)
 
-## our new Website -- improve wording/categories?
+## our new Website -- improve wording/categories? see #2413
 
 ## Review and improve scoring scheme and FDR calculations for Cross-Linking tools
