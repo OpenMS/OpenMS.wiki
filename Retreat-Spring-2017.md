@@ -8,6 +8,7 @@
 - what do we need for CI
 - what for nightlies
 - what to release (reactivate linux packages?)
+- related to migration to a new C++ standard 
 
 ## Support for new data types and more advanced experimental designs
  - classical fractionated data
