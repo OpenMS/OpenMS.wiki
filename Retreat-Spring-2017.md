@@ -3,6 +3,12 @@
 ## TOPPAS and KNIME
 - which features of TOPPAS are not yet supported by KNIME, how could they be added? (e.g. adding user-defined PTMs, easy wrapping of tools via GenericWrapper)
 - continue integration of TOPPView as a node
+In that context:
+- Currently SeqAn and OpenMS automatically generate code for each node
+- The code generation is a complex build step and makes debugging more difficult
+- A solution to this problem are NodeSetFactories
+- Our goal: Create a NodeSetFactory and a code base to read Common Tool Description files from a directory and generate KNIME nodes dynamically on startup
+- Could also make versioning easier, because the NodeSetFactory could read nodes from multiple directories or a node could even decide at runtime which executable to run
 
 ## Discuss and finalize supported OS/compiler/version matrix
 - what do we need for CI
