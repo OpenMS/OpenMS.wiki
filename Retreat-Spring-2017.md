@@ -49,3 +49,7 @@ In that context:
 ## our new Website -- improve wording/categories? see #2413
 
 ## Review and improve scoring scheme and FDR calculations for Cross-Linking tools
+
+## Guidance on tool/algorithm alternatives
+- if there are multiple TOPP tools etc. for a task (e.g. FeatureFinders, MapAligners, FeatureLinkers), how can we make it easier for users to pick the best on for their case?
+- see https://github.com/OpenMS/OpenMS/issues/2424
