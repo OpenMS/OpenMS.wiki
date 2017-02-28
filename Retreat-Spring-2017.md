@@ -53,3 +53,8 @@ In that context:
 ## Guidance on tool/algorithm alternatives
 - if there are multiple TOPP tools etc. for a task (e.g. FeatureFinders, MapAligners, FeatureLinkers), how can we make it easier for users to pick the best on for their case?
 - see https://github.com/OpenMS/OpenMS/issues/2424
+
+## Doc fixing session
+- starting with TOPP tools; have docs reviewed by 'external' developers (write down what is missing/misleading)
+- in a second round, the maintainers fix their docs according to suggestions
+- reviewers verify that problems were adressed
