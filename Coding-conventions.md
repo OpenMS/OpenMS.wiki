@@ -4,6 +4,9 @@ OpenMS uses coding style conventions that are automatically checked using cpplin
 ### Indentation / Use of tabulator
 OpenMS uses two spaces to indent. Tabulators in string literals should use the escape character '\t'.
 
+### Spaces
+OpenMS uses spaces after build-in key words (e.g., after  for, if, else, ...) and before and after (binary) mathematical operators.
+
 ### Line endings
 Native line endings should be allowed on each platform. This is desirable as Visual Studio for example will always insert CRLF even if the file is LF only, leading to a mixed line ending style for this file. Native eol style avoids this problem.
 
