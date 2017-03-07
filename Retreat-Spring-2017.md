@@ -58,4 +58,4 @@ In that context:
 - starting with TOPP tools; have docs reviewed by 'external' developers (write down what is missing/misleading)
 - in a second round, the maintainers fix their docs according to suggestions
 - reviewers verify that problems were adressed
-- if you find something already, add it here #2441
+- if you find something already, add it here: https://github.com/OpenMS/OpenMS/issues/2441
