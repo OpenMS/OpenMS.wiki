@@ -35,8 +35,9 @@ In that context:
 - continue work on https://github.com/OpenMS/OpenMS/issues/1443
 - During the 2016 retreat Julianus, Mathias and Lars discussed the necessary data structure changes.
 
-## Representation of amino acid-specific terminal mods
-- assign them to the terminus or to the amino acid? (see https://github.com/OpenMS/OpenMS/pull/2254#issuecomment-257292297)
+## Handling of modifications
+- representation of amino acid-specific terminal mods: assign them to the terminus or to the amino acid? (see https://github.com/OpenMS/OpenMS/pull/2254#issuecomment-257292297)
+- add support for protein terminal modifications?
 
 ## Removing all links/data to Sourceforge. Mailing List must stay?
 
