@@ -37,8 +37,9 @@ In that context:
 
 ## Handling of modifications
 - representation of amino acid-specific terminal mods: assign them to the terminus or to the amino acid? (see https://github.com/OpenMS/OpenMS/pull/2254#issuecomment-257292297)
-- add support for protein terminal modifications?
+- add support for protein terminal modifications? https://github.com/OpenMS/OpenMS/issues/1913
 - prioritising of mods searched only by mass. Causes problems when adding new mods with similar masses to ModsDB. (update tests to wrong solutions, when we actually know the ground truth? remove conflicting new mods from ModsDB?)
+- ModDB (https://github.com/OpenMS/OpenMS/issues/2421)
 
 ## Removing all links/data to Sourceforge
 - Move remaining important data to GitHub, FTP, buildarchive or Webserver
