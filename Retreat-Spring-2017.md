@@ -2,7 +2,7 @@
 
 ## TOPPAS and KNIME
 - which features of TOPPAS are not yet supported by KNIME, how could they be added? (e.g. adding user-defined PTMs, easy wrapping of tools via GenericWrapper)
-- continue integration of TOPPView as a node
+- continue integration of TOPPView as a node (or more general, add Viewer extension point)
 
 In that context:
 
@@ -38,17 +38,21 @@ In that context:
 ## Handling of modifications
 - representation of amino acid-specific terminal mods: assign them to the terminus or to the amino acid? (see https://github.com/OpenMS/OpenMS/pull/2254#issuecomment-257292297)
 - add support for protein terminal modifications?
-- prioritizing of mods searched only by mass. Causes problems when adding new mods with similar masses to ModsDB. (update tests to wrong solutions, when we actually know the ground truth? remove conflicting new mods from ModsDB?)
+- prioritising of mods searched only by mass. Causes problems when adding new mods with similar masses to ModsDB. (update tests to wrong solutions, when we actually know the ground truth? remove conflicting new mods from ModsDB?)
 
-## Removing all links/data to Sourceforge. Mailing List must stay?
+## Removing all links/data to Sourceforge
+- Move remaining important data to GitHub, FTP, buildarchive or Webserver
+- Mailing List must stay?
 
 ## Hackathon
- - discuss/close/fix current PRs and Issues
+- TopPerc hackathon? Number 1 requested feature of all time
+- discuss/close/fix current PRs and Issues
 
 ## Adoption of C++11/14/etc.
 - how does the situation look now? (see https://github.com/OpenMS/OpenMS/issues/980)
 
-## our new Website -- improve wording/categories? see #2413
+## our new Website -- improve wording/categories?
+- see #2413
 
 ## Review and improve scoring scheme and FDR calculations for Cross-Linking tools
 
@@ -59,5 +63,5 @@ In that context:
 ## Doc fixing session
 - starting with TOPP tools; have docs reviewed by 'external' developers (write down what is missing/misleading)
 - in a second round, the maintainers fix their docs according to suggestions
-- reviewers verify that problems were adressed
+- reviewers verify that problems were addressed
 - if you find something already, add it here: https://github.com/OpenMS/OpenMS/issues/2441
