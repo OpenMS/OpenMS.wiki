@@ -551,7 +551,7 @@ TEST_FILE_SIMILAR(file, template_file)
 Tests if two files are similar - allowing numerical deviations and differing whitespaces
 ```
 
-Do not use methods with side-effects inside the comparison macros i.e. *(it++). The expressions in the macro are called serveral times, so the side-effect is triggered several times as well.
+Do not use methods with side-effects inside the comparison macros i.e. *(it++). The expressions in the macro are called several times, so the side-effect is triggered several times as well.
 
 ### Temporary files
 
