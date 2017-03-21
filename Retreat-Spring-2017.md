@@ -95,12 +95,9 @@ In general we propose:
 * 13:00-18:30 : Afternoon session 
 * Evening: Social time, drinking, leisure coding, etc. (no commits > 1.1 promille)
 
-## Day 1: Sunday (kitchen helper: ? and ?)
-* Morning
-  * Who is working on what? Short talks of participants (if applicable):
-    * ?
-    * ?
+## Day 1: Sunday
 * Afternoon
+  * Welcome
   * Discussion of all topics and formation of work groups (can be proposed beforehand) 
   * WG:
   * WG:
