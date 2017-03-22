@@ -198,8 +198,9 @@ In general we propose:
 **WIP**
 * Releases:
   * Modularization of OpenMS
-**(library yes, not sensible on tool level because of inter-tool format dependencies)**
+**(library yes, not sensible on tool level because of inter-tool format dependencies. Maybe folders and dynamicnodesetfactory to solve versioning issue)**
   * Semantic versioning
+
   * Tracking of de.NBI user statistics
 * Other topics:
   * What happened to the proposed changes to the kernel discussed at the Izmir meeting (e.g. represent spectra/chromatograms as two double vectors rather than vectors of 2D points)?
