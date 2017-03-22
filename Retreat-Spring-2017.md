@@ -168,26 +168,26 @@ In general we propose:
 
 # Wrap-up of OpenMS Developer Meeting 2016 UK
   * Create a complete PRIDE submission with OpenMS (using complete `mzIdentML`) (issue: [#1655](https://github.com/OpenMS/OpenMS/issues/1655))
-PRIDE submissions are now possible. One feature missing: The case of fractionated data that is searched together, giving one mzid derived from multiple mzMLs, is not covered.
+**PRIDE submissions are now possible. One feature missing: The case of fractionated data that is searched together, giving one mzid derived from multiple mzMLs, is not covered.**
   * How to generate a complete `mzTab` with quantitative results from ProteinQuantifier (issue: [#1443](https://github.com/OpenMS/OpenMS/issues/1443))
-MzTab provides everything. What needs to be done: store in ProteinQuantifier. Finish on retreat?
+**MzTab provides everything. What needs to be done: store in ProteinQuantifier. Finish on retreat?**
   * new data structures for protein / compound identification and quantification (related to the two points above: complete `mzid` and complete `mzTab`, also see https://github.com/OpenMS/OpenMS/pull/1659 for a proposal for small molecule data we need to track)
-No work on small molecule representation done in the last year.
+**No work on small molecule representation done in the last year. Finish on retreat?**
   * Quantitative workflows with experimental design
-IMHO, still major downside of OpenMS.
-  * Proper mass recalibration (MS1 and MS2) and estimation of calibration function (see https://drive.google.com/file/d/0B0Rm__Yp47TEeFhLS3JZRTZxd1E/view?usp=sharing for a previous diploma thesis on this topic)
-Chris implemented a tool
+**IMHO, still major downside of OpenMS. KNIME JS prototype, mzTab?. Decide early on retreat!**
+  * Proper mass recalibration (MS1 and MS2) and estimation of calibration function
+**Chris implemented a tool**
 * Migration issues:
   * Evaluate how well `idXML` can be replaced with `mzid` as the main format for ID data in OpenMS (related issues: [#1671](https://github.com/OpenMS/OpenMS/issues/1671), problems: we need to support small molecules, awkward format if created by hand)
-Nice progress. Small molecules still not supported by standard.
+**Nice progress. Small molecules still not supported by standard.**
   * Migrate OpenMS to C++11/14/17 (issue: [#980](https://github.com/OpenMS/OpenMS/issues/980))
-Compilers are stabilizing for C++11 so worth to consider the update.
+**Compilers are stabilizing for C++11 so worth to consider the update.**
   * Migrate OpenMS to Qt5
-WIP
+**WIP - see above**
   * Move to SeqAn 2.1 (issue: [#1313](https://github.com/OpenMS/OpenMS/issues/1313); see also [#1824](https://github.com/OpenMS/OpenMS/issues/1824))
-WIP
+**WIP**
   * tool for the conversion of TOPPAS and KNIME workflows (issue: [#1865](https://github.com/OpenMS/OpenMS/issues/1865))
-No progress.
+**No progress.**
 
 * Building and testing:
   * New workflow tests? (issue: [#1827](https://github.com/OpenMS/OpenMS/issues/1827))
