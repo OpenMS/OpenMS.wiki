@@ -74,8 +74,10 @@
 - Mailing List must stay?
 
 ## Hackathon
-- TopPerc hackathon? Number 1 requested feature of all time
+- TopPerc hackathon? Number 1 requested feature of all time (really ;)?) 
 - discuss/close/fix current PRs and Issues
+- https://github.com/mwalzer/OpenMS/tree/fix/TOPPerc
+- https://github.com/percolator/percolator/releases
 
 ## Adoption of C++11/14/etc.
 - how does the situation look now? (see https://github.com/OpenMS/OpenMS/issues/980)
