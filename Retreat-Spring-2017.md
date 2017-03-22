@@ -15,15 +15,15 @@
 - Proteomics
   - Better protein inference solution as default
   - More convenient SWATH solution
-  - Search engine? FOr HLA peptides?
+  - Search engine? For HLA peptides?
 - Cross-Linking
   - Get OpenProXL out and improve scoring, speed, and FDR estimate
 
-
 ## Revisit ProteomeDiscoverer and CompoundDiscoverer
 - Is that worth the effort? How many users?
+
 ## OpenMS Usability and UIs
-- OpenMS is still heavily criticized for its lack of (good) UI
+- OpenMS is still heavily criticised for its lack of (good) UI
 - What are our options?
 
 ## Workflow Integration
@@ -31,7 +31,7 @@
 - continue integration of TOPPView as a node (or more general, add Viewer extension point)
 - Complete deprecation of TOPPAS
 - Improved support for Galaxy
-- KNIME integration - improve, extend, advertize
+- KNIME integration - improve, extend, advertise
   - Currently SeqAn and OpenMS automatically generate code for each node
   - The code generation is a complex build step and makes debugging more difficult
   - A solution to this problem are NodeSetFactories
@@ -45,8 +45,8 @@
 - related to migration to a new C++ standard 
 
 ## Support for new data types and more advanced experimental designs
- - classical fractionated data
- - ion mobility data
+- classical fractionated data
+- ion mobility data
 
 ## Versioning and storage of workflows
 - Reproducible workflows with KNIME (Version controlled - able to go back to old versions!)
@@ -72,6 +72,7 @@
 ## Removing all links/data to Sourceforge
 - Move remaining important data to GitHub, FTP, build archive or web server
 - Mailing List must stay?
+- Migration from sourceforge - what to do with information in https://sourceforge.net/p/open-ms/wiki/Home/
 
 ## Hackathon
 - TopPerc hackathon? Number 1 requested feature of all time (really ;)?) 
@@ -211,4 +212,4 @@ In general we propose:
   * Tighter semantics integration (CV in enzymesdb style replacement for customary metadata tags, related to workflows with experimental design and #1716,#1409,#1468,...)
   * new QC terms for PTXQC (Chris and Mathias)
   * Combining identifications from different search engines (issue: [#1823](https://github.com/OpenMS/OpenMS/issues/1823))
-  * Migation from sourceforge - what to do with information in https://sourceforge.net/p/open-ms/wiki/Home/
+
