@@ -167,11 +167,10 @@ In general we propose:
 
 
 # Wrap-up of OpenMS Developer Meeting 2016 UK
-
   * Create a complete PRIDE submission with OpenMS (using complete `mzIdentML`) (issue: [#1655](https://github.com/OpenMS/OpenMS/issues/1655))
 PRIDE submissions are now possible. One feature missing: The case of fractionated data that is searched together, giving one mzid derived from multiple mzMLs, is not covered.
   * How to generate a complete `mzTab` with quantitative results from ProteinQuantifier (issue: [#1443](https://github.com/OpenMS/OpenMS/issues/1443))
-MzTab provides everything. What needs to be done: store in ProteinQuantifier.
+MzTab provides everything. What needs to be done: store in ProteinQuantifier. Finish on retreat?
   * new data structures for protein / compound identification and quantification (related to the two points above: complete `mzid` and complete `mzTab`, also see https://github.com/OpenMS/OpenMS/pull/1659 for a proposal for small molecule data we need to track)
 No work on small molecule representation done in the last year.
   * Quantitative workflows with experimental design
