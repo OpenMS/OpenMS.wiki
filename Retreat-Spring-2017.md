@@ -1,11 +1,27 @@
 # OpenMS Developer Meeting 2017 near Lisbon
 
 ## OpenMS Dissemination and Advertising Strategy
-- Analyze results of OpenMS 'calling home'
+- Analyze results of OpenMS 'calling home' - can we create an animation of that for the midterm review?
 - Presence at all key conferences
 - Tutorials
 - Social media
+- OpenMS 'Developer Hotel' and 'Workflow Doctor' (on site visit or video conference for implementing OpenMS in a lab)
 
+## Keep core functionality up-to-date
+- Metabolomics
+  - Complete ID solution including FDR estimation
+  - Fix FeaFiMetabo glitches
+  - Adduct grouping
+- Proteomics
+  - Better protein inference solution as default
+  - More convenient SWATH solution
+  - Search engine? FOr HLA peptides?
+- Cross-Linking
+  - Get OpenProXL out and improve scoring, speed, and FDR estimate
+
+
+## Revisit ProteomeDiscoverer and CompoundDiscoverer
+- Is that worth the effort? How many users?
 ## OpenMS Usability and UIs
 - OpenMS is still heavily criticized for its lack of (good) UI
 - What are our options?
