@@ -191,10 +191,14 @@ In general we propose:
 
 * Building and testing:
   * New workflow tests? (issue: [#1827](https://github.com/OpenMS/OpenMS/issues/1827))
+**1-2gb data limit, package data with KNIME workflow (how), relative paths, test nodes, need to test how this plays with updates**
   * Define build matrix (e.g. compilers, platforms, when [PR, nightly, release] to run which tests [WF, coverage, packaging] etc.) for new Jenkins builds
+**WIP**
   * Automated docker images (e.g. directly via Jenkins)?
+**WIP**
 * Releases:
   * Modularization of OpenMS
+**(library yes, not sensible on tool level because of inter-tool format dependencies)**
   * Semantic versioning
   * Tracking of de.NBI user statistics
 * Other topics:
