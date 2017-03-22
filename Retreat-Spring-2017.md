@@ -202,6 +202,8 @@ In general we propose:
   * Semantic versioning
 
   * Tracking of de.NBI user statistics
+**done**
+
 * Other topics:
   * What happened to the proposed changes to the kernel discussed at the Izmir meeting (e.g. represent spectra/chromatograms as two double vectors rather than vectors of 2D points)?
   * AASequence/ResidueDB/ModificationsDB/ResidueModification performance and thread safety issues
