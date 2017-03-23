@@ -158,15 +158,8 @@ In general we propose:
 
 ## Day 6: Friday (kitchen helper: ? and ?)
 * Morning
-  * Discussion of all topics and formation of work groups. 
-  * 
-* Afternoon
-  * Discussion of afternoon plans (30 minutes)
-  *
-  * 18:00 Wrap up for the day
-
-## Day 7: Saturday
-* breakfast and vacate premises
+  * Wrap up
+  * Vacation premises
 
 
 ***
