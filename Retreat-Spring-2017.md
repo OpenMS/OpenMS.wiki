@@ -141,7 +141,7 @@ In general we propose:
   * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
 
-## Day 5: Thursday (? and ?)
+## Day 5: Thursday (Leon and ?)
 * Morning
   * Discussion of all topics and formation of work groups. 
 * Result discussion:
