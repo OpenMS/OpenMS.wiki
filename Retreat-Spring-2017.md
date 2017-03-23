@@ -1,6 +1,7 @@
 # OpenMS Developer Meeting 2017 near Lisbon
 
 ## OpenMS Dissemination and Advertising Strategy
+- Prepare and advertise OpenMS User Meeting 2017
 - Analyze results of OpenMS 'calling home' - can we create an animation of that for the midterm review?
 - Presence at all key conferences
 - Tutorials
