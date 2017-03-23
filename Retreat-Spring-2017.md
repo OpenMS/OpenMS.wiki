@@ -19,8 +19,10 @@
   - Search engine? For HLA peptides?
 - Cross-Linking
   - Get OpenProXL out and improve scoring, speed, and FDR estimate
+  - Discuss alternative FDR computation methods (like being performed in MS-GF+)
   - Discuss evaluation methods of cross-link identifications (metrics?)
   - Streamline workflow: from raw data to mapped linkers (KNIME workflow vs scripting)
+  - Quantitation
 
 ## Revisit ProteomeDiscoverer and CompoundDiscoverer
 - Is that worth the effort? How many users?
@@ -163,7 +165,7 @@ In general we propose:
   *
   * 18:00 Wrap up for the day
 
-## Day 7: Staurday
+## Day 7: Saturday
 * breakfast and vacate premises
 
 
