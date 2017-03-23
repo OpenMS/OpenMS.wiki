@@ -91,13 +91,11 @@
 ## Synchronize with SeqAn
 - OpenMS still requires SeqAn 1.4 (C++11), but SeqAn 2.x is shipped via homebrew et al.
 
-
 ## Review and improve scoring scheme and FDR calculations for Cross-Linking tools
 
 ## Guidance on tool/algorithm alternatives
 - if there are multiple TOPP tools etc. for a task (e.g. FeatureFinders, MapAligners, FeatureLinkers), how can we make it easier for users to pick the best on for their case?
 - see https://github.com/OpenMS/OpenMS/issues/2424
-
 
 ## Our new Website -- improve wording/categories?
 - see #2413
@@ -121,12 +119,8 @@ In general we propose:
 
 ## Day 1: Sunday 26.03.2017
 * Afternoon
-  * Welcome
+  * Welcome/Introduction
   * Discussion of all topics and formation of work groups (can be proposed beforehand) 
-  * WG:
-  * WG:
-  * WG:
-  * 18:00 Wrap up for the day
 
 ## Day 2: Monday (kitchen helper: Alexander and Julianus)
 * Morning
