@@ -128,7 +128,7 @@ In general we propose:
   * WG:
   * 18:00 Wrap up for the day
 
-## Day 2: Monday (kitchen helper: ? and ?)
+## Day 2: Monday (kitchen helper: Alexander and Julianus)
 * Morning
   * Discussion of all topics and formation of work groups. 
   *
