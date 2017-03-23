@@ -19,6 +19,8 @@
   - Search engine? For HLA peptides?
 - Cross-Linking
   - Get OpenProXL out and improve scoring, speed, and FDR estimate
+  - Discuss evaluation methods of cross-link identifications (metrics?)
+  - Streamline workflow: from raw data to mapped linkers (KNIME workflow vs scripting)
 
 ## Revisit ProteomeDiscoverer and CompoundDiscoverer
 - Is that worth the effort? How many users?
