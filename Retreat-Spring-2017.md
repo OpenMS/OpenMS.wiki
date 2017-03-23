@@ -119,7 +119,7 @@ In general we propose:
 * 13:00-18:30 : Afternoon session 
 * Evening: Social time, drinking, leisure coding, etc. (no commits > 1.1 promille)
 
-## Day 1: Sunday
+## Day 1: Sunday 26.03.2017
 * Afternoon
   * Welcome
   * Discussion of all topics and formation of work groups (can be proposed beforehand) 
@@ -137,9 +137,9 @@ In general we propose:
   *
   * 18:00 Wrap up for the day
 
-## Day 3: Tuesday OUTING?
+## Day 3: Tuesday OUTING? Maybe small session afterwards. Depends.
 
-## Day 4: Wednesday 06/12/2016
+## Day 4: Wednesday
 * Morning
   * Discussion of all topics and formation of work groups. 
   * 
@@ -159,6 +159,7 @@ In general we propose:
 ## Day 6: Friday (kitchen helper: ? and ?)
 * Morning
   * Wrap up
+* Noonish
   * Vacation premises
 
 
