@@ -118,14 +118,13 @@ In general we propose:
 * Evening: Social time, drinking, leisure coding, etc. (no commits > 1.1 promille)
 
 ## Day 1: Sunday 26.03.2017
-* Afternoon
-  * Welcome/Introduction
-  * Discussion of all topics and formation of work groups (can be proposed beforehand) 
+* Arrival
 
 ## Day 2: Monday (kitchen helper: Alexander and Julianus, Chris B.)
 * Morning
-  * 10:00 Discussion of all topics and formation of work groups. 
-  *
+  * 10:00 Welcome/Introduction
+  * 10:10-lunch: Discussion of all topics and formation of work groups. 
+  
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
   *
