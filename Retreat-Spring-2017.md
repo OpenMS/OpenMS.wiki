@@ -2,7 +2,7 @@
 
 ## OpenMS Dissemination and Advertising Strategy
 - Prepare and advertise OpenMS User Meeting 2017
-- Analyze results of OpenMS 'calling home' - can we create an animation of that for the midterm review?
+- Analyze results of OpenMS 'calling home' - can we create an animation of that for the midterm review? (Knut: Svenja should be able to do that. We need all the logfiles)
 - Presence at all key conferences
 - Tutorials
 - Social media
@@ -89,7 +89,7 @@
 - how does the situation look now? (see https://github.com/OpenMS/OpenMS/issues/980)
 
 ## Synchronize with SeqAn
-- OpenMS still requires SeqAn 1.4 (C++11), but SeqAn 2.x is shipped via homebrew et al.
+- OpenMS still requires SeqAn 1.4 (C++11), but SeqAn 2.x is shipped via homebrew et al. -> Christopher will adapt OpenMS to SeqAn 2.X
 
 ## Review and improve scoring scheme and FDR calculations for Cross-Linking tools
 
@@ -122,9 +122,9 @@ In general we propose:
   * Welcome/Introduction
   * Discussion of all topics and formation of work groups (can be proposed beforehand) 
 
-## Day 2: Monday (kitchen helper: Alexander and Julianus)
+## Day 2: Monday (kitchen helper: Alexander and Julianus, Chris B.)
 * Morning
-  * Discussion of all topics and formation of work groups. 
+  * 10:00 Discussion of all topics and formation of work groups. 
   *
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
