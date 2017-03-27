@@ -34,7 +34,9 @@ ES of WG5: not yet started.
 
 ES of WG6: Comet adapter is working. First version. For percolator they wait for input from Mattias.
 
-ES of WG7: Made a script to compute distances between PDB and x-linker.
+ES of WG7: Made a script to compute distances between residues within PDB structure that were
+reported to be cross-linked by OpenProXL. Deviations of this distance from usual linker lengths are penalized.
+Next: Correlation distance penalty with scores.
 
 ## Day 3: Tuesday OUTING? Maybe small session afterwards. Depends.
 
