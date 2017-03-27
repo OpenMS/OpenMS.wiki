@@ -1,3 +1,4 @@
 - Küchenrolle
 - Taschentücher (für Hendrik)
 - Toast
+- Joghurt?
