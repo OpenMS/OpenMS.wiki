@@ -9,7 +9,7 @@
   * 10:10-lunch: Discussion of all topics, priorization and formation of work groups. 
 
    * WG 1: SeqAn 2.x integration (Chris, Chris, Knut)
-   * WG 2: Experimental design and fractionated data (MSc Arbeit)
+   * WG 2: Experimental design and fractionated data (MSc Arbeit?) later
    * WG 3:
   
 * Afternoon
