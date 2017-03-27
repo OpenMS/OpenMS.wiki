@@ -10,7 +10,7 @@
 
    * WG 1: SeqAn 2.x integration (Chris, Chris, Knut)
    * WG 2: Experimental design and fractionated data (MSc Arbeit?) later
-   * WG 3:
+   * WG 3: Small molecules (Marc, Oliver, Timo, Fabian)
   
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
