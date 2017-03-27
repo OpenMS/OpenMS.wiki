@@ -13,6 +13,7 @@
    * WG 3: Small molecules/Decharger (Marc, Oliver, Timo, Fabian)
    * WG 4: KNIME dynamic nodes (Julianus, Alex)
    * WG 5: QT5 (Henrik, Timo, Julianus)
+   * WG 6: Comet/Percolator adapter (Lars,Leon)
   
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
