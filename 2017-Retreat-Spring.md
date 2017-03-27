@@ -102,6 +102,7 @@
 
 ## Support for new data types and more advanced experimental designs
 - classical fractionated data
+See https://docs.google.com/spreadsheets/d/10MLI_Wy2OLjOQXdKd7448z4Vn-ZyYE2nYwokgTXlUEs/edit?usp=sharing for a tabular separated file.
 - ion mobility data
 
 ## Versioning and storage of workflows
