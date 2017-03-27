@@ -8,7 +8,7 @@
   * 10:00 Welcome/Introduction
   * 10:10-lunch: Discussion of all topics, priorization and formation of work groups. 
 
-   * WG 1: SeqAn 2.x integration (Chris, Chris, Knut): We have to decide, whether we stay with SeqAn 1.x or move to 2.x?
+   * WG 1: SeqAn 2.x integration (Chris, Chris, Knut): 
    * WG 2: Experimental design and fractionated data (MSc Arbeit?) later
    * WG 3: Small molecules/Decharger (Marc, Oliver, Timo, Fabian): 
    * WG 4: KNIME dynamic nodes (Julianus, Alex)
@@ -21,17 +21,17 @@
   *
   * 18:00 Wrap up for the day
 
-ES of WG1:
+ES of WG1: We have to decide, whether we stay with SeqAn 1.x or move to 2.x?
 
 ES of WG3: Decharger for windows is failing. Look into it. Seems to be a lot of work.
 
-ES of WG4: Got it to work. Thinking about how to load then old workflows.
+ES of WG4: Got it to work. Thinking about how to load then old workflows (its now different factory classes).
 
-ES of WG5:
+ES of WG5: not yet started.
 
-ES of WG6:
+ES of WG6: Comet adapter is working. First version. For percolator they wait for input from Mattias.
 
-ES of WG7:
+ES of WG7: Made a script to compute distances between PDB and x-linker.
 
 ## Day 3: Tuesday OUTING? Maybe small session afterwards. Depends.
 
