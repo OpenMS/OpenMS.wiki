@@ -1,5 +1,52 @@
 # OpenMS Developer Meeting 2017 near Lisbon
 
+## Day 1: Sunday 26.03.2017
+* Arrival
+
+## Day 2: Monday (kitchen helper: Alexander and Julianus, Chris B.)
+* Morning
+  * 10:00 Welcome/Introduction
+  * 10:10-lunch: Discussion of all topics, priorization and formation of work groups. 
+
+WG 1: SeqAn 2.x integration (Chris, Chris, Knut)
+WG 2: Experimental design and fractionated data (MSc Arbeit)
+WG 3:
+  
+* Afternoon
+  * Discussion of afternoon plans (30 minutes)
+  *
+  * 18:00 Wrap up for the day
+
+## Day 3: Tuesday OUTING? Maybe small session afterwards. Depends.
+
+## Day 4: Wednesday
+* Morning
+  * Discussion of all topics and formation of work groups. 
+  * 
+* Afternoon
+  * Discussion of afternoon plans (30 minutes)
+  * 18:00 Wrap up for the day
+
+## Day 5: Thursday (Leon and ?)
+* Morning
+  * Discussion of all topics and formation of work groups. 
+* Result discussion:
+
+* Afternoon
+  * Discussion of afternoon plans (30 minutes)
+  * 18:00 Wrap up for the day
+
+## Day 6: Friday (kitchen helper: ? and ?)
+* Morning
+  * Wrap up
+* Noonish
+  * Vacation premises
+
+
+
+
+
+
 ## OpenMS Dissemination and Advertising Strategy
 - Prepare and advertise OpenMS User Meeting 2017
 - Analyze results of OpenMS 'calling home' - can we create an animation of that for the midterm review? (Knut: Svenja should be able to do that. We need all the logfiles)
