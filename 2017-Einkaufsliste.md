@@ -1,3 +1,3 @@
-Küchenrolle
-Taschentücher (für Hendrik)
-Toast
+- Küchenrolle
+- Taschentücher (für Hendrik)
+- Toast
