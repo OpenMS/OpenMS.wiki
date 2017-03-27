@@ -14,7 +14,8 @@
    * WG 4: KNIME dynamic nodes (Julianus, Alex)
    * WG 5: QT5 (Henrik, Timo, Julianus)
    * WG 6: Comet/Percolator adapter (Lars,Leon)
-  
+   * WG 7: X linking scoring (Eugen, Tjeerd, Lukas)
+ 
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
   *
