@@ -12,7 +12,7 @@
    * WG 2: Experimental design and fractionated data (MSc Arbeit?) later
    * WG 3: Small molecules/Decharger (Marc, Oliver, Timo, Fabian)
    * WG 4: KNIME dynamic nodes (Julianus, Alex)
-   * WG 5:
+   * WG 5: QT5 (Henrik, Timo, Julianus)
   
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
