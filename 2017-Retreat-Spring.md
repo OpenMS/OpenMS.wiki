@@ -26,7 +26,7 @@ ES of WG1: We have to decide, whether we stay with SeqAn 1.x or move to 2.x?
 ES of WG3: 
 Integration of small molecules. IdXML - extend PeptideIdentification with SmallMoleculeHit. Later pass to Proteinidentification or CompoundIdentification dependent on Hit-type (PeptideHit/SmallMoleculeHit). Right now structuring of class files (SmallMoleculeHit, CompoundIdentification) (see [#1659](https://github.com/OpenMS/OpenMS/pull/1659)).
 
-Decharger for windows is failing. Look into it. Seems to be a lot of work.
+Building the Decharger for Windows using COINOR is failing. Currently looking into why.
 
 ES of WG4: Got it to work. Thinking about how to load then old workflows (its now different factory classes).
 
