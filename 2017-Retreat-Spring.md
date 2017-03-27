@@ -8,9 +8,9 @@
   * 10:00 Welcome/Introduction
   * 10:10-lunch: Discussion of all topics, priorization and formation of work groups. 
 
-   * WG 1: SeqAn 2.x integration (Chris, Chris, Knut)
+   * WG 1: SeqAn 2.x integration (Chris, Chris, Knut): We have to decide, whether we stay with SeqAn 1.x or move to 2.x?
    * WG 2: Experimental design and fractionated data (MSc Arbeit?) later
-   * WG 3: Small molecules/Decharger (Marc, Oliver, Timo, Fabian)
+   * WG 3: Small molecules/Decharger (Marc, Oliver, Timo, Fabian): 
    * WG 4: KNIME dynamic nodes (Julianus, Alex)
    * WG 5: QT5 (Henrik, Timo, Julianus)
    * WG 6: Comet/Percolator adapter (Lars,Leon)
@@ -20,6 +20,18 @@
   * Discussion of afternoon plans (30 minutes)
   *
   * 18:00 Wrap up for the day
+
+ES of WG1:
+
+ES of WG3: Decharger for windows is failing. Look into it. Seems to be a lot of work.
+
+ES of WG4: Got it to work. Thinking about how to load then old workflows.
+
+ES of WG5:
+
+ES of WG6:
+
+ES of WG7:
 
 ## Day 3: Tuesday OUTING? Maybe small session afterwards. Depends.
 
@@ -260,4 +272,3 @@ WG 3:
   * Tighter semantics integration (CV in enzymesdb style replacement for customary metadata tags, related to workflows with experimental design and #1716,#1409,#1468,...)
   * new QC terms for PTXQC (Chris and Mathias)
   * Combining identifications from different search engines (issue: [#1823](https://github.com/OpenMS/OpenMS/issues/1823))
-
