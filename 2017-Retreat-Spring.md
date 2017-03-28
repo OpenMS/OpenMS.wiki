@@ -48,7 +48,7 @@ Next: Correlation distance penalty with scores.
   * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
 
-## Day 5: Thursday (Leon and ?)
+## Day 5: Thursday (kitchen helpers: Leon and Lars)
 * Morning
   * Discussion of all topics and formation of work groups. 
 * Result discussion:
