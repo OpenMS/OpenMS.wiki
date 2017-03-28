@@ -32,7 +32,7 @@ ES of WG4: Got it to work. Thinking about how to load then old workflows (its no
 
 ES of WG5: not yet started.
 
-ES of WG6: Comet adapter is working. First version. For percolator they wait for input from Mattias.
+ES of WG6: Comet adapter PR #2478 nearly ready for merge. Beta testing on Bruker data and comparison to MQ. For percolator we are waiting for `TopPerc` #2482 from Mathias.
 
 ES of WG7: Made a script to compute distances between residues within PDB structure that were
 reported to be cross-linked by OpenProXL. Deviations of this distance from usual linker lengths are penalized.
