@@ -10,7 +10,7 @@
 
    * WG 1: SeqAn 2.x integration (Chris, Chris, Knut): 
    * WG 2: Experimental design and fractionated data (MSc Arbeit?) later
-   * WG 3: Small molecules/Decharger (Marc, Oliver, Timo, Fabian): 
+   * WG 3: Small molecules/Decharger (Marc, Oliver, Timo, Fabian): Integration of small molecules. Today worked on the visualisation of XIC in Knime - worked on the the structure of chromatograms from the FeatureFinderMetabo (MSChromatogram). The idea is to write the chromatograms into sqMassFile for easier visualisation.
    * WG 4: KNIME dynamic nodes (Julianus, Alex)
    * WG 5: QT5 (Henrik, Timo, Julianus)
    * WG 6: Comet/Percolator adapter (Lars,Leon)
