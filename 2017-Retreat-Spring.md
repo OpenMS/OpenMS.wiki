@@ -38,7 +38,7 @@ ES of WG7: Made a script to compute distances between residues within PDB struct
 reported to be cross-linked by OpenProXL. Deviations of this distance from usual linker lengths are penalized.
 Next: Correlation distance penalty with scores.
 
-## Day 3: Tuesday 
+## Day 3: Tuesday (Eugen, Lukas, Leon)
 * Morning
   * Continue in WG 
 * Afternoon
