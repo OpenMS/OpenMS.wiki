@@ -10,7 +10,7 @@
 
    * WG 1: SeqAn 2.x integration (Chris, Chris, Knut): 
    * WG 2: Experimental design and fractionated data (MSc Arbeit?) later
-   * WG 3: Small molecules/Decharger (Marc, Oliver, Timo, Fabian): Integration of small molecules. Today worked on the visualisation of XIC in Knime - worked on the the structure of chromatograms from the FeatureFinderMetabo (MSChromatogram). The idea is to write the chromatograms into sqMassFile for easier visualisation.
+   * WG 3: Small molecules/Decharger (Marc, Oliver, Timo, Fabian)
    * WG 4: KNIME dynamic nodes (Julianus, Alex)
    * WG 5: QT5 (Henrik, Timo, Julianus)
    * WG 6: Comet/Percolator adapter (Lars,Leon)
@@ -49,6 +49,8 @@ Next: Correlation distance penalty with scores.
   * 18:00 Wrap up for the day
 
 ES of WG2: Fixed bugs in base classes. Made it compatible with the old project structure by searching for the old "ctds" recursively. Allows deprecation of the old nodes without needing binaries twice. Cosmetic changes (icons, color, categories). First steps towards reanimating the Demangler classes and writing an mzML importer with jmzml.
+
+ES of WG3: Integration of small molecules. Today worked on the visualisation of XIC in Knime - worked on the the structure of chromatograms from the FeatureFinderMetabo (MSChromatogram). The idea is to write the chromatograms into sqMassFile for easier visualisation.
 
 ## Day 4: Wednesday OUTING? Maybe small session afterwards. Depends.
 
