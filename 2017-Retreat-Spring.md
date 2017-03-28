@@ -38,15 +38,14 @@ ES of WG7: Made a script to compute distances between residues within PDB struct
 reported to be cross-linked by OpenProXL. Deviations of this distance from usual linker lengths are penalized.
 Next: Correlation distance penalty with scores.
 
-## Day 3: Tuesday OUTING? Maybe small session afterwards. Depends.
-
-## Day 4: Wednesday
+## Day 3: Tuesday 
 * Morning
-  * Discussion of all topics and formation of work groups. 
-  * 
+  * Continue in WG 
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
+
+## Day 4: Wednesday OUTING? Maybe small session afterwards. Depends.
 
 ## Day 5: Thursday (kitchen helpers: Leon, Timo, and Lars)
 * Morning
@@ -64,13 +63,9 @@ Next: Correlation distance penalty with scores.
   * Vacation premises
 
 
-
-
-
-
 ## OpenMS Dissemination and Advertising Strategy
 - Prepare and advertise OpenMS User Meeting 2017
-- Analyze results of OpenMS 'calling home' - can we create an animation of that for the midterm review? (Knut: Svenja should be able to do that. We need all the logfiles)
+- Analyze results of OpenMS 'calling home' - can we create an animation of that for the midterm review? (Knut: Svenja should be able to do that. We need all the logfiles, Timo: have slides with inital analysis)
 - Presence at all key conferences
 - Tutorials
 - Social media
@@ -100,7 +95,7 @@ Next: Correlation distance penalty with scores.
 - What are our options?
 
 ## Workflow Integration
-- which features of TOPPAS are not yet supported by KNIME, how could they be added? (e.g. adding user-defined PTMs, easy wrapping of tools via GenericWrapper)
+- which features of TOPPAS are not yet supported by KNIME, how could they be added? (e.g., adding user-defined PTMs, easy wrapping of tools via GenericWrapper)
 - continue integration of TOPPView as a node (or more general, add Viewer extension point)
 - Complete deprecation of TOPPAS
 - Improved support for Galaxy
@@ -119,7 +114,7 @@ Next: Correlation distance penalty with scores.
 
 ## Support for new data types and more advanced experimental designs
 - classical fractionated data
-See https://docs.google.com/spreadsheets/d/10MLI_Wy2OLjOQXdKd7448z4Vn-ZyYE2nYwokgTXlUEs/edit?usp=sharing for a tabular separated file.
+See https://docs.google.com/spreadsheets/d/10MLI_Wy2OLjOQXdKd7448z4Vn-ZyYE2nYwokgTXlUEs/edit?usp=sharing for a tabular separated file and questions to be resolved.
 - ion mobility data
 
 ## Versioning and storage of workflows
