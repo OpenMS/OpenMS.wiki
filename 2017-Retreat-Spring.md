@@ -21,7 +21,7 @@
   *
   * 18:00 Wrap up for the day
 
-ES of WG1: We have to decide, whether we stay with SeqAn 1.x or move to 2.x. Pro's: Complete AA-alphabet, better string indices. Con's: different Fasta-API (file format limitations, might brake knime workflows?), cannot rely on modifications of seqan in the contrib-folder (in case seqan-package is installed), reading index takes longer than search, the effort does not seem to be worth while
+ES of WG1: We have to decide, whether we stay with SeqAn 1.x or move to 2.x. Pro's: Complete AA-alphabet, better string indices (FM is broken in 1.x). Con's: different Fasta-API (file extension limitations, e.g. does not read .tmp) --> cannot rely on patch of seqan in the contrib-folder (in case seqan-package is installed) -> official seqan patch required first; reading index takes longer than search, the effort does not seem to be worth while; enforces C++11, i.e. VS2015, thus dropping Python 2.7 on Win; --> wait for SeqAn3?
 
 ES of WG2: Implemented base classes for dynamic node generation into the GKN base plugin (DynamicGenericNodeSetFactory).
 Have to think about deprecation of old "undynamic" nodes since they do not have the same factory now -> Showing up twice.
