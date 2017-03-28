@@ -23,6 +23,9 @@
 
 ES of WG1: We have to decide, whether we stay with SeqAn 1.x or move to 2.x. Pro's: Complete AA-alphabet, better string indices. Con's: different Fasta-API (file format limitations, might brake knime workflows?), cannot rely on modifications of seqan in the contrib-folder (in case seqan-package is installed), reading index takes longer than search, the effort does not seem to be worth while
 
+ES of WG2: Implemented base classes for dynamic node generation into the GKN base plugin (DynamicGenericNodeSetFactory).
+Have to think about deprecation of old "undynamic" nodes since they do not have the same factory now -> Showing up twice.
+
 ES of WG3: 
 Integration of small molecules. IdXML - extend PeptideIdentification with SmallMoleculeHit. Later pass to Proteinidentification or CompoundIdentification dependent on Hit-type (PeptideHit/SmallMoleculeHit). Right now structuring of class files (SmallMoleculeHit, CompoundIdentification) (see [#1659](https://github.com/OpenMS/OpenMS/pull/1659)).
 
@@ -44,6 +47,8 @@ Next: Correlation distance penalty with scores.
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
+
+ES of WG2: Fixed bugs in base classes. Made it compatible with the old project structure by searching for the old "ctds" recursively. Allows deprecation of the old nodes without needing binaries twice. Cosmetic changes (icons, color, categories). First steps towards reanimating the Demangler classes and writing an mzML importer with jmzml.
 
 ## Day 4: Wednesday OUTING? Maybe small session afterwards. Depends.
 
