@@ -69,6 +69,7 @@ Next: Correlation distance penalty with scores.
 - Presence at all key conferences
 - Tutorials
 - Social media
+  - TODO: tweet about dev. retreat, post on researchgate
 - OpenMS 'Developer Hotel' and 'Workflow Doctor' (on site visit or video conference for implementing OpenMS in a lab)
 
 ## Keep core functionality up-to-date
