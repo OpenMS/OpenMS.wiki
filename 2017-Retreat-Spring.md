@@ -162,7 +162,7 @@ See https://docs.google.com/spreadsheets/d/10MLI_Wy2OLjOQXdKd7448z4Vn-ZyYE2nYwok
 - see https://github.com/OpenMS/OpenMS/issues/2424
 
 ## Our new Website -- improve wording/categories?
-- see #2413
+- see https://github.com/OpenMS/OpenMS/issues/2413
 
 ## Doc fixing session
 - Make sure the most up to date version of docs shows up in Google search
