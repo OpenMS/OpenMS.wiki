@@ -21,7 +21,7 @@
   *
   * 18:00 Wrap up for the day
 
-ES of WG1: We have to decide, whether we stay with SeqAn 1.x or move to 2.x. Pro's: Complete AA-alphabet, better string indices. Con's: different Fasta-API (file format limitations, might brake knime workflows?), cannot rely on modifications of seqan in the contrib-folder (in case seqan-package is installed), the effort does not seem to be worth while
+ES of WG1: We have to decide, whether we stay with SeqAn 1.x or move to 2.x. Pro's: Complete AA-alphabet, better string indices. Con's: different Fasta-API (file format limitations, might brake knime workflows?), cannot rely on modifications of seqan in the contrib-folder (in case seqan-package is installed), reading index takes longer than search, the effort does not seem to be worth while
 
 ES of WG3: 
 Integration of small molecules. IdXML - extend PeptideIdentification with SmallMoleculeHit. Later pass to Proteinidentification or CompoundIdentification dependent on Hit-type (PeptideHit/SmallMoleculeHit). Right now structuring of class files (SmallMoleculeHit, CompoundIdentification) (see [#1659](https://github.com/OpenMS/OpenMS/pull/1659)).
@@ -48,7 +48,7 @@ Next: Correlation distance penalty with scores.
   * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
 
-## Day 5: Thursday (kitchen helpers: Leon and Lars)
+## Day 5: Thursday (kitchen helpers: Leon, Timo, and Lars)
 * Morning
   * Discussion of all topics and formation of work groups. 
 * Result discussion:
