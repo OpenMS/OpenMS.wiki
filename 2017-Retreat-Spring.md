@@ -286,70 +286,70 @@ WG 3:
 
 * Alex:
 
-Get rid of code generation -> NodeSetFactory (CTD Files) 
-Generates nodes dynamically (CTD -> restart KNIME)
-Backward compatible
-Deprecate old nodes
-Period of switch: you can have both
+Get rid of code generation -> NodeSetFactory (CTD Files), 
+Generates nodes dynamically (CTD -> restart KNIME),
+Backward compatible,
+Deprecate old nodes,
+Period of switch: you can have both,
 Follow-up: How to integrate the node generation into the build process
 
 
 * Eugen:
 
-Wrote scores for cross links
-Correlates with distance deviations
-Distance constraints (know the linker length, protein side-chains flexible)
-Try to predict, do not know the ground truth
-Which features are most successful
-Follow-up: Look at more crystal structures, gold standard set (human annotated)
-Manual annotation: Johannes maybe (Has he annotated the LRRK2 dataset?)
-Come up with composite score, look at individual peaks, design a different score
-Go for solvent-accessible surface (Use Rosetta, SASA, class)
-Determine optimal cross-link threshold in code (Median of max score)
+Wrote scores for cross links,
+Correlates with distance deviations,
+Distance constraints (know the linker length, protein side-chains flexible),
+Try to predict, do not know the ground truth,
+Which features are most successful,
+Follow-up: Look at more crystal structures, gold standard set (human annotated),
+Manual annotation: Johannes maybe (Has he annotated the LRRK2 dataset?),
+Come up with composite score, look at individual peaks, design a different score,
+Go for solvent-accessible surface (Use Rosetta, SASA, class),
+Determine optimal cross-link threshold in code (Median of max score),
 
 
 * Hamed:
 
-How to combine the build system of Rosetta and OpenMS
-Rosetta: Power of Modeling
-OpenMS: Power of Cross-Linking
-Structure modeling with homology modeling
+How to combine the build system of Rosetta and OpenMS,
+Rosetta: Power of Modeling,
+OpenMS: Power of Cross-Linking,
+Structure modeling with homology modeling,
 Sweden prototypes Javacode for modeling (Dinosaur..)
 
 
 * Lars:
 
-Tool for prefiltering
-Pull request: Update of FeatureFinder Multiplex
-Comet and Percolator. Xtandem gives the same result as Andromeda in MaxQuant (Feature selection).
-MzTab should export quantitative information, no more mzQuantML (adatption non-existent)
-Shortcut MzTab export from ProteinQuantifier.
+Tool for prefiltering,
+Pull request: Update of FeatureFinder Multiplex,
+Comet and Percolator. Xtandem gives the same result as Andromeda in MaxQuant (Feature selection),
+MzTab should export quantitative information, no more mzQuantML (adatption non-existent),
+Shortcut MzTab export from ProteinQuantifier
 
 
 * Julianus:
 
-Website restructuring (especially the training stuff)
-Add new people
-Agency for Website: Plugin subscription ended, wordpress, everything broke
-Publications do not work
-Setting up fractionated workflow (for example in Serum samples)
+Website restructuring (especially the training stuff),
+Add new people,
+Agency for Website: Plugin subscription ended, wordpress, everything broke,
+Publications do not work,
+Setting up fractionated workflow (for example in Serum samples),
 A majority of experiments are fractionated
 
 
 * Fabian:
 
-Switch to Coin-OR for decharging
-Include negative decharging (Helsinki wants to use OpenMS)
-Should the tool be split?
+Switch to Coin-OR for decharging,
+Include negative decharging (Helsinki wants to use OpenMS),
+Should the tool be split?,
 Follow-up: Stephen Neumann, Helmholtz center in Munich. Common standard in adducts. MetaboliteAdductSomething tool
 
 
 * Oliver Alka:
 
-Small molecule integration
-Small molecule hit into PeptideIdentification class
-Ultimately: End up in MzTab, visualization in KNIME.
-First: Write out in mzML, then: write into SQLight database
+Small molecule integration,
+Small molecule hit into PeptideIdentification class,
+Ultimately: End up in MzTab, visualization in KNIME,
+First: Write out in mzML, then: write into SQLight database,
 SQlite in KNIME is easy
 
 
@@ -360,9 +360,9 @@ Already covered
 
 * Hendrik:
 
-Refactoring of FeatureFinder identification
-Qt5 branch to be tested, pain to set up Qt5 on Mac.
-Cannot find Wildmagic libraries
+Refactoring of FeatureFinder identification,
+Qt5 branch to be tested, pain to set up Qt5 on Mac,
+Cannot find Wildmagic libraries,
 Reinstall Qt from scratch via Homebrew
 
 
@@ -373,54 +373,53 @@ Work on poster for Proteomic Forum
 
 * Chris:
 
-Christopher and Chris discussed Peptide Indexer (Result of Bachelor thesis)
-Required SeqAN2, required C++11, required Python 3 (something like that)
-Peptide Indexer now uses FM index instead of suffix tree
-Metaproteomics: FASTA file gets big
-IO dominates
-No full tolerant searches with mismatches
-OpenMs in general has too many tools (people are overwhelmed by the sheer number of tools)
-One Page cheat sheet: Small description of what tools are supposed to do
-Most users use ten or twenty tools
-Qt5 on Windows did not work, TOPPView works 
+Christopher and Chris discussed Peptide Indexer (Result of Bachelor thesis),
+Required SeqAN2, required C++11, required Python 3 (something like that),
+Peptide Indexer now uses FM index instead of suffix tree,
+Metaproteomics: FASTA file gets big,
+IO dominates,
+No full tolerant searches with mismatches,
+OpenMs in general has too many tools (people are overwhelmed by the sheer number of tools),
+One Page cheat sheet: Small description of what tools are supposed to do,
+Most users use ten or twenty tools,
+Qt5 on Windows did not work, TOPPView works, 
 Follow-up: Qt4 is not supported anymore, maybe start with Qt 5.4
 
 
 * Leon:
 
-Work on comet adapter
-Go through the list of parameters, decide which to use and which not to use
-Merged Mathias PercolatorAdapter with CometAdapter
+Work on comet adapter,
+Go through the list of parameters, decide which to use and which not to use,
+Merged Mathias PercolatorAdapter with CometAdapter,
 
 
 * Lukas:
 
-Work on Cross-Link visualization
-Finish up FDR calculation tool in OpenMS
+Work on Cross-Link visualization,
+Finish up FDR calculation tool in OpenMS,
 Calculate the CA-CA distances of mapped cross-links
 
 
 * Timo:
 
-Use Percolator for Protein-Protein Cross-Link
-Contact Lukas Kaell
+Use Percolator for Protein-Protein Cross-Link,
+Contact Lukas Kaell,
 What has Lukas Kaell published on Cross-Linking so far?
 
 
 * Small topics:
 
-User meeting. When you meet them, tell them
-Especially in Halle.
-Presence in key conference.
-Someone going to HUPO (Dublin) (Collides with GCB in Tübingen, September) / Metabolomics society? 
-Someone going to DGMS?
-Developer hotel: Host guest groups a couple of days in Tübingen, Good to get people start developing new tools)
-Video conference: Fix small issues 
+User meeting. When you meet them, tell them,
+Especially in Halle,
+Presence in key conference,
+Someone going to HUPO (Dublin) (Collides with GCB in Tübingen, September) / Metabolomics society?, 
+Someone going to DGMS?,
+Developer hotel: Host guest groups a couple of days in Tübingen, Good to get people start developing new tools),
+Video conference: Fix small issues ,
 Workflow Doctor: Offer groups initial help (Materials, send someone over)
-
-C++11/14
-Sacrifice PyOpenMS for Python 2.7 on Windows
-RedHat uses GCC 4.4. 
+C++11/14,
+Sacrifice PyOpenMS for Python 2.7 on Windows,
+RedHat uses GCC 4.4,
 Features: Lambdas, auto, initializers
 
 
