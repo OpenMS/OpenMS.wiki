@@ -151,6 +151,10 @@ See https://docs.google.com/spreadsheets/d/10MLI_Wy2OLjOQXdKd7448z4Vn-ZyYE2nYwok
 - Mailing List must stay?
 - Migration from sourceforge - what to do with information in https://sourceforge.net/p/open-ms/wiki/Home/
 
+Done:
+- Created backup and removed old webpage as its WP instance got hacked recently
+- Created redirects to new webpage
+
 ## Hackathon
 - TopPerc hackathon? Number 1 requested feature of all time (really ;)?) 
 - discuss/close/fix current PRs and Issues
