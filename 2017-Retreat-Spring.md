@@ -122,8 +122,9 @@ ES of WG3: Integration of small molecules. Today worked on the visualisation of 
 
 ## Support for new data types and more advanced experimental designs
 - classical fractionated data
-See https://docs.google.com/spreadsheets/d/10MLI_Wy2OLjOQXdKd7448z4Vn-ZyYE2nYwokgTXlUEs/edit?usp=sharing for a tabular separated file and questions to be resolved.
+See https://docs.google.com/spreadsheets/d/10MLI_Wy2OLjOQXdKd7448z4Vn-ZyYE2nYwokgTXlUEs/edit?usp=sharing for a tabular separated file and resolved questions.
 - ion mobility data
+Not covered in discussions
 
 ## Versioning and storage of workflows
 - Reproducible workflows with KNIME (Version controlled - able to go back to old versions!)
@@ -132,13 +133,17 @@ See https://docs.google.com/spreadsheets/d/10MLI_Wy2OLjOQXdKd7448z4Vn-ZyYE2nYwok
 ## QT5 Hackathon
 - finishing https://github.com/OpenMS/OpenMS/tree/feature/qt5
 - see also https://github.com/OpenMS/OpenMS/issues/2241
+Significant progress on windows. 
+Some quirks in TOPPAS remain and the MascotAdapterOnline
 
 ## Small molecule internal data structures
 - continue work on https://github.com/OpenMS/OpenMS/pull/1659
+Work was continued but will require more time.
 
 ## Protein Quantification results to `mzTab` output
 - continue work on https://github.com/OpenMS/OpenMS/issues/1443
 - During the 2016 retreat Julianus, Mathias and Lars discussed the necessary data structure changes.
+Timo will try to allocate some time on PSI meeting to work on mzTab.
 
 ## Handling of modifications
 - representation of amino acid-specific terminal mods: assign them to the terminus or to the amino acid? (see https://github.com/OpenMS/OpenMS/pull/2254#issuecomment-257292297)
@@ -160,25 +165,35 @@ Done:
 - discuss/close/fix current PRs and Issues
 - https://github.com/mwalzer/OpenMS/tree/fix/TOPPerc
 - https://github.com/percolator/percolator/releases
+More progress by Mathias.
+Inclusion of binaries still to be done.
 
 ## Adoption of C++11/14/etc.
 - how does the situation look now? (see https://github.com/OpenMS/OpenMS/issues/980)
+All agreed that we need to increase the C++ version. For now, the most viable option
+is an increase to C++11. Efforts will be synchronized with build matrix overhaul so developers get multi platform feedback. 
 
 ## Synchronize with SeqAn
 - OpenMS still requires SeqAn 1.4 (C++11), but SeqAn 2.x is shipped via homebrew et al. -> Christopher will adapt OpenMS to SeqAn 2.X
+Currently no urgent need for SeqAn 2.X and still some issues that need to be resolved on SeqAn side.
 
 ## Review and improve scoring scheme and FDR calculations for Cross-Linking tools
+Progress by Tjeers on juding score importance.
 
 ## Guidance on tool/algorithm alternatives
 - if there are multiple TOPP tools etc. for a task (e.g. FeatureFinders, MapAligners, FeatureLinkers), how can we make it easier for users to pick the best on for their case?
 - see https://github.com/OpenMS/OpenMS/issues/2424
+No time found to adress this important issue.
 
 ## Our new Website -- improve wording/categories?
 - see https://github.com/OpenMS/OpenMS/issues/2413
+Some improvments by Marc.
 
 ## Doc fixing session
 - Make sure the most up to date version of docs shows up in Google search
+Needs to be done! Still 1.9 as top hit.
 - starting with TOPP tools; have docs reviewed by 'external' developers (write down what is missing/misleading)
+Some issues have been started to improve paramters and description of the top used tools.
 - in a second round, the maintainers fix their docs according to suggestions
 - reviewers verify that problems were addressed
 - if you find something already, add it here: https://github.com/OpenMS/OpenMS/issues/2441
