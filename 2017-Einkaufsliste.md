@@ -1,5 +1,0 @@
-- Küchenrolle
-- Taschentücher (für Hendrik)
-- Toast
-- Joghurt?
-- Obst (außer Bananen), z.B. Clementinen
