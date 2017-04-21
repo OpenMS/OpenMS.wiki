@@ -1,5 +1,6 @@
 ## Style
-OpenMS uses coding style conventions that are automatically checked using cpplint. 
+OpenMS uses coding style conventions that are automatically checked using cpplint.
+You can find a configuration file for the CLion IDE .
 
 ### Indentation / Use of tabulator
 OpenMS uses two spaces to indent. Tabulators in string literals should use the escape character '\t'.
