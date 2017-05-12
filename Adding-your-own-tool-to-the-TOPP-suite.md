@@ -1,7 +1,6 @@
 ## What is TOPP/UTILS?
 
-<a name="this_is_topp"></a>
-###The OpenMS proteomics pipeline (TOPP)
+### The OpenMS proteomics pipeline (TOPP)
 
 Any tool that is written with the OpenMS library can easily be made into a TOPP tool by simply using the OpenMS command line parser which is able to parse ParamXML, a powerful XML based description of the tool. Hence most analysis algorithms in OpenMS are available as a stand-alone tool which can be called on the command line or integrated into workflow engines via the CTD mechanism. A current list of TOPP tools can be found [in the documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/index.html).
 
@@ -28,6 +27,8 @@ _Hint_: add `-test` to the call of your TOPP tool and also create the expected o
 
 <a name="add_topptest"></a>
 ### How do I add a new TOPP test?
+The tests for a TOPP tool are simple commands which can be found in `src/tests/topp/CMakeLists.txt`. To add a new test simply follow the examples given in that file. If a test needs suplementary input files, put these files in the same folder. The name of suplementary files has to begin with the name of the tested tool. All extensions but .tmp are possible.
+
 Add commands to `src/tests/topp/CMakeLists.txt` (where it fits alphabetically).
 
 <a name="add_fileadapter"></a>
