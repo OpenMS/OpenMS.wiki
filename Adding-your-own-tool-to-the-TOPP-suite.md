@@ -27,9 +27,20 @@ _Hint_: add `-test` to the call of your TOPP tool and also create the expected o
 
 <a name="add_topptest"></a>
 ### How do I add a new TOPP test?
-The tests for a TOPP tool are simple commands which can be found in `src/tests/topp/CMakeLists.txt`. To add a new test simply follow the examples given in that file. If a test needs suplementary input files, put these files in the same folder. The name of suplementary files has to begin with the name of the tested tool. All extensions but .tmp are possible.
+The tests for a TOPP tool are simple commands which can be found in `src/tests/topp/CMakeLists.txt`. To add a new test simply follow the examples given in that file. If a test needs supplementary input files, put these files in the same folder. The name of supplementary files has to begin with the name of the tested tool. All extensions but .tmp are possible.
 
-Add commands to `src/tests/topp/CMakeLists.txt` (where it fits alphabetically).
+Add commands to `src/tests/topp/CMakeLists.txt` (where it fits alphabetically). 
+You can add a new (named) test with the `add_test()` command and set dependencies with the `set_test_properites` command if several files are needed but get created by different commands.                                                    
+
+Each test may rely on a number of files. These files should be named `src/tests/topp/<toolname>_<nummer>_<name>.<extension>`, where
+```
+<toolname> has the form [A-Z][a-zA-Z]*; this is the name of the TOPP tool
+<number> has the form [0-9]+; this is the running number of the test
+<name> has the form [-_a-zA-Z0-9]+; this should be a descriptive name (characters _ and - are ok here, since <toolname> and <number> must not contain them)
+<extension>; this is the extension expressing the type of the data.
+```
+
+For test execution see [here](https://github.com/OpenMS/OpenMS/wiki/Write-tests#running-the-tests).
 
 <a name="add_fileadapter"></a>
 ### I want to implement a new file adapter. What is to be done?
