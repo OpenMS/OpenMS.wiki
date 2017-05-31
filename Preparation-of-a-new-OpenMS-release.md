@@ -48,7 +48,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. TOPPView and TOPPAS splash screen in (src/openms_gui/source/VISUAL/ICONS/). The original GIMP/PhotoShop files can be found in the github OpenMS/images repository.
         1. Cfg_Version in the NSIS windows install script (Cfg_Version.nsh)
         1. Optionally in the ini files of the tests in OpenMS/src/tests/topp/ (gets rid of warnings during tests. Might use a script in the future)
-        1. In the fix_dmg.sh for the Mac bundle
+        1. In the source/cmake/MacOSX/fixdmg.sh for the Mac bundle
 
 
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
