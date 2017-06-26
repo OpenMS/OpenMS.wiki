@@ -26,7 +26,7 @@ The main contributors of OpenMS are currently Eberhard-Karls Universität in Tü
 # <a name="for_users"></a>  For Users
 
 ## <a name="getting_started"></a> Getting Started with OpenMS
-The current stable version of OpenMS can be downloaded from the [OpenMS download site](http://open-ms.de/downloads/).
+The current stable version of OpenMS can be downloaded from the [OpenMS download site](http://open-ms.de/downloads/) or can be obtained through the [[OpenMS docker containers|OpenMS Docker Containers]].
 
 Novice users should start by reading the OpenMS documentation (especially for TOPP) available from the [OpenMS documentation site](http://www.openms.de/current_doxygen/) or in the folder doc/index.html of stable releases. Some example workflows with optimised parameter settings can be downloaded from the [repository](https://github.com/OpenMS/OpenMS/wiki/Workflow-Collection).
 
