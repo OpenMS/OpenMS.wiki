@@ -43,7 +43,7 @@ if (isValid(a))
   return 0;
 ```
 
-The resulting errors are hard to find. There are two ways to avoid these problems: (a) always use braces around a block (b) write everyting in a single line. We recommend method (a). However, this is mainly a question of personal style, so no explicit checking is performed to enforce this rule. However, if there is an else following the if statement the braces are mandatory! One exception is several if/else statements can be written as
+Always use braces around a block even if you use only single line. One exception is several if/else statements can be written as
 
 ```cpp
 if (cond1)
