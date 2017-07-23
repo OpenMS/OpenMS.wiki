@@ -60,7 +60,11 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
 ### Thermo, Q Exactive
 
-* [label free quantification, Thermo Q Exactive, 15/10/2015](https://gist.github.com/lars20070/aacf8eea5f198cd9600a)
+* [label free quantification, MS-GF+ search engine, Thermo Q Exactive, 15/10/2015](https://gist.github.com/lars20070/aacf8eea5f198cd9600a)
+
+    Workflow for the analysis of label free data.
+
+* [label free quantification, Mascot search engine, Thermo Q Exactive, 23/07/2017](https://gist.github.com/lars20070/9aaa2c7f22d7e5c8d4050d03ec0e8402)
 
     Workflow for the analysis of label free data.
 
