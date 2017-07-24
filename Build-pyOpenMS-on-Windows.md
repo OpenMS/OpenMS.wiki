@@ -40,6 +40,7 @@ For some reason, the `OpenMS-2.0.1-sources.tar.gz` release is broken. You have t
 - https://github.com/OpenMS/OpenMS/pull/2041 which adds a flag for incremental linking, necessary on Win 32bit with small memory
 - https://github.com/OpenMS/OpenMS/pull/2046 fixes some compile bugs where MSVS 2008 complains
 - https://github.com/OpenMS/OpenMS/pull/2047 patches MANIFEST.in to make smaller egg / wheel files and to adopt the paths of dlls in the `bin` folder
+- https://github.com/OpenMS/OpenMS/pull/2058
 
 Furthermore, you should change the places where `OPEN_MS_LIB`, `OPEN_SWATH_ALGO_LIB` and `SUPERHIRN_LIB` are set if you use nmake as it will not create a Debug and Release directory.
 
