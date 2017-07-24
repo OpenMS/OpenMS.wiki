@@ -8,7 +8,7 @@
 * 64 Bit builds
     * [Python 2.7 (MSVS 2008)](#64bit_2008)
     * [Python 3.3 and 3.4 (MSVS 2010)](#64bit_2010)
-
+    * [Python 3.3 and 3.4 (MSVS 2010)](#64bit_2015)
 
 # Introduction
 
