@@ -10,7 +10,7 @@
 
 # Introduction
 
-Building pyOpenMS on Microsoft Windows is generally no easy task. This document describes the steps you need to follow for the OpenMS 2.2 release. It was originally designed for OpenMS 2.0, you can find the 2.0 original instructions [here](https://github.com/OpenMS/OpenMS/wiki/Build-pyOpenMS-on-Windows/a48ec32d101aedd09cc86f6e529e660e03fa5e68). In order for any Python extension to work, it is important to know which compilter version was used for CPython itself, you can check that [here](https://wiki.python.org/moin/WindowsCompilers#Which_Microsoft_Visual_C.2B-.2B-_compiler_to_use_with_a_specific_Python_version_.3F). Note that OpenMS 2.2 and higher dont support MSVS 2008 any more due to the use of C++11.  In general it is useful to follow the [OpenMS Windows build instructions](http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html).  Here is a short write up of one such build:
+Building pyOpenMS on Microsoft Windows is generally no easy task. This document describes the steps you need to follow for the OpenMS 2.2 release. It was originally designed for OpenMS 2.0, you can find the 2.0 original instructions [here](https://github.com/OpenMS/OpenMS/wiki/Build-pyOpenMS-on-Windows/a48ec32d101aedd09cc86f6e529e660e03fa5e68). In order for any Python extension to work, it is important to know which compiler version was used for CPython itself, you can check that [here](https://wiki.python.org/moin/WindowsCompilers#Which_Microsoft_Visual_C.2B-.2B-_compiler_to_use_with_a_specific_Python_version_.3F). Note that OpenMS 2.2 and higher don't support MSVS 2008 any more due to the use of C++11.  In general it is useful to follow the [OpenMS Windows build instructions](http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/install_win.html).  Here is a short write up of one such build:
 
 ## <a name="general_setup"></a> General setup
 
@@ -59,7 +59,7 @@ Make sure at every step you are really building 64bit files (check with
 
 ## <a name="64bit_2008"></a> 64 bit Windows 7 (MSVS 2008 Express)
 
-Building pyOpenMS 64bit with MSVS 2008 is pretty hard as the tools are specifically not designed to do this. One of the major caveats is that you accidentially will build 32bit files. To check what you built, use `dumpbin /headers myfile.dll` which should tell you `x64` somewhere.
+Building pyOpenMS 64bit with MSVS 2008 is pretty hard as the tools are specifically not designed to do this. One of the major caveats is that you accidentally will build 32bit files. To check what you built, use `dumpbin /headers myfile.dll` which should tell you `x64` somewhere.
 
 See [here](https://github.com/OpenMS/OpenMS/wiki/Build-pyOpenMS-on-Windows/a48ec32d101aedd09cc86f6e529e660e03fa5e68) for the original instructions for a 64bit build using MSVS 2008. 
 
