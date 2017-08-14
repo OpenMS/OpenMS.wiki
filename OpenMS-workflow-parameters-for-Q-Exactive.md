@@ -12,5 +12,6 @@
 
 `fragment_mass_tolerance = 20 ppm`
 
-`no_isotope_error = true`
+`no_isotope_error = true` 
+(allow-isotope_error: no in older versions)
 
