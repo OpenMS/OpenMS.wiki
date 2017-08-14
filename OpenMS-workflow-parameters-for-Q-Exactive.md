@@ -5,6 +5,7 @@
 `mz_tolerenace = 10 ppm`
 
 # XTandemAdapter
+xtandem_executable: C:\tandem-for-OpenMS\Alanine
 
 `missed_cleavages = 0` (if samples digested separately)
 
