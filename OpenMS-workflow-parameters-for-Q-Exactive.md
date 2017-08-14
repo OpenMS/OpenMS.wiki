@@ -7,4 +7,7 @@
 # XTandemAdapter
 
 `missed_cleavages = 0` (if samples digested separately)
+`precursor_mass_tolerance = 10 ppm`
+`fragment_mass_tolerance = 20 ppm`
+`no_isotope_error = true`
 
