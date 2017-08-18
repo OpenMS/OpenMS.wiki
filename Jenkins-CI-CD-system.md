@@ -1,8 +1,8 @@
-Short description of our Jenkins CI/CD server and jobs:
+# Short description of our Jenkins CI/CD server and jobs:
 
-URL: https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/
+**URL:** https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/
 
-Important jobs: 
+## Important jobs: 
 - [openms_contrib_push](https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_contrib_push/)  
 When a push is made to contrib, builds contrib on a large set of platforms and uploads it into the build archive.
 Other jobs depend on a working contrib build of the same platform-compiler combo being uploaded (https://abibuilder.informatik.uni-tuebingen.de/archive/openms/contrib/)
@@ -11,7 +11,7 @@ Triggered by pushes to the nightly branch of OpenMS (another job openms_nightly_
 - [openms_pr_windows_ci](https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_pr_windows_ci/)  
 Builds all tests on Windows for every PR and sets the status on Github.
 
-General:
+## General:
 - Most jobs also upload their test results to CDash with prefix "nightly" or "pr-XYZ" and suffixes of the build steps (also categorized if possible). There is no direct link yet, please look for the date and the pr number.
 - Look at logs in Jenkins:
     Go to (sub)job overview in Jenkins, click on the build number you are interested in (default page shows latest), click on the platform/compiler combo in the matrix.
