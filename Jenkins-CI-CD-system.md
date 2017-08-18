@@ -3,12 +3,12 @@ Short description of our Jenkins CI/CD server and jobs:
 URL: https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/
 
 Important jobs: 
-- https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_contrib_push/
+- https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_contrib_push/  
 When a push is made to contrib, builds contrib on a large set of platforms and uploads it into the build archive.
 Other jobs depend on a working contrib build of the same platform-compiler combo being uploaded (https://abibuilder.informatik.uni-tuebingen.de/archive/openms/contrib/)
-- https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_nightly/
+- https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_nightly/  
 Triggered by pushes to the nightly branch of OpenMS (another job openms_nightly_mergeFromDevelop, merges develop every night or on request). Builds a series of different builds and in the end does deployment and sets a status to the nightly branch and all PRs. Subjobs are packaging (for KNIME, doc and Installers), coverage, and supplement (currently only ASan). Deployment phase uploads the differnt artifact to subfolders in the build archive (https://abibuilder.informatik.uni-tuebingen.de/archive/openms/). KNIME jobs build an update site under (https://abibuilder.informatik.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/nightly/). Update site can be used directly in KNIME.
-- https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_pr_windows_ci/
+- https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_pr_windows_ci/  
 Builds all tests on Windows for every PR and sets the status.
 
 General:
