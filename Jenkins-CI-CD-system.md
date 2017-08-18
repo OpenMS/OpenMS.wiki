@@ -12,8 +12,8 @@ Triggered by pushes to the nightly branch of OpenMS (another job openms_nightly_
 Builds all tests on Windows for every PR and sets the status on Github.
 
 ## General:
-- Most jobs also upload their test results to CDash with prefix "nightly" or "pr-XYZ" and suffixes of the build steps (also categorized if possible). There is no direct link yet, please look for the date and the pr number.
-- Look at logs in Jenkins:
+- Most jobs also upload their test results to **CDash** with prefix "nightly" or "pr-XYZ" and suffixes of the build steps (also categorized if possible). There is no direct link yet, please look for the date and the pr number.
+- Look at **logs in Jenkins**:
     Go to (sub)job overview in Jenkins, click on the build number you are interested in (default page shows latest), click on the platform/compiler combo in the matrix.
     Then click on either:
     * "Testergebnisse" (in the bottom-middle) to see a digest of failed tests like in CDash
