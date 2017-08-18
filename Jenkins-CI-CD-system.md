@@ -21,5 +21,4 @@ General:
     * "Buildartefakte" (in the top-middle) to see detailed logs directly saved from the build machine. Artefacts contain usually the following:
         - build folder: A subset of the actual build folder. Like what you do with your local CMake. It copies the test outputs of differnt steps so they dont get overwritten. Therefore navigate into the $BuildStep_Testing/Testing folder and look e.g. in Temporary for the full log output. Build step General describes Tool and Class tests.
         - log folder: These are detailed logs by the system (e.g. for setting up the build environment, apt-get, wget logs etc.; and advanced console log)
-
-
+    * "Arbeitsbereich" (on the left) If the job was not built on Docker/Linux you will be able to directly look into the full Workspace of the latest job. You will have all the files there as used for the latest build.
