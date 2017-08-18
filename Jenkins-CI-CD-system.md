@@ -19,7 +19,7 @@ General:
     * "Testergebnisse" (in the bottom-middle) to see a digest of failed tests like in CDash
     * "Konsolenausgabe" (on the left) to see the console output of the shell script if not redirects into logs.
     * "Buildartefakte" (in the top-middle) to see detailed logs directly saved from the build machine. Artefacts contain usually the following:
-        - build folder: A subset of the actual build folder. Like what you do with your local CMake. It copies the test outputs of differnt steps so they dont get overwritten. Therefore navigate into the $BuildStep_Testing/Testing folder and look e.g. in Temporary for the full log output.
+        - build folder: A subset of the actual build folder. Like what you do with your local CMake. It copies the test outputs of differnt steps so they dont get overwritten. Therefore navigate into the $BuildStep_Testing/Testing folder and look e.g. in Temporary for the full log output. Build step General describes Tool and Class tests.
         - log folder: These are detailed logs by the system (e.g. for setting up the build environment, apt-get, wget logs etc.; and advanced console log)
 
 
