@@ -22,3 +22,4 @@ xtandem_executable: C:\tandem-for-OpenMS\Alanine
 
 `group level= TRUE`
 
+`Accuracy = STRICT (or left empty)`
