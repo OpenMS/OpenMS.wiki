@@ -16,3 +16,9 @@ xtandem_executable: C:\tandem-for-OpenMS\Alanine
 `no_isotope_error = true` 
 (allow-isotope_error: no in older versions)
 
+# FIDO adapter
+
+`greedy group resolution = TRUE`
+
+`group level= TRUE`
+
