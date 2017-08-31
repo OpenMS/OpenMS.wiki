@@ -21,7 +21,7 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Check for and fix release critical/blocker issues on GitHub (both contrib and OpenMS repository)
     1. Check and fix compile warnings in CDASH
     1. Ideally, check and fix compile (some) warnings/errors for the **latest** gcc/cl version (32 and 64 bit)
-    1. Check if all examples in OpenMS/doc/code_examples/ compile.
+    1. Check if all examples in OpenMS/doc/code_examples/ compile. (Lukas)
     1. Check and fix static code and style analysis (Lukas)
         1. cpplint violations (can be fixed with uncrustify, check if new version of tool exists - report as issue if so)
         1. cppcheck (in general manually fixed, check if newer version of tool exists - report as issue if so)
@@ -29,7 +29,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. Check and fix pyOpenMS failed tests
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check, at least, critical bugs
-    1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
+    1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script) (Lukas)
     1. Update year numbers in (Lukas):
         1. /cmake/knime/COPYRIGHT
         1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder) ```
@@ -64,7 +64,7 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Make sure the binary installer/packages are built for all platforms, including KNIME
 (e.g. MyriMatch) (Lukas)
     1. Declare this git revision as **release candidate 1**
-    1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate
+    1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate (Lukas)
 1. Fix bugs and declare release candidate N until stabilization
 1. Test and update (!) KNIME tutorial workflows as some parameters might have been removed or changed. This usually requires replacing a node (which still has the old parameters) with the corresponding KNIME node from the new release. Please make sure that you adapted all parameters (including advanced ones) to match the ones used with the old node.
 1. Tagging
