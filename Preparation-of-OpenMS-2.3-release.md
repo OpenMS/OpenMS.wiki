@@ -21,8 +21,8 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Check for and fix release critical/blocker issues on GitHub (both contrib and OpenMS repository)
     1. Check and fix compile warnings in CDASH
     1. Ideally, check and fix compile (some) warnings/errors for the **latest** gcc/cl version (32 and 64 bit)
-    1. Check if all examples in OpenMS/doc/code_examples/ compile. (Lukas)
-    1. Check and fix static code and style analysis (Lukas)
+    1. Check if all examples in OpenMS/doc/code_examples/ compile. **(Lukas)**
+    1. Check and fix static code and style analysis **(Lukas)**
         1. cpplint violations (can be fixed with uncrustify, check if new version of tool exists - report as issue if so)
         1. cppcheck (in general manually fixed, check if newer version of tool exists - report as issue if so)
         1. Check and fix checker.php script violations
@@ -30,10 +30,10 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check, at least, critical bugs
     1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script) (Lukas)
-    1. Update year numbers in (Lukas):
+    1. Update year numbers in **(Lukas)**:
         1. /cmake/knime/COPYRIGHT
         1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder) ```
-    1. Update Version Number in (Lukas):
+    1. Update Version Number in **(Lukas)**:
         1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
           
            ```
@@ -53,7 +53,7 @@ The release manager is responsible for the organization of an OpenMS release. In
 
 
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
-    1. Update the list of authors in AUTHORS (Lukas)
+    1. Update the list of authors in AUTHORS **(Lukas)**
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
     1. Update the openms.bib file on our wordpress instance with novel publications by logging in, clicking on OpenMS in the upper left, selecting Media (on the left), searching for ${CURRENTYEAR}.bib, saving and deleting it if present and reuploading an updated version.
 
@@ -64,7 +64,7 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Make sure the binary installer/packages are built for all platforms, including KNIME
 (e.g. MyriMatch) (Lukas)
     1. Declare this git revision as **release candidate 1**
-    1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate (Lukas)
+    1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate **(Lukas)**
 1. Fix bugs and declare release candidate N until stabilization
 1. Test and update (!) KNIME tutorial workflows as some parameters might have been removed or changed. This usually requires replacing a node (which still has the old parameters) with the corresponding KNIME node from the new release. Please make sure that you adapted all parameters (including advanced ones) to match the ones used with the old node.
 1. Tagging
