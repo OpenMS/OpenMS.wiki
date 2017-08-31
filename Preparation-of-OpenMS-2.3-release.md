@@ -17,7 +17,7 @@ The release manager is responsible for the organization of an OpenMS release. In
 
 1. Preparing the release candidate
     1. Checkout and sync master branch with current develop. **(done)**
-    1. Check and fix automatic tests on all platforms
+    1. Check and fix automatic tests on all platforms (Lukas)
     1. Check for and fix release critical/blocker issues on GitHub (both contrib and OpenMS repository)
     1. Check and fix compile warnings in CDASH
     1. Ideally, check and fix compile (some) warnings/errors for the **latest** gcc/cl version (32 and 64 bit)
@@ -30,10 +30,10 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check, at least, critical bugs
     1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
-    1. Update year numbers in:
+    1. Update year numbers in (Lukas):
         1. /cmake/knime/COPYRIGHT
         1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder) ```
-    1. Update Version Number in:
+    1. Update Version Number in (Lukas):
         1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
           
            ```
@@ -62,7 +62,7 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Check if prerequisites installer used by KNIME (http://sourceforge.net/projects/open-ms/files/OpenMS/OpenMS-1.10/OpenMS-1.10-win32-prerequisites-installer.exe/download ; YES still svn and 1.10) to fetch missing packages bundles the correct VC redistributables
     1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated). Do not forget to update the License.txt of OpenMS concerning links and licenses of the Thirdparty tools.
     1. Make sure the binary installer/packages are built for all platforms, including KNIME
-(e.g. MyriMatch)
+(e.g. MyriMatch) (Lukas)
     1. Declare this git revision as **release candidate 1**
     1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate
 1. Fix bugs and declare release candidate N until stabilization
