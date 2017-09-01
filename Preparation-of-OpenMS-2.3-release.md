@@ -30,10 +30,10 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check, at least, critical bugs
     1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script) (Lukas)
-    1. Update year numbers in **(Lukas)**:
+    1. Update year numbers in **(Lukas)** [2881](https://github.com/OpenMS/OpenMS/pull/2881):
         1. /cmake/knime/COPYRIGHT
         1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder) ```
-    1. Update Version Number in **(Lukas)**:
+    1. Update Version Number in **(Lukas)** [2881](https://github.com/OpenMS/OpenMS/pull/2881):
         1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
           
            ```
