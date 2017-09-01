@@ -53,7 +53,7 @@ The release manager is responsible for the organization of an OpenMS release. In
 
 
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
-    1. Update the list of authors in AUTHORS **(Lukas)**
+    1. Update the list of authors in AUTHORS **(Lukas)** [2881](https://github.com/OpenMS/OpenMS/pull/2881)
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
     1. Update the openms.bib file on our wordpress instance with novel publications by logging in, clicking on OpenMS in the upper left, selecting Media (on the left), searching for ${CURRENTYEAR}.bib, saving and deleting it if present and reuploading an updated version.
 
