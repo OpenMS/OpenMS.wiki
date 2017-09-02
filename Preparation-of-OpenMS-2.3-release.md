@@ -60,7 +60,7 @@ The release manager is responsible for the organization of an OpenMS release. In
 1. Organize packaging/installers
     1. Check if all bundled VC redistributables match the visual studio version of OpenMS AND third party tools
     1. Check if prerequisites installer used by KNIME (http://sourceforge.net/projects/open-ms/files/OpenMS/OpenMS-1.10/OpenMS-1.10-win32-prerequisites-installer.exe/download ; YES still svn and 1.10) to fetch missing packages bundles the correct VC redistributables
-    1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated). Do not forget to update the License.txt of OpenMS concerning links and licenses of the Thirdparty tools. (Lukas)
+    1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated). Do not forget to update the License.txt of OpenMS concerning links and licenses of the Thirdparty tools. **(Lukas)** [23](https://github.com/OpenMS/THIRDPARTY/pull/23)
     1. Make sure the binary installer/packages are built for all platforms, including KNIME
 (e.g. MyriMatch) (Lukas)
     1. Declare this git revision as **release candidate 1**
