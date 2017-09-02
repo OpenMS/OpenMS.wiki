@@ -30,10 +30,10 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check, at least, critical bugs
     1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script) (Lukas)
-    1. Update year numbers in **(Lukas)** [2881](https://github.com/OpenMS/OpenMS/pull/2881):
+    1. Update year numbers in **(done)** [2881](https://github.com/OpenMS/OpenMS/pull/2881):
         1. /cmake/knime/COPYRIGHT
         1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder) ```
-    1. Update Version Number in **(Lukas)** [2881](https://github.com/OpenMS/OpenMS/pull/2881):
+    1. Update Version Number in **(done)** [2881](https://github.com/OpenMS/OpenMS/pull/2881):
         1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
           
            ```
@@ -53,7 +53,7 @@ The release manager is responsible for the organization of an OpenMS release. In
 
 
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
-    1. Update the list of authors in AUTHORS **(Lukas)** [2881](https://github.com/OpenMS/OpenMS/pull/2881)
+    1. Update the list of authors in AUTHORS **(done)** [2881](https://github.com/OpenMS/OpenMS/pull/2881)
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
     1. Update the openms.bib file on our wordpress instance with novel publications by logging in, clicking on OpenMS in the upper left, selecting Media (on the left), searching for ${CURRENTYEAR}.bib, saving and deleting it if present and reuploading an updated version.
 
