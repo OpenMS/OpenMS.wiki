@@ -17,7 +17,7 @@ The release manager is responsible for the organization of an OpenMS release. In
 
 1. Preparing the release candidate
     1. Checkout and sync master branch with current develop. **(done)**
-    1. Check and fix automatic tests on all platforms **(Lukas)**
+    1. Check and fix automatic tests on all platforms **(done)**
     1. Check for and fix release critical/blocker issues on GitHub (both contrib and OpenMS repository)
     1. Check and fix compile warnings in CDASH
     1. Ideally, check and fix compile (some) warnings/errors for the **latest** gcc/cl version (32 and 64 bit) **(Oliver A)**
