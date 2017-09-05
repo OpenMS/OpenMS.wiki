@@ -21,7 +21,7 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Check for and fix release critical/blocker issues on GitHub (both contrib and OpenMS repository)
     1. Check and fix compile warnings in CDASH
     1. Ideally, check and fix compile (some) warnings/errors for the **latest** gcc/cl version (32 and 64 bit) **(Oliver A)**
-    1. Check if all examples in OpenMS/doc/code_examples/ compile. **(Lukas)**
+    1. Check if all examples in OpenMS/doc/code_examples/ compile. **(done)**
     1. Check and fix static code and style analysis **(Lukas)**
         1. cpplint violations (can be fixed with uncrustify, check if new version of tool exists - report as issue if so) **(done)**
         1. cppcheck (in general manually fixed, check if newer version of tool exists - report as issue if so)
