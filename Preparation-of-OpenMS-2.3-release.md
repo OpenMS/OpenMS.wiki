@@ -29,7 +29,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. Check and fix pyOpenMS failed tests
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check, at least, critical bugs
-    1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script) (Lukas)
+    1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script) **(done)**
     1. Update year numbers in **(done)** [2881](https://github.com/OpenMS/OpenMS/pull/2881):
         1. /cmake/knime/COPYRIGHT
         1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder) ```
