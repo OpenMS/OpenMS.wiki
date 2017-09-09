@@ -64,7 +64,7 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Make sure the binary installer/packages are built for all platforms, including KNIME
 (e.g. MyriMatch) (Lukas)
     1. Declare this git revision as **release candidate 1**
-    1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate **(Lukas)**
+    1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate **(Done)**
 1. Fix bugs and declare release candidate N until stabilization
 1. Test and update (!) KNIME tutorial workflows as some parameters might have been removed or changed. This usually requires replacing a node (which still has the old parameters) with the corresponding KNIME node from the new release. Please make sure that you adapted all parameters (including advanced ones) to match the ones used with the old node.**(Eugen)**
 1. Tagging
