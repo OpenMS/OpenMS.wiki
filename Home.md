@@ -38,7 +38,7 @@ If you only want to be informed of new versions of OpenMS, please subscribe to t
 ## <a name="bugs"></a> Reporting Bugs/Issues
 A list of known issues in the current OpenMS release can be found here. Please check if your OpenMS version matches the current version and if the bug has already been reported.
 
-In order to report a new bug, please use either our [GitHub issues system](https://github.com/OpenMS/OpenMS/wiki/GithubIssues) or contact us through the general OpenMS mailing list.
+In order to report a new bug, please use either our [GitHub issues system](Writing-and-labelling-GitHub-issues) or contact us through the general OpenMS mailing list.
 
 Please include the following information into your bug report:
 * the command line (i.e. call) including the TOPP tool and the arguments you used, or the steps you followed in a GUI tool (e.g. TOPPView) - e.g. "FeatureFinderCentroided -in myfile.mzML -out myfile.featureXML"
