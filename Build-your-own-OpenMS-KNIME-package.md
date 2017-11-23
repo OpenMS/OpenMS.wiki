@@ -11,16 +11,12 @@ _Preparing your own KNIME package is quite involved. The following guidelines sh
 Before we can generate the source code of the OpenMS KNIME plugin, we need to prepare our build environment. For this, we have to download a recent version of the search engines distributed with OpenMS. You can checkout the tested versions of the binaries matching your system from the OpenMS subversion repository at sourceforge. We will assume that the search engines are located in `~/Development/knime/SEARCHENGINES/`
 
 ```
-$ svn checkout https://svn.code.sf.net/p/open-ms/code/THIRDPARTY/SEARCHENGINES/<PLATFORM>/<ARCHITECTURE>bit/ SEARCHENGINES
-``` 
-
-e.g., 
-
+svn export --force https://github.com/OpenMS/THIRDPARTY/trunk/All ~/Development/knime/SEARCHENGINES_ALL
+svn export --force https://github.com/OpenMS/THIRDPARTY/trunk/Linux/64bit ~/Development/knime/SEARCHENGINES
+mv "SEARCHENGINES_ALL/LuciPHOr2" "SEARCHENGINES_ALL/MSGFPlus" "~/Development/knime/SEARCHENGINES/"
 ```
-$ svn checkout https://svn.code.sf.net/p/open-ms/code/THIRDPARTY/SEARCHENGINES/MacOS/64bit/ SEARCHENGINES
-``` 
-
-to get the search engines for 64bit mac osx build. Just check the [repository](https://sourceforge.net/p/open-ms/code/HEAD/tree/THIRDPARTY/SEARCHENGINES/) to know what is available.
+to get the search engines for 64bit linux build. Supported builds can be found in the [thirdparty tool repository](https://github.com/OpenMS/THIRDPARTY). 
+Ensure that in "~/Development/knime/SEARCHENGINES" you now have multiple folders (one per searchengine) that each immediately contain the respective binaries (and metafiles) for all searchengines.
 
 After downloading the search engines we can activate the knime preparation in the OpenMS build system by calling cmake with some specific arguments in the build directory. 
 
