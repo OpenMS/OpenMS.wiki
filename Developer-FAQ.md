@@ -79,6 +79,9 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [I want to implement a new file adapter. What is to be done?](#add_adapter)
 
+[How can I easily update a lot of test files (e.g., after a small format change in result files)?](#change_test_files)
+
+
 ### Working in IDE's
 
 [Can I use QT designer to create GUI widgets?](#gui_qtdesigner)
@@ -306,6 +309,10 @@ It seems that SeqAn code is just too confusing for older eclipse C++ indexers. Y
 Go to Project -> Properties -> C/C++ Include Paths and Preprocessor Symbols -> Add Preprocessor symbol -> "OPENMS_DLLAPI=". This tells eclipse that the macro is defined empty.
 In the same dialog you can also add an external include path to e.g. /usr/include/c++/4.3.3/, etc. The issue with C++ headers was fixed in the latest galileo release. Hints to resolve the OPENMS_DLLAPI issue using the cmake generator are welcome!
 
+
+### How can I easily update a lot of test files (e.g., after a small format change in result files)?
+<a name="change_test_files"></a>
+Using grep one can simply extract the lines starting with diff FILENAME1 FILENAME2 and replace the diff by copy.
 
 # Debugging
 
