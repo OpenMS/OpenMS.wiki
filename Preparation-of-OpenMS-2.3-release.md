@@ -13,27 +13,27 @@
 <a name="release_manager"></a>
 ### What has the release manager to do for a release?
 
-The release manager is responsible for the organization of an OpenMS release. In general: he distributes tasks among developers, uploads and announces the release. For example, "fix automatic tests" means he should contact authors/maintainers and ask them to fix them before doing it himself.  
+The release manager is responsible for the organization of an OpenMS release. In general: he distributes tasks among developers, uploads and announces the release.
 
 1. Preparing the release candidate
-    1. Checkout and sync master branch with current develop. **(done)**
-    1. Check and fix automatic tests on all platforms **(done)**
+    1. Checkout and sync master branch with current develop. 
+    1. Check and fix automatic tests on all platforms
     1. Check for and fix release critical/blocker issues on GitHub (both contrib and OpenMS repository)
     1. Check and fix compile warnings in CDASH
-    1. Ideally, check and fix compile (some) warnings/errors for the **latest** gcc/cl version (32 and 64 bit) **(done)**
-    1. Check if all examples in OpenMS/doc/code_examples/ compile. **(done)**
-    1. Check and fix static code and style analysis **(Lukas)**
-        1. cpplint violations (can be fixed with uncrustify, check if new version of tool exists - report as issue if so) **(done)**
+    1. Ideally, check and fix compile (some) warnings/errors for the **latest** gcc/cl version (32 and 64 bit)
+    1. Check if all examples in OpenMS/doc/code_examples/ compile.
+    1. Check and fix static code and style analysis 
+        1. cpplint violations (can be fixed with uncrustify, check if new version of tool exists - report as issue if so)
         1. cppcheck (in general manually fixed, check if newer version of tool exists - report as issue if so)
-        1. Check and fix checker.php script violations [2889](https://github.com/OpenMS/OpenMS/issues/2889) (this does not seem to be critical for the release) **(done)**
-        1. Check and fix pyOpenMS failed tests **(done)**
-        1. spelling (use spell checker script in tools) [2893](https://github.com/OpenMS/OpenMS/pull/2893) **(done)**
-        1. Run coverity, communicate result and fix / check, at least, critical bugs (we could discuss integrating [Coverity Scan](https://scan.coverity.com))
-    1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script) **(done)**
-    1. Update year numbers in **(done)** [2881](https://github.com/OpenMS/OpenMS/pull/2881):
+        1. Check and fix checker.php script violations
+        1. Check and fix pyOpenMS failed tests
+        1. spelling (use spell checker script in tools)
+        1. Run coverty, communicate result and fix / check, at least, critical bugs
+    1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
+    1. Update year numbers in:
         1. /cmake/knime/COPYRIGHT
         1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder) ```
-    1. Update Version Number in **(done)** [2881](https://github.com/OpenMS/OpenMS/pull/2881):
+    1. Update Version Number in:
         1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
           
            ```
@@ -52,21 +52,21 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. In the source/cmake/MacOSX/fixdmg.sh for the Mac bundle
 
 
-    1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS (looks good) **(done)**
-    1. Update the list of authors in AUTHORS **(done)** [2881](https://github.com/OpenMS/OpenMS/pull/2881)
-    1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable) **(done)**
+    1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
+    1. Update the list of authors in AUTHORS
+    1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
     1. Update the openms.bib file on our wordpress instance with novel publications by logging in, clicking on OpenMS in the upper left, selecting Media (on the left), searching for ${CURRENTYEAR}.bib, saving and deleting it if present and reuploading an updated version.
 
 1. Organize packaging/installers
     1. Check if all bundled VC redistributables match the visual studio version of OpenMS AND third party tools
     1. Check if prerequisites installer used by KNIME (http://sourceforge.net/projects/open-ms/files/OpenMS/OpenMS-1.10/OpenMS-1.10-win32-prerequisites-installer.exe/download ; YES still svn and 1.10) to fetch missing packages bundles the correct VC redistributables
-    1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated). Do not forget to update the License.txt of OpenMS concerning links and licenses of the Thirdparty tools. **(done)** [23](https://github.com/OpenMS/THIRDPARTY/pull/23)
+    1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated). Do not forget to update the License.txt of OpenMS concerning links and licenses of the Thirdparty tools.
     1. Make sure the binary installer/packages are built for all platforms, including KNIME
-(e.g. MyriMatch) (Lukas)
+(e.g. MyriMatch)
     1. Declare this git revision as **release candidate 1**
-    1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate **(Done)**
+    1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate
 1. Fix bugs and declare release candidate N until stabilization
-1. Test and update (!) KNIME tutorial workflows as some parameters might have been removed or changed. This usually requires replacing a node (which still has the old parameters) with the corresponding KNIME node from the new release. Please make sure that you adapted all parameters (including advanced ones) to match the ones used with the old node.**(Eugen)**
+1. Test and update (!) KNIME tutorial workflows as some parameters might have been removed or changed. This usually requires replacing a node (which still has the old parameters) with the corresponding KNIME node from the new release. Please make sure that you adapted all parameters (including advanced ones) to match the ones used with the old node.
 1. Tagging
     1. Checkout master branch (and once more confirm that it is in sync with current release revision). Create a git tag for the release revision (e.g. `git tag Release2.0.0`) of OpenMS (call `git tag` to see the format of previous tags) and push it to master (`git push upstream Release2.0.0`). (OpenMS installer is build from master). On github, you should see your tag listed under "release" (right to the list of "branches")
     1. Switch to knime genericworkflownodes (https://github.com/genericworkflownodes/de.openms.knime). Checkout and sync master branch with current develop branch. Create a git tag for the release revision (e.g. `git tag Release2.0.0`) and push it back to the de.openms.knime genericworkflownodes (git push upstream Release2.0.0). (All OpenMS stable KNIME packages are build from this master and the OpenMS master). On github, you should see your tag listed under "release" (right to the list of "branches")
