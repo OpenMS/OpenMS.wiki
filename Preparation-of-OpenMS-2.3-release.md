@@ -20,20 +20,20 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Check and fix automatic tests on all platforms
     1. Check for and fix release critical/blocker issues on GitHub (both contrib and OpenMS repository)
     1. Check and fix compile warnings in CDASH
-    1. Ideally, check and fix compile (some) warnings/errors for the **latest** gcc/cl version (32 and 64 bit)
-    1. Check if all examples in OpenMS/doc/code_examples/ compile.
-    1. Check and fix static code and style analysis 
+    1. Ideally, check and fix compile (some) warnings/errors for the **latest** gcc/cl version (32 and 64 bit) **done**
+    1. Check if all examples in OpenMS/doc/code_examples/ compile. **done**
+    1. Check and fix static code and style analysis **done**
         1. cpplint violations (can be fixed with uncrustify, check if new version of tool exists - report as issue if so)
         1. cppcheck (in general manually fixed, check if newer version of tool exists - report as issue if so)
         1. Check and fix checker.php script violations
         1. Check and fix pyOpenMS failed tests
         1. spelling (use spell checker script in tools)
         1. Run coverty, communicate result and fix / check, at least, critical bugs
-    1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
-    1. Update year numbers in:
+    1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script) **done**
+    1. Update year numbers in: **done**
         1. /cmake/knime/COPYRIGHT
         1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder) ```
-    1. Update Version Number in:
+    1. Update Version Number in: **done**
         1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
           
            ```
@@ -41,7 +41,7 @@ The release manager is responsible for the organization of an OpenMS release. In
               set(OPENMS_PACKAGE_VERSION_MINOR "0")
               set(OPENMS_PACKAGE_VERSION_PATCH "1")
            ```
-        1. In /src/tests/class_tests/openms/source/VersionInfo_test.cpp the method test:    
+        1. In /src/tests/class_tests/openms/source/VersionInfo_test.cpp the method test:  
            ```
               START_SECTION((static VersionDetails getVersionStruct()))
            ```
@@ -52,9 +52,9 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. In the source/cmake/MacOSX/fixdmg.sh for the Mac bundle
 
 
-    1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
-    1. Update the list of authors in AUTHORS
-    1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
+    1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS **done**
+    1. Update the list of authors in AUTHORS **done**
+    1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable) **done**
     1. Update the openms.bib file on our wordpress instance with novel publications by logging in, clicking on OpenMS in the upper left, selecting Media (on the left), searching for ${CURRENTYEAR}.bib, saving and deleting it if present and reuploading an updated version.
 
 1. Organize packaging/installers
