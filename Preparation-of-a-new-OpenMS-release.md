@@ -13,7 +13,7 @@
 <a name="release_manager"></a>
 ### What has the release manager to do for a release?
 
-The release manager is responsible for the organization of an OpenMS release. In general: he distributes tasks among developers, uploads and announces the release.
+The release manager is responsible for the organization of an OpenMS release. In general: he distributes tasks among developers, uploads and announces the release. For example, "fix automatic tests" means he should contact authors/maintainers and ask them to fix them before doing it himself.
 
 1. Preparing the release candidate
     1. Checkout and sync master branch with current develop. 
@@ -22,7 +22,7 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Check and fix compile warnings in CDASH
     1. Ideally, check and fix compile (some) warnings/errors for the **latest** gcc/cl version (32 and 64 bit)
     1. Check if all examples in OpenMS/doc/code_examples/ compile.
-    1. Check and fix static code and style analysis 
+    1. Check and fix static code and style analysis
         1. cpplint violations (can be fixed with uncrustify, check if new version of tool exists - report as issue if so)
         1. cppcheck (in general manually fixed, check if newer version of tool exists - report as issue if so)
         1. Check and fix checker.php script violations
