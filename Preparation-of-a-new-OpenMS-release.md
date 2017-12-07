@@ -16,7 +16,7 @@
 The release manager is responsible for the organization of an OpenMS release. In general: he distributes tasks among developers, uploads and announces the release. For example, "fix automatic tests" means he should contact authors/maintainers and ask them to fix them before doing it himself.
 
 1. Preparing the release candidate
-    1. Checkout and sync master branch with current develop. 
+    1. Create the release branch (e.g.: release/2.3.0) from current develop.
     1. Check and fix automatic tests on all platforms
     1. Check for and fix release critical/blocker issues on GitHub (both contrib and OpenMS repository)
     1. Check and fix compile warnings in CDASH
@@ -27,8 +27,8 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. cppcheck (in general manually fixed, check if newer version of tool exists - report as issue if so)
         1. Check and fix checker.php script violations
         1. Check and fix pyOpenMS failed tests
-        1. spelling (use spell checker script in tools)
-        1. Run coverty, communicate result and fix / check, at least, critical bugs
+        1. Spelling (use spell checker script in tools)
+        1. Ideally, run coverty, communicate result and fix / check, at least, critical bugs
     1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
     1. Update year numbers in:
         1. /cmake/knime/COPYRIGHT
@@ -51,7 +51,6 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. Optionally in the ini files of the tests in OpenMS/src/tests/topp/ (gets rid of warnings during tests. Might use a script in the future)
         1. In the source/cmake/MacOSX/fixdmg.sh for the Mac bundle
 
-
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
     1. Update the list of authors in AUTHORS
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
@@ -68,7 +67,7 @@ The release manager is responsible for the organization of an OpenMS release. In
 1. Fix bugs and declare release candidate N until stabilization
 1. Test and update (!) KNIME tutorial workflows as some parameters might have been removed or changed. This usually requires replacing a node (which still has the old parameters) with the corresponding KNIME node from the new release. Please make sure that you adapted all parameters (including advanced ones) to match the ones used with the old node.
 1. Tagging
-    1. Checkout master branch (and once more confirm that it is in sync with current release revision). Create a git tag for the release revision (e.g. `git tag Release2.0.0`) of OpenMS (call `git tag` to see the format of previous tags) and push it to master (`git push upstream Release2.0.0`). (OpenMS installer is build from master). On github, you should see your tag listed under "release" (right to the list of "branches")
+    1. Checkout master branch and merge release branch (confirm that both release branch and master have the same hash). Create a git tag for the release revision (e.g. `git tag Release2.0.0`) of OpenMS (call `git tag` to see the format of previous tags) and push it to master (`git push upstream Release2.0.0`). (OpenMS installer is build from master). On github, you should see your tag listed under "release" (right to the list of "branches")
     1. Switch to knime genericworkflownodes (https://github.com/genericworkflownodes/de.openms.knime). Checkout and sync master branch with current develop branch. Create a git tag for the release revision (e.g. `git tag Release2.0.0`) and push it back to the de.openms.knime genericworkflownodes (git push upstream Release2.0.0). (All OpenMS stable KNIME packages are build from this master and the OpenMS master). On github, you should see your tag listed under "release" (right to the list of "branches")
     1. Do the same checkout, sync and tagging for contrib, Tutorials, THIRDPARTY, windows-installer repositories.
     1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/) to label the build as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated.
