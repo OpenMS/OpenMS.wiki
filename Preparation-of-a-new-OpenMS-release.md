@@ -47,39 +47,32 @@ The release manager is responsible for the organization of an OpenMS release. In
            ```
         1. In source/src/tests/topp/WRITE_INI_OUT.ini, src/tests/topp/INIUpdater_1_noupdate.toppas and src/tests/topp/INIUpdater_3_old_out.toppas
         1. TOPPView and TOPPAS splash screen in (src/openms_gui/source/VISUAL/ICONS/). The original GIMP/PhotoShop files can be found in the github OpenMS/images repository.
-        1. Cfg_Version in the NSIS windows install script (Cfg_Version.nsh)
         1. Optionally in the ini files of the tests in OpenMS/src/tests/topp/ (gets rid of warnings during tests. Might use a script in the future)
-        1. In the source/cmake/MacOSX/fixdmg.sh for the Mac bundle
 
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
     1. Update the list of authors in AUTHORS
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
-    1. Update the openms.bib file on our wordpress instance with novel publications by logging in, clicking on OpenMS in the upper left, selecting Media (on the left), searching for ${CURRENTYEAR}.bib, saving and deleting it if present and reuploading an updated version.
+    1. Update the ${CURRENTYEAR}.bib files on our Wordpress instance with novel publications by logging in, clicking on OpenMS in the upper left, selecting Media (on the left), searching for ${CURRENTYEAR}.bib, saving and deleting it if present and re-uploading an updated version. Add them to https://scholar.google.de/citations?user=tQ26gxIAAAAJ&hl=en, too.
 
 1. Organize packaging/installers
     1. Check if all bundled VC redistributables match the visual studio version of OpenMS AND third party tools
-    1. Check if prerequisites installer used by KNIME (http://sourceforge.net/projects/open-ms/files/OpenMS/OpenMS-1.10/OpenMS-1.10-win32-prerequisites-installer.exe/download ; YES still svn and 1.10) to fetch missing packages bundles the correct VC redistributables
+    1. Check if prerequisites installer used by KNIME (https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/PrerequisitesInstaller) to fetch missing packages bundles the correct VC redistributables
     1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated). Do not forget to update the License.txt of OpenMS concerning links and licenses of the Thirdparty tools.
-    1. Make sure the binary installer/packages are built for all platforms, including KNIME
-(e.g. MyriMatch)
-    1. Declare this git revision as **release candidate 1**
+    1. Make sure the binary installer/packages are built for all platforms, also in KNIME (e.g. MyriMatch)
     1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate
-1. Fix bugs and declare release candidate N until stabilization
 1. Test and update (!) KNIME tutorial workflows as some parameters might have been removed or changed. This usually requires replacing a node (which still has the old parameters) with the corresponding KNIME node from the new release. Please make sure that you adapted all parameters (including advanced ones) to match the ones used with the old node.
+    1. You can try the Workflow comparison tool for that (right-click on the workflows)
 1. Tagging
-    1. Checkout master branch and merge release branch (confirm that both release branch and master have the same hash). Create a git tag for the release revision (e.g. `git tag Release2.0.0`) of OpenMS (call `git tag` to see the format of previous tags) and push it to master (`git push upstream Release2.0.0`). (OpenMS installer is build from master). On github, you should see your tag listed under "release" (right to the list of "branches")
-    1. Switch to knime genericworkflownodes (https://github.com/genericworkflownodes/de.openms.knime). Checkout and sync master branch with current develop branch. Create a git tag for the release revision (e.g. `git tag Release2.0.0`) and push it back to the de.openms.knime genericworkflownodes (git push upstream Release2.0.0). (All OpenMS stable KNIME packages are build from this master and the OpenMS master). On github, you should see your tag listed under "release" (right to the list of "branches")
-    1. Do the same checkout, sync and tagging for contrib, Tutorials, THIRDPARTY, windows-installer repositories.
-    1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/) to label the build as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated.
-
+    1. Checkout master branch and merge release branch (confirm that both release branch and master have the same hash). Create a git tag for the release revision (e.g. `git tag Release2.0.0`) of OpenMS (call `git tag` to see the format of previous tags) and push it to master (`git push upstream Release2.0.0`). On Github, you should see your tag listed under "release" (right to the list of "branches")
+    1. Switch to genericworkflownodes (https://github.com/genericworkflownodes/de.openms.knime). Checkout and sync master branch with current develop branch. Create a git tag for the release revision (e.g. `git tag Release2.0.0`) and push it back to the de.openms.knime repo (`git push upstream Release2.0.0`). (All OpenMS stable KNIME packages are build from this master). On github, you should see your tag listed under "release" (right to the list of "branches")
+    1. Do the same checkout, sync and tagging for OpenMS/Tutorials (and optionally contrib and THIRDPARTY, since their commits are included as submodules).
+    1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/) to label the last build of the old version as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated.
 
 1. Deploy and Announce the release
-    1. Create a new GitHub Release and attach the installers and the complete source release (src + doc + contrib)
+    1. Create a new GitHub Release and attach every package on https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/release/$VERSION
     1. Upload the files to sourceforge (e.g. sftp to SFUSER@frs.sourceforge.net/home/pfs/project/o/op/open-ms/OpenMS/RELEASE_NAME
-    1. Copy the HTML documentation and PDF tutorials of the release to your own FTP server (e.g.,  http://ftp.mi.fu-berlin.de/OpenMS/doc-1.0-official).
-    1. Create a release of the OpenMS/Tutorial for the current version
-    1. Update the redirection rule on the website for http://www.openms.de/current_doxygen to point to the current documentation (also update the softlink http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/index.html on the ftp server at FU-Berlin; used in the KNIME help for nodes)
-    1. Update the website (news, changelog, XML schema files, links for docu and download)
+    1. Create a release of the OpenMS/Tutorial for the current version and attach https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/Handout/master/*.pdf
+    1. Post news to Website and Social Media (check that there are no links to old docu or downloads, otherwise make it point to "latest")
     1. Send a mail notification to the announcements mailing list and the general mailing list
     1. Update the OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
     1. Create an update versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
