@@ -108,23 +108,6 @@ the easiest way to do this: take all INI files from previous release and call: "
 1. Proof-read the output of <TOPP-tool> –help
 1. Check if all parameters and sections are documented in INI files (-write_ini and INIFileEditor).
 
-1. How is the platform-independent source release package created?
-This is done automatically for every push to a release/* branch:
- openms_release_packaging Job:
- - Run cmake
- - Make sure that the tutorial examples in doc/code_examples/ can be compiled and executed (target 'Tutorials_build' and 'Tutorials_exec')
- - Build the library, and build the documentation using make doc (not doc_internal!).
- - Build the PDF tutorials using make doc_tutorials.
-
- openms_release_deploy Job:
- - Check out a fresh working copy of OpenMS
- - Make sure that the Parameter documentation was created (see TOPP documentation of an arbitrary TOPP tool).
- - Make sure the include paths in the documentation are correct.
- - Run the script tools/make_source_package.sh according to the help shown when executed.
-
- manually:
- - Test installation of contrib and OpenMS from release package
-
 ### How is the Windows binary release package created? ###
 
 1. Check out release branch or tag
