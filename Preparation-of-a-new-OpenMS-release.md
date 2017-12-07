@@ -96,84 +96,84 @@ the easiest way to do this: take all INI files from previous release and call: "
 
 **OpenMS**
 
-1. Write / correct tutorial
+1. Write / correct tutorials
 1. Write / correct class documentation
 1. Complete method documentation
 
 **TOPP**
 
 1. Write / correct tutorial
-1. Check if each TOPP/UTIL is listed on the TOPP/UTIL documentation page
+1. Check if each TOPP/UTIL is listed on the TOPP/UTIL documentation page and has the correct category in the source-code (TOPPBase)
 1. Write / correct doxygen documentation of each tool
 1. Proof-read the output of <TOPP-tool> –help
 1. Check if all parameters and sections are documented in INI files (-write_ini and INIFileEditor).
 
 1. How is the platform-independent source release package created?
-Run cmake
-Make sure that the tutorial examples in doc/code_examples/ can be compiled and executed (target 'Tutorials_build' and 'Tutorials_exec')
-Commit the changes to the SVN repository
-Build the documentation that is needed for the release
-Check out a fresh working copy of OpenMS
-Build the library, and build the documentation using make doc (not doc_internal!).
-Build the PDF tutorials using make doc_tutorials.
-Make sure that the Parameter documentation was created (see TOPP documentation of an arbitrary TOPP tool).
-Make sure the include paths in the documentation are correct.
-Run the script tools/make_source_package.sh according to the help shown when executed.
-Test installation of contrib and OpenMS from release package
+This is done automatically for every push to a release/* branch:
+ openms_release_packaging Job:
+ - Run cmake
+ - Make sure that the tutorial examples in doc/code_examples/ can be compiled and executed (target 'Tutorials_build' and 'Tutorials_exec')
+ - Build the library, and build the documentation using make doc (not doc_internal!).
+ - Build the PDF tutorials using make doc_tutorials.
+
+ openms_release_deploy Job:
+ - Check out a fresh working copy of OpenMS
+ - Make sure that the Parameter documentation was created (see TOPP documentation of an arbitrary TOPP tool).
+ - Make sure the include paths in the documentation are correct.
+ - Run the script tools/make_source_package.sh according to the help shown when executed.
+
+ manually:
+ - Test installation of contrib and OpenMS from release package
 
 ### How is the Windows binary release package created? ###
 
-1. Check out Thirdparty binaries from https://github.com/OpenMS/THIRDPARTY and flatten the directories to only have
+1. Check out release branch or tag
+1. Build contrib
+1. Check out Thirdparty binaries with `git submodule update --init THIRDPARTY` and flatten the directories to only have
 the versions for your platform/architecture as direct subfolders.
-1. Check out the Windows installer scripts from https://github.com/OpenMS/windows-installer
-see win_installer/README for further instructions
-
+1. Change to build directory
+1. Run `cmake -DSEARCH_ENGINES_DIRECTORY="/your/flattened/THIRDPARTY" -DPACKAGE_TYPE="nsis" $OTHERFLAGS $SOURCE`
+1. Run `make TOPP UTILS doc doc_tutorials`
+1. Run `make package`
 
 ### How are the binary release packages for different Linux distributions created?
 
-Prerequisites: make sure the 'rpm' or respective package creation utilities are installed.
-Check out the release branch/tag and contrib
-Build the contrib libraries
-Configure OpenMS using 
+Currently only deb packages are supported!
+Prerequisites: make sure the respective package creation utilities are installed (dpkg and dpkg-sh-libdeps)
 
-```cmake -D CMAKE_INSTALL_PREFIX=/usr -D PACKAGE_TYPE=rpm/deb ..```
-
- * Build OpenMS: make TOPP UTILS doc doc_tutorials
- * Build the package using make package
- * Rename the package to this naming schema: OpenMS-<version>-<package-nr>_<dist>-<dist-version>_<dist-arch>.<rpm/deb>
- * Profiling and memory leaks and strange behaviour
+1. Check out release branch or tag
+1. Build contrib
+1. Check out Thirdparty binaries with `git submodule update --init THIRDPARTY` and flatten the directories to only have
+the versions for your platform/architecture as direct subfolders.
+1. Change to build directory
+1. Run `cmake -DCMAKE_INSTALL_PREFIX="/usr" -DSEARCH_ENGINES_DIRECTORY="/your/flattened/THIRDPARTY" -DPACKAGE_TYPE="deb" $OTHERFLAGS $SOURCE` (If you do not have access to /usr, you can try to change the directory)
+1. Run `make TOPP UTILS doc doc_tutorials`
+1. Run `make package`
+1. Rename the package to this naming schema: OpenMS-<version>-<package-nr>_<dist>-<dist-version>_<dist-arch>.<deb> or better: Try to use compilers, standard libraries and glibc versions as old as possible to make the package more portable.
 
 First, check that the executable you are calling actually is the correct one (in case you have multiple OpenMS version installed), and also that it uses the correct OpenMS library (check PATH (Win) or LD_LIBRARY_PATH (Linux)). Otherwise, you might get the strangest access violations, pointing to arbitrary code.
 
 <a name="release_mac_package"></a>
 ### How are the binary release packages for Mac OS X created?
 
- * Get all third party executables from git into a flat folder hierarchy (e.g. using svn export functionality):
-```
-svn export --force https://github.com/OpenMS/THIRDPARTY/branches/master/All $THIRDPARTY_PATH
-svn export --force https://github.com/OpenMS/THIRDPARTY/branches/master/MacOS/$ARCH $THIRDPARTY_PATH
-```
- * Clone and build the contrib and configure OpenMS according to the build instructions but add the following extra flags
-```
-cmake -DCMAKE_OSX_DEPLOYMENT_TARGET=10.7 -DCMAKE_OSX_SYSROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk -DSEARCH_ENGINES_DIRECTORY=<path-to-searchengines>  [regular flags]
-```
-Note that you may have to customize the `CMAKE_OSX_SYSROOT` according to your setup.
- * Compile and test OpenMS 
- * Reconfigure OpenMS with 
-```
-cmake -DPACKAGE_TYPE=dmg .
-```
- * execute `make final_package`
+1. Check out release branch or tag
+1. Build contrib
+1. Check out Thirdparty binaries with `git submodule update --init THIRDPARTY` and flatten the directories to only have
+the versions for your platform/architecture as direct subfolders.
+1. Change to build directory
+1. Run `cmake -DCMAKE_OSX_DEPLOYMENT_TARGET=${AS_OLD_AS_POSSIBLE} -DCMAKE_OSX_SYSROOT=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/${SDK_VERSION_YOU_WANT_TO_USE} -DSEARCH_ENGINES_DIRECTORY="/your/flattened/THIRDPARTY" -DPACKAGE_TYPE="dmg" $OTHERFLAGS $SOURCE`
+1. Run `make TOPP UTILS doc doc_tutorials`
+1. Run `make package`
 
- * rename and upload the generated dog
+Note that you may have to customise the `CMAKE_OSX_SYSROOT` according to your setup. Please use the standard Apple Clang for distribution.
 
 <a name="release_source_package"></a>
 ### How are the source packages created?
 
 A source package contains:
-* The full contrib sources from our Git subrepo https://github.com/OpenMS/contrib.
-* The OpenMS source code of the release/master branch.
-* And a fully built documentation (`make doc && make doc_tutorials`) with tutorials and class descriptions.
+* The full contrib sources as an updated and initialised submodule (`git submodule update --init contrib`)
+* The OpenMS source code of the release branch or tag.
+* And a fully built documentation (`make doc && make doc_tutorials`) with tutorials and class descriptions. Copied from a successful build of the same commit.
 
-The tarball should be called OpenMS-$VER-sources.tar.gz and contain an OpenMS-$VER folder.
+The tar-ball should be called OpenMS-$VERSION-sources.tar.gz and contain an OpenMS-$VERSION folder.
 Inside that folder you have the usual structure of the Git repository plus a "contrib" subfolder. Documentation should be copied into the already existent "doc" folder. A script for doing this automatically (on Mac or Linux) is provided in the tools folder (make_source_package.sh). Look inside for the few command line options.
