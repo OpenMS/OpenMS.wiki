@@ -6,7 +6,7 @@
 
 [How are the binary release packages for different Linux distributions created?](#release_linux_installer)
 
-[How are the binary release packages for Mac OS X created?](#release_mac_installer)
+[How are the binary release packages for Mac OS X created?](#release_mac_package)
 
 [How are the source packages created?](#release_source_package)
 
@@ -78,7 +78,6 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Create an update versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
 
 <a name="release_developer"></a>
-
 ### What has each developer to do for a release?
 
 OpenMS developers are responsible for the tasks assigned by the release manager. 
@@ -108,6 +107,7 @@ the easiest way to do this: take all INI files from previous release and call: "
 1. Proof-read the output of <TOPP-tool> –help
 1. Check if all parameters and sections are documented in INI files (-write_ini and INIFileEditor).
 
+<a name="release_windows_installer"></a>
 ### How is the Windows binary release package created? ###
 
 1. Check out release branch or tag
@@ -119,6 +119,7 @@ the versions for your platform/architecture as direct subfolders.
 1. Run `make TOPP UTILS doc doc_tutorials`
 1. Run `make package`
 
+<a name="release_linux_installer"></a>
 ### How are the binary release packages for different Linux distributions created?
 
 Currently only deb packages are supported!
