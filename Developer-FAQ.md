@@ -8,17 +8,11 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 ### General information:
 
-[How to update the openms.de website?](#website_update)
-
 [What is the difference between a tool and a util in OpenMS?](#difference_tool_util)
-
-[Can the START_SECTION-macro not handle template methods that have two or more arguments?](#macro_startsection)
 
 [Are there binary installers created?](#binary_installers)
 
-### Release:
-
-[How to prepare a new OpenMS release?](#release_prepare)
+[How to update the openms.de website?](#website_update)
 
 ### Builds system:
 [What is cmake?](#cmake_whatisit)
@@ -81,6 +75,9 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [How can I easily update a lot of test files (e.g., after a small format change in result files)?](#change_test_files)
 
+### Testing
+
+[Can the START_SECTION-macro not handle template methods that have two or more arguments?](#macro_startsection)
 
 ### Working in IDE's
 
@@ -105,6 +102,10 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 ### Bugs and Issues
 
 [How to contribute a bugfix?](#bugfix_workflow)
+
+### Release:
+
+[How to prepare a new OpenMS release?](#release_prepare)
 
 ### Misc
 
@@ -159,9 +160,9 @@ Derive the class Widget from WidgetTemplate. You need to check in the Widget.h a
 Put round brackets around the method declaration. Then it should work.
 
 <a name="binary_installers"></a>
-### Are there binary installers created?
+### Where can I find the binary installers created?
 
-Currently binary installers from the HEAD are available only for Windows: http://ftp.mi.fu-berlin.de/OpenMS/nightly_binaries/. Please verify the creation date of the individual installers, as there may have been an error while creating the installer. Check also the accompanying log files.
+https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/nightly/. Please verify the creation date of the individual installers, as there may have been an error while creating the installer.
 
 # Build system
 
