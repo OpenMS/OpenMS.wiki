@@ -39,17 +39,7 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [How to add a new TOPP util?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_util)
 
-[How do I add a new TOPP test?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_topptest)
-
-[How do I add a new GUI test (for QT Gui classes) for the class MyClass?](#add_guitest)
-
-[(Linux) When executing 'make test', all tests fail.](#linux_maketestfail)
-
 [How can I speed up the compile process of OpenMS?](#compile_speedup)
-
-[Why are there no source/TEST and source/APPLICATIONS/TOPP|UTILS folder?](#whyfoldermissing)
-
-[How do I run a single test?](#runsingletest)
 
 [How can I find out which shared libraries are used by an application?](#misc_whichlibs)
 
@@ -71,9 +61,19 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [I want to implement a new file adapter. What is to be done?](#add_adapter)
 
-[How can I easily update a lot of test files (e.g., after a small format change in result files)?](#change_test_files)
-
 ### Testing
+
+[How do I add a new TOPP test?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_topptest)
+
+[How do I add a new GUI test (for QT Gui classes) for the class MyClass?](#add_guitest)
+
+[(Linux) When executing 'make test', all tests fail.](#linux_maketestfail)
+
+[Why are there no source/TEST and source/APPLICATIONS/TOPP|UTILS folder?](#whyfoldermissing)
+
+[How do I run a single test?](#runsingletest)
+
+[How can I easily update a lot of test files (e.g., after a small format change in result files)?](#change_test_files)
 
 [Can the START_SECTION-macro not handle template methods that have two or more arguments?](#macro_startsection)
 
