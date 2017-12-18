@@ -85,6 +85,10 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [Can I use QT designer to create GUI widgets?](#gui_qtdesigner)
 
+### PyOpenMS - Trouble shooting
+
+[My method has multiple outputs. Can I use output parameters? I have trouble wrapping them for pyOpenMS](#pyopenms_out_param)
+
 ### Debugging
 
 [How do I debug uncaught exceptions?](#debug_uncaughtexception)
@@ -402,6 +406,13 @@ String tmp_dir = "/tmp";
 is a big no-no! This must fail on Windows! Use Qt's QDir to get a path to the systems temporary directory if required.
 Also calling things like uname which are only available on Linux: don't!
 When working with files or directories, it is usually safe to use "/" on all platforms. Even Windows understands that. Take care of spaces in directory names though. You should always quote paths if they are used in a system call to ensure that the subsequent interpreter takes the spaced path as a single entity.
+
+<a name="pyopenms_out_param"></a>
+# PyOpenMS - Trouble shooting
+
+### My method has multiple outputs. Can I use output parameters? I have trouble wrapping them for pyOpenMS.
+It's no possible to wrap output parameters passing references to objects. e.g., : void calculate(string& out).
+Return the value (or a struct of values in the case of multiple return values) instead. e.g.,: string calculate().
 
 # Doxygen documentation
 
