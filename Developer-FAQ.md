@@ -12,38 +12,46 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [Where are the binary installers created?](#binary_installers)
 
-### Builds system:
+### Builds system - Introduction:
 [What is cmake?](#cmake_whatisit)
 
 [How do I use CMake?](#cmake_howtouse)
 
 [How do I generate a build-system for Eclipse, KDevelop, CodeBlocks etc?](#cmake_generator)
 
-[What are user definable CMake Cache Variables?](#cmake_uservariables)
+[(Windows) What version of Visual Studio should I use?](#windows_whichvsversion)
 
-[Can I use another solver than GLPK?](#alternative_solver)
+[What are user definable CMake Cache Variables?](#cmake_uservariables)
 
 [How do I switch to Debug/Release configuration?](#cmake_debugrelease)
 
-[I changed the contrib path, but re-running CMake won't change the library paths?](#cmake_cache)
-
 [What are the most useful (make) targets?](#make_targets)
 
-[CMake can't seem to find a Qt library (usually QtCore)! What now?](#cmake_cannotfindqtlibrary)
-
-[(Windows) What version of Visual Studio should I use?](#windows_whichvsversion)
-
-[How do I add a new class MyClass to the build system?](#addnewclass)
-
-[How to add a new TOPP tool?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_tool)
-
-[How to add a new TOPP util?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_util)
-
 [How can I speed up the compile process of OpenMS?](#compile_speedup)
+
+### Builds system - Trouble shooting:
+
+[I changed the contrib path, but re-running CMake won't change the library paths?](#cmake_cache)
+
+[Can I use another solver than GLPK?](#alternative_solver)
+
+[CMake can't seem to find a Qt library (usually QtCore)! What now?](#cmake_cannotfindqtlibrary)
 
 [How can I find out which shared libraries are used by an application?](#misc_whichlibs)
 
 [How can I get a list of the symbols defined in a (shared) library or object file?](#misc_symbols)
+
+### Builds system - Adding algorithms and tools:
+
+[How do I add a new class MyClass to the build system?](#addnewclass)
+
+[I have written a class for OpenMS I want to contribute. What should I do?](#add_class)
+
+[I want to implement a new file adapter. What is to be done?](#add_adapter)
+
+[How to add a new TOPP tool?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_tool)
+
+[How to add a new TOPP util?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_util)
 
 [Where can I find the definition of the main page?](#main_page)
 
@@ -56,10 +64,6 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 [What are the important files for adding a new tutorial section?](#tutorial_files)
 
 [How to create an icon file for a TOPP tool under Windows?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_toppicon)
-
-[I have written a class for OpenMS I want to contribute. What should I do?](#add_class)
-
-[I want to implement a new file adapter. What is to be done?](#add_adapter)
 
 ### Testing
 
