@@ -35,9 +35,9 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [How do I add a new class MyClass to the build system?](#addnewclass)
 
-[How to add a new TOPP tool?] (https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_tool)
+[How to add a new TOPP tool?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_tool)
 
-[How to add a new TOPP util?] (https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_util)
+[How to add a new TOPP util?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_util)
 
 [How do I add a new TOPP test?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_topptest)
 
