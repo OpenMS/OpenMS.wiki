@@ -12,8 +12,6 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [Where are the binary installers created?](#binary_installers)
 
-[How to update the openms.de website?](#website_update)
-
 ### Builds system:
 [What is cmake?](#cmake_whatisit)
 
@@ -106,6 +104,8 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 ### Release:
 
 [How to prepare a new OpenMS release?](#release_prepare)
+
+[How to update the openms.de website (e.g., after a release)?](#website_update)
 
 ### Misc
 
