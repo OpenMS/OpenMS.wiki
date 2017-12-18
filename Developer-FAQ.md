@@ -10,7 +10,7 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 
 [What is the difference between a tool and a util in OpenMS?](#difference_tool_util)
 
-[Are there binary installers created?](#binary_installers)
+[Where are the binary installers created?](#binary_installers)
 
 [How to update the openms.de website?](#website_update)
 
