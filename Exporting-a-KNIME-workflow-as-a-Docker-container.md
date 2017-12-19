@@ -13,8 +13,8 @@ This extension adds an "Export as Docker container" menu option to KNIME that al
 4. Search for "de.nbi CIBI extension"
 5. A KNIME extension should be found, install it
 
-After the installation, restart KNIME and check that in KNIME under "File" in the menu bar there is now a new option 
-"Export as Docker container"
+After the installation is finished, restart KNIME and check that in KNIME under "File" in the menu bar there is now a new option 
+"Export as Docker container".
 
 #### Building a Base Image for KNIME
 Navigate to the path which has your Dockerfile for KNIME (see prerequisites). 
