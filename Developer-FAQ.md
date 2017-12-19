@@ -424,7 +424,7 @@ OpenMS/doc/doxygen/public/Modules.doxygen
 
 <a name="doc_param"></a>
 ### How is the parameter documentation for classes derived from DefaultParamHandler created?
-You have to add your class to the program OpenMS/doc/doxygen/parameters/DefaultParamHandlerDocumenter.C. This program generates a html table with the parameters. This table can then be included into the class documentation using the following doxygen command:
+You have to add your class to the program OpenMS/doc/doxygen/parameters/DefaultParamHandlerDocumenter.cpp. This program generates a html table with the parameters. This table can then be included in the class documentation using the following doxygen command:
 
 @htmlinclude OpenMS_<class name>.parameters
 Note that parameter documentation is automatically generated for TOPP/UTILS included in the static ToolHandler.cpp tools list. To include TOPP/UTILS parameter documentation use following doxygen command:
@@ -437,10 +437,10 @@ You can test if everything worked by calling make doc_param_internal . The param
 
 <a name="add_toppcmdldoc"></a>
 ### How is the command line documentation for TOPP/UTILS tools created?
-The program OpenMS/doc/doxygen/parameters/TOPPDocumenter.cpp creates the command line documentation for all classes that are included in the static ToolHandler.cpp tools list. It can be included into the documentation using the following doxygen command:
+The program OpenMS/doc/doxygen/parameters/TOPPDocumenter.cpp creates the command line documentation for all classes that are included in the static ToolHandler.cpp tools list. It can be included in the documentation using the following doxygen command:
 
 @verbinclude TOPP_<tool name>.cli
-You can test if everything worked by calling make doc_param_internal . The command line documentation is written to OpenMS/doc/doxygen/parameters/output/.
+You can test if everything worked by calling make doc_param_internal. The command line documentation is written to OpenMS/doc/doxygen/parameters/output/.
 
 ### What are the important files for adding a new tutorial section?
 OpenMS tutorial: 
@@ -455,9 +455,9 @@ OpenMS/doc/doxygen/public/TOPP_Tutorial_html.doxygen (for html tutorials)
 
 ### How to contribute a bugfix?
 
-1. Submit the bug as a github issue
+1. Submit the bug as a GitHub issue
 1. Create a feature branch (e.g. feature/fix_missing_filename_issue_615) from your (up-to-date) develop branch in your fork of OpenMS
-1. Fix the bug and add a test for it
+1. Fix the bug and add a test
 1. Create a pull request for your branch.
 1. After approval and merge make sure the issue is closed
 
