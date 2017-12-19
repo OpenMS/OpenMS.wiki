@@ -22,7 +22,7 @@ Ensure that the Dockerfile has exactly this name: "Dockerfile" (no extensions et
 In your terminal, navigate to the parent directory of the directory that contains "Dockerfile".
 In the command below, replace "xx.xx" with your knime version and run:
 ```
-docker build -t knime/knime:xx.xx /FOLDERWITHDOCKERFILE
+docker build -t knime/knime:xx.xx FOLDERWITHDOCKERFILE
 ```
 
 After the command finished, you can check if the image was created successfully by running:
