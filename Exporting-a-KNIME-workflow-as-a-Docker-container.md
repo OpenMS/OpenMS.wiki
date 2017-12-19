@@ -31,5 +31,6 @@ docker images
 ```
 This should print a list of images, including the one you just created (knime/knime with your KNIME version as tag).
 
+#### Exporting a Workflow in KNIME
 
 
