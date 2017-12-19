@@ -32,5 +32,11 @@ docker images
 This should print a list of images, including the one you just created (knime/knime with your KNIME version as tag).
 
 #### Exporting a Workflow in KNIME
+1. Open your workflow in KNIME
+2. Click on "File->Export as Docker container"
+3. In the dropdown menu choose your workflow
+4. Enter an image name with tag for your workflow, e.g. ```FileInfo:0.1```
+5. Click on "Finish"
 
 
+#### Exposing variables of your workflow for access in headless mode
