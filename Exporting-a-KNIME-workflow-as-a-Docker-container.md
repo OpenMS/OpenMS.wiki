@@ -20,7 +20,7 @@ After the installation is finished, restart KNIME and check that in KNIME under 
 Navigate to the path which has your Dockerfile for KNIME (see prerequisites). 
 Ensure that the Dockerfile has exactly this name: "Dockerfile" (no extensions etc!).
 In your terminal, navigate to the parent directory of the directory that contains "Dockerfile".
-Then, in the command below this line, replace "xx.xx" with your knime version and run:
+In the command below, replace "xx.xx" with your knime version and run:
 ```
 docker build -t knime/knime:xx.xx /FOLDERWITHDOCKERFILE
 ```
