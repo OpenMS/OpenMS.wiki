@@ -422,6 +422,7 @@ OpenMS/doc/doxygen/public/Main.doxygen
 ### Where can I add a new module?
 OpenMS/doc/doxygen/public/Modules.doxygen
 
+<a name="doc_param"></a>
 ### How is the parameter documentation for classes derived from DefaultParamHandler created?
 You have to add your class to the program OpenMS/doc/doxygen/parameters/DefaultParamHandlerDocumenter.C. This program generates a html table with the parameters. This table can then be included into the class documentation using the following doxygen command:
 
