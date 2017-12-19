@@ -8,7 +8,7 @@
 This extension adds an "Export as Docker container" menu option to KNIME that allows a direct export of KNIME workflows as Docker containers.
 
 1. Open KNIME
-2. Navigate to Help -> Install new Software
+2. Navigate to "Help -> Install new Software"
 3. In field "Work with" add http://update.knime.org/community-contributions/trunk
 4. Search for "de.nbi CIBI extension"
 5. A KNIME extension should be found, install it
