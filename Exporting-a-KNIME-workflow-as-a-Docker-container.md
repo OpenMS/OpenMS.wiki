@@ -1,5 +1,5 @@
 ## Prerequisites
-- A docker installation
+- docker
 - A Dockerfile for a base image of KNIME for your platform
 
 ### Set Up
