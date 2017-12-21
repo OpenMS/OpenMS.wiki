@@ -44,3 +44,22 @@ This should print a list of images, including the one you just created (knime/kn
 
 
 #### Exposing variables of your workflow for access in headless mode
+
+#### Running your Docker container
+If your image name from step "Exporting a Workflow in KNIME" was called ```fileinfo:0.1```, 
+it is sufficient to do:
+```
+sudo docker run fileinfo:0.1
+```
+This will first print warnings about not finding an available display for the KNIME gui 
+and then switch to batch mode and run KNIME headless.
+
+Notes: Accessing variables that were exposed in headless mode appears to have some issues.
+In particular, it appears as if the desired interface is:
+```sudo docker run fileinfo:0.1 my_integer,5,int```
+to access a variable called "my_integer" of type "int" and assign it value "5".
+However, this gives errors, maybe because a trailing newline is interpreted as a space.
+
+A candidate for a workaround is:
+```echo -n "my_integer,5,int" | sudo docker run test```
+which runs without errors and may achieve the desired result.
