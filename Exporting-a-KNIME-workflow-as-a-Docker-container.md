@@ -2,6 +2,10 @@
 - docker
 - A Dockerfile for a base image of KNIME for your platform
 
+Notes: On some systems, docker requires administrator rights to run. In this case KNIME will fail to 
+export the workflow (when it tries to access the docker daemon) unless it is run with such rights. 
+(e.g. ```sudo knime``` on Linux) 
+
 ### Set Up
 
 #### Installing de.nbi CIBI extension
