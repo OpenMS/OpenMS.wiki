@@ -39,7 +39,7 @@ This should print a list of images, including the one you just created (knime/kn
 1. Open your workflow in KNIME
 2. Click on "File->Export as Docker container"
 3. In the dropdown menu choose your workflow
-4. Enter an image name with tag for your workflow, e.g. ```fileinfo:0.1``` (name *must* be lowercase)
+4. Enter an image name with optional tag (tag is e.g. :0.1) for your workflow, e.g. ```fileinfo:0.1``` (name *must* be lowercase)
 5. Click on "Finish"
 
 
