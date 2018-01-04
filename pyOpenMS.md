@@ -11,6 +11,20 @@ The pyOpenMS package runs - like OpenMS - on Windows, Linux and OSX.
 Please use the mailing list or the github issue tracking system for questions or feature requests (for more information on these, see [the OpenMS documentation](https://github.com/OpenMS/OpenMS/wiki#--for-users)).
 
 # For developers
+
+## Building
+
+See [these instructions](Build pyOpenMS on Windows) for build instructions on Windows and the [official documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/pyOpenMS.html) for further information. If you have configured your system correctly, you should then be able to use
+
+```
+  cmake -DPYOPENMS=ON /path/to/OpenMS
+  make pyopenms
+```
+
+to build pyOpenMS. 
+
+## Wrapping classes
+
 See the following link for further information on how to wrap new classes and functions
 
 http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/pyOpenMS.html
