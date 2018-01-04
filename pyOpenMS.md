@@ -14,7 +14,7 @@ Please use the mailing list or the github issue tracking system for questions or
 
 ## Building
 
-See [these instructions](Build pyOpenMS on Windows) for build instructions on Windows and the [official documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/pyOpenMS.html) for further information. If you have configured your system correctly, you should then be able to use
+See [[these instructions|Build pyOpenMS on Windows]] for build instructions on Windows and the [official documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/pyOpenMS.html) for further information. If you have configured your system correctly, you should then be able to use
 
 ```
   cmake -DPYOPENMS=ON /path/to/OpenMS
