@@ -6,6 +6,10 @@ others), basic signal processing (smoothing, filtering, de-isotoping and peak-pi
 
 The pyOpenMS package runs - like OpenMS - on Windows, Linux and OSX.
 
+# For users
+## Questions and feature requests
+Please use the mailing list or the github issue tracking system for questions or feature requests (for more information on these, see [the OpenMS documentation](https://github.com/OpenMS/OpenMS/wiki#--for-users)).
+
 # For developers
 See the following link for further information on how to wrap new classes and functions
 
