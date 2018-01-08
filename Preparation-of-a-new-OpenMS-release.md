@@ -78,6 +78,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. http://www.openms.de/download/openms-binaries/
         1. Announce on "OpenMS Team" twitter account
         1. A new "News" item for OpenMS webpage
+    1. Check if still current (and update) "Supported Platforms" on main OpenMS webpage
     1. Send a mail notification to the announcements mailing list and the general mailing list
     1. Update the OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
     1. Create an update versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
