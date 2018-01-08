@@ -73,6 +73,11 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Upload the files to sourceforge (e.g. sftp to SFUSER@frs.sourceforge.net/home/pfs/project/o/op/open-ms/OpenMS/RELEASE_NAME
     1. Create a release of the OpenMS/Tutorial for the current version and attach https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/Handout/master/*.pdf
     1. Post news to Website and Social Media (check that there are no links to old docu or downloads, otherwise make it point to "latest")
+        1. http://www.openms.de/download/knime-plugin/
+        1. http://www.openms.de/download/openms-sources/
+        1. http://www.openms.de/download/openms-binaries/
+        1. OpenMS twitter account
+        1. A new "News" item for OpenMS webpage
     1. Send a mail notification to the announcements mailing list and the general mailing list
     1. Update the OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
     1. Create an update versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
