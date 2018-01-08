@@ -76,7 +76,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. http://www.openms.de/download/knime-plugin/
         1. http://www.openms.de/download/openms-sources/
         1. http://www.openms.de/download/openms-binaries/
-        1. OpenMS twitter account
+        1. Announce on "OpenMS Team" twitter account
         1. A new "News" item for OpenMS webpage
     1. Send a mail notification to the announcements mailing list and the general mailing list
     1. Update the OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
