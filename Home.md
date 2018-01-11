@@ -58,12 +58,12 @@ If you would like to contribute to OpenMS, this is how to best get started:
 
 - Learn how to [[build OpenMS|Building OpenMS]].
 
-- Start reading the [OpenMS tutorial for developers](ftp://ftp.imp.fu-berlin.de/pub/OpenMS/develop-documentation/html/OpenMS_tutorial.html).
+- Start reading the [OpenMS tutorial for developers](ftp://ftp.imp.fu-berlin.de/pub/OpenMS/release-documentation/html/OpenMS_tutorial.html).
 
 - Any questions can be directed at the mailing list.
 
 ## <a name="tutorial_for_developers"></a> OpenMS tutorial for developers
-Please read the [OpenMS tutorial for developers](ftp://ftp.imp.fu-berlin.de/pub/OpenMS/develop-documentation/html/OpenMS_tutorial.html)
+Please read the [OpenMS tutorial for developers](ftp://ftp.imp.fu-berlin.de/pub/OpenMS/release-documentation/html/OpenMS_tutorial.html)
 which contains general information about the structure of OpenMS, the concepts
 behind it and example code.
 
