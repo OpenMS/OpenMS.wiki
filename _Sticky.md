@@ -1,8 +1,5 @@
-## My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
-
-[home]: https://github.com/OpenMS/wiki/Home
-[techdocs]: https://github.com/OpenMS/wiki/Technical-documentation
-[usermanual]: https://github.com/OpenMS/wiki/User-manual
+//Edit <Username> and <Project Name> to reflect your situation
+1.[Home](https://github.com/OpenMS/OpenMS/wiki)
++ [<FirstPageName>](https://github.com/OpenMS/OpenMS/wiki/<FirstPageName>)
++ [<SecondPageName>](https://github.com/OpenMS/OpenMS/wiki/<SecondPageName>)
++ [<ThirdPageName>](https://github.com/OpenMS/OpenMS/wiki/<ThirdPageName>)
