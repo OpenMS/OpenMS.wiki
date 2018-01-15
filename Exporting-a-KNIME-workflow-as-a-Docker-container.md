@@ -1,6 +1,6 @@
 ## Prerequisites
 - docker
-- A Dockerfile for a base image of KNIME for your platform
+- A Dockerfile for a base image of KNIME for your platform (TODO provide a link here). KNIME is working on a public Dockerhub image, which would get rid of the need to build it yourself. Docker would just pull it automatically from the web.
 
 Notes: On some systems, docker requires administrator rights to run. In this case KNIME will fail to 
 export the workflow (when it tries to access the docker daemon) unless it is run with such rights. 
@@ -8,7 +8,7 @@ export the workflow (when it tries to access the docker daemon) unless it is run
 
 ### Set Up
 
-#### Installing de.nbi CIBI extension
+#### Installing de.nbi CIBI extension in your local KNIME GUI
 This extension adds an "Export as Docker container" menu option to KNIME that allows a direct export of KNIME workflows as Docker containers.
 
 1. Open KNIME
@@ -24,7 +24,9 @@ After the installation is finished, restart KNIME and check that in KNIME under 
 Navigate to the path which has your Dockerfile for KNIME (see prerequisites). 
 Ensure that the Dockerfile has exactly this name: "Dockerfile" (no extensions etc!).
 In your terminal, navigate to the parent directory of the directory that contains "Dockerfile".
-In the command below, replace "xx.xx" with your knime version and run:
+In the command below, replace "xx.xx" with your KNIME version and run it.
+Note: The patch part of the KNIME version usually does not need to be included. E.g. currently
+you should build a knime/knime:3.5 image for KNIME 3.5.1. 
 ```
 docker build -t knime/knime:xx.xx FOLDERWITHDOCKERFILE
 ```
@@ -39,27 +41,26 @@ This should print a list of images, including the one you just created (knime/kn
 1. Open your workflow in KNIME
 2. Click on "File->Export as Docker container"
 3. In the dropdown menu choose your workflow
-4. Enter an image name with optional tag (tag is e.g. :0.1) for your workflow, e.g. ```fileinfo:0.1``` (name *must* be lowercase)
+4. Enter an image name with optional tag (tag is e.g. :0.1) for your workflow(s), e.g. ```openms_tutorial_workflows:0.1``` (name *must* be lowercase)
 5. Click on "Finish"
 
 
 #### Exposing variables of your workflow for access in headless mode
+Right-click workflow in the Workflow Repository View (upper left). Click on Workflow Variables in the dropdown menu.
+Add as many as you want.
+Hint: If you have many variables, it is advisable to just add one variable that represents the path to a configuration
+file, which contains all important variables and is read in the beginning of your workflow.
 
 #### Running your Docker container
-If your image name from step "Exporting a Workflow in KNIME" was called ```fileinfo:0.1```, 
+If your image name from step "Exporting a Workflow in KNIME" was called ```openms_tutorial_workflows:0.1```, 
 it is sufficient to do:
 ```
-sudo docker run fileinfo:0.1
+(sudo) docker run openms_tutorial_workflows:0.1
 ```
-This will first print warnings about not finding an available display for the KNIME gui 
+This will first print warnings about not finding an available display for the KNIME GUI
 and then switch to batch mode and run KNIME headless.
 
-Notes: Accessing variables that were exposed in headless mode appears to have some issues.
-In particular, it appears as if the desired interface is:
-```sudo docker run fileinfo:0.1 my_integer,5,int```
-to access a variable called "my_integer" of type "int" and assign it value "5".
-However, this gives errors, maybe because a trailing newline is interpreted as a space.
-
-A candidate for a workaround is:
-```echo -n "my_integer,5,int" | sudo docker run test```
-which runs without errors and may achieve the desired result.
+#### Passing variables to the docker run command
+You can pass the workflow that you want to run, variables for it and mount local folders into the docker container.
+The following will explain how to do this.
+TODO finish.
