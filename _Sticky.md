@@ -1,0 +1,1 @@
+Important pages on our wiki, to be visible at all times.
