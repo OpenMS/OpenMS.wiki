@@ -54,23 +54,23 @@ Please provide files that we need to reproduce the bug (e.g. TOPP INI files, dat
 ## <a name="developing"></a>Developing with OpenMS
 If you would like to contribute to OpenMS, this is how to best get started: 
 
-- Familiarize yourself with our [online documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/develop-documentation/html/index.html).
+- Familiarize yourself with our [online documentation](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Documentation/release/latest/html/index.html).
 
 - Learn how to [[build OpenMS|Building OpenMS]].
 
-- Start reading the [OpenMS tutorial for developers](ftp://ftp.imp.fu-berlin.de/pub/OpenMS/release-documentation/html/OpenMS_tutorial.html).
+- Start reading the [OpenMS tutorial for developers](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Documentation/release/latest/html/OpenMS_tutorial.html).
 
 - Any questions can be directed at the mailing list.
 
 ## <a name="tutorial_for_developers"></a> OpenMS tutorial for developers
-Please read the [OpenMS tutorial for developers](ftp://ftp.imp.fu-berlin.de/pub/OpenMS/release-documentation/html/OpenMS_tutorial.html)
+Please read the [OpenMS tutorial for developers](fhttps://abibuilder.informatik.uni-tuebingen.de/archive/openms/Documentation/release/latest/html/OpenMS_tutorial.html)
 which contains general information about the structure of OpenMS, the concepts
 behind it and example code.
 
 ## <a name="technical_docu"></a> Technical Documentation
 See the documentation for [HEAD (Berlin)](http://www.openms.de/current_doxygen/html/) ([doxygen log](http://ftp.mi.fu-berlin.de/OpenMS/documentation/doxygen/doxygen-error.log)).
 
-See the documentation for the latest [release branch (Berlin)](http://ftp.mi.fu-berlin.de/OpenMS/release-documentation/) ([doxygen log](http://ftp.mi.fu-berlin.de/OpenMS/release-documentation/doxygen/doxygen-error.log)).
+See the documentation for the latest [release branch (Berlin)](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Documentation/release/) ([doxygen log](http://ftp.mi.fu-berlin.de/OpenMS/release-documentation/doxygen/doxygen-error.log)).
 
 
 ## <a name="model"></a> Development model
@@ -106,7 +106,7 @@ See [here](https://github.com/OpenMS/OpenMS/wiki/Developer-Guidelines-for-adding
 #### Experimental Installers
 We automatically build installers for different platforms. These usually contain unstable or partially untested code - so use them at your own risk.
 
-The nightly (unstable) installers are available [here](http://ftp.mi.fu-berlin.de/OpenMS/nightly_binaries/).
+The nightly (unstable) installers are available [here](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/nightly/).
 
 #### Developer FAQ (formerly Internal FAQ)
 The [FAQ](https://github.com/OpenMS/OpenMS/wiki/Developer-FAQ) for developers is currently expanded and might contain answers to your questions.
