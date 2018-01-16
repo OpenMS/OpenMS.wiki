@@ -81,6 +81,8 @@ Release on the OpenMS repo and the OpenMS homepage news. Check that master is in
     1. Send a mail notification to the announcements mailing list and the general mailing list
     1. Update the OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
     1. Create an update versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
+1. Check links in OpenMS Developer tutorial (how to build OpenMS) and update them if needed
+        `doc/OpenMS_tutorial/OpenMS_Tutorial.doxygen`
 
 <a name="release_developer"></a>
 ### What has each developer to do for a release?
