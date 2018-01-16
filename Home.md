@@ -80,7 +80,7 @@ Some more details and tips are collected [here](OpenMS-Git-Workflow).
 
 #### <a name="coding_conventions"></a> Coding Conventions
 See the manual for proper coding style: [Coding conventions](Coding-conventions)
-also see: [C++ Guide](C&%2343;&%2343;-Guide)
+also see: [C++ Guide](https://github.com/OpenMS/OpenMS/wiki/Cpp-Guide)
 
 See the [manual](NewBuildUnit) for creating a new build unit (to be completed)
 
