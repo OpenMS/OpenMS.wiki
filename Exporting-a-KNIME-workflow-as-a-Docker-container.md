@@ -1,5 +1,6 @@
 ## See Also
-KNIME also has a guide for this docker export. Check out [their guide](https://www.knime.com/denbicibi-contributions) as well and consult ours in case of any 
+KNIME also has a guide for this docker export. 
+Check out [their guide](https://www.knime.com/denbicibi-contributions) as well and consult ours in case of any 
 additional questions.
 
 ## Prerequisites
