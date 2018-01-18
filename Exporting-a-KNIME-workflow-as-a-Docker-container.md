@@ -62,5 +62,6 @@ and then switch to batch mode and run KNIME headless.
 
 #### Passing variables to the docker run command
 You can pass the workflow that you want to run, variables for it and mount local folders into the docker container.
-The following will explain how to do this.
-TODO finish.
+To mount a local folder onto a given path in the docker container, use the `-v` flag of `docker run`:
+
+```(sudo) docker run -v local_folder:path_in_container openms_tutorial_workflows:0.1```
