@@ -61,7 +61,15 @@ This will first print warnings about not finding an available display for the KN
 and then switch to batch mode and run KNIME headless.
 
 #### Passing variables to the docker run command
-You can pass the workflow that you want to run, variables for it and mount local folders into the docker container.
+You can pass the workflow that you want to run variables for it and mount local folders into the docker container.
 To mount a local folder onto a given path in the docker container, use the `-v` flag of `docker run`:
 
 ```(sudo) docker run -v local_folder:path_in_container openms_tutorial_workflows:0.1```
+
+Passing values to previously exposed variables with names `varname1` and `varname2` of a workflow can be done using:
+
+```(sudo) docker run openms_tutorial_workflows:0.1 varname1=value1 varname2=value2```
+
+Frequently, both mounting and variable passing is desired and we use a command such as:
+
+```(sudo) docker run -v local_folder:path_in_container openms_tutorial_workflows:0.1 varname1=value1 varname2=value2```
