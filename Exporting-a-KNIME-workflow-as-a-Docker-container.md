@@ -1,6 +1,6 @@
 ## Prerequisites
 - docker
-- A Dockerfile for a base image of KNIME for your platform (TODO provide a link here). KNIME is working on a public Dockerhub image, which would get rid of the need to build it yourself. Docker would just pull it automatically from the web.
+- A Dockerfile for a [base image of KNIME for your platform](https://files.knime.com/sites/default/files/Dockerfile.txt). KNIME is working on a public Dockerhub image, which would get rid of the need to build it yourself. Docker would just pull it automatically from the web.
 
 Notes: On some systems, docker requires administrator rights to run. In this case KNIME will fail to 
 export the workflow (when it tries to access the docker daemon) unless it is run with such rights. 
