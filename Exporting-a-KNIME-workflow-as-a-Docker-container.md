@@ -1,7 +1,7 @@
 ## See Also
 KNIME also has a guide for this docker export. 
-Check out [their guide](https://www.knime.com/denbicibi-contributions) as well and consult ours in case of any 
-additional questions.
+Check out [their guide](https://www.knime.com/denbicibi-contributions) as well and consult this one in case of any 
+additional questions or issues.
 
 ## Prerequisites
 - docker
