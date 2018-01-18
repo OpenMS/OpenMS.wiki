@@ -1,3 +1,7 @@
+## See Also
+KNIME also has a guide for this docker export. Check out [their guide](https://www.knime.com/denbicibi-contributions) as well and consult ours in case of any 
+additional questions.
+
 ## Prerequisites
 - docker
 - A Dockerfile for a [base image of KNIME for your platform](https://files.knime.com/sites/default/files/Dockerfile.txt). KNIME is working on a public Dockerhub image, which would get rid of the need to build it yourself. Docker would just pull it automatically from the web.
