@@ -1,8 +1,21 @@
 # FeatureFinderMultiplex
 
 `charge = 1-5`
+
 `isotopes_per_peptide = 3:6`
+
 `RT typical`although described otherwise this seems to be an upper bound. At the moment (01/2018) 90s or higher semms to work fine, shorter RT typical leads to feature splitting
+
+`RT min = 3s`
+
+`ìntensity cutoff = 1000`
+
+`peptide similarity = 0:5`
+
+`averagine similarity =`
+
+`averagine similarity scaling = 0.95` only relevant for knock-out option (if lower, too many singlets will be reported)
+
 `mz_tolerance = 10 ppm`
 When `knock_out` detection is switched on, never use a tolerance below the accuracy of the machine.
 
