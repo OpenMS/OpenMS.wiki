@@ -4,7 +4,7 @@
 
 `isotopes_per_peptide = 3:6`
 
-`RT typical`although described otherwise this seems to be an upper bound. At the moment (01/2018) 90s or higher semms to work fine, shorter RT typical leads to feature splitting
+`RT typical`although described otherwise this seems to be an upper bound. At the moment (01/2018) 90s or higher semms to work fine for Q-Exactive data, shorter RT typical leads to feature splitting of longer features
 
 `RT min = 3s`
 
