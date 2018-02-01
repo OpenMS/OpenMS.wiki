@@ -1,5 +1,7 @@
 # FeatureFinderMultiplex
 
+`charge = 1-5`
+`isotopes_per_peptide = 3:6`
 `mz_tolerance = 10 ppm`
 When `knock_out` detection is switched on, never use a tolerance below the accuracy of the machine.
 
