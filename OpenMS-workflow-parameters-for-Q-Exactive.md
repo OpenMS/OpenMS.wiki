@@ -59,3 +59,7 @@ xtandem_executable: C:\tandem-for-OpenMS\Alanine
 `group level= TRUE`
 
 `Accuracy = STRICT (or left empty)`
+
+# FalseDiscoveryRate
+
+`q-value = true` in IDFilter afterwards select: `score pep = 0.01`and `score prot = 0.01`for publication 
