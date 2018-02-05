@@ -4,7 +4,7 @@
 
 `isotopes_per_peptide = 3:6`
 
-`RT typical`although described otherwise this seems to be an upper bound. At the moment (01/2018) 90s or higher semms to work fine for Q-Exactive data, shorter RT typical leads to feature splitting of longer features
+`RT typical`although described otherwise this seems to be an upper bound. At the moment (01/2018) 90s or higher semms to work fine for our Q-Exactive data, shorter RT typical leads to feature splitting of longer features, which is problematic for feature linking of unlabeled data 
 
 `RT min = 3s`
 
@@ -14,7 +14,7 @@
 
 `averagine similarity =`
 
-`averagine similarity scaling = 0.95` only relevant for knock-out option (if lower, too many singlets will be reported)
+`averagine similarity scaling = 0.95` only relevant if knock-out option is selected (if lower, too many singlets will be reported)
 
 `mz_tolerance = 10 ppm`
 When `knock_out` detection is switched on, never use a tolerance below the accuracy of the machine.
@@ -25,6 +25,12 @@ When `knock_out` detection is switched on, never use a tolerance below the accur
 `rt_tolerance = 20 sec` (about 1/2 of feature elution time)
 
 `mz_tolerenace = 10 ppm`
+
+`use centroided RT = false`
+
+`use centroided mz = true`
+
+`use subelements = true`
 
 # XTandemAdapter
 xtandem_executable: C:\tandem-for-OpenMS\Alanine
