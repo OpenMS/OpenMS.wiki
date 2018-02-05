@@ -48,6 +48,10 @@ xtandem_executable: C:\tandem-for-OpenMS\Alanine
 
 `isotope error range 0:0`when HighRes Precursor Mass Correector was used before search engine (already finds the correct position of the monoisotopic peak)
 
+# PeptideIndexer
+
+`decoy_string = dec_`we agreed to generate all decoy databases with prefix: dec_
+
 # FIDO adapter
 
 `greedy group resolution = TRUE`
