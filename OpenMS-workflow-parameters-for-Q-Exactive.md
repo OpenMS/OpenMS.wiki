@@ -10,7 +10,7 @@
 
 `ìntensity cutoff = 1000`
 
-`peptide similarity = 0:5`
+`peptide similarity = 0.5`
 
 `averagine similarity =`
 
@@ -43,6 +43,10 @@ xtandem_executable: C:\tandem-for-OpenMS\Alanine
 
 `no_isotope_error = true` 
 (allow-isotope_error: no in older versions)
+
+# MSGFplusAdapter
+
+`isotope error range 0:0`when HighRes Precursor Mass Correector was used before search engine (already finds the correct position of the monoisotopic peak)
 
 # FIDO adapter
 
