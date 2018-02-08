@@ -15,10 +15,10 @@
 
 
 * Small topics:
-- remove unused tools?
-- speed up compilation (precompiled headers, caching?)
-- parameter names (knockout...)
-- state of QC
+  - remove unused tools?
+  - speed up compilation (precompiled headers, caching?)
+  - parameter names (knockout...)
+  - state of QC
 
 * Outreach, presence at conferences
 
