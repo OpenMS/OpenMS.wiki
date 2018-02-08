@@ -90,3 +90,10 @@
 - see https://github.com/OpenMS/OpenMS/issues/2424
 No time found to address this important issue.
 
+
+
+## Topics to discuss
+- remove unused tools?
+- speed up compilation (precompiled headers, caching?)
+- parameter names (knockout...)
+- state of QC
