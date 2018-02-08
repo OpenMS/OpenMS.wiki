@@ -15,6 +15,10 @@
 
 
 * Small topics:
+- remove unused tools?
+- speed up compilation (precompiled headers, caching?)
+- parameter names (knockout...)
+- state of QC
 
 * Outreach, presence at conferences
 
@@ -92,8 +96,3 @@ No time found to address this important issue.
 
 
 
-## Topics to discuss
-- remove unused tools?
-- speed up compilation (precompiled headers, caching?)
-- parameter names (knockout...)
-- state of QC
