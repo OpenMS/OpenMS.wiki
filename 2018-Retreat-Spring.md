@@ -1,0 +1,92 @@
+# OpenMS Developer Meeting 2018 near Lisbon
+
+
+
+## update on the 2017 meeting - where are we now 
+* KNIME node generation (Alex)
+* Cross-link scoring (Eugen)
+* Work on Cross-Link visualization and FDR
+* Combine OpenMS Cross-Linking with Rosetta (Hamed)
+* Improved detection of low-intensity features, FFM 2.0
+* MzTab should export quantitative information
+* Fractionated workflows
+* Website restructuring (especially the training stuff) (Julianus, Marc)
+* Qt 5 migration
+
+
+* Small topics:
+
+* Outreach, presence at conferences
+
+## Day 1: Sunday 01.04.2018
+* Arrival
+
+## Day 2: Monday (kitchen helper: X, Y)
+* Morning
+  * 10:00 Welcome/Introduction
+  * 10:10-lunch: Discussion of all topics, prioritization and formation of work groups. 
+
+   * WG 1:
+   * WG 2: 
+   * WG 3: 
+   * WG 4: 
+ 
+* Afternoon
+  * Discussion of afternoon plans (30 minutes)
+  * 18:00 Wrap up for the day
+
+## Day 3: Tuesday
+* Morning
+  * Continue in WG 
+* Afternoon
+  * Discussion of afternoon plans (30 minutes)
+  * 18:00 Wrap up for the day
+
+## Day 4: Wednesday OUTING? Maybe small session afterward. Depends.
+
+## Day 5: Thursday (kitchen helpers: )
+* Morning
+  * Discussion of all topics and formation of work groups. 
+* Result discussion:
+
+* Afternoon
+  * Discussion of afternoon plans (30 minutes)
+  * 18:00 Wrap up for the day
+
+## Day 6: Friday (kitchen helper: ? and ?)
+* Morning
+  * Wrap up
+* Noonish
+  * Vacation premises
+
+
+## OpenMS Dissemination and Advertising Strategy
+- Prepare and advertise OpenMS User Meeting 2018
+- Presence at all key conferences
+- Tutorials
+- Social media
+  - TODO: tweet about dev. retreat, post on researchgate
+- OpenMS 'Developer Hotel' and 'Workflow Doctor' (on-site visit or video conference for implementing OpenMS in a lab)
+
+## Keep core functionality up-to-date
+
+## Revisit ProteomeDiscoverer and CompoundDiscoverer
+
+## OpenMS Usability and UIs
+
+## Workflow Integration
+
+## Support for new data types and more advanced experimental designs
+
+## Versioning and storage of workflows
+
+## Small molecule internal data structures
+
+## Handling of modifications
+- add support for protein terminal modifications? https://github.com/OpenMS/OpenMS/issues/1913
+
+## Guidance on tool/algorithm alternatives
+- if there are multiple TOPP tools etc. for a task (e.g. FeatureFinders, MapAligners, FeatureLinkers), how can we make it easier for users to pick the best on for their case?
+- see https://github.com/OpenMS/OpenMS/issues/2424
+No time found to address this important issue.
+
