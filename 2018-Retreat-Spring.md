@@ -1,6 +1,11 @@
 # OpenMS Developer Meeting 2018 near Lisbon
 
+# Key topics
 
+* How OpenMS can make a difference.
+  * Integration into public repositories (current problems and updates)
+  * Developer outreach
+  * Integration into large-scale mass spec processing facilities
 
 ## update on the 2017 meeting - where are we now 
 * KNIME node generation (Alex)
