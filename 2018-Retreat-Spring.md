@@ -4,9 +4,9 @@
 
 * How OpenMS can make a difference.
   * Integration into public repositories (current problems and updates)
-  * Developer outreach
   * Integration into large-scale mass spec processing facilities
-
+  * Developer and user outreach
+  
 ## update on the 2017 meeting - where are we now 
 * KNIME node generation (Alex)
 * Cross-link scoring (Eugen)
@@ -20,12 +20,10 @@
 
 
 * Small topics:
-  - remove unused tools?
-  - speed up compilation (precompiled headers, caching?)
   - parameter names (knockout...)
   - state of QC
+  - Bio.Tools registry - state of entries / documentation, etc.
 
-* Outreach, presence at conferences
 
 ## Day 1: Sunday 01.04.2018
 * Arrival
