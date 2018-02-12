@@ -10,27 +10,36 @@
 
 `ìntensity cutoff = 1000`
 
-`peptide similarity = 0.5`
+`peptide similarity = 0.7` 
 
-`averagine similarity =`
+`averagine similarity =0.6` 
 
 `averagine similarity scaling = 0.95` only relevant if knock-out option is selected (if lower, too many singlets will be reported)
 
 `mz_tolerance = 10 ppm`
 When `knock_out` detection is switched on, never use a tolerance below the accuracy of the machine.
 
+`knock out = true` true for double/triple labelled data, false for label-free data
+
+`missed cleavages = 3` 2 or 3 for dimethylation data, 0 for label free data
 
 # IDMapper
 
-`rt_tolerance = 20 sec` (about 1/2 of feature elution time)
+`rt_tolerance = 20 sec` (about 1/2 of feature elution time) 
+MF: 40s was good for me
 
 `mz_tolerenace = 10 ppm`
 
-`use centroided RT = false`
+`use centroided RT = false` 
+MF: did not make a difference for me if true or false (with 40s and 10ppm)
 
-`use centroided mz = true`
+`use centroided mz = true` 
+MF: did not make a difference for me if true or false (with 40s and 10ppm)
 
-`use subelements = true`
+`use subelements = true` use true for labelled data and false for label-free data
+
+`annotate ids with subelement = true` use true for labelled data and false for label-free data
+
 
 # XTandemAdapter
 xtandem_executable: C:\tandem-for-OpenMS\Alanine
