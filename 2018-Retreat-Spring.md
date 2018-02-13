@@ -24,6 +24,7 @@
   - state of QC
   - Bio.Tools registry - state of entries / documentation, etc.
   - state of checker.php
+  - use conda for dependency installation: https://gist.github.com/cbielow/039481a4e38a35977da0121d7aed116e
 
 
 ## Day 1: Sunday 01.04.2018
