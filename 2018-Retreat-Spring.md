@@ -23,6 +23,7 @@
   - parameter names (knockout...)
   - state of QC
   - Bio.Tools registry - state of entries / documentation, etc.
+  - state of checker.php
 
 
 ## Day 1: Sunday 01.04.2018
