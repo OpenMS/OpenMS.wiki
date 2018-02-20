@@ -55,11 +55,19 @@ xtandem_executable: C:\tandem-for-OpenMS\Alanine
 
 # MSGFplusAdapter
 
+`precursor_mass_tolerance = 10 ppm`
+
 `isotope error range 0:0`when HighRes Precursor Mass Correector was used before search engine (already finds the correct position of the monoisotopic peak)
 
-Care should be taken with `IDPosteriorErrorProbability` when using MSGF+ and in an ideal setting check for the fit.
+`instrument = Q_exactive`
 
-Alternatively, PeptideProphet/iProphet (from the TPP) can be used (checking as well the fit) and then converting the pep.xml file to `.idxml` with `IDFileConverter` and filtering for an specific FDR with `IDFilter` using the PeptideProphet/iProphet minimum probability needed to achieve the maximum desired FDR. (The complete ROC values are written at the beginning of the pep.xml file)
+`add_features = TRUE` might be a good option as this is needed for downstream analysis with `percolator`. Otherwise the search has to be done again
+
+`max_mods` for labelled data (e.g. dimethylated) no less than 3. Take into consideration the more mods are considered the longer it will take to finish
+
+Add `Output` for `mzid` files (see below)
+
+Care should be taken with `IDPosteriorErrorProbability` when using MSGF+ and in an ideal setting check for the fit. Alternatively, PeptideProphet/iProphet (from the TPP) can be used (checking as well the fit) and then converting the pep.xml file to `.idxml` with `IDFileConverter` and filtering for an specific FDR with `IDFilter` using the PeptideProphet/iProphet minimum probability needed to achieve the maximum desired FDR. (The complete ROC values are written at the beginning of the pep.xml file)
 
 # PeptideIndexer
 
@@ -72,6 +80,8 @@ Alternatively, PeptideProphet/iProphet (from the TPP) can be used (checking as w
 `group level= TRUE`
 
 `Accuracy = STRICT (or left empty)`
+
+For big data sets searched with MSGF+ the time required to complete might be extremely long
 
 # FalseDiscoveryRate
 
