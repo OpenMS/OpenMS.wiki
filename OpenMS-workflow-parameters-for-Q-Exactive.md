@@ -57,6 +57,8 @@ xtandem_executable: C:\tandem-for-OpenMS\Alanine
 
 `isotope error range 0:0`when HighRes Precursor Mass Correector was used before search engine (already finds the correct position of the monoisotopic peak)
 
+Care should be taken with `IDPosteriorErrorProbability` when using MSGF+ and in an ideal setting check for the fit. Alternatively, PeptideProphet/iProphet (from the TPP) can be used (checking as well the fit) and then converting the pep.xml file to idxml with `IDFileConverter`
+
 # PeptideIndexer
 
 `decoy_string = dec_`we agreed to generate all decoy databases with prefix: dec_
