@@ -61,7 +61,7 @@ xtandem_executable: C:\tandem-for-OpenMS\Alanine
 
 `instrument = Q_exactive`
 
-`add_features = TRUE` might be a good option as this is needed for downstream analysis with `percolator`. Otherwise the search has to be done again
+`add_features = TRUE` might be a good option as this is needed for downstream analysis with `PercolatorAdapter`. Otherwise the search has to be done again
 
 `max_mods` for labelled data (e.g. dimethylated) no less than 3. Take into consideration the more mods are considered the longer it will take to finish
 
