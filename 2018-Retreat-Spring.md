@@ -26,6 +26,8 @@
   - state of checker.php
   - use conda for dependency installation: https://gist.github.com/cbielow/039481a4e38a35977da0121d7aed116e
 
+## badly needed hackathons
+  - support Protein-terminal modifications https://github.com/OpenMS/OpenMS/issues/1922
 
 ## Day 1: Sunday 01.04.2018
 * Arrival
