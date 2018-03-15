@@ -136,7 +136,7 @@ class OPENMS_DLLAPI Test
     // destructor
     virtual ~Test();
     // assignment operator
-    Test& operator = (const Test& test)
+    Test& operator=(const Test& test)
     {
       //ALWAYS CHECK FOR SELF ASSIGNEMT!
       if (this == &test) return *this;
@@ -148,13 +148,13 @@ class OPENMS_DLLAPI Test
 
 There are however circumstances that allow to omit these methods:
 
-default constructor 
+- Default constructor: 
 Can be omitted when the class is entirely dependent on some information or another class. In this case you should declare the default constructor private!
-destructor 
+- Destructor: 
 Should be a virtual function, unless you have a very good reason why it shouldn't. (E.g., saving a vtable pointer.) Essentially, the reason is that otherwise an operator delete invocation on a pointer to a base class will fail badly.
-copy constructor 
+- Copy constructor: 
 Can be omitted when it will not be used anyway, e.g. for classes that represent an anlgorithm. In this case you should declare the copy constructor private!
-assignment operator 
+- Assignment operator: 
 Can be omitted when it will not be used anyway, e.g. for classes that represent an anlgorithm. In this case you should declare the assignment operator private!
 The `OPENMS_DLLAPI` macro on the first line is required for correctly building the DLL. The correct usage of this macro is explained in the OpenMS C++ guide!
 
@@ -266,10 +266,10 @@ try
 {
   // some code which might throw
 }
-catch ( Exception& e)
+catch (Exception& e)
 {
   // Handle the exception, then possibly re-throw it:
-  // throw;  // the modified e
+  // throw; // the modified e
 }
 ```
 
@@ -339,10 +339,11 @@ Function names (including class method names) always start with a lower case let
 void hello(); //ordinary function, no arguments
 int countPeaks(PeakArray const& p); //ordinary function
 bool ignore(string& /* name */); //ordinary function with an unused argument
-bool isAdjacentTo(Peak const * const * const & p) const; //an ordinary function
+bool isAdjacentTo(Peak const* const* const& p) const; //an ordinary function
 bool doSomething_(int i, string& name); //protected or private member function
-Enums and preprocessor constants
 ```
+
+### Enums and preprocessor constants
 
 Enumerated values and preprocessor constants are all upper case letters. Parts of the name are separated by underscores.
 
@@ -350,8 +351,9 @@ Enumerated values and preprocessor constants are all upper case letters. Parts o
 #define MYCLASS_SUPPORTS_MIN_MAX 0 //preprocessor constant
 enum DimensionId { DIM_MZ = 0, DIM_RT = 1 }; //enumerated values
 enum DimensionId_ { MZ = 0, RT = 1 }; //enumerated values
-(You should avoid using the preprocessor anyway. Normally, const and enum will suffice unless something very special.)
 ```
+(You should avoid using the preprocessor anyway. Normally, const and enum will suffice for all but very special cases.)
+
 
 ### Parameters
 
@@ -432,7 +434,7 @@ class Test
       @see Test()
       @return The dummy results.
     */
-    int dummy(int dummy_a, const char *dummy_s);
+    int dummy(int dummy_a, const char* dummy_s);
 
     /// Brief description in one line.
     int isDummy();
