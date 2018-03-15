@@ -9,7 +9,7 @@ You can find a configuration file for the CLion IDE [here](https://gist.github.c
 OpenMS uses two spaces to indent. Tabulators in string literals should use the escape character '\t'.
 
 ### Spaces
-OpenMS uses spaces after build-in key words (e.g., `after`, `for`, `if`, `else`, ...) and before and after (binary) mathematical operators.
+OpenMS uses spaces after built-in key words (e.g. `for`, `if`, `else`, ...), and before and after (binary) mathematical operators.
 
 ### Line endings
 Native line endings should be allowed on each platform. This is desirable as Visual Studio for example will always insert CRLF even if the file is LF only, leading to a mixed line ending style for this file. Native eol style avoids this problem.
@@ -43,7 +43,7 @@ if (isValid(a))
   return 0;
 ```
 
-Always use braces around a block even if you use only single line. One exception is several if/else statements can be written as
+Always use braces around a block even if you use only single line. One exception is several if/else statements, which can be written as:
 
 ```cpp
 if (cond1)
@@ -64,7 +64,7 @@ else
 }
 ```
 
-which is save, because the first statement in each else branch is used, which is itself braced by the if branch.
+This is save because the first statement in each else branch is used, which is itself braced by the if branch.
 
 Sample .h file
 ```cpp
@@ -114,7 +114,7 @@ namespace OpenMS
 }
 ```
 
-The compiler does instanciate the template and detects errors at compile time that way. Doing this saves your time! Otherwise the error is detected much later, when the test is compiles.
+The compiler does instanciate the template and detects errors at compile time that way. Doing this saves your time! Otherwise the error is detected much later, when the test is compiled.
 
 A note on templates: when (and why) should I write an `_impl.h` file?
 
