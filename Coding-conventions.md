@@ -151,7 +151,7 @@ There are however circumstances that allow to omit these methods:
 - Default constructor: 
 Can be omitted when the class is entirely dependent on some information or another class. In this case you should declare the default constructor private!
 - Destructor: 
-Should be a virtual function, unless you have a very good reason why it shouldn't. (E.g., saving a vtable pointer.) Essentially, the reason is that otherwise an operator delete invocation on a pointer to a base class will fail badly.
+Should be a virtual function, unless you have a very good reason why it shouldn't. (E.g., saving a vtable pointer.) Essentially, the reason is that otherwise a `delete` invocation on a pointer to a base class will call the wrong destructor. See [here](https://isocpp.org/wiki/faq/virtual-functions#virtual-dtors) for details.
 - Copy constructor: 
 Can be omitted when it will not be used anyway, e.g. for classes that represent an anlgorithm. In this case you should declare the copy constructor private!
 - Assignment operator: 
