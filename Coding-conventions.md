@@ -155,7 +155,7 @@ Should be a virtual function, unless you have a very good reason why it shouldn'
 - Copy constructor: 
 Can be omitted when it will not be used anyway, e.g. for classes that represent an anlgorithm. In this case you should declare the copy constructor private!
 - Assignment operator: 
-Can be omitted when it will not be used anyway, e.g. for classes that represent an anlgorithm. In this case you should declare the assignment operator private!
+Can be omitted when it will not be used anyway, e.g. for classes that represent an algorithm. In this case you should declare the assignment operator private!
 The `OPENMS_DLLAPI` macro on the first line is required for correctly building the DLL. The correct usage of this macro is explained in the OpenMS C++ guide!
 
 ### General rules
