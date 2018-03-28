@@ -8,7 +8,7 @@
   * Developer and user outreach
   * User interfaces
   
-## update on the 2017 meeting - where are we now 
+## Update on the 2017 meeting - where are we now 
 * KNIME node generation (Alex)
 * Cross-link scoring (Eugen)
 * Work on Cross-Link visualization and FDR
@@ -18,6 +18,7 @@
 * Fractionated workflows
 * Website restructuring (especially the training stuff) (Julianus, Marc)
 * Qt 5 migration
+* Support for RNA mass spec and unified ID data structure (Sam, Hendrik)
 
 
 * Small topics:
