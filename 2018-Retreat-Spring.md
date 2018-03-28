@@ -6,6 +6,7 @@
   * Integration into public repositories (current problems and updates)
   * Integration into large-scale mass spec processing facilities
   * Developer and user outreach
+  * User interfaces
   
 ## update on the 2017 meeting - where are we now 
 * KNIME node generation (Alex)
@@ -54,6 +55,8 @@
   * 18:00 Wrap up for the day
 
 ## Day 4: Wednesday OUTING? Maybe small session afterward. Depends.
+          Let's wait for the weather forecast... not looking good 
+          right now...
 
 ## Day 5: Thursday (kitchen helpers: )
 * Morning
