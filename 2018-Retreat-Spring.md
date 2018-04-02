@@ -19,6 +19,8 @@
 * Website restructuring (especially the training stuff) (Julianus, Marc)
 * Qt 5 migration
 * Support for RNA mass spec and unified ID data structure (Sam, Hendrik)
+* Data structure metabolomics 
+* Integration _de-novo_ identification proteomics/metabolomics (done)
 
 
 * Small topics:
