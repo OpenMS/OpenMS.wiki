@@ -50,7 +50,7 @@ TODO: Project plan in GitHub
    * WG 4: ID data structure
    * WG 5: Documentation
    * WG 6: Cloud infrastructure
-
+   * WG 7: KNIME
  
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
