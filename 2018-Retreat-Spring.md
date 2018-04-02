@@ -46,7 +46,7 @@ TODO: Project plan in GitHub
 
    * WG 1: QC (+QC for SWATH, proteomics / metabolomics)
    * WG 2: Backward compatibility / Reproducibility
-   * WG 3: 
+   * WG 3: Cross-linking
    * WG 4: 
  
 * Afternoon
