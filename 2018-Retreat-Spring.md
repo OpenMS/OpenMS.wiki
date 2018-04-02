@@ -40,7 +40,7 @@
   * 10:00 Welcome/Introduction
   * 10:10-lunch: Discussion of all topics, prioritization and formation of work groups. 
 
-   * WG 1: QC (+QC for SWATH)
+   * WG 1: QC (+QC for SWATH, proteomics / metabolomics)
    * WG 2: 
    * WG 3: 
    * WG 4: 
