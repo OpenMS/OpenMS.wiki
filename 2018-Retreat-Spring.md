@@ -48,6 +48,7 @@ TODO: Project plan in GitHub
    * WG 2: Backward compatibility / Reproducibility
    * WG 3: Cross-linking
    * WG 4: ID data structure
+   * WG 5: Documentation
  
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
