@@ -40,7 +40,7 @@ Adding a new dependent library is thus required to be available on these platfor
 Add a CMake file on how to build the library. Preferably of course the library supports building with CMake (see Xerces) which makes the script really easy. It should support static and dynamic builds. You need to add the compile flag for position independent code (e.g. '-fpic') in the static version. You can add patches in the patches folder and call them with the macros in the _macros.cmake_ file. Create patches with `diff -Naur original_file my_file > patch.txt`. If there are problems during applying a patch, make sure to double check filepaths in the head of the patch and the call of the patching macro in CMake.
 
 * All the libraries need to go into (e.g. copied/installed/moved) to _$buildfolder_/**lib**
-* All the headers under _$buildfolder_/**include**/_$libraryname_ (the only exception to leave out the library name subfolder is when the Find _$(libraryname)_ .cmake does not support this subfolder e.g. because system libraries are not structured like this, see boost)
+* All the headers under _$buildfolder_/**include**/_$libraryname_ (the only exception to leave out the library name subfolder is when the Find_$(libraryname)_.cmake does not support this subfolder e.g. because system libraries are not structured like this, see boost)
 * All needed files into _$buildfolder_/**share**/_$libraryname_
 
 Then test the build on your platform including a subsequent build of OpenMS using that library. Submit a pull request to _OpenMS/contrib_.
