@@ -152,6 +152,21 @@ Followed by opening the pull request (PR) via the GitHub web site (branches for 
 
 Please open pull requests only after checking code-style, documentation and passing tests (at least on your platform). Although PRs will be tested by CI servers, mature PRs will get merged much quicker and the need to sync them decreases drastically. Pull requests that do not pass CI or code review will not be merged until the problems are solved and rejected after a certain time in favour of a maintainable and stable code base. A more detailed description of the requirements can be found [here](Pull-Request-Checklist).
 
+# Update Git submodules (based on example submodule THIRDPARTY)
+Start in your local OpenMS/OpenMS repo (on your feature/pull request branch)
+
+```
+git submodule update --init THIRDPARTY
+cd THIRDPARTY
+# yes, in the submodules the default remote is origin
+# usually you want to pull the changes from master (e.g. after your pull request to OpenMS/THIRDPARTY has been merged)
+git pull origin master
+cd ..
+git status
+# Make sure that you see "modified:   THIRDPARTY (new commits)"
+git commit -am "updated submodule"
+```
+
 # Debugging pull requests (for maintainers and developers)
 - You can clone the pull request locally as described [here](https://help.github.com/articles/checking-out-pull-requests-locally)
 -  In the "Files changed" overview you will see all the changes compared to the state of the target branch when opening the PR. If there were changes to the target branch in the meanwhile and it does not result in an obvious merge conflict (which GitHub would warn) you might still be interested in a preview of the resulting changes when you merge the PR. This can be done without cloning the PR via a little GitHub API hack:
