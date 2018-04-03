@@ -20,6 +20,17 @@ Please use the mailing list or the github issue tracking system for questions or
 
 # For developers
 
+## Testing
+You have changed some OpenMS code but are not sure whether the Python bindings still work? Use the following docker container to check your code:
+
+```
+git clone https://github.com/hroest/docker_files.git && \
+cd docker_files/openms/pyopenms && \
+docker build --build-arg branch=my_branch_name --build-arg repo=my_account/OpenMS .
+```
+
+where you will have to replace `my_branch_name` with the name of your branch and `my_account/OpenMS` with the github location of the repository (e.g. `OpenMS/OpenMS`).
+
 ## Building
 
 See [[these instructions|Build pyOpenMS on Windows]] for build instructions on Windows and the [official documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/pyOpenMS.html) for further information. If you have configured your system correctly, you should then be able to use
