@@ -19,3 +19,5 @@ FAQ:
 * meta values?
 * enforce consistency? what may be empty? what may be unreferenced? is there read only stuff?
 * how to integrate with quantitative data?
+
+<a href="https://ibb.co/bO0kcH"><img src="https://preview.ibb.co/jyEYWc/image.png" alt="image" border="0"></a>
