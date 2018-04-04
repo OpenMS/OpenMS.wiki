@@ -7,3 +7,5 @@ OpenMS use cases:
 
 FAQ:
 - what happens to protein identification / peptide identifications / peptidehit
+- size of data structure?
+- speed?
