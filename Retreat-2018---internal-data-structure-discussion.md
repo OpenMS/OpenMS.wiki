@@ -7,6 +7,7 @@ OpenMS use cases:
 
 FAQ:
 - what happens to protein identification / peptide identifications / peptidehit
+- how could transition to new structure look like? how much work?
 - size of data structure?
 - speed?
 - notion of identification run and parameters? how stored
