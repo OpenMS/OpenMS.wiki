@@ -8,6 +8,10 @@
   * Developer and user outreach
   * User interfaces
   
+
+ID datastructure:
+[ID Datastructure Discussion](https://github.com/OpenMS/OpenMS/wiki/Retreat-2018---internal-data-structure-discussion)
+
 ## Update on the 2017 meeting - where are we now 
 * KNIME node generation (Alex)
 * Cross-link scoring (Eugen)
