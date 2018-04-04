@@ -9,3 +9,4 @@ FAQ:
 - what happens to protein identification / peptide identifications / peptidehit
 - size of data structure?
 - speed?
+- notion of identification run and parameters? how stored
