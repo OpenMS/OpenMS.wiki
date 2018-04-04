@@ -14,3 +14,4 @@ FAQ:
 - speed?
 - notion of identification run and parameters? how stored
 - how do we map between evidence? is other direction easily possible? how are then different runs / files handled?
+- model rank as a score?
