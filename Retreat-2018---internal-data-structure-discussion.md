@@ -11,3 +11,4 @@ FAQ:
 - speed?
 - notion of identification run and parameters? how stored
 - how to model consensusID? 
+- how do we map between evidence? is other direction easily possible? how are then different runs / files handled?
