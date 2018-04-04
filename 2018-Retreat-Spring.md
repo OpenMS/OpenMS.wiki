@@ -63,11 +63,7 @@ TODO: Project plan in GitHub
   * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
 
-## Day 4: Wednesday OUTING? Maybe small session afterward. Depends.
-          Let's wait for the weather forecast... not looking good 
-          right now...
-
-## Day 5: Thursday (kitchen helpers: )
+## Day 4: Wednesday (kitchen helpers: )
 * Morning
   * Discussion of all topics and formation of work groups. 
 * Result discussion:
@@ -75,6 +71,11 @@ TODO: Project plan in GitHub
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
   * 18:00 Wrap up for the day
+
+
+## Day 5: OUTING? Maybe small session afterward. Depends.
+          Let's wait for the weather forecast... not looking good 
+          right now...
 
 ## Day 6: Friday (kitchen helper: ? and ?)
 * Morning
