@@ -18,3 +18,4 @@ FAQ:
 * model rank as a score?
 * meta values?
 * enforce consistency? what may be empty? what may be unreferenced? is there read only stuff?
+* how to integrate with quantitative data?
