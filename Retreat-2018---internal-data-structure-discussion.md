@@ -3,6 +3,7 @@ OpenMS use cases:
 - referencing to IDs in featureXML and consensusXML
 - how to check if data stored in ID structure is fit for the analysis (no type information?)
 - how to model protein inference
+- feature / mass based ID, spectrum-based ID
 
 FAQ:
 - what happens to protein identification / peptide identifications / peptidehit
