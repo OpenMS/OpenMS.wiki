@@ -4,8 +4,6 @@ OpenMS use cases:
 - how to check if data stored in ID structure is fit for the analysis (no type information?)
 - how to model protein inference
 - feature / mass based ID, spectrum-based ID
-- how to model consensusID? 
-- how to model IDConflictResolution in ConsensusXMLs?
 
 FAQ:
 - what happens to protein identification / peptide identifications / peptidehit
@@ -14,4 +12,5 @@ FAQ:
 - speed?
 - notion of identification run and parameters? how stored
 - how do we map between evidence? is other direction easily possible? how are then different runs / files handled?
-- model rank as a score?
+- model rank as a score?- how to model consensusID? 
+- how to model IDConflictResolution in ConsensusXMLs?
