@@ -17,3 +17,4 @@ FAQ:
 - how do we map between evidence? is other direction easily possible? how are then different runs / files handled?
 - model rank as a score?
 - meta values?
+- enforce consistency? what may be empty? what may be unreferenced?
