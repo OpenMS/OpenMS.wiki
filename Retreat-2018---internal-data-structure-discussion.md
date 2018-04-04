@@ -12,5 +12,7 @@ FAQ:
 - speed?
 - notion of identification run and parameters? how stored
 - how do we map between evidence? is other direction easily possible? how are then different runs / files handled?
-- model rank as a score?- how to model consensusID? 
+- model rank as a score?
+- how to model consensusID? 
 - how to model IDConflictResolution in ConsensusXMLs?
+- meta values?
