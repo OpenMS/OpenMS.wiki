@@ -10,3 +10,4 @@ FAQ:
 - size of data structure?
 - speed?
 - notion of identification run and parameters? how stored
+- how to model consensusID? 
