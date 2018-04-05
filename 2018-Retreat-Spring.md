@@ -131,6 +131,13 @@ Summary
          but saturates to a maximal value too quickly
        - to reduce the number of possible candidates, we might try sequence tags
        - or make use of large candidate sets to compute score destributions per spectrum (compute p-value for 1st rank)
+      - Complex Modeling (Hadeer, Eugen, Oliver K.):
+        - proteomics and cross-linking lecture for Hadeer
+        - new project idea 1: docking of dimeric complexes using (1) no data (control), (2) different numbers of evolutionary coupling distance restraints,
+  (3) different numbers of cross-linking restraints, (4) a combination of ECs and XL restraints
+        - goals: (1) is there a number of restraints, where RMSD fit to known complex structures saturates? (2) does combining ECs and XLs improve the results?
+        - new project idea 2: simulate different types of cross-linkers (different target residues, different lengths), do complementary XLs improve the results?
+        - goal: collect evidence to convince lab people to do multiple experiments with different cross-linking reagents
 
    * WG 3: ID data structure - Hendrik, Sam, Timo, Julianus et al.
 
