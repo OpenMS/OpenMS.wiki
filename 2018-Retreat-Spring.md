@@ -124,7 +124,7 @@ Summary
    * WG 1: QC (+QC for SWATH, proteomics / metabolomics) - Chris
 
    * WG 2: Cross-linking - Eugen
-     - Scoring:
+     - Scoring (Eugen, Tjeerd, Timo, Oliver K.):
        - HCD works better than ETD or CID
        - mean of absolute MS2 ppm errors seems to be a useful metric for HCD fragmentation spectra
        - found a problem with the statistical logOccupancy / match-odds score: it is one of the most useful scores,
