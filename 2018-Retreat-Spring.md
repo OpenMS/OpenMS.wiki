@@ -162,7 +162,7 @@ Downstream analysis using QC data via:
   (compute p-value for 1st rank)
 
 ### Complex Modeling (Hadeer, Eugen, Oliver K.):
-* proteomics and cross-linking lecture for Hadeer
+* discussion and presentation of the proteomics and cross-linking MS pipeline
 * new project idea 1: docking of dimeric complexes using (1) no data (control),
   (2) different numbers of evolutionary coupling distance restraints,
   (3) different numbers of cross-linking restraints, (4) a combination of ECs and XL restraints
@@ -173,6 +173,7 @@ Downstream analysis using QC data via:
   do complementary XLs improve the results?
 * goal: collect evidence to convince lab people 
   to do multiple experiments with different cross-linking reagents
+* Hadeer started simulating cross-links for the Marks et al. 2014 ECs database complexes
 
 ## WG 3: ID data structure - Hendrik, Sam, Timo, Julianus et al.
 
