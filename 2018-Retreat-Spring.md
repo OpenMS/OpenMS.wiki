@@ -120,8 +120,8 @@ No time found to address this important issue.
 
 
 
-Summary
-### WG 1: QC (+QC for SWATH, proteomics / metabolomics) - Chris
+# Summary
+## WG 1: QC (+QC for SWATH, proteomics / metabolomics) - Chris
 
 QC support only for single-tool solutions 
   - LFQ (available soon)
@@ -150,7 +150,7 @@ Downstream analysis using QC data via:
  - KNIME?
  
  
-### WG 2: Cross-linking - Eugen
+## WG 2: Cross-linking - Eugen
      - Scoring (Eugen, Tjeerd, Timo, Oliver K.):
        - HCD works better than ETD or CID
        - mean of absolute MS2 ppm errors seems to be a useful metric for HCD fragmentation spectra
@@ -166,7 +166,7 @@ Downstream analysis using QC data via:
         - new project idea 2: simulate different types of cross-linkers (different target residues, different lengths), do complementary XLs improve the results?
         - goal: collect evidence to convince lab people to do multiple experiments with different cross-linking reagents
 
-   * WG 3: ID data structure - Hendrik, Sam, Timo, Julianus et al.
+## WG 3: ID data structure - Hendrik, Sam, Timo, Julianus et al.
 
 **OpenMS use cases:**
 
@@ -226,15 +226,15 @@ Downstream analysis using QC data via:
 
 <a href="https://ibb.co/bO0kcH"><img src="https://preview.ibb.co/jyEYWc/image.png" alt="image" border="0"></a>
 
-   * WG 4: Documentation - Oliver
-   * WG 5: Cloud infrastructure - Julianus
+## WG 4: Documentation - Oliver
+## WG 5: Cloud infrastructure - Julianus
      - We created a "slave" container with KNIME and an updatable OpenMS/GKN
      - Tested cluster execution with the SSH executor
      - Splitter/PortToFileTable node works with restrictions (has to be copied at some places since KNIME hides the FileStore)
      - Connection and workflow copying works.
      - Copying files does not work yet. They can not copy FileStores with multiple files. Easy to solve but new KNIME nightlies with this fix needed.
      - Container can be used for Test Workflows. Lars will provide an LFQ, SILAC and TMT workflow with "smallish" data.
-   * WG 6: KNIME - Alex
+## WG 6: KNIME - Alex
      - VersionedGenericKNIMENodes:
         - Nodes for which a newer version exists are marked as deprecated
         - For each version a separate category is created
