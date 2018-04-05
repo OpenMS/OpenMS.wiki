@@ -121,7 +121,7 @@ No time found to address this important issue.
 
 
 Summary
-   * WG 1: QC (+QC for SWATH, proteomics / metabolomics) - Chris
+### WG 1: QC (+QC for SWATH, proteomics / metabolomics) - Chris
 
 QC support only for single-tool solutions 
   - LFQ (available soon)
@@ -150,8 +150,7 @@ Downstream analysis using QC data via:
  - KNIME?
  
  
-  
-   * WG 2: Cross-linking - Eugen
+### WG 2: Cross-linking - Eugen
      - Scoring (Eugen, Tjeerd, Timo, Oliver K.):
        - HCD works better than ETD or CID
        - mean of absolute MS2 ppm errors seems to be a useful metric for HCD fragmentation spectra
