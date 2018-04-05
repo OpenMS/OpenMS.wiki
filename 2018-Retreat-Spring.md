@@ -236,4 +236,9 @@ Downstream analysis using QC data via:
      - Copying files does not work yet. They can not copy FileStores with multiple files. Easy to solve but new KNIME nightlies with this fix needed.
      - Container can be used for Test Workflows. Lars will provide an LFQ, SILAC and TMT workflow with "smallish" data.
    * WG 6: KNIME - Alex
-
+     - VersionedGenericKNIMENodes:
+        - Nodes for which a newer version exists are marked as deprecated
+        - For each version a separate category is created
+        - Tested with OpenMS executables and a KNIME release
+        - TODO: Have a custom setting for advanced users that makes older nodes turn up in the node repository
+        - TODO: Node icons
