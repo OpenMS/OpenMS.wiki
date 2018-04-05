@@ -120,3 +120,11 @@ No time found to address this important issue.
 
 
 
+Summary
+   * WG 1: QC (+QC for SWATH, proteomics / metabolomics) - Chris
+   * WG 2: Cross-linking - Eugen
+   * WG 3: ID data structure - Hendrik
+   * WG 4: Documentation - Oliver
+   * WG 5: Cloud infrastructure - Julianus
+   * WG 6: KNIME - Alex
+
