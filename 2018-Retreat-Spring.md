@@ -151,7 +151,7 @@ Downstream analysis using QC data via:
  
  
 ## WG 2: Cross-linking - Eugen
-# Scoring (Eugen, Tjeerd, Timo, Oliver K.)
+### Scoring (Eugen, Tjeerd, Timo, Oliver K.):
 * HCD works better than ETD or CID
 * mean of absolute MS2 ppm errors seems to be a useful metric for HCD fragmentation spectra
 * found a problem with the statistical logOccupancy / match-odds score: 
@@ -161,7 +161,7 @@ Downstream analysis using QC data via:
 * or make use of large candidate sets to compute score destributions per spectrum
   (compute p-value for 1st rank)
 
-# Complex Modeling (Hadeer, Eugen, Oliver K.):
+### Complex Modeling (Hadeer, Eugen, Oliver K.):
 * proteomics and cross-linking lecture for Hadeer
 * new project idea 1: docking of dimeric complexes using (1) no data (control),
   (2) different numbers of evolutionary coupling distance restraints,
