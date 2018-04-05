@@ -39,5 +39,6 @@
 **Action Points:**
 * do basic benchmarking
 * try to integrate into a larger workflow with full export to mzTab (e.g., proteomicsLFQ that is WIP)
+* create SQLite file format for data structure
 
 <a href="https://ibb.co/bO0kcH"><img src="https://preview.ibb.co/jyEYWc/image.png" alt="image" border="0"></a>
