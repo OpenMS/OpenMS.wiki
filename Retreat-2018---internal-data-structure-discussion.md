@@ -1,4 +1,4 @@
-OpenMS use cases:
+**OpenMS use cases:**
 
 * the merging of ID files from several ID runs and files
 **will be implemented**
@@ -11,7 +11,7 @@ OpenMS use cases:
 * consensusID?
 * IDConflictResolution in ConsensusXMLs?
 
-FAQ:
+**FAQ:**
 * notion of identification run and parameters? how stored
 **via processing steps and search parameters**
 * how do we map between evidence? is other direction easily possible? how are then different runs / files handled?
@@ -26,7 +26,7 @@ FAQ:
 **part of feature/consensusmap **
 **references to data queries (spectra, accurate mass) in features / consensus features**
 
-Unresolved/partially resolved questions:
+**Unresolved/partially resolved questions:**
 * What happens to protein identification / peptide identifications / peptidehit
 **transition phase with conversion from/to new data structure and see if something breaks**
 * how could transition to new structure look like? how much work?
@@ -35,5 +35,9 @@ Unresolved/partially resolved questions:
 **basic benchmarking required**
 * should the data structure be able to store multiple protein inference results?
 **not sure if needed**
+
+**Action Points:**
+* do basic benchmarking
+* try to integrate into a larger workflow with full export to mzTab (e.g., proteomicsLFQ that is WIP)
 
 <a href="https://ibb.co/bO0kcH"><img src="https://preview.ibb.co/jyEYWc/image.png" alt="image" border="0"></a>
