@@ -123,6 +123,34 @@ No time found to address this important issue.
 Summary
    * WG 1: QC (+QC for SWATH, proteomics / metabolomics) - Chris
 
+QC support only for single-tool solutions 
+  - LFQ (available soon)
+  - OpenSWATHWorkflow (for proteomics and metabolomics)
+  - any upcoming STS
+  
+Implementations of QC metrics within Metric classes in ANALYSIS/QC/Metric<XY>.cpp, with a common interface
+to be called/filled (structs) within the TOPP tool and written out as a single file.
+
+Table of metrics (will be extended and augmented by group members):
+ - NIST metrics (if applicable and sensible)
+ - PTXQC metrics
+ - QuaMeter metrics
+ - +SWATH specific metrics
+
+Output format (in order of current preference?):
+  - sqliteDB (available, Douglas working on convenient interface)
+  - mzTab (available, but semantically suboptimal for metabolomics), 
+  - qcML2.0 (not available yet) 
+
+Dev-Branch: https://github.com/OpenMS/OpenMS/tree/swathqc
+
+Downstream analysis using QC data via:
+ - custom scripts by user
+ - multiQC-module (to be written)
+ - KNIME?
+ 
+ 
+  
    * WG 2: Cross-linking - Eugen
      - Scoring (Eugen, Tjeerd, Timo, Oliver K.):
        - HCD works better than ETD or CID
