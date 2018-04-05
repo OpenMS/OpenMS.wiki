@@ -235,9 +235,9 @@ Downstream analysis using QC data via:
 
 <a href="https://ibb.co/bO0kcH"><img src="https://preview.ibb.co/jyEYWc/image.png" alt="image" border="0"></a>
 
-## WG 4: Documentation - Oliver
-    - Further extension of the OpenMS Developer Tutorial (Integration of Adapters) 
-    - Distributed over three pages (Short summary with links on every page (github, openms, sourceforge))
+## WG 4: Documentation - Oliver, Julianus 
+    *Further extension of the OpenMS Developer Tutorial (Integration of Adapters) 
+    * Distributed over three pages (Short summary with links on every page (github, openms, sourceforge))
 
 ## WG 5: Cloud infrastructure - Julianus
      - We created a "slave" container with KNIME and an updatable OpenMS/GKN
