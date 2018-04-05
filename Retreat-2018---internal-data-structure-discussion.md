@@ -40,5 +40,6 @@
 * do basic benchmarking
 * try to integrate into a larger workflow with full export to mzTab (e.g., proteomicsLFQ that is WIP)
 * create SQLite file format for data structure
+* perform full integration and think about deprecation of old datastructures
 
 <a href="https://ibb.co/bO0kcH"><img src="https://preview.ibb.co/jyEYWc/image.png" alt="image" border="0"></a>
