@@ -241,7 +241,8 @@ Downstream analysis using QC data via:
      - Splitter/PortToFileTable node works with restrictions (has to be copied at some places since KNIME hides the FileStore)
      - Connection and workflow copying works.
      - Copying files does not work yet. They can not copy FileStores with multiple files. Easy to solve but new KNIME nightlies with this fix needed.
-     - Container can be used for Test Workflows. Lars will provide an LFQ, SILAC and TMT workflow with "smallish" data.
+     - (Container can be used for Test Workflows. Lars will provide an LFQ, SILAC and TMT workflow with "smallish" data.)
+     - Talk to Max Hanussek for getting SLURM or MOAB or TORQUE with containers as slaves on deNBI cloud. ElasiCluster?
 ## WG 6: KNIME - Alex
      - VersionedGenericKNIMENodes:
         - Nodes for which a newer version exists are marked as deprecated
