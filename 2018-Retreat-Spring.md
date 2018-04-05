@@ -122,7 +122,16 @@ No time found to address this important issue.
 
 Summary
    * WG 1: QC (+QC for SWATH, proteomics / metabolomics) - Chris
+
    * WG 2: Cross-linking - Eugen
+     Scoring:
+     - HCD works better than ETD or CID
+     - mean of absolute MS2 ppm errors seems to be a useful metric for HCD fragmentation spectra
+     - found a problem with the statistical logOccupancy / match-odds score: it is one of the most useful scores,
+       but saturates to a maximal value too quickly
+     - to reduce the number of possible candidates, we might try sequence tags
+     - or make use of large candidate sets to compute score destributions per spectrum (compute p-value for 1st rank)
+
    * WG 3: ID data structure - Hendrik
    * WG 4: Documentation - Oliver
    * WG 5: Cloud infrastructure - Julianus
