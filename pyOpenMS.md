@@ -6,23 +6,37 @@ others), basic signal processing (smoothing, filtering, de-isotoping and peak-pi
 
 The pyOpenMS package runs - like OpenMS - on Windows, Linux and OSX.
 
-# Installation
+## Table of Contents 
+
+* [Installation](#install)
+* [User Instructions](#users)
+  * [User Manual](#manual)
+  * [Questions and Getting Help](#help)
+* [Develop Instructions](#developers)
+    * [Testing](#test)
+    * [Building](#build)
+    * [Wraping](#wrap)
+
+# <a name="install"></a> Installation
 
 To install pyOpenMS, simply use 
 
 ```
 pip install pyopenms
 ```
-# Manual
+
+
+# <a name="users"></a> For users
+## <a name="manual"></a> Manual
 
 Please have a look at the [pyOpenMS Manual](http://proteomics.ethz.ch/pyOpenMS_Manual.pdf)
-# For users
-## Questions and feature requests
+
+## <a name="help"></a> Questions and feature requests
 Please use the mailing list or the github issue tracking system for questions or feature requests (for more information on these, see [the OpenMS documentation](https://github.com/OpenMS/OpenMS/wiki#--for-users)).
 
-# For developers
+# <a name="developers"></a> For developers
 
-## Testing
+## <a name="test"></a>  Testing
 You have changed some OpenMS code but are not sure whether the Python bindings still work? Use the following docker container to check your code:
 
 ```
@@ -33,7 +47,7 @@ docker build --build-arg branch=my_branch_name --build-arg repo=my_account/OpenM
 
 where you will have to replace `my_branch_name` with the name of your branch and `my_account/OpenMS` with the github location of the repository (e.g. `OpenMS/OpenMS`).
 
-## Building
+## <a name="build"></a>  Building
 
 See [[these instructions|Build pyOpenMS on Windows]] for build instructions on Windows and the [official documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/pyOpenMS.html) for further information. If you have configured your system correctly, you should then be able to use
 
@@ -44,7 +58,7 @@ See [[these instructions|Build pyOpenMS on Windows]] for build instructions on W
 
 to build pyOpenMS. 
 
-## Wrapping classes
+## <a name="wrap"></a>  Wrapping classes
 
 See the following link for further information on how to wrap new classes and functions
 
