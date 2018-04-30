@@ -13,7 +13,7 @@ Before we can generate the source code of the OpenMS KNIME plugin, we need to pr
 ```
 svn export --force https://github.com/OpenMS/THIRDPARTY/trunk/All ~/Development/knime/SEARCHENGINES_ALL
 svn export --force https://github.com/OpenMS/THIRDPARTY/trunk/Linux/64bit ~/Development/knime/SEARCHENGINES
-mv "SEARCHENGINES_ALL/LuciPHOr2" "SEARCHENGINES_ALL/MSGFPlus" "~/Development/knime/SEARCHENGINES/"
+mv "~/Development/knime/SEARCHENGINES_ALL/LuciPHOr2" "~/Development/knime/SEARCHENGINES_ALL/MSGFPlus" "~/Development/knime/SEARCHENGINES/"
 ```
 to get the search engines for 64bit linux build. Supported builds can be found in the [thirdparty tool repository](https://github.com/OpenMS/THIRDPARTY). 
 Ensure that in "~/Development/knime/SEARCHENGINES" you now have multiple folders (one per searchengine) that each immediately contain the respective binaries (and metafiles) for all searchengines.
