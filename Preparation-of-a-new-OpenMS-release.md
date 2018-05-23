@@ -89,7 +89,7 @@ Release on the OpenMS repo and the OpenMS homepage news. Check that master is in
 1. Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper. 
     1. Run the doc target `make doc_xml`
     1. Fix missing wrappers:
-        1. Run the checker: `python tools/PythonExtensionChecker.py --bin_path ../../builds/openms_git2/ --src_path . --ignore-file tools/pychecker_ignore.yaml --pxds-out pxd_out_folder`
+        1. Run the checker (this assumes running it in the source folder, not the build folder): `mkdir pxd_out_folder; python tools/PythonExtensionChecker.py --bin_path ../../builds/openms_git2/ --src_path . --ignore-file tools/pychecker_ignore.yaml --pxds-out pxd_out_folder`
         1. Add missing classes either to the `tools/pychecker_ignore.yaml` file or add the corresponding `pxd` file from `pxd_out_folder` to `src/pyOpenMS/pxds/` (potentially some manual assembly required)
 
 <a name="release_developer"></a>
