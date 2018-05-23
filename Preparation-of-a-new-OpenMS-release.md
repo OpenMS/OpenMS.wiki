@@ -88,9 +88,26 @@ Release on the OpenMS repo and the OpenMS homepage news. Check that master is in
         `doc/OpenMS_tutorial/OpenMS_Tutorial.doxygen`
 1. Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper. 
     1. Run the doc target `make doc_xml`
-    1. Fix missing wrappers:
-        1. Run the checker (this assumes running it in the source folder, not the build folder): `mkdir pxd_out_folder; python tools/PythonExtensionChecker.py --bin_path ../../builds/openms_git2/ --src_path . --ignore-file tools/pychecker_ignore.yaml --pxds-out pxd_out_folder`
-        1. Add missing classes either to the `tools/pychecker_ignore.yaml` file or add the corresponding `pxd` file from `pxd_out_folder` to `src/pyOpenMS/pxds/` (potentially some manual assembly required)
+    1. Identify missing wrappers:
+
+        1. Run the checker (this assumes running it in the source folder, not the build folder): 
+
+            ```
+            $ mkdir pxd_out_folder
+            $ python tools/PythonExtensionChecker.py --bin_path ../../builds/openms/ --src_path . \
+              --ignore-file tools/pychecker_ignore.yaml --pxds-out pxd_out_folder
+            [...]
+            Parsed public methods 4752 (of which were missing 910 and 730 were operator/destructors)
+              - wrapped 3842
+              - unwrapped operators/destructors 730
+              - unwrapped methods 180
+            [...]
+            - Could not find associated pxd file : 27
+            - Could not find matching class in pxd file : 7
+            ```
+   
+        1. The above output indicates that there are 180 methods that are currently not wrapped and 34 classes that are not wrapped at the moment (for these classes, you can use the `pxd` files in `pxd_out_folder` as starting point for wrapping). Note that it will complain about missing classes / methods that are not wrapped unless they are explicitely marked as not part of the public API in `tools/pychecker_ignore.yaml`
+    1. Add missing classes either to the `tools/pychecker_ignore.yaml` file or add the corresponding `pxd` file from `pxd_out_folder` to `src/pyOpenMS/pxds/` (potentially some manual assembly required)
 
 <a name="release_developer"></a>
 ### What has each developer to do for a release?
