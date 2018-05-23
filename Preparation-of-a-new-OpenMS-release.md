@@ -180,6 +180,8 @@ Inside that folder you have the usual structure of the Git repository plus a "co
 <a name="pyopenms_release"></a>
 ### How are the pyOpenMS packages released?
 
+All packages are released through [PyPI pyopenms](https://pypi.org/project/pyopenms/) which hosts the `.wheel` files.
+
 1. Linux
 
 Adopt the `src/pyOpenMS/dist-scripts/create-manylinux.sh` to the current release and then execute the docker container as indicated using `sudo docker run --net=host -v `pwd`:/data ...`. This should produce a folder called `wheelhouse` with manylinux1 wheels suitable for pyPI upload and distribution. 
@@ -188,7 +190,6 @@ Adopt the `src/pyOpenMS/dist-scripts/create-manylinux.sh` to the current release
 
 It is important to use the correct compiler to create the Windows extensions. See 
 [this table](https://wiki.python.org/moin/WindowsCompilers#Which_Microsoft_Visual_C.2B-.2B-_compiler_to_use_with_a_specific_Python_version_.3F): 
-
 
 - Python 3.5, 3.6 : Compiler 14.0 (MSVS 2015)
 - Python 3.3, 3.4 : Compiler 10.0 (MSVS 2010)
