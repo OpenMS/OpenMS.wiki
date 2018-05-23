@@ -201,4 +201,5 @@ Basically **use the right compiler**, configure with Python and follow the insta
 
 3. OSX 
 
+Basically build the `pyopenms` target on OSX and use the `src/pyOpenMS/fix_pyopenms_dependencies_on_mac.sh` script to fix the builds.
 TODO!
