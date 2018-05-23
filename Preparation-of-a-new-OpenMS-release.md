@@ -47,6 +47,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. In source/src/tests/topp/WRITE_INI_OUT.ini, src/tests/topp/INIUpdater_1_noupdate.toppas and src/tests/topp/INIUpdater_3_old_out.toppas
         1. TOPPView and TOPPAS splash screen in (src/openms_gui/source/VISUAL/ICONS/). The original GIMP/PhotoShop files can be found in the github OpenMS/images repository.
         1. Optionally in the ini files of the tests in OpenMS/src/tests/topp/ (gets rid of warnings during tests. Might use a script in the future)
+        1. In `src/pyOpenMS/doc/Manual.tex`
 
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
     1. Update the list of authors in AUTHORS
@@ -83,6 +84,11 @@ Release on the OpenMS repo and the OpenMS homepage news. Check that master is in
     1. Create an update versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
 1. Check links in OpenMS Developer tutorial (how to build OpenMS) and update them if needed
         `doc/OpenMS_tutorial/OpenMS_Tutorial.doxygen`
+1. Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper. 
+    1. Run the doc target `make doc_xml`
+    1. Fix missing wrappers:
+        1. Run the checker: `python tools/PythonExtensionChecker.py --bin_path ../../builds/openms_git2/ --src_path . --ignore-file tools/pychecker_ignore.yaml --pxds-out pxd_out_folder`
+        1. Add missing classes either to the `tools/pychecker_ignore.yaml` file or add the corresponding `pxd` file from `pxd_out_folder` to `src/pyOpenMS/pxds/` (potentially some manual assembly required)
 
 <a name="release_developer"></a>
 ### What has each developer to do for a release?
@@ -168,3 +174,8 @@ A source package contains:
 
 The tar-ball should be called OpenMS-$VERSION-sources.tar.gz and contain an OpenMS-$VERSION folder.
 Inside that folder you have the usual structure of the Git repository plus a "contrib" subfolder. Documentation should be copied into the already existent "doc" folder. A script for doing this automatically (on Mac or Linux) is provided in the tools folder (make_source_package.sh). Look inside for the few command line options.
+
+<a name="pyopenms_release"></a>
+### How are the pyOpenMS packages released?
+
+TODO 
