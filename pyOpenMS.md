@@ -22,6 +22,7 @@ The pyOpenMS package runs - like OpenMS - on Windows, Linux and OSX.
 To install pyOpenMS, simply use 
 
 ```
+pip install numpy
 pip install pyopenms
 ```
 
