@@ -30,7 +30,7 @@ pip install pyopenms
 # <a name="users"></a> For users
 ## <a name="manual"></a> Manual
 
-Please have a look at the [pyOpenMS Manual](http://proteomics.ethz.ch/pyOpenMS_Manual.pdf)
+Please have a look at the [pyOpenMS Manual](http://proteomics.ethz.ch/pyOpenMS_Manual.pdf) as well as the [pyOpenMS online documentation](https://pyopenms.readthedocs.io/).
 
 ## <a name="help"></a> Questions and feature requests
 Please use the mailing list or the github issue tracking system for questions or feature requests (for more information on these, see [the OpenMS documentation](https://github.com/OpenMS/OpenMS/wiki#--for-users)).
