@@ -1,10 +1,6 @@
-# Summary
-pyOpenMS are the Python bindings to the OpenMS library. 
+## Documentation
 
-The pyOpenMS package contains Python bindings for a large part of the OpenMS library (http://www.open-ms.de) for mass spectrometry based proteomics. It thus provides providing facile access to a feature-rich, open-source algorithm library for mass-spectrometry based proteomics analysis. These Python bindings allow raw access to the data-structures and algorithms implemented in OpenMS, specifically those for file access (mzXML, mzML, TraML, mzIdentML among
-others), basic signal processing (smoothing, filtering, de-isotoping and peak-picking) and complex data analysis (including label-free, SILAC, iTRAQ and SWATH analysis tools).
-
-The pyOpenMS package runs - like OpenMS - on Windows, Linux and OSX.
+Please see the [official pyOpenMS online documentation](https://pyopenms.readthedocs.io/).
 
 ## Table of Contents 
 
@@ -17,18 +13,9 @@ The pyOpenMS package runs - like OpenMS - on Windows, Linux and OSX.
     * [Building](#build)
     * [Wraping](#wrap)
 
-# <a name="install"></a> Installation
-
-To install pyOpenMS, simply use 
-
-```
-pip install numpy
-pip install pyopenms
-```
-
 
 # <a name="users"></a> For users
-## <a name="manual"></a> Manual
+## <a name="manual"></a> Documentation
 
 Please have a look at the [pyOpenMS Manual](http://proteomics.ethz.ch/pyOpenMS_Manual.pdf) as well as the [pyOpenMS online documentation](https://pyopenms.readthedocs.io/).
 
