@@ -3,7 +3,7 @@ _Preparing your own KNIME package is quite involved. The following guidelines sh
 ## Prerequisites 
 
  * **KNIME SDK** You can download it from the [KNIME Download Site](http://www.knime.org/downloads/overview) (at the end of the page). We will use Version 2.9.2 (We assume that you have installed it to `~/Development/knime/eclipse_knime_2.9.2` but it could be anywhere).
- * **Apache Ant** The Generic KNIME Plugins project uses Apache Ant as the build system. On Linux and Mac, you should be able to install it through your package manager. For Windows, see the [Apache Ant Downloads](http://ant.apache.org/bindownload.cgi).
+ * **Apache Ant** The Generic KNIME Plugins project uses Apache Ant as the build system. On Linux and Mac, you should be able to install it through your package manager. For Windows, see the [Apache Ant Downloads](http://ant.apache.org/bindownload.cgi). For macOS, `brew install ant`.
  * A clone of OpenMS and a compiled contrib should be available on your system. Please check the OpenMS documentation for instructions how to compile OpenMS. For simplicity we will assume that OpenMS the OpenMS build tree is located in `~/Development/OpenMS/build`.
 
 ## Prepare your build environment and create the plugin directory
