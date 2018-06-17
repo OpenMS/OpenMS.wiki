@@ -4,7 +4,6 @@ Please see the [official pyOpenMS online documentation](https://pyopenms.readthe
 
 ## Table of Contents 
 
-* [Installation](#install)
 * [User Instructions](#users)
   * [User Manual](#manual)
   * [Questions and Getting Help](#help)
