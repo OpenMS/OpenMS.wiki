@@ -11,6 +11,7 @@ Please see the [official pyOpenMS online documentation](https://pyopenms.readthe
 * [Develop Instructions](#developers)
     * [Testing](#test)
     * [Building](#build)
+        * [Building on Windows](#build-win)
     * [Wraping](#wrap)
 
 
@@ -37,7 +38,7 @@ where you will have to replace `my_branch_name` with the name of your branch and
 
 ## <a name="build"></a>  Building
 
-See [[these instructions|Build pyOpenMS on Windows]] for build instructions on Windows and the [official documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/pyOpenMS.html) for further information. If you have configured your system correctly, you should then be able to use
+See the [official documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/pyOpenMS.html) for further information. If you have configured your system correctly, you should then be able to use
 
 ```
   cmake -DPYOPENMS=ON /path/to/OpenMS
@@ -45,6 +46,10 @@ See [[these instructions|Build pyOpenMS on Windows]] for build instructions on W
 ```
 
 to build pyOpenMS. 
+
+### <a name="build-win"></a>  Building on Windows
+
+Please see [[Building on MS Windows page|Build pyOpenMS on Windows]] for build instructions on Windows.
 
 ## <a name="wrap"></a>  Wrapping classes
 
