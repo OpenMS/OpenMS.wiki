@@ -1,26 +1,17 @@
-## Documentation
+## pyOpenMS for users
 
-Please see the [official pyOpenMS online documentation](https://pyopenms.readthedocs.io/).
+Please see the [official pyOpenMS online documentation](https://pyopenms.readthedocs.io/) and consult the [pyOpenMS Manual](http://proteomics.ethz.ch/pyOpenMS_Manual.pdf) for a full documentation of the API. 
+
+Please use the mailing list or the github issue tracking system for questions or feature requests (for more information on these, see [the OpenMS documentation](https://github.com/OpenMS/OpenMS/wiki#--for-users)).
 
 ## Table of Contents 
 
-* [User Instructions](#users)
-  * [User Manual](#manual)
-  * [Questions and Getting Help](#help)
 * [Develop Instructions](#developers)
     * [Testing](#test)
     * [Building](#build)
         * [Building on Windows](#build-win)
     * [Wraping](#wrap)
 
-
-# <a name="users"></a> For users
-## <a name="manual"></a> Documentation
-
-Please have a look at the [pyOpenMS Manual](http://proteomics.ethz.ch/pyOpenMS_Manual.pdf) as well as the [pyOpenMS online documentation](https://pyopenms.readthedocs.io/).
-
-## <a name="help"></a> Questions and feature requests
-Please use the mailing list or the github issue tracking system for questions or feature requests (for more information on these, see [the OpenMS documentation](https://github.com/OpenMS/OpenMS/wiki#--for-users)).
 
 # <a name="developers"></a> For developers
 
