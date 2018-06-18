@@ -94,11 +94,11 @@ CMake got confused. Set up a new build directory and try again. If you build in-
 * Register to the open-ms-general and open-ms-developers mailing list.
 (You can see the developers list only if you are logged in to Sourceforge and if you are a OpenMS developer).
 
-<a name="#difference_tool_util"></a>
+<a name="difference_tool_util"></a>
 ### What is the difference between an OpenMS tool and util?
 A tool starts its lifecycle in UTILS and may exist without beeing thoroughly tested. Tools may be promoted from UTILS to TOOLS if they are stable enough, are fully tested, fully documented and a test workflow exists.
 
-<a name="#contribute_class"></a>
+<a name="contribute_class"></a>
 ### I have written a class for OpenMS I want to contribute. What should I do?
 
 Basically, you must conform to the OpenMS Coding conventions :
