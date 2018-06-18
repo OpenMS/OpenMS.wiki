@@ -1,4 +1,4 @@
 1.[Home](https://github.com/OpenMS/OpenMS/wiki)
-+ [<FirstPageName>](https://github.com/OpenMS/OpenMS/wiki/<FirstPageName>)
-+ [<SecondPageName>](https://github.com/OpenMS/OpenMS/wiki/<SecondPageName>)
-+ [<ThirdPageName>](https://github.com/OpenMS/OpenMS/wiki/<ThirdPageName>)
++ [Developer FAQ](https://github.com/OpenMS/OpenMS/wiki/Developer FA>)
++ [pyOpenMS](https://github.com/OpenMS/OpenMS/wiki/pyOpenMS)
++ [Retreats](https://github.com/OpenMS/OpenMS/wiki/Retreats)
