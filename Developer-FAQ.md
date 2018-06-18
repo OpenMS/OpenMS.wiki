@@ -1,121 +1,74 @@
 This FAQ (formerly called Internal FAQ) is intended for developers. Note that some actions require special permissions like e.g. updating the website.
 
 **TODO: add anchors and links, find better structure of document**
+# Contents
 
-### Troubleshooting
+* Troubleshooting
+  * [OpenMS complains about boost not being found but I'm sure its there!](#boost_not_found)
+* General information:
+  * [What is the difference between a tool and a util in OpenMS?](#difference_tool_util)
+  * [Where are the binary installers created?](#binary_installers)
+* Builds system - Introduction:
+  * [What is cmake?](#cmake_whatisit)
+  * [How do I use CMake?](#cmake_howtouse)
+  * [How do I generate a build-system for Eclipse, KDevelop, CodeBlocks etc?](#cmake_generator)
+  * [(Windows) What version of Visual Studio should I use?](#windows_whichvsversion)
+  * [What are user definable CMake Cache Variables?](#cmake_uservariables)
+  * [How do I switch to Debug/Release configuration?](#cmake_debugrelease)
+  * [What are the most useful (make) targets?](#make_targets)
+  * [How can I speed up the compile process of OpenMS?](#compile_speedup)
+* Builds system - Trouble shooting:
+  * [I changed the contrib path, but re-running CMake won't change the library paths?](#cmake_cache)
+  * [Can I use another solver than GLPK?](#alternative_solver)
+  * [CMake can't seem to find a Qt library (usually QtCore)! What now?](#cmake_cannotfindqtlibrary)
+  * [How can I find out which shared libraries are used by an application?](#misc_whichlibs)
+  * [How can I get a list of the symbols defined in a (shared) library or object file?](#misc_symbols)
+* Builds system - Adding algorithms and tools:
+  * [How do I add a new class MyClass to the build system?](#addnewclass)
+  * [I have written a class for OpenMS I want to contribute. What should I do?](#add_class)
+  * [I want to implement a new file adapter. What is to be done?](#add_adapter)
+  * [How to add a new TOPP tool?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_tool)
+  * [How to add a new TOPP util?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_util)
+  * [Where can I find the definition of the main page?](#main_page)
+  * [Where can I add a new module?](#add_module)
+  * [How is the parameter documentation for classes derived from DefaultParamHandler created?](#doc_param)
+  * [How is the command line documentation for TOPP/UTILS tools created?](#doc_commandline)
+  * [What are the important files for adding a new tutorial section?](#tutorial_files)
+  * [How to create an icon file for a TOPP tool under Windows?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_toppicon)
 
-[OpenMS complains about boost not being found but I'm sure its there!](#boost_not_found)
+* Testing
+  * [How do I add a new TOPP test?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_topptest)
+  * [How do I add a new GUI test (for QT Gui classes) for the class MyClass?](#add_guitest)
+  * [(Linux) When executing 'make test', all tests fail.](#linux_maketestfail)
+  * [Why are there no source/TEST and source/APPLICATIONS/TOPP|UTILS folder?](#whyfoldermissing)
+  * [How do I run a single test?](#runsingletest)
+  * [How can I easily update a lot of test files (e.g., after a small format change in result files)?](#change_test_files)
+  * [Can the START_SECTION-macro not handle template methods that have two or more arguments?](#macro_startsection)
+* Working in IDE's
+  * [Can I use QT designer to create GUI widgets?](#gui_qtdesigner)
 
-### General information:
+* PyOpenMS - Trouble shooting
+  * [My method has multiple outputs. Can I use output parameters? I have trouble wrapping them for pyOpenMS](#pyopenms_out_param)
 
-[What is the difference between a tool and a util in OpenMS?](#difference_tool_util)
+* Debugging
+  * [How do I debug uncaught exceptions?](#debug_uncaughtexception)
+  * [How can I profile my code?](#debug_profile)
+  * [(Linux) How do I check my code for memory leaks?](#debug_leaks)
+  * [(Linux) Why is no core dumped, although a fatal error occured?](#debug_nocoredumped)
+  * [(Linux) How can I set breakpoints in gdb to debug OpenMS?](#debug_breakpointgdb)
 
-[Where are the binary installers created?](#binary_installers)
+* Cross-platform thoughts
 
-### Builds system - Introduction:
-[What is cmake?](#cmake_whatisit)
+* Doxygen documentation
 
-[How do I use CMake?](#cmake_howtouse)
+* Bugs and Issues
+  * [How to contribute a bugfix?](#bugfix_workflow)
 
-[How do I generate a build-system for Eclipse, KDevelop, CodeBlocks etc?](#cmake_generator)
+* Release:
+  * [How to prepare a new OpenMS release?](#release_prepare)
+  * [How to update the openms.de website (e.g., after a release)?](#website_update)
 
-[(Windows) What version of Visual Studio should I use?](#windows_whichvsversion)
-
-[What are user definable CMake Cache Variables?](#cmake_uservariables)
-
-[How do I switch to Debug/Release configuration?](#cmake_debugrelease)
-
-[What are the most useful (make) targets?](#make_targets)
-
-[How can I speed up the compile process of OpenMS?](#compile_speedup)
-
-### Builds system - Trouble shooting:
-
-[I changed the contrib path, but re-running CMake won't change the library paths?](#cmake_cache)
-
-[Can I use another solver than GLPK?](#alternative_solver)
-
-[CMake can't seem to find a Qt library (usually QtCore)! What now?](#cmake_cannotfindqtlibrary)
-
-[How can I find out which shared libraries are used by an application?](#misc_whichlibs)
-
-[How can I get a list of the symbols defined in a (shared) library or object file?](#misc_symbols)
-
-### Builds system - Adding algorithms and tools:
-
-[How do I add a new class MyClass to the build system?](#addnewclass)
-
-[I have written a class for OpenMS I want to contribute. What should I do?](#add_class)
-
-[I want to implement a new file adapter. What is to be done?](#add_adapter)
-
-[How to add a new TOPP tool?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_tool)
-
-[How to add a new TOPP util?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_util)
-
-[Where can I find the definition of the main page?](#main_page)
-
-[Where can I add a new module?](#add_module)
-
-[How is the parameter documentation for classes derived from DefaultParamHandler created?](#doc_param)
-
-[How is the command line documentation for TOPP/UTILS tools created?](#doc_commandline)
-
-[What are the important files for adding a new tutorial section?](#tutorial_files)
-
-[How to create an icon file for a TOPP tool under Windows?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_toppicon)
-
-### Testing
-
-[How do I add a new TOPP test?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_topptest)
-
-[How do I add a new GUI test (for QT Gui classes) for the class MyClass?](#add_guitest)
-
-[(Linux) When executing 'make test', all tests fail.](#linux_maketestfail)
-
-[Why are there no source/TEST and source/APPLICATIONS/TOPP|UTILS folder?](#whyfoldermissing)
-
-[How do I run a single test?](#runsingletest)
-
-[How can I easily update a lot of test files (e.g., after a small format change in result files)?](#change_test_files)
-
-[Can the START_SECTION-macro not handle template methods that have two or more arguments?](#macro_startsection)
-
-### Working in IDE's
-
-[Can I use QT designer to create GUI widgets?](#gui_qtdesigner)
-
-### PyOpenMS - Trouble shooting
-
-[My method has multiple outputs. Can I use output parameters? I have trouble wrapping them for pyOpenMS](#pyopenms_out_param)
-
-### Debugging
-
-[How do I debug uncaught exceptions?](#debug_uncaughtexception)
-
-[How can I profile my code?](#debug_profile)
-
-[(Linux) How do I check my code for memory leaks?](#debug_leaks)
-
-[(Linux) Why is no core dumped, although a fatal error occured?](#debug_nocoredumped)
-
-[(Linux) How can I set breakpoints in gdb to debug OpenMS?](#debug_breakpointgdb)
-
-### Cross-platform thoughts
-
-### Doxygen documentation
-
-### Bugs and Issues
-
-[How to contribute a bugfix?](#bugfix_workflow)
-
-### Release:
-
-[How to prepare a new OpenMS release?](#release_prepare)
-
-[How to update the openms.de website (e.g., after a release)?](#website_update)
-
-### Misc
+* Misc
 
 ***
 
