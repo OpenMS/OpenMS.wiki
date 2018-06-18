@@ -9,19 +9,18 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
   * [I am new to OpenMS. What should I do first?](#new_developer)
   * [What is the difference between a tool and a util in OpenMS?](#difference_tool_util)
   * [I have written a class for OpenMS I want to contribute. What should I do?](#contribute_class)
-  * [How do I update the www.openms.de website?](#website_update)
   * [Can I use QT designer to create GUI widgets?](#gui_qtdesigner)
-  * [Can the START_SECTION-macro not handle template methods that have two or more arguments?](#macro_startsection)
   * [Where are the binary installers created?](#binary_installers)
 * Builds system - Introduction:
   * [What is cmake?](#cmake_whatisit)
   * [How do I use CMake?](#cmake_howtouse)
   * [How do I generate a build-system for Eclipse, KDevelop, CodeBlocks etc?](#cmake_generator)
-  * [(Windows) What version of Visual Studio should I use?](#windows_whichvsversion)
   * [What are user definable CMake Cache Variables?](#cmake_uservariables)
   * [How do I switch to Debug/Release configuration?](#cmake_debugrelease)
   * [What are the most useful (make) targets?](#make_targets)
+  * [(Windows) What version of Visual Studio should I use?](#windows_whichvsversion)
   * [How can I speed up the compile process of OpenMS?](#compile_speedup)
+
 * Builds system - Trouble shooting:
   * [I changed the contrib path, but re-running CMake won't change the library paths?](#cmake_cache)
   * [Can I use another solver than GLPK?](#alternative_solver)
@@ -31,18 +30,19 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 * Builds system - Adding algorithms and tools:
   * [How do I add a new class MyClass to the build system?](#addnewclass)
   * [I have written a class for OpenMS I want to contribute. What should I do?](#add_class)
+  * [How do I add a new directory MYDIR to the build system?](#cmake_newdir)
   * [I want to implement a new file adapter. What is to be done?](#add_adapter)
   * [How to add a new TOPP tool?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_tool)
   * [How to add a new TOPP util?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_util)
   * [Where can I find the definition of the main page?](#main_page)
   * [Where can I add a new module?](#add_module)
-  * [How is the parameter documentation for classes derived from DefaultParamHandler created?](#doc_param)
   * [How is the command line documentation for TOPP/UTILS tools created?](#doc_commandline)
   * [What are the important files for adding a new tutorial section?](#tutorial_files)
   * [How to create an icon file for a TOPP tool under Windows?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_toppicon)
 
 * Testing
   * [How do I add a new TOPP test?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_topptest)
+  * [How do I add a new test for the class MyClass?](#addnewclasstest)
   * [How do I add a new GUI test (for QT Gui classes) for the class MyClass?](#add_guitest)
   * [(Linux) When executing 'make test', all tests fail.](#linux_maketestfail)
   * [Why are there no source/TEST and source/APPLICATIONS/TOPP|UTILS folder?](#whyfoldermissing)
@@ -51,6 +51,10 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
   * [Can the START_SECTION-macro not handle template methods that have two or more arguments?](#macro_startsection)
 * Working in IDE's
   * [Can I use QT designer to create GUI widgets?](#gui_qtdesigner)
+  * [Why are there no source/TEST and source/APPLICATIONS/TOPP|UTILS folder?](#testfolder)
+  * [Visual Studio: I'm getting the error "Error C2471: cannot update program database".](#vs_e2471)
+  * [Eclipse CDT: The indexer gets stuck at some file which #includes seqan](#ecliose_ctd)
+  * [Eclipse CDT: The parser is confused after OPENMS_DLLAPI and does not recognize standard C++ headers](#ecliose_ctd2)
 
 * PyOpenMS - Trouble shooting
   * [My method has multiple outputs. Can I use output parameters? I have trouble wrapping them for pyOpenMS](#pyopenms_out_param)
@@ -61,10 +65,18 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
   * [(Linux) How do I check my code for memory leaks?](#debug_leaks)
   * [(Linux) Why is no core dumped, although a fatal error occured?](#debug_nocoredumped)
   * [(Linux) How can I set breakpoints in gdb to debug OpenMS?](#debug_breakpointgdb)
+  * [How can I find out which shared libraries are used by an application? ](#debug_so)
+  * [How can I get a list of the symbols defined in a (shared) library or object file? ](#debug_symbols)
 
-* Cross-platform thoughts
+* [Cross-platform thoughts](#cross_platform)
 
 * Doxygen documentation
+
+  * [Where can I find the definition of the main page?](#doxygen_main)
+  * [Where can I add a new module?](#doxygen_module)
+  * [How is the parameter documentation for classes derived from DefaultParamHandler created?](#doc_param)
+  * [How is the command line documentation for TOPP/UTILS tools created?](#add_toppcmdldoc)
+  * [What are the important files for adding a new tutorial section?](#doxygen_add_tutorial)
 
 * Bugs and Issues
   * [How to contribute a bugfix?](#bugfix_workflow)
@@ -206,6 +218,7 @@ Use the latest if you can. Get the latest CMake, as its generator needs to suppo
  1. Add the test to the `executables.cmake` file in the test folder (e.g., `src/tests/class_tests/openms/executables.cmake`).
  1. Add them to git `git add `
 
+<a name="cmake_newdir"></a>
 ### How do I add a new directory MYDIR to the build system?
 
  1. Create two new `sources.cmake` files (one for `src/<sub-project>/include/OpenMS/MYDIR`, one for `src/<sub-project>/source/MYDIR`), using existing `sources.cmake` files as template.
@@ -265,17 +278,17 @@ All source files added to an IDE are associated with their targets. You can find
 The same is true for the TOPP and UTILS classes.
 
 <a name="vs_e2471"></a>
-[Visual Studio] I'm getting the error "Error C2471: cannot update program database".
+### [Visual Studio] I'm getting the error "Error C2471: cannot update program database".
 This is a bug in Visual Studio and there is a bugfix: http://code.msdn.microsoft.com/KB946040
 Only apply it if you encounter the error. The bugfix might have unwanted side effects!
 
 <a name="ecliose_ctd"></a>
-[Eclipse CDT] The indexer gets stuck at some file which #includes seqan
+### [Eclipse CDT] The indexer gets stuck at some file which #includes seqan
 It seems that SeqAn code is just too confusing for older eclipse C++ indexers. You should upgrade to eclipse galileo (CDT 6.0.x). Also, increase the available memory limit in eclipse.ini, e.g. -Xmx1024m for one gig.
-[Eclipse CDT] The parser is confused after OPENMS_DLLAPI and does not recognize standard C++ headers
+<a name="ecliose_ctd2"></a>
+### [Eclipse CDT] The parser is confused after OPENMS_DLLAPI and does not recognize standard C++ headers
 Go to Project -> Properties -> C/C++ Include Paths and Preprocessor Symbols -> Add Preprocessor symbol -> "OPENMS_DLLAPI=". This tells eclipse that the macro is defined empty.
 In the same dialog you can also add an external include path to e.g. /usr/include/c++/4.3.3/, etc. The issue with C++ headers was fixed in the latest galileo release. Hints to resolve the OPENMS_DLLAPI issue using the cmake generator are welcome!
-
 
 ### How can I easily update a lot of test files (e.g., after a small format change in result files)?
 <a name="change_test_files"></a>
@@ -285,6 +298,7 @@ Using grep one can simply extract the lines starting with diff FILENAME1 FILENAM
 
 ***
 
+<a name="runsingletest"></a>
 ### How do I run a single test?
 You can can execute an OpenMS class test using the CTest regular expressions: 
 ```
@@ -300,6 +314,7 @@ To build the tool, use:
 > make <tool>
 ```
 
+<a name="debug_uncaughtexception"></a>
 ### How do I debug uncaught exceptions?
 There is a mechanism to have a core dumped if an uncaught exception occurs.
 
@@ -307,11 +322,13 @@ To enable it, the environment variable OPENMS_DUMP_CORE has to be set.
 
 Each time an uncaught exception occures, the OPENMS_DUMP_CORE variable is checked and a segmentation fault is caused, if it is set.
 
+<a name="debug_nocoredumped"></a>
 ### (Linux) Why is no core dumped, although a fatal error occured?
 Try the ulimit -c unlimited command. It sets the maximum size of a core to unlimited.
 
 Note: We observed that, on some systems, no core is dumped even if the size of the core file is set to unlimited. We are not sure what causes this problem.
 
+<a name="debug_breakpointgdb"></a>
 ### (Linux) How can I set breakpoints in gdb to debug OpenMS?
 Imagine you want to debug the TOPPView application and you want it to stop at line 341 of 
 ```
@@ -335,17 +352,20 @@ Start the application again (with the same arguments):
 gdb> run
 ```
 
+<a name="debug_so"></a>
 ### How can I find out which shared libraries are used by an application? 
 Linux: ldd <application> 
 
 Windows (Visual studio console): Try "Dependency Walker"(http://www.dependencywalker.com/) (use x86 for 32bit builds and the x64 version for 64bit builds. Using the wrong version of depends.exe will give wrong results!) or dumpbin /DEPENDENTS OpenMS.dll
 
+<a name="debug_symbols"></a>
 ### How can I get a list of the symbols defined in a (shared) library or object file? 
 Linux: nm <library> Use nm -C to switch on demangling of low-level symbols into their C++-equivalent names. nm also accepts .a and .o files. 
 Windows (Visual studio console): dumpbin /ALL <library> 
 You can use dumpbin on object files (.o) or (shared) library files (.lib) or the DLL itself e.g. dumpbin /EXPORTS OpenMS.dll
 
 # Cross-platform thoughts
+<a name="cross_platform"></a>
 
 OpenMS runs on three major platforms, each one having its own ways of doing things. Here are the most prominent causes of "it runs on Platform A, but not on B. What now?"
 
@@ -365,18 +385,20 @@ is a big no-no! This must fail on Windows! Use Qt's QDir to get a path to the sy
 Also calling things like uname which are only available on Linux: don't!
 When working with files or directories, it is usually safe to use "/" on all platforms. Even Windows understands that. Take care of spaces in directory names though. You should always quote paths if they are used in a system call to ensure that the subsequent interpreter takes the spaced path as a single entity.
 
-<a name="pyopenms_out_param"></a>
 # PyOpenMS - Trouble shooting
 
+<a name="pyopenms_out_param"></a>
 ### My method has multiple outputs. Can I use output parameters? I have trouble wrapping them for pyOpenMS.
 It's no possible to wrap output parameters passing references to objects. e.g., : void calculate(string& out).
 Return the value (or a struct of values in the case of multiple return values) instead. e.g.,: string calculate().
 
 # Doxygen documentation
 
+<a name="doxygen_main"></a>
 ### Where can I find the definition of the main page?
 OpenMS/doc/doxygen/public/Main.doxygen
 
+<a name="doxygen_module"></a>
 ### Where can I add a new module?
 OpenMS/doc/doxygen/public/Modules.doxygen
 
@@ -400,6 +422,7 @@ The program OpenMS/doc/doxygen/parameters/TOPPDocumenter.cpp creates the command
 @verbinclude TOPP_<tool name>.cli
 You can test if everything worked by calling make doc_param_internal. The command line documentation is written to OpenMS/doc/doxygen/parameters/output/.
 
+<a name="doxygen_add_tutorial"></a>
 ### What are the important files for adding a new tutorial section?
 OpenMS tutorial: 
 OpenMS/doc/OpenMS_tutorial/refman_overwrite.tex.in (for PDF tutorials) 
@@ -411,6 +434,7 @@ OpenMS/doc/doxygen/public/TOPP_Tutorial_html.doxygen (for html tutorials)
 
 # Bug fixes
 
+<a name="bugfix_workflow"></a>
 ### How to contribute a bugfix?
 
 1. Submit the bug as a GitHub issue
@@ -419,6 +443,7 @@ OpenMS/doc/doxygen/public/TOPP_Tutorial_html.doxygen (for html tutorials)
 1. Create a pull request for your branch.
 1. After approval and merge make sure the issue is closed
 
+<a name="debug_profile"></a>
 ### How can I profile my code?
 
 Try IBM's profiler, available for all platforms (and free for academic use): Purify(Plus) and/or Quantify.
@@ -434,6 +459,7 @@ Note: other processes running on the same machine can influence the profiling. M
 * call 'callgrind -i [on|off]' to start/stop the profiling
 * The output can be viewed with 'kcachegrind callgrind.out.<process id>'
 
+<a name="debug_leaks"></a>
 ### (Linux) How do I check my code for memory leaks?
 
  * build OpenMS in debug mode (set `CMAKE_BUILD_TYPE` to `Debug`)
