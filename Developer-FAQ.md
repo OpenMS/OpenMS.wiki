@@ -3,8 +3,6 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 **TODO: add anchors and links, find better structure of document**
 # Contents
 
-* Troubleshooting
-  * [OpenMS complains about boost not being found but I'm sure its there!](#boost_not_found)
 * General information:
   * [I am new to OpenMS. What should I do first?](#new_developer)
   * [What is the difference between a tool and a util in OpenMS?](#difference_tool_util)
@@ -22,6 +20,7 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
   * [How can I speed up the compile process of OpenMS?](#compile_speedup)
 
 * Builds system - Trouble shooting:
+  * [OpenMS complains about boost not being found but I'm sure its there!](#boost_not_found)
   * [I changed the contrib path, but re-running CMake won't change the library paths?](#cmake_cache)
   * [Can I use another solver than GLPK?](#alternative_solver)
   * [CMake can't seem to find a Qt library (usually QtCore)! What now?](#cmake_cannotfindqtlibrary)
