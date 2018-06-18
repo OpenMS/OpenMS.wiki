@@ -34,7 +34,6 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
   * [How to add a new TOPP util?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_util)
   * [Where can I find the definition of the main page?](#main_page)
   * [Where can I add a new module?](#add_module)
-  * [How is the command line documentation for TOPP/UTILS tools created?](#doc_commandline)
   * [What are the important files for adding a new tutorial section?](#tutorial_files)
   * [How to create an icon file for a TOPP tool under Windows?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_toppicon)
 
