@@ -6,7 +6,12 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
 * Troubleshooting
   * [OpenMS complains about boost not being found but I'm sure its there!](#boost_not_found)
 * General information:
+  * [I am new to OpenMS. What should I do first?](#new_developer)
   * [What is the difference between a tool and a util in OpenMS?](#difference_tool_util)
+  * [I have written a class for OpenMS I want to contribute. What should I do?](#contribute_class)
+  * [How do I update the www.openms.de website?](#website_update)
+  * [Can I use QT designer to create GUI widgets?](#gui_qtdesigner)
+  * [Can the START_SECTION-macro not handle template methods that have two or more arguments?](#macro_startsection)
   * [Where are the binary installers created?](#binary_installers)
 * Builds system - Introduction:
   * [What is cmake?](#cmake_whatisit)
