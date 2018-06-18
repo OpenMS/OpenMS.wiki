@@ -33,7 +33,7 @@ As a general primer to OpenMS, we also recommend to read [Röst et al, OpenMS: a
 Novice users should start by reading the OpenMS documentation (especially for TOPP) available from the [OpenMS documentation site](http://www.openms.de/current_doxygen/) or in the folder doc/index.html of stable releases. Some example workflows with optimised parameter settings can be downloaded from the [repository](https://github.com/OpenMS/OpenMS/wiki/Workflow-Collection). To understand which tools are available, please read the [TOPP Tool documentation page](http://www.openms.de/current_doxygen/html/TOPP_documentation.html) as well as the [UTILS Tool documentation page](http://www.openms.de/current_doxygen/html/UTILS_documentation.html).
 
 ## <a name="contact"></a> Getting in Contact
-For general usage problems, bug reports and questions, please contact the mailing list [open-ms-general](https://lists.sourceforge.net/lists/listinfo/open-ms-general/).
+For general usage problems, bug reports and questions, please contact us directly on [Gitter](https://gitter.im/OpenMS/OpenMS) for real-time interaction with the developers or write to the mailing list [open-ms-general](https://lists.sourceforge.net/lists/listinfo/open-ms-general/).
 
 If you only want to be informed of new versions of OpenMS, please subscribe to the mailing list [open-ms-announcements](https://lists.sourceforge.net/lists/listinfo/open-ms-announcements).
 
