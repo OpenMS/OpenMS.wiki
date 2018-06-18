@@ -1,4 +1,5 @@
 1.[Home](https://github.com/OpenMS/OpenMS/wiki)
-+ [Developer FAQ](https://github.com/OpenMS/OpenMS/wiki/Developer FA>)
-+ [pyOpenMS](https://github.com/OpenMS/OpenMS/wiki/pyOpenMS)
++ [Nightly Docu](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Documentation/nightly/html/index.html)
++ [[Developer FAQ]]
++ [[pyOpenMS]]
 + [Retreats](https://github.com/OpenMS/OpenMS/wiki/Retreats)
