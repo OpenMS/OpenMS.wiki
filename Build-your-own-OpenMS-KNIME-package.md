@@ -59,7 +59,7 @@ Before we can compile and test the OpenMS KNIME plugin we have to install some a
 
 From the list below we select the `KNIME File Handling Nodes`, the `KNIME Build System`, and the `KNIME Testing Framework`. 
 
-*After version 3.5.0: `KNIME Build System` and `KNIME Testing Framework` are probably not necessary to install.
+*After version 3.5.0: `KNIME Build System` and `KNIME Testing Framework` (ships with KNIME SDK) are probably not necessary to install.
 
 ![Select File Handling Nodes](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/2_select_filehandling_for_install.png)
 
