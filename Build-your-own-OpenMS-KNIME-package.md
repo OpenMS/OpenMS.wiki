@@ -89,3 +89,57 @@ To ensure that KNIME runs correctly please add the following VM arguments by cli
 ![Customise VM Arguments of the Run Configuration](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/8_run_configuration_add_vm_args.png)
 
 After clicking `Run` a new KNIME instance should start containing the OpenMS KNIME nodes.
+
+Automated recipe/script (work in progress):
+```
+#git clone https://github.com/OpenMS/OpenMS
+
+#cd OpenMS
+#git submodule update --init contrib
+
+#cd ..
+#mkdir contrib-build
+
+#cd contrib-build
+#cmake -DBUILD_TYPE=ALL -DNUMBER_OF_JOBS=4 -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang /Users/lars/Code/OpenMS-develop/OpenMS/contrib
+
+## update OpenMS
+cd ~/Code/OpenMS-develop/OpenMS
+git fetch --all
+git pull
+
+## build OpenMS
+cd ~/Code/OpenMS-develop/OpenMS-build
+cmake -DOPENMS_CONTRIB_LIBS="~/Code/OpenMS-develop/contrib-build" ../OpenMS
+make -j 8
+
+# Knime Plugin Build
+
+# generate ctd files
+cd ~/Code/OpenMS-develop/OpenMS-build
+cmake -D SEARCH_ENGINES_DIRECTORY="~/Code/OpenMS-develop/knime/SEARCHENGINES" -D ENABLE_PREPARE_KNIME_PACKAGE=On .
+make prepare_knime_package
+
+# generate Knime plugin source
+cd ~/Code/OpenMS-develop/knime
+# git clone git://github.com/genericworkflownodes/GenericKnimeNodes.git
+cd GenericKnimeNodes
+ant -Dplugin.dir="../../OpenMS-build/ctds" -Dcustom.plugin.generator.target="../openms_plugin"
+
+
+## build Knime plugin (eclipse stuff)
+
+# copy all folders from ~/Code/OpenMS-develop/knime/GenericKnimeNodes over to ~/Code/OpenMS-develop/knime/openms_plugin
+# such that "~/Code/OpenMS-develop/knime/openms_plugin" contains folders with all sources
+
+# start Eclipse SDK in: /home/admin/Applications/Eclipse_KNIME_SDK_3_5_3
+
+# Import -> Existing Projects -> ~/Code/OpenMS-develop/knime/openms_plugin
+
+# Run -> Run Configurations.... Double click on Eclipse Application to create a new run configuration.
+
+# select org.knime.product.KNIME_PRODUCT in "Run a product".
+
+# To ensure that KNIME runs correctly please add the following VM arguments by clicking on the "Arguments" tab:
+# 	-ea -Xmx512M -XX:MaxPermSize=192m
+```
