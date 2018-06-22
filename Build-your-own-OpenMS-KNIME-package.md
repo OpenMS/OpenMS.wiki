@@ -59,6 +59,8 @@ Before we can compile and test the OpenMS KNIME plugin we have to install some a
 
 From the list below we select the `KNIME File Handling Nodes`, the `KNIME Build System`, and the `KNIME Testing Framework`. 
 
+*After version 3.5.0: `KNIME Build System` and `KNIME Testing Framework` are probably not necessary to install.
+
 ![Select File Handling Nodes](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/2_select_filehandling_for_install.png)
 
 ![Select KNIME Build System and Testframework](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/3_select_testing_for_install.png)
@@ -72,7 +74,7 @@ Now that your KNIME SDK is properly setup you can import the GenericKNIMENodes p
 ![Import plugins](https://raw.github.com/wiki/OpenMS/OpenMS/knime_images/5_import_select_root.png)
 
 This should add the base plugin and the OpenMS plugin to your build environment.
-Note that under macOS, it was necessary to copy both `de.openms.*` and `com.genericworkflownodes.*` into the same subfolder.
+Note that it is necessary to copy both `de.openms.*` and `com.genericworkflownodes.*` into the same subfolder.
 
 Now you can simply start a KNIME instance from within the SDK by clicking on `Run -> Run Configurations...`. Double click on `Eclipse Application` to create a new run configuration. 
 
