@@ -37,6 +37,10 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
   * [What are the important files for adding a new tutorial section?](#tutorial_files)
   * [How to create an icon file for a TOPP tool under Windows?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_toppicon)
 
+* Continuous integration
+  * [How does travis work?](#travis)
+  * [What can we do if travis times out?](#travis_to)
+
 * Testing
   * [How do I add a new TOPP test?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_topptest)
   * [How do I add a new test for the class MyClass?](#addnewclasstest)
@@ -275,6 +279,25 @@ On Windows, Visual Studio solution files are automatically build with the /MP fl
 <a name="release_prepare"></a>
 # Release
 see [Preparation-of-a-new-OpenMS-release](Preparation-of-a-new-OpenMS-release)
+
+# Continuous integration
+<a name="travis"></a>
+### How does travis work?
+[Travis](https://travis-ci.org) is an automated system for continuous integration and each new commit and pull request is automatically run through the travis build system. This is controlled by a `.travis.yaml` file in the source tree.
+
+<a name="travis_to"></a>
+### What can we do if travis times out?
+The first thing to try is to simply restart travis, it sometimes hangs and since it builds on shared infrastructure, the next build may work better. This needs to be done by a OpenMS core developer.
+
+Since we use extensive caching, the build may take much longer when many files are touched and may never complete in that case (running into the travis time limit). In that case we can rebuild the cache using the following approach:
+
+```
+$ git cherry-pick 89c5cd7f2d9d343b3d63fc6bab18e08dcd969c05
+$ git push origin develop
+# Now wait for the build to complete
+$ git revert 89c5cd7f2d9d343b3d63fc6bab18e08dcd969c05
+$ git push origin develop
+```
 
 # Working in IDE's
 
