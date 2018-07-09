@@ -47,7 +47,6 @@ The release manager is responsible for the organization of an OpenMS release. In
               START_SECTION((static VersionDetails getVersionStruct()))
            ```
         1. In source/src/tests/topp/WRITE_INI_OUT.ini, src/tests/topp/INIUpdater_1_noupdate.toppas and src/tests/topp/INIUpdater_3_old_out.toppas
-        1. TOPPView and TOPPAS splash screen in (src/openms_gui/source/VISUAL/ICONS/). The original GIMP/PhotoShop files can be found in the github OpenMS/images repository.
         1. Optionally in the ini files of the tests in OpenMS/src/tests/topp/ (gets rid of warnings during tests. Might use a script in the future)
         1. In `src/pyOpenMS/doc/Manual.tex`
 
