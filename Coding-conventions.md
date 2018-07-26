@@ -4,6 +4,12 @@ You know the desired effects of your code-to-be, so ideally after familiarizing 
 
 
 * [Coding Style](#style)
+  * [General Style](#gen_style)
+  * [Example class files](#ex_class)
+  * [Example class interface](#class_req)
+  * [General rules](#gen_rules)
+  * [Exception Handling](#exceptions)
+  * [Naming Convention](#naming)
 * [Documentation](#documentation)
 * [Testing](#testing)
 * [Version control](#version_control)
@@ -13,15 +19,19 @@ You know the desired effects of your code-to-be, so ideally after familiarizing 
 OpenMS uses coding style conventions that are automatically checked using cpplint (/src/tests/coding/cpplint.py).
 You can find a configuration file for the CLion IDE [here](https://gist.github.com/jpfeuffer/988522a85e2658f60c314d12d8cf5cfb). You can import it under Preferences->Code Style->Manage.
 
-### Indentation / Use of tabulator
+<a name="gen_style"></a>
+### General Coding Style
+
+#### Indentation / Use of tabulator
 OpenMS uses two spaces to indent. Tabulators in string literals should use the escape character '\t'.
 
-### Spaces
+#### Spaces
 OpenMS uses spaces after built-in key words (e.g. `for`, `if`, `else`, ...), and before and after (binary) mathematical operators.
 
-### Line endings
+#### Line endings
 Native line endings should be allowed on each platform. This is desirable as Visual Studio for example will always insert CRLF even if the file is LF only, leading to a mixed line ending style for this file. Native eol style avoids this problem.
 
+#### Bracket placements
 Matching pairs of opening and closing curly braces should be set to the same column:
 
 ```cpp
@@ -72,7 +82,12 @@ else
 }
 ```
 
-This is save because the first statement in each else branch is used, which is itself braced by the if branch.
+This is safe because the first statement in each else branch is used, which is itself braced by the if branch.
+
+<a name="ex_class"></a>
+### Example class files 
+
+In OpenMS, every `.h` file must be accompanied by a `.cpp` file, even if is just a ``dummy''. This way a global make will stumble across errors. The `.h` and `.cpp` files should be structured as follows:
 
 Sample .h file
 ```cpp
@@ -82,11 +97,13 @@ Sample .h file
 // $Maintainer: Heinz Erhardt $
 // $Authors: Heinz Erhardt $
 // --------------------------------------------------------------------------
-#ifndef OPENMS_KERNEL_DPEAK_H
-#define OPENMS_KERNEL_DPEAK_H
+
+#pragma once
+
 #include <OpenMS/CONCEPT/Types.h>
 #include <functional>
 #include <sstream>
+
 namespace OpenMS
 {
    ... the actual code goes here ...
@@ -103,15 +120,16 @@ Sample .cpp file
 // $Maintainer: Heinz Erhardt $
 // $Authors: Heinz Erhardt $
 // --------------------------------------------------------------------------
+
 #include <OpenMS/KERNEL/DPeak.h>
+
 namespace OpenMS
 {
    ... the actual code goes here ...
 } // namespace OpenMS
 ```
 
-Every .h file must be accompanied by a .cpp file, even if is just a ``dummy''. This way a global make will stumble across errors. 
-For template classes default instances with common template arguments should be put into the .cpp file. The varaible names of these instances start with default_. Here an example for the DPeak class:
+For template classes default instances with common template arguments should be put into the .cpp file. The variable names of these instances start with `default_`. Here is an example for the DPeak class:
 
 ```cpp
 #include <OpenMS/KERNEL/DPeak.h>
@@ -122,12 +140,13 @@ namespace OpenMS
 }
 ```
 
-The compiler does instanciate the template and detects errors at compile time that way. Doing this saves your time! Otherwise the error is detected much later, when the test is compiled.
+The compiler does instantiate the template and detects errors at compile time that way. Doing this saves your time! Otherwise the error is detected much later, when the test is compiled.
 
 A note on templates: when (and why) should I write an `_impl.h` file?
 
 Simply speaking, `_impl.h` files are for templates what `.cpp` files are for ordinary classes. Remember that the definition of a class or function template has to be known at its point of instantiation. Therefore the implementation of a template is normally contained in the .h file. (No problem so far, things are even easier than for ordinary classes, because declaration and definition are given in the same file. You may like this or not.) Things get more complicated when certain design patterns (e.g., the factory pattern) are used which lead to "circular dependencies". Of course this is only a dependency of names, but it has to be resolved by separating declarations from definitions, at least for some of the member functions. In this case, a .h file can be written that contains most of the definitions as well as the declarations of the peculiar functions. Their definition is deferred to the _impl.h file ("impl" for "implementation"). The `_impl.h` file is included only if the peculiar member functions have to be instantiated. Otherwise the .h file should be sufficent. No .h file should include an `_impl.h` file.
 
+<a name="class_req"></a>
 ### Class requirements
 
 Each OpenMS class should provide the following interface:
@@ -166,13 +185,14 @@ Can be omitted when it will not be used anyway, e.g. for classes that represent 
 Can be omitted when it will not be used anyway, e.g. for classes that represent an algorithm. In this case you should declare the assignment operator private!
 The `OPENMS_DLLAPI` macro on the first line is required for correctly building the DLL. The correct usage of this macro is explained in the OpenMS C++ guide!
 
+<a name="gen_rules"></a>
 ### General rules
 
-### Primitive types
+#### Primitive types
 
 OpenMS uses its own type names for primitive types. Use only the types defined in `OpenMS/include/OpenMS/CONCEPT/Types.h`!
 
-### Namespaces
+#### Namespaces
 
 The main OpenMS classes are implemented in the namespace OpenMS. Auxilary classes are implemented in `OpenMS::Internal`. There are some other namespaces e.g. for constants and exceptions.
 
@@ -184,7 +204,7 @@ using namespace std; //< Don't do this at home!
 
 This could lead to name clashes when OpenMS is used together with other libraries. In source files (.cpp) it is however allowed.
 
-### Accessors to members
+#### Accessors to members
 
 Accessors to protected or private members of a class are implemented as a pair of get-method and set-method. This is necessary as accessors that return mutable references to a member cannot be wrapped with Python!
 
@@ -209,7 +229,7 @@ class Test
 };
 ```
 
-For members that are too large to be read with the get-method, modified and written back with the set-method, an additional non-const get-method can be implemented!
+For members that are too large to be read with the get-method, modified and written back with the set-method, an additional non-const get-method can be implemented.
 
 For primitive types a non-const get-method is strictly forbidden! For more complex types it should be present only when really necessary!
 
@@ -237,15 +257,17 @@ class Test
 };
 ```
 
-### Use of the STL
+#### Use of the STL
 
 Many OpenMS classes base on STL classes. However, only the C++ Standard Library part of the STL must be used. This means that SGI extensions like `hash_set`, `hash_multiset`, `hash_map` and `hash_multimap` are not allowed!
 
-### Exception handling
+<a name="exceptions"></a>
+### Exceptions
+#### Exception handling
 
 No OpenMS program should dump a core if an error occurs. Instead, it should attempt to die as gracefully as possible. Furthermore, as OpenMS is a framework rather than an application, it should give the programmer ways to catch and correct errors. The recommended procedure to handle - even fatal - errors is to throw an exception. Uncaught exception will result in a call to abort thereby terminating the program.
 
-### Exception classes
+#### Exception classes
 
 All exceptions used in OpenMS are derived from `Exception::Base` defined in `CONCEPT/Exception.h`. A default constructor should not be implemented for these exceptions. Instead, the constructor of all derived exceptions should have the following signature:
 
@@ -255,7 +277,7 @@ AnyException(const char* file, int line, const char* function[, ...]);
 
 Additional arguments are possible but should provide default values (see `IndexOverflow` for an example).
 
-### Throwing exceptions
+#### Throwing exceptions
 
 The throw directive for each exception should be of the form
 
@@ -265,7 +287,7 @@ throw AnyException(__FILE__, __LINE__, OPENMS_PRETTY_FUNCTION);
 
 to simplify debugging. `__FILE__` and `__LINE__` are standard-defined preprocessor macros. The macro `OPENMS_PRETTY_FUNCTION` wraps Boost's version of a platform independent `__PRETTY_FUNCTION__` macro, that works similar to a `char*` and contains the type signature of the function as well as its bare name, if the GNU compiler is being used. It might differ on other platforms. `Exception::Base` provides methods (`getFile`, `getLine`, `getFunction`) that allow the localisation of the exception's cause.
 
-### Catching exceptions
+#### Catching exceptions
 
 As usual with C++, the standard way to catch an exeption should be by reference (and not by value).
 
@@ -281,7 +303,7 @@ catch (Exception& e)
 }
 ```
 
-### Specifying exceptions
+#### Specifying exceptions
 
 Exceptions are not specified in the code using the throw statement, as this forces the compiler to check that only the specified exceptions are thrown. This check not only increases the runtime, but may prevent efficient optimization of the code by the compiler.
 
@@ -299,21 +321,22 @@ void myFunction()
 }
 ```
 
+<a name="naming"></a>
 ### Naming conventions
 
 Reserved words of the C++ language and symbols defined e. g. in the STL or in the standard C library must not be used as names for classes or class members. Even if the compiler accepts it, such words typically mess up the syntax highlighting and are confusing for other developers, to say the least. Bad examples include: set, map, exp, log. (All developers: Add your favorites to this list whenever you stumble upon them!)
 
-### File names
+#### File names
 
 Header files and source files should be named as the classes they contain. Source files end in ".cpp", while header files end in ".h". File names should be capitalized exactly as the class they contain (see below). Each header/source file should contain one class only, although exceptions are possible for light-weight classes.
 
-### Underscores
+#### Underscores
 
 Usage of underscores in names has two different meanings: A trailing ``_'' at the end indicates that something is protected or private to a class. Apart from that, different parts of a name are sometimes separated by an underscore, and sometimes separated by capital letters. (The details are explained below.)
 
 Note that according to the C++ standard, names that start with an underscore are reserved for internal purposes of the language and its standard library (roughly speaking), so you should never use them.
 
-### Class / type / namespace names
+#### Class / type / namespace names
 
 Class names and type names always start with a capital letter. Different parts of the name are separated by capital letters at the beginning of the word. No underscores are allowed in type names and class names, except for the names of protected types and classes in classes, which are suffixed by an underscore. The same conventions apply for namespaces.
 
@@ -325,9 +348,9 @@ class Buffer_; //protected or private nested class
 class ForwardIteratorTraits_; //protected or private nested class
 ```
 
-### Variable names
+#### Variable names
 
-Variable names are all lower case letters. Distinguished parts of the name are separated using underscores ``_''. If parts of the name are derived from common acronyms (e.g. MS) they should be in upper case. Private or protected member variables of classes are suffixed by an underscore.
+Variable names are all lower case letters. Distinguished parts of the name are separated using underscores `_`. If parts of the name are derived from common acronyms (e.g. MS) they should be in upper case. Private or protected member variables of classes are suffixed by an underscore.
 
 ```cpp
 int simple; //ordinary variable
@@ -339,7 +362,7 @@ int persistent_id_; //protected or private member
 
 No prefixing or suffixing is allowed to identify the variable type - this leads to completely illegible documentation and overly long variable names.
 
-### Function names/method names
+#### Function names/method names
 
 Function names (including class method names) always start with a lower case letter. Parts of the name are separated using capital letters (as are types and class names). They should be comprehensible, but as short as possible. The same variable names must be used in the declaration and in the definition. Arguments that are actually not used in the implementation of a function have to be commented out - this avoids compiler warnings. The argument of void functions (empty argument list) must omitted in both the declaration and the definition. If function arguments are pointers or references, the pointer or reference qualifier is appended to the variable type. It should not prefix the variable name.
 
@@ -351,7 +374,7 @@ bool isAdjacentTo(Peak const* const* const& p) const; //an ordinary function
 bool doSomething_(int i, string& name); //protected or private member function
 ```
 
-### Enums and preprocessor constants
+#### Enums and preprocessor constants
 
 Enumerated values and preprocessor constants are all upper case letters. Parts of the name are separated by underscores.
 
@@ -363,7 +386,7 @@ enum DimensionId_ { MZ = 0, RT = 1 }; //enumerated values
 (You should avoid using the preprocessor anyway. Normally, const and enum will suffice for all but very special cases.)
 
 
-### Parameters
+#### Parameters
 
 Parameters in .ini files and elsewhere follow these conventions:
 
@@ -372,7 +395,7 @@ For numerical parametes the range of reasonable values is given.
 Where applicable units are given in the description.
 This rule applies to all kinds of parameter strings, both keys and string-values.
 
-### Data files
+#### Data files
 
 The correct capitalization of all data file extensions supported by OpenMS in documented in FileHandler::NamesOfTypes[]. The convention is to use only lowercase letters for file extensions. There are three exceptions: "ML" and "XML" are written in uppercase letters and "mzData" keeps its capital "D". Please remember to keep this consistent when adding new data files or writing new TOPP tools or UTILS (use correct capitalization for file type restrictions, here).
 
