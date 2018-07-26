@@ -1,6 +1,14 @@
-## Before you start
-You know the desired effects of your code-to-be, so ideally after familiarising with style and code conventions as follows, you start by [writing a test](Write-tests) and check the success of your implementation as you develop.
+You know the desired effects of your code-to-be, so ideally after familiarizing with style and code conventions as follows, you start by [writing a test](Write-tests) and check the success of your implementation as you develop.
 
+# Contents
+
+
+* [Coding Style](#style)
+* [Documentation](#documentation)
+* [Testing](#testing)
+* [Version control](#version_control)
+
+<a name="style"></a>
 ## Style
 OpenMS uses coding style conventions that are automatically checked using cpplint (/src/tests/coding/cpplint.py).
 You can find a configuration file for the CLion IDE [here](https://gist.github.com/jpfeuffer/988522a85e2658f60c314d12d8cf5cfb). You can import it under Preferences->Code Style->Manage.
@@ -368,6 +376,7 @@ This rule applies to all kinds of parameter strings, both keys and string-values
 
 The correct capitalization of all data file extensions supported by OpenMS in documented in FileHandler::NamesOfTypes[]. The convention is to use only lowercase letters for file extensions. There are three exceptions: "ML" and "XML" are written in uppercase letters and "mzData" keeps its capital "D". Please remember to keep this consistent when adding new data files or writing new TOPP tools or UTILS (use correct capitalization for file type restrictions, here).
 
+<a name="documentation"></a>
 ## Documentation
 
 ### UML diagrams
@@ -498,12 +507,14 @@ is recommended to avoid problems arising from nested comments. Comments should b
 
 Instructive programming examples can be provided in the doc/code_examples directory.
 
-### Tests 
+<a name="testing"></a>
+## Tests 
 
 Have you written tests? See [here](Write-tests) how to write tests.
 
+<a name="version_control"></a>
 ## Revision control
 
-OpenMS uses git to manage different versions of the source files. For easier identification of the responsible person each OpenMS file contains the `$Maintainer:$` string in the preamble.
+OpenMS uses [git](https://git-scm.com/) to manage different versions of the source files. For easier identification of the responsible person each OpenMS file contains the `$Maintainer:$` string in the preamble.
 
 Examples of .h and .cpp files have been given above. In non-C++ files (CMake  files, (La)TeX-Files, etc.) the C++ comments are replaced by the respective comment characters (e.g. ``#'' for CMake files, `%` for (La)TeX). 
