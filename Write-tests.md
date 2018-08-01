@@ -1,10 +1,25 @@
-### General
+
+# Contents
+
+* [TOPP Tests](#topp_tests)
+* [Unit / Class Tests](#class_tests)
+
+<a name="topp_tests"></a>
+## TOPP Tests
+Each TOPP tool and each UTIL should have at least on test that accompanies it, these tests are added to `src/tests/topp/CMakeLists.txt` and should test whether the program can produce a specific output given input data and parameters. 
+
+Add commands to `src/tests/topp/CMakeLists.txt` (where it fits alphabetically). You can add a new (named) test with the `add_test()` command and set dependencies with the `set_test_properites` command if several files are needed but get created by different commands.
+
+See also https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_topptest
+
+<a name="class_tests"></a>
+## Class Tests
 
 Each OpenMS class has to provide a test program. This test program has to check each method of the class. The test programs reside in the directory `src/tests/class_tests/<lib>` are usually named `<classname>_test.cpp`. The test program has to be coded using the class test macros as described in the OpenMS online reference. Special care should be taken to cover all special cases (e.g. what happens, if a method is called with empty strings, negative values, zero, null pointers etc.). 
 
-### Suplementary files
+### Supplementary files
 
-If a test needs suplementary files, put these files in the `src/tests/class_tests/libs/data` folder. The name of suplementary files has to begin with the name of the tested class.
+If a test needs supplementary files, put these files in the `src/tests/class_tests/libs/data` folder. The name of supplementary files has to begin with the name of the tested class.
 
 Structure of a test program
 
