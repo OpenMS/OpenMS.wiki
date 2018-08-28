@@ -5,12 +5,30 @@ You know the desired effects of your code-to-be, so ideally after familiarizing 
 
 * [Coding Style](#style)
   * [General Style](#gen_style)
+    * Indentation
+    * Spaces
+    * Line Endings
+    * Bracket Placements
   * [Example class files](#ex_class)
   * [Example class interface](#class_req)
   * [General rules](#gen_rules)
+    * Primitive types
+    * Namespaces
+    * Members
+    * STL
   * [Exception Handling](#exceptions)
   * [Naming Convention](#naming)
+    * File names
+    * Underscores
+    * Class / type names
+    * Variable names
+    * Method names
+    * Enums and preprocessor
+    * Parameters
+    * Data files
 * [Documentation](#documentation)
+    * Documentation
+    * Commenting Code
 * [Testing](#testing)
 * [Version control](#version_control)
 
