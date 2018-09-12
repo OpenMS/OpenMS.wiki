@@ -217,7 +217,16 @@ The main OpenMS classes are implemented in the namespace OpenMS. Auxilary classe
 Importing a whole namespace in a header files is forbidden. E.g.:
 
 ```cpp
+// sample.h
 using namespace std; //< Don't do this at home! 
+```
+Also, the using directive on C++ standard library datatypes in header files is forbidden. E.g.:
+
+```cpp
+// sample.h
+using std::vector; //< Don't do this shorthand!
+void sampleFunction1(vector &v1); // Shorthand leads to a confusing datatype. Don't do this!
+void sampleFunction2(std::vector &v1); // Full namespacing of datatype makes no confusion! Be explicit!
 ```
 
 This could lead to name clashes when OpenMS is used together with other libraries. In source files (.cpp) it is however allowed.
