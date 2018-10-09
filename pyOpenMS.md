@@ -10,7 +10,8 @@ Please use the mailing list or the github issue tracking system for questions or
     * [Testing](#test)
     * [Building](#build)
         * [Building on Windows](#build-win)
-    * [Wraping](#wrap)
+    * [Wrapping](#wrap)
+    * [Misc](#misc)
 
 
 # <a name="developers"></a> For developers
@@ -43,15 +44,25 @@ Please see [[Building on MS Windows page|Build pyOpenMS on Windows]] for build i
 
 ## <a name="wrap"></a>  Wrapping classes
 
-See the following link for further information on how to wrap new classes and functions
+In OpenMS, the easiest way to get a template for a new class is to use
 
-http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/pyOpenMS.html
+```
+make doc_xml
+python tools/PythonExtensionChecker.py --bin_path build/path --src_path src/path \
+  --pxds-out /tmp/  --generate_pxd_for CLASS_NAME
+```
+Where `CLASS_NAME` is the name of your class. 
+
+See the following link for further information on how to wrap new classes and functions: http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/pyOpenMS.html
+
+## <a name="misc"></a>  Misc Information
 
 In order to check the current status and coverage of the library, run
 
 ```
 make doc_xml
-python tools/PythonExtensionChecker.py --bin_path build/path --src_path src/path --ignore-file tools/pychecker_ignore.yaml
+python tools/PythonExtensionChecker.py --bin_path build/path --src_path src/path \
+  --ignore-file tools/pychecker_ignore.yaml
 ```
 
 in order to make the .egg files smaller, you can use 
