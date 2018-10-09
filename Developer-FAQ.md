@@ -58,6 +58,8 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
   * [Eclipse CDT: The parser is confused after OPENMS_DLLAPI and does not recognize standard C++ headers](#ecliose_ctd2)
 
 * PyOpenMS - Trouble shooting
+  * [How can I wrap my new method with PyOpenMS?](#pyopenms_method)
+  * [How can I wrap my new class with PyOpenMS?](#pyopenms_class)
   * [My method has multiple outputs. Can I use output parameters? I have trouble wrapping them for pyOpenMS](#pyopenms_out_param)
 
 * Debugging
@@ -420,6 +422,14 @@ Also calling things like uname which are only available on Linux: don't!
 When working with files or directories, it is usually safe to use "/" on all platforms. Even Windows understands that. Take care of spaces in directory names though. You should always quote paths if they are used in a system call to ensure that the subsequent interpreter takes the spaced path as a single entity.
 
 # PyOpenMS - Trouble shooting
+
+<a name="pyopenms_method"></a>
+### How can I wrap my new method with PyOpenMS?
+You will have to add an entry to `src/pyOpenMS/pxds/CLASS_NAME.pxd` with the signature of your new method(s). 
+
+<a name="pyopenms_class"></a>
+### How can I wrap my new class with PyOpenMS?
+You will have to create a new file `src/pyOpenMS/pxds/CLASS_NAME.pxd` which is explained [here](https://github.com/OpenMS/OpenMS/wiki/pyOpenMS#--wrapping-classes).
 
 <a name="pyopenms_out_param"></a>
 ### My method has multiple outputs. Can I use output parameters? I have trouble wrapping them for pyOpenMS.
