@@ -53,7 +53,7 @@ python tools/PythonExtensionChecker.py --bin_path build/path --src_path src/path
 ```
 Where `CLASS_NAME` is the name of your class. 
 
-See the following link for further information on how to wrap new classes and functions: http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/pyOpenMS.html
+See the following link for further information on how to wrap new classes and functions: https://pyopenms.readthedocs.io/en/latest/wrap_classes.html
 
 ## <a name="misc"></a>  Misc Information
 
