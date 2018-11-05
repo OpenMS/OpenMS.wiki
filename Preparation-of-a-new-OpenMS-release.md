@@ -108,6 +108,8 @@ Release on the OpenMS repo and the OpenMS homepage news. Check that master is in
         1. The above output indicates that there are 180 methods that are currently not wrapped and 34 classes that are not wrapped at the moment (for these classes, you can use the `pxd` files in `pxd_out_folder` as starting point for wrapping). Note that it will complain about missing classes / methods that are not wrapped unless they are explicitely marked as not part of the public API in `tools/pychecker_ignore.yaml`
     1. Add missing classes either to the `tools/pychecker_ignore.yaml` file or add the corresponding `pxd` file from `pxd_out_folder` to `src/pyOpenMS/pxds/` (potentially some manual assembly required)
 
+1. Update bioconda recipe
+
 <a name="release_developer"></a>
 ### What has each developer to do for a release?
 
