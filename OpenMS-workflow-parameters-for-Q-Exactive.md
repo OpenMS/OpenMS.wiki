@@ -26,20 +26,32 @@ When `knock_out` detection is switched on, never use a tolerance below the accur
 # IDMapper
 
 `rt_tolerance = 20 sec` (about 1/2 of feature elution time) 
-MF: 40s was good for me
 
-`mz_tolerenace = 10 ppm`
+MF: For labelled experiments it could be benefical to increase rt_tolerance, because the controided position in the consensusXML is used
 
-`use centroided RT = false` 
-MF: did not make a difference for me if true or false (with 40s and 10ppm)
+`mz_tolerance = 10 ppm`
 
-`use centroided mz = true` 
-MF: did not make a difference for me if true or false (with 40s and 10ppm)
+MF: For labelled experiments it could be benefical to increase mz_tolerance, because the controided position in the consensusXML is used
+
+MFA: For TMT both tolerances could be set to 0, since ID´s and Intensities are in the same spectra.
+
+`mz_reference = peptides`
+
+MFA: Using precursor led to ID´s mapped on false features
+
+see https://github.com/OpenMS/OpenMS/issues/2468
+
+`use_centroided_mz = true` 
+
+MFA: Use true in combination with mz_reference = peptides, to avoid mapping ID´s on isotopic features (Labelfree data).
+
+`use_centroided_RT = false` 
+
+For consensusXML (labelled experiments) mz and RT are automatically centroided, therefore both centroided options do not have any effect.
 
 `use subelements = true` use true for labelled data and false for label-free data
 
-`annotate ids with subelement = true` use true for labelled data and false for label-free data
-
+`annotate ids with subelement = true` use true for labelled data (when MultiplexResolver will be used) and false for label-free data
 
 # XTandemAdapter
 xtandem_executable: C:\tandem-for-OpenMS\Alanine
