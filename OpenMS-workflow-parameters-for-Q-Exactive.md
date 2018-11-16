@@ -85,6 +85,10 @@ Care should be taken with `IDPosteriorErrorProbability` when using MSGF+ and in 
 
 `decoy_string = dec_`we agreed to generate all decoy databases with prefix: dec_
 
+`write_protein_sequence = TRUE` necessary to obtain sequence coverage (e.g. as a column in mzTab exporter and text exporter). All protein sequences are stored as well, what increases file size and computation times. Peptide indexer can also be run again after protein inference to obtain the sequence coverage (MF)
+
+`write_protein_description = TRUE` to obtain the protein name (e.g. as a column in mzTab exporter and text exporter)(MF) 
+
 # FIDO adapter
 
 `greedy group resolution = TRUE`
