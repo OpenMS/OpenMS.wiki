@@ -104,6 +104,10 @@ For downloading the workflows, please follow the links and press **[Download ZIP
 
     Workflow for the analysis of Terminal Amine Isotope Labeling of Substrates (TAILS) data (triple dimethyl labelling i.e. +28 Da, +32Da and +36 Da).
 
+* [XTandem search, Thermo Q Exactive, 26/11/2018](https://gist.github.com/lars20070/4dba1cf3658a141aa3e3895f84295659)
+
+  simple XTandem ID workflow
+
 ***
 
 ### Legacy workflows from the old website (openms.de)
