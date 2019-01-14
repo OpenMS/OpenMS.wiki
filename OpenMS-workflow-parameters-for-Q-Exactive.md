@@ -1,6 +1,6 @@
 # FeatureFinderMultiplex
 
-`charge = 1-5`
+`charge = 1-7`
 
 `isotopes_per_peptide = 3:6`
 
