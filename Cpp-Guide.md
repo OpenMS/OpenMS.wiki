@@ -179,4 +179,8 @@ namespace OpenMS
 
 Note that code like `std::cout << "blabla" << std::endl;` forces the output buffer to be flushed, i.e. written to disk *immediately*, which is a big nuisance. Get used to write code like `std::cout << "blabla\n";`. Debug output can be an exception, because the content of the stream buffer may be lost upon segfault etc..
 
-Write sufficiently many digits to avoid unnecessary rounding errors. Use the constants OpenMS::written_digits_real, OpenMS::written_digits_doublereal, etc. which are defined in <OpenMS/CONCEPT/Types.h>.
+Write sufficiently many digits to avoid unnecessary rounding errors: In particular, using standard output stream operators, i.e. `<<` for doubles and floats should be avoided when full precision is required because by default not all significant digits will be written.
+Before you start using `os.precision(writtenDigits(FloatingPointType()));` and alike, it is strongly advised to convert to an OpenMS::String, i.e. `os << String(my_number)` because its faster, and gives you all significant digits for each type (6 digits for float, 15 for double).
+Similarly input stream operators are also slow as hell, especially in VisualStudio, so switching to `OpenMS::String::toDouble()` is advised for performance reasons! (and correctness reason if we look at AppleClang's refusal to parse `5e6` as double).
+If you do not need all significant digits, simply invoke `String(my_number, full_precision = false)` to get up to only three fractional digits for float and double types.
+For Integer types, there is no problem with streams, but again: `OpenMS::String(int i)` is faster (and no, there is usually no heap allocation overhead for strings because of small string optimizations (SSO)).
