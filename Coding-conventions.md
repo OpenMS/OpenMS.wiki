@@ -225,8 +225,8 @@ Also, the using directive on C++ standard library datatypes in header files is f
 ```cpp
 // sample.h
 using std::vector; //< Don't do this shorthand!
-void sampleFunction1(vector &v1); // Shorthand leads to a confusing datatype. Don't do this!
-void sampleFunction2(std::vector &v1); // Full namespacing of datatype makes no confusion! Be explicit!
+void sampleFunction1(vector &v1); //< bad: Shorthand leads to a confusing datatype. Don't do this!
+void sampleFunction2(std::vector &v1); //< good: Full namespacing of datatype makes no confusion! Be explicit!
 ```
 
 This could lead to name clashes when OpenMS is used together with other libraries. In source files (.cpp) it is however allowed.
@@ -286,7 +286,7 @@ class Test
 
 #### Use of the STL
 
-Many OpenMS classes base on STL classes. However, only the C++ Standard Library part of the STL must be used. This means that SGI extensions like `hash_set`, `hash_multiset`, `hash_map` and `hash_multimap` are not allowed!
+Many OpenMS classes base on STL classes. However, only the C++ Standard Library part of the STL must be used. This means that SGI extensions like `hash_set`, `hash_multiset`, `hash_map` and `hash_multimap` are not allowed (use `std::unordered_...` instead!
 
 <a name="exceptions"></a>
 ### Exceptions
@@ -316,7 +316,7 @@ to simplify debugging. `__FILE__` and `__LINE__` are standard-defined preprocess
 
 #### Catching exceptions
 
-As usual with C++, the standard way to catch an exeption should be by reference (and not by value).
+As usual with C++, the standard way to catch an exception should be by reference (and not by value).
 
 ```cpp
 try
@@ -334,7 +334,7 @@ catch (Exception& e)
 
 Exceptions are not specified in the code using the throw statement, as this forces the compiler to check that only the specified exceptions are thrown. This check not only increases the runtime, but may prevent efficient optimization of the code by the compiler.
 
-However, thrown exceptions must be documented to tell the user which exceptions can be catched.
+However, thrown exceptions must be documented to tell the user which exceptions can be caught.
 
 ```cpp
 /**
@@ -393,7 +393,7 @@ No prefixing or suffixing is allowed to identify the variable type - this leads 
 
 Function names (including class method names) always start with a lower case letter. Parts of the name are separated using capital letters (as are types and class names). They should be comprehensible, but as short as possible. The same variable names must be used in the declaration and in the definition. Arguments that are actually not used in the implementation of a function have to be commented out - this avoids compiler warnings. The argument of void functions (empty argument list) must omitted in both the declaration and the definition. If function arguments are pointers or references, the pointer or reference qualifier is appended to the variable type. It should not prefix the variable name.
 
-```c++
+```cpp
 void hello(); //ordinary function, no arguments
 int countPeaks(PeakArray const& p); //ordinary function
 bool ignore(string& /* name */); //ordinary function with an unused argument
