@@ -63,45 +63,15 @@ ID datastructure:
 * Noonish
   * Vacation premises
 
-
-## OpenMS Dissemination and Advertising Strategy
-
-## Keep core functionality up-to-date
-
-## Revisit ProteomeDiscoverer and CompoundDiscoverer
-
-## OpenMS Usability and UIs
-
-## Workflow Integration
-
-## Support for new data types and more advanced experimental designs
-
-## Versioning and storage of workflows
-
-## Small molecule internal data structures
-
 ## Handling of modifications
 - add support for protein terminal modifications? https://github.com/OpenMS/OpenMS/issues/1913
 
-## Guidance on tool/algorithm alternatives
-- if there are multiple TOPP tools etc. for a task (e.g. FeatureFinders, MapAligners, FeatureLinkers), how can we make it easier for users to pick the best on for their case?
-- see https://github.com/OpenMS/OpenMS/issues/2424
-No time found to address this important issue.
-
-
-
 # Summary
-## WG 1:
- 
+## WG 1: 
 ## WG 2:
 ## WG 3: 
 
 * how to integrate with quantitative data?
 * **part of feature/consensusmap **
 * **references to data queries (spectra, accurate mass) in features / consensus features**
-
-**Action Points:**
-* do basic benchmarking
-* try to integrate into a larger workflow with full export to mzTab (e.g., proteomicsLFQ that is WIP)
-* create SQLite file format for data structure
 
