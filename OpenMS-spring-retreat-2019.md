@@ -18,8 +18,10 @@ ID datastructure:
 
 ## badly needed hackathons
   - support Protein-terminal modifications https://github.com/OpenMS/OpenMS/issues/1922
+  - featureXML/idXML support for spectral library search and SiriusAdapter 
+  - internal strucure of Metabolites identification (featureXML - PeptideIdentification) 
 
-## Day 1: Sunday 01.04.2018
+Day 1: Sunday 01.04.2018
 * Arrival
 
 ## Day 2: Monday (kitchen helper: X, Y)
