@@ -23,7 +23,7 @@ ID datastructure:
 ## badly needed hackathons
   - support Protein-terminal modifications https://github.com/OpenMS/OpenMS/issues/1922
 
-Day 1: Sunday 01.04.2018
+## Day 1: Sunday 07.04.2018
 * Arrival
 
 ## Day 2: Monday (kitchen helper: X, Y)
