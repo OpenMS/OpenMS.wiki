@@ -17,6 +17,8 @@ ID datastructure:
 * Small topics:
 
 * Other topics:
+  - featureXML/idXML support for spectral library search (which one to use?) and SiriusAdapter 
+  - internal strucure of Metabolites identification (featureXML - PeptideIdentification) 
 
 ## badly needed hackathons
   - support Protein-terminal modifications https://github.com/OpenMS/OpenMS/issues/1922
