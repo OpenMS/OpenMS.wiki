@@ -15,7 +15,7 @@
   - ID datastructure: Internal strucure of Metabolites identification (featureXML - PeptideIdentification) 
 ID datastructure:
 [ID Datastructure Discussion](https://github.com/OpenMS/OpenMS/wiki/Retreat-2018---internal-data-structure-discussion)
-
+  - MzTab extension 1.1 (Lars)
 
 ## badly needed hackathons
   - support Protein-terminal modifications https://github.com/OpenMS/OpenMS/issues/1922
