@@ -7,18 +7,15 @@
   * Integration into large-scale mass spec processing facilities
   * Developer and user outreach
   * User interfaces
-  
-
-ID datastructure:
-[ID Datastructure Discussion](https://github.com/OpenMS/OpenMS/wiki/Retreat-2018---internal-data-structure-discussion)
-
-## Update on the 2018 meeting - where are we now 
 
 * Small topics:
 
 * Other topics:
   - ID datastructure: featureXML/idXML support for spectral library search (which one to use?) and SiriusAdapter 
   - ID datastructure: Internal strucure of Metabolites identification (featureXML - PeptideIdentification) 
+ID datastructure:
+[ID Datastructure Discussion](https://github.com/OpenMS/OpenMS/wiki/Retreat-2018---internal-data-structure-discussion)
+
 
 ## badly needed hackathons
   - support Protein-terminal modifications https://github.com/OpenMS/OpenMS/issues/1922
