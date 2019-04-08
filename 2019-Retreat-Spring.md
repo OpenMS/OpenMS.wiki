@@ -11,16 +11,20 @@
 * Small topics:
 
 * Topics:
+WG ID and Quant structure / file format:
   - ID datastructure: featureXML/idXML support for spectral library search (which one to use?) and SiriusAdapter 
   - ID datastructure: Internal strucure of Metabolites identification (featureXML - PeptideIdentification) 
 ID datastructure:
 [ID Datastructure Discussion](https://github.com/OpenMS/OpenMS/wiki/Retreat-2018---internal-data-structure-discussion)
   - MzTab extension 1.1 (Lars)
+WG QC:
   - QC - potential ways forward (mzQC, what about QC tools?, integrate 3 different solutions somehow?)
+  - QC for PEP / FDR? 
+WG ROpenMS:
+  - Rcpp from pyOpenMS pxd files? Alternatives?
+
 ## badly needed hackathons
   - support Protein-terminal modifications https://github.com/OpenMS/OpenMS/issues/1922
-  - QC for PEP / FDR?
-  - Rcpp from pyOpenMS pxd files?
 
 ## Day 1: Sunday 07.04.2018
 * Arrival
