@@ -19,6 +19,7 @@ ID datastructure:
   - QC - potential ways forward (mzQC, what about QC tools?, integrate 3 different solutions somehow?)
 ## badly needed hackathons
   - support Protein-terminal modifications https://github.com/OpenMS/OpenMS/issues/1922
+  - QC for PEP / FDR?
 
 ## Day 1: Sunday 07.04.2018
 * Arrival
