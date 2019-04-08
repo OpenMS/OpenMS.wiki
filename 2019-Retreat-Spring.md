@@ -22,6 +22,7 @@ WG QC:
   - QC for PEP / FDR? 
 WG ROpenMS:
   - Rcpp from pyOpenMS pxd files? Alternatives?
+
 WG deconvolution of chimeric spectra:
   - Single spectrum feature detection (Lars?)
 
