@@ -11,6 +11,7 @@
 * Small topics:
 
 * Topics:
+
 WG ID and Quant structure / file format:
   - ID datastructure: featureXML/idXML support for spectral library search (which one to use?) and SiriusAdapter 
   - ID datastructure: Internal strucure of Metabolites identification (featureXML - PeptideIdentification) 
