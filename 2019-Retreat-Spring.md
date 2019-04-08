@@ -26,6 +26,9 @@ WG ROpenMS:
 WG deconvolution of chimeric spectra:
   - Single spectrum feature detection (Lars?)
 
+WG SLIM labeling:
+  - export isotope intensities in meta value -> export to mzTab
+
 ## badly needed hackathons
   - support Protein-terminal modifications https://github.com/OpenMS/OpenMS/issues/1922
 
