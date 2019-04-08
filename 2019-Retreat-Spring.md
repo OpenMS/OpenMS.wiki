@@ -29,6 +29,9 @@ WG deconvolution of chimeric spectra:
 WG SLIM labeling:
   - export isotope intensities in meta value -> export to mzTab
 
+WG JS views:
+  - lazy loading API of KNIME
+
 ## badly needed hackathons
   - support Protein-terminal modifications https://github.com/OpenMS/OpenMS/issues/1922
 
