@@ -20,6 +20,7 @@ ID datastructure:
 ## badly needed hackathons
   - support Protein-terminal modifications https://github.com/OpenMS/OpenMS/issues/1922
   - QC for PEP / FDR?
+  - Rcpp from pyOpenMS pxd files?
 
 ## Day 1: Sunday 07.04.2018
 * Arrival
