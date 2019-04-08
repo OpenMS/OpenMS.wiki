@@ -10,13 +10,13 @@
 
 * Small topics:
 
-* Other topics:
+* Topics:
   - ID datastructure: featureXML/idXML support for spectral library search (which one to use?) and SiriusAdapter 
   - ID datastructure: Internal strucure of Metabolites identification (featureXML - PeptideIdentification) 
 ID datastructure:
 [ID Datastructure Discussion](https://github.com/OpenMS/OpenMS/wiki/Retreat-2018---internal-data-structure-discussion)
   - MzTab extension 1.1 (Lars)
-
+  - QC - potential ways forward (mzQC, what about QC tools?, integrate 3 different solutions somehow?)
 ## badly needed hackathons
   - support Protein-terminal modifications https://github.com/OpenMS/OpenMS/issues/1922
 
