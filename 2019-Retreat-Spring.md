@@ -18,9 +18,11 @@ WG ID and Quant structure / file format:
 ID datastructure:
 [ID Datastructure Discussion](https://github.com/OpenMS/OpenMS/wiki/Retreat-2018---internal-data-structure-discussion)
   - MzTab extension 1.1 (Lars)
+
 WG QC:
   - QC - potential ways forward (mzQC, what about QC tools?, integrate 3 different solutions somehow?)
   - QC for PEP / FDR? 
+
 WG ROpenMS:
   - Rcpp from pyOpenMS pxd files? Alternatives?
 
