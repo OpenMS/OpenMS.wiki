@@ -78,9 +78,10 @@ WG JS views:
 
 ## Day 6: Friday (kitchen helper: ? and ?)
 * Morning
-  * Wrap up
-* Noonish
-  * Vacation premises
+
+## Day 7: Friday (kitchen helper: ? and ?)
+* Morning: wrap-up and departure
+
 
 ## Handling of modifications
 - add support for protein terminal modifications? https://github.com/OpenMS/OpenMS/issues/1913
