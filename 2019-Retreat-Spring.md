@@ -90,9 +90,15 @@ WG JS views:
 ## WG 1: 
 ## WG 2:
 ## WG 3: 
-ID: 
+ID:
+
+ 
 A) CopyConstructor for IdentificationData to include in Feature- and ConsensusXML (quantification).
+
+
 B) SQLite database for IdentificationData.
+
+
 DB Structure - table for each member. 
 Mapping columns for n x m mappings (e.g. ParentMolecule (ParentMoleculeGrouping, ParentMolecule, ParentMoleculeGroup)) 
 e.g. ORM (e.g. https://github.com/fnc12/sqlite_orm)
