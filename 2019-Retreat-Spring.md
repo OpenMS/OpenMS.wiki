@@ -87,7 +87,17 @@ WG JS views:
 - add support for protein terminal modifications? https://github.com/OpenMS/OpenMS/issues/1913
 
 # Summary
-## WG 1: 
+## WG 1: ID:
+---- 
+A) CopyConstructor for IdentificationData to include in Feature- and ConsensusXML (quantification).
+----
+B) SQLite database for IdentificationData.
+DB Structure - table for each member. 
+Mapping columns for n x m mappings (e.g. ParentMolecule (ParentMoleculeGrouping, ParentMolecule, ParentMoleculeGroup)) 
+e.g. ORM (e.g. https://github.com/fnc12/sqlite_orm)
+OMSFile.h
+OMSFile.cpp 
+
 ## WG 2:
 ## WG 3: 
 
