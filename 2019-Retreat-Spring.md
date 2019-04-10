@@ -65,14 +65,13 @@ WG JS views:
   * 18:00 Wrap up for the day
 
 
-## Day 5: OUTING? 
-          Let's wait for the weather forecast... not looking good 
-          right now...
+## Day 5: Thursday(kitchen helper: ? and ?)
+         
 
-## Day 6: Friday (kitchen helper: ? and ?)
+## Day 6: Friday - Outing 
 * Morning
 
-## Day 7: Friday (kitchen helper: ? and ?)
+## Day 7: Saturday (kitchen helper: ? and ?)
 * Morning: wrap-up and departure
 
 
