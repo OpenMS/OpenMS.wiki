@@ -41,28 +41,21 @@ WG JS views:
 ## Day 1: Sunday 07.04.2018
 * Arrival
 
-## Day 2: Monday (kitchen helper: X, Y)
+## Day 2: Monday (kitchen helper: Hendrik, Timo)
 * Morning
   * 09:00 Welcome/Introduction
   * 10:00-lunch: Discussion of all topics, prioritization, and formation of work groups. 
-
-   * WG 1: 
-   * WG 2: 
-   * WG 3: 
-   * WG 4: 
  
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
-  * 18:00 Wrap up for the day
 
-## Day 3: Tuesday
+## Day 3: Tuesday (kitchen helper: Eugen, Tjeerd)
 * Morning
   * Continue in WG 
 * Afternoon
   * Discussion of afternoon plans (30 minutes)
-  * 18:00 Wrap up for the day
 
-## Day 4: Wednesday (kitchen helpers: )
+## Day 4: Wednesday (kitchen helpers: ? ?)
 * Morning
   * Discussion of all topics and formation of work groups. 
 * Result discussion:
