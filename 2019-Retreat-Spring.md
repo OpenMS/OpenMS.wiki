@@ -83,7 +83,17 @@ WG JS views:
 
 # Summary
 ## WG 1: 
-## WG 2:
+## WG ROpenMS:
+
+Status:
+We tested the new R library "reticulate" and found it very useful to applying pyopenms tools within R. Future developments of reticulate might improve the speed.
+See https://github.com/OpenMS/OpenMS/pull/4055 for example
+
+Outlook:
+Properly integrate pyROpenMS ;) into build system to test if integration works
+and evaluate if an independent R package can be build form it (including tests, etc.).
+Potentially with documentation to get it into bioconductor.
+
 ## WG 3: 
 ID:
 A) CopyConstructor for IdentificationData to include in Feature- and ConsensusXML (quantification) 
