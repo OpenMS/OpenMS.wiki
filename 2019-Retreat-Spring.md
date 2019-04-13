@@ -92,7 +92,7 @@ See https://github.com/OpenMS/OpenMS/pull/4055 for example
 Outlook:
 Properly integrate pyROpenMS ;) into build system to test if integration works
 and evaluate if an independent R package can be build form it (including tests, etc.).
-Potentially with documentation to get it into bioconductor.
+Potentially with documentation to get it into bioconductor. (e.g., how the scikit-learn team did it)
 
 ## WG 3: 
 ID:
