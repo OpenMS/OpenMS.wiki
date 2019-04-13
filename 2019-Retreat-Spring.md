@@ -86,13 +86,13 @@ WG JS views:
 ## WG 2:
 ## WG 3: 
 ID:
+A) CopyConstructor for IdentificationData to include in Feature- and ConsensusXML (quantification) 
 
- 
-A) CopyConstructor for IdentificationData to include in Feature- and ConsensusXML (quantification).
+Done
+TODO: Tests to be added. 
 
 
 B) SQLite database for IdentificationData.
-
 
 DB Structure - table for each member. 
 Mapping columns for n x m mappings (e.g. ParentMolecule (ParentMoleculeGrouping, ParentMolecule, ParentMoleculeGroup)) 
@@ -100,7 +100,15 @@ e.g. ORM (e.g. https://github.com/fnc12/sqlite_orm)
 OMSFile.h
 OMSFile.cpp 
 
-* how to integrate with quantitative data?
-* **part of feature/consensusmap **
-* **references to data queries (spectra, accurate mass) in features / consensus features**
+Function store, load:
+Done: Able to create a database structure using the store function.
+https://github.com/jpfeuffer/OpenMS/tree/feature/omsfile
+OMSFile.h
+OMSFile.cpp 
+OMSFile_test.cpp (Creates a database which can be used for validation and as a template for the DB structure)
+
+Next steps:
+Add store functionality: Write IdentificationData into the database - similar to TransistionPQPFile. 
+Add load functionality.
+Check if all the referencing of database entries work as expected. 
 
