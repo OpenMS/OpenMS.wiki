@@ -108,7 +108,12 @@ OMSFile.cpp
 OMSFile_test.cpp (Creates a database which can be used for validation and as a template for the DB structure)
 
 Next steps:
+
+Add DB structure file to SCHEMAS
+
 Add store functionality: Write IdentificationData into the database - similar to TransistionPQPFile. 
-Add load functionality.
+
+Add load functionality
+
 Check if all the referencing of database entries work as expected. 
 
