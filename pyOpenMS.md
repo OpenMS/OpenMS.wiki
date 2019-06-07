@@ -10,6 +10,7 @@ Please use the mailing list or the github issue tracking system for questions or
     * [Testing](#test)
     * [Building](#build)
         * [Building on Windows](#build-win)
+        * [Building under macOS](#build-mac)
     * [Wrapping](#wrap)
     * [Misc](#misc)
 
@@ -41,6 +42,26 @@ to build pyOpenMS.
 ### <a name="build-win"></a>  Building on Windows
 
 Please see [[Building on MS Windows page|Build pyOpenMS on Windows]] for build instructions on Windows.
+
+### <a name="build-mac"></a>  Building under macOS
+
+Incorrect configuration of the *XCode Command Line Tools* might result in the following build `stdio.h` error.
+```
+creating build/temp.macosx-10.14-intel-2.7/pyopenms
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -fno-strict-aliasing -fno-common -dynamic -g -Os -pipe -fno-common -fno-strict-aliasing -fwrapv -DENABLE_DTRACE -DMACOSX -DNDEBUG -Wall -Wstrict-prototypes -Wshorten-64-to-32 -DNDEBUG -g -fwrapv -Os -Wall -Wstrict-prototypes -DENABLE_DTRACE -pipe -arch x86_64 -DBOOST_ALL_NO_LIB -Iextra_includes -I/Users/lars/Code/OpenMS-develop/OpenMS-build/pyopenms_venv/lib/python2.7/site-packages/numpy/core/include -I/Users/lars/Code/OpenMS-develop/OpenMS/src/openswathalgo/include -I/Users/lars/Code/OpenMS-develop/OpenMS-build/src/openswathalgo/include -I/Users/lars/Code/OpenMS-develop/OpenMS/src/openswathalgo/thirdparty/MIToolbox/include -I/Users/lars/Code/OpenMS-develop/OpenMS/src/openswathalgo/thirdparty/MIToolbox/src -I/Users/lars/Code/OpenMS-develop/contrib-build/include -I/Users/lars/Code/OpenMS-develop/OpenMS/src/openms/include -I/Users/lars/Code/OpenMS-develop/OpenMS-build/src/openms/include -I/Users/lars/Code/OpenMS-develop/contrib-build/include/eigen3 -I/Users/lars/Code/OpenMS-develop/contrib-build/include/WildMagic -I/Library/Frameworks/Mono.framework/Headers -I/usr/local/Cellar/qt/5.10.1/lib/QtCore.framework -I/usr/local/Cellar/qt/5.10.1/lib/QtCore.framework/Headers -I/usr/local/Cellar/qt/5.10.1/.//mkspecs/macx-clang -I/usr/local/Cellar/qt/5.10.1/lib/QtNetwork.framework -I/usr/local/Cellar/qt/5.10.1/lib/QtNetwork.framework/Headers -I/Users/lars/Code/OpenMS-develop/OpenMS/src/openms/thirdparty/json -I/Users/lars/Code/OpenMS-develop/OpenMS/src/superhirn/include -I/Users/lars/Code/OpenMS-develop/OpenMS-build/src/superhirn/include -I/usr/local/Cellar/qt/5.10.1/include -I/Users/lars/Code/OpenMS-develop/OpenMS-build/pyopenms_venv/lib/python2.7/site-packages/autowrap/data_files/autowrap -I/Users/lars/Code/OpenMS-develop/OpenMS/src/pyOpenMS/pxds -I/System/Library/Frameworks/Python.framework/Versions/2.7/include/python2.7 -c pyopenms/pyopenms_1.cpp -o build/temp.macosx-10.14-intel-2.7/pyopenms/pyopenms_1.o -Qunused-arguments -std=c++11 -stdlib=libc++ -mmacosx-version-min=10.7 -Wno-redeclared-class-member -Wno-unused-local-typedefs -Wno-deprecated-register -Wdeprecated-declarations -Wno-sign-compare -Wno-unknown-pragmas -Wno-header-guard -Wno-unused-function -Wno-deprecated-declarations -Wno-missing-declarations
+In file included from pyopenms/pyopenms_1.cpp:4:
+In file included from /System/Library/Frameworks/Python.framework/Versions/2.7/include/python2.7/Python.h:33:
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include/c++/v1/stdio.h:108:15: fatal error: 'stdio.h'
+      file not found
+#include_next <stdio.h>
+              ^~~~~~~~~
+1 error generated.
+```
+The cause is a missing `/usr/include` folder as described [here](https://github.com/frida/frida/issues/338). Installing the following package fixes the problem.
+```
+cd /Library/Developer/CommandLineTools/Packages/
+open macOS_SDK_headers_for_macOS_10.14.pkg
+```
 
 ## <a name="wrap"></a>  Wrapping classes
 
