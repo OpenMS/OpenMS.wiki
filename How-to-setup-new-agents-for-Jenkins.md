@@ -23,7 +23,8 @@ Install:
   * Note: Specifying toolsets is not yet supported by our build scripts. You have to install multiple VSs if you
 want to build with different MSVC compilers. In the future you could select just multiple toolsets during
 VS installation and select the right one with CMake „-T“ option. For now the VS versions build with their
-default compilers: VS2017 builds with MSVC 14.1, VS2019 with MSVC 15 and so on. I know, bullshit.
+default compilers: VS2017 builds with MSVC 14.1, VS2019 with MSVC 15 and so on. I know, bullshit. Remember
+for "older" versions (e.g. if boost or Qt don't support the newest VS yet, you need to sign-up at MS to download..)
   * In the VS install dialog: Choose as additional software:
     * Git for Win
     * Python 3
