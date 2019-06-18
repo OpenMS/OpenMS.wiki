@@ -9,24 +9,25 @@ Click OK. Make the configuration according to the OS in the following.
 ### Windows
 
 Install:
-*Java: For now best is RedHat Java 8
-*Doxygen >= 1.8.14
-*CMake >= 3.12
-*GhostScript
-*Basic Miktex with „install additional packages on-the-fly“
-*7zip
-*Qt 5 with the online installer. You only need the libraries for the VS versions you (will) install
-  *Remember the folder where you install: Suggested: C:\dev
-  *It will create subfolders: C:\dev -> Qt -> 5.X.X (depending on the version(s) you choose)
-*VS (e.g. Community) >= 2015.
-  *Note: Specifying toolsets is not yet supported by our build scripts. You have to install multiple VSs if you
+
+* Java: For now best is RedHat Java 8
+* Doxygen >= 1.8.14
+* CMake >= 3.12
+* GhostScript
+* Basic Miktex with „install additional packages on-the-fly“
+* 7zip
+* Qt 5 with the online installer. You only need the libraries for the VS versions you (will) install
+  * Remember the folder where you install: Suggested: C:\dev
+  * It will create subfolders: C:\dev -> Qt -> 5.X.X (depending on the version(s) you choose)
+* VS (e.g. Community) >= 2015.
+  * Note: Specifying toolsets is not yet supported by our build scripts. You have to install multiple VSs if you
 want to build with different MSVC compilers. In the future you could select just multiple toolsets during
 VS installation and select the right one with CMake „-T“ option. For now the VS versions build with their
 default compilers: VS2017 builds with MSVC 14.1, VS2019 with MSVC 15 and so on. I know, bullshit.
-  *In the VS install dialog: Choose as additional software:
-    *Git for Win
-    *Python 3
-    *Note: you can also install them separately
+  * In the VS install dialog: Choose as additional software:
+    * Git for Win
+    * Python 3
+    * Note: you can also install them separately
 
 Careful!!!! If you install WSL (Win subsystem for linux), EVEN IF YOU PUT GIT BASH ON TOP OF THE PATH,
 the shitty Jenkins remoting API won’t find the Git Bash anymore (it always uses the C:/Windows/system32/bash then).
