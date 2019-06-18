@@ -86,4 +86,5 @@ We have a docker server registered as a "cloud" in Jenkins. Best to add an image
 Follow the settings of the others for now. TODO elaborate.
 
 Note the image must include java, a ssh server and a jenkins user so that Jenkins can connect to it. See our templates (TODO make a private link somehow).
+Make sure the entrypoint of the image allows an SSH connection to it.
 
