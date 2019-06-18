@@ -13,7 +13,7 @@ When a push is made to contrib (e.g. after a merged PR), it builds contrib on a 
 - [openms_nightly](https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_nightly/)  
 Triggered by pushes to the nightly branch of OpenMS (another job openms_nightly_mergeFromDevelop, merges develop every night or on request). Builds a series of different builds and in the end (if at least the packaging goes through with the all tests) does deployment and sets a status to the nightly branch and all PRs. Subjobs are packaging (for KNIME, doc and Installers), coverage, and supplement (currently only a Linux ASan build). Deployment phase uploads the different artefacts to subfolders in the build archive (https://abibuilder.informatik.uni-tuebingen.de/archive/openms/). The KNIME subjobs build an update site under (https://abibuilder.informatik.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/nightly/). Update site can be used directly in KNIME. It can be restarted manually on [this page](https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_nightly/github-branch/). Usually you should select the "nightly" branch to not mix the job and test results in the "last builds" overview.
 
-- [openms_pr](https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_pr_ci/)  
+- [openms_pr_ci](https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_pr_ci/)  
 Builds automatically every PR. Cancels a job if a new commit for the same PR is pushed. Can be started manually on [this page](https://abibuilder.informatik.uni-tuebingen.de/jenkins/view/OpenMS/job/openms_pr_ci/github-pullrequest/) by clicking "Build" at your PR number. Listens to comments on the PR page on GitHub and rebuilds with the comment "rebuild jenkins".
 
 - [openms_user_experimental/openms_test](https://abibuilder.informatik.uni-tuebingen.de/jenkins/job/openms_user_experimental/openms_test)  
@@ -21,7 +21,7 @@ This is a replicate of the nightly job pipeline, to be triggered manually on a u
 
 
 ## General:
-- Most jobs also upload their test results to **CDash** with prefix "nightly" or "pr-XYZ" and suffixes of the build steps (also categorized if possible). There is no direct link yet, please look for the date and the pr number.
+- Most jobs also upload their test results to [CDash](http://cdash.openms.de/index.php?project=OpenMS) with prefix "nightly" or "pr-XYZ" and suffixes of the build steps (also categorized if possible). There is no direct link yet, please look for the date and the pr number.
 - Look at **logs in Jenkins**:
     Go to (sub)job overview in Jenkins, click on the build number you are interested in (default page shows latest), click on the platform/compiler combo in the matrix.
     Then click on either:
