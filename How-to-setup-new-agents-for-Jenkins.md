@@ -13,7 +13,7 @@ Install:
 * Java: For now best is RedHat Java 8
 * Doxygen >= 1.8.14
 * CMake >= 3.12
-* GhostScript
+* GhostScript (you have to install the 32bit version or copy and rename the exes after install to gswin32c)
 * Basic Miktex with „install additional packages on-the-fly“
 * 7zip
 * Qt 5 with the online installer. You only need the libraries for the VS versions you (will) install
