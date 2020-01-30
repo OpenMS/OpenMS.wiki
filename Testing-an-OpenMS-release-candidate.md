@@ -2,6 +2,9 @@ At least once:
 * Check if documentation is available and correct (e.g., version numbers)
 * Check if splash screens of visual tools have the correct version number
 
+Download the Release Candidate from:
+https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/
+
 For every platform, architecture and KNIME please check:
 * Ensure that you use a **clean installation of your operating system** (e.g., in a virtual machine) as missing dependencies (e.g., runtime libraries) are not properly detected otherwise
 * Check if displayed license text on installation is correct (e.g., version, copyright year)
