@@ -8,7 +8,7 @@ For every platform, architecture and KNIME please check:
 * Check that (ideally all) installed tools can be executed
 * Check that all third party executables (e.g. search/inference engines) are installed
 * Check if all third party executables (search engines, proteowizard) shipped for your platform work
-* Check if tutorial pipelines run. This includes.
+* Check if **tutorial pipelines** run. This includes.
   * Converting several raw files (ideally different instruments and the ones used for our tutorials) using the * proteowizard version. (windows only)
   * Converting a Thermo Raw File using the OpenMS FileConverter
 * Check if interactive applications work correctly (e.g., TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
