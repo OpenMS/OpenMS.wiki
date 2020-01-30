@@ -1,20 +1,21 @@
 At least once:
-* Check if documentation is available and correct (e.g. version numbers)
-* Check if splash screens of visual tools have correct version number
+* Check if documentation is available and correct (e.g., version numbers)
+* Check if splash screens of visual tools have the correct version number
 
 For every platform, architecture and KNIME please check:
-* Ensure that you use a **clean installation of your operating system** (e.g. in a virtual machine) as missing dependencies (e.g. runtime libraries) are not properly detected otherwise
-* Check if displayed license text on installation is correct (e.g. version, copyright year)
+* Ensure that you use a **clean installation of your operating system** (e.g., in a virtual machine) as missing dependencies (e.g., runtime libraries) are not properly detected otherwise
+* Check if displayed license text on installation is correct (e.g., version, copyright year)
 * Check that (ideally all) installed tools can be executed
 * Check that all third party executables (e.g. search/inference engines) are installed
 * Check if all third party executables (search engines, proteowizard) shipped for your platform work
 * Check if tutorial pipelines run. This includes.
   * Converting several raw files (ideally different instruments and the ones used for our tutorials) using the * proteowizard version. (windows only)
-* Check if interactive applications work correctly (e.g. TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
-* In TOPPAS, check if "Open containing folder" on the resulting files work (This tests for a regression where this functionality did not work on mac if OpenMS was installed from the install package)
+  * Converting a Thermo Raw File using the OpenMS FileConverter
+* Check if interactive applications work correctly (e.g., TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
+* In TOPPAS, check if "Open containing folder" on the resulting files work (This tests for a regression where this functionality did not work on Mac if OpenMS was installed from the install package)
 
 If you test the KIME installation:
 * Please keep the updated tutorial workflows so we can use them in the next user meeting.
 * Additionally check if automatic update in KNIME works
 
-Please report bugs as an issue in github and label it with the appropriate version e.g. "**OpenMS 2.0.0 RC1**"
+Please report bugs as an issue in Github and label it with the appropriate version e.g. "**OpenMS 2.0.0 RC1**"
