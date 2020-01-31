@@ -4,6 +4,9 @@ https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC
 Release Candidate KNIME update site:
 https://abibuilder.informatik.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/RC/
 
+Tutorial data and workflows:
+https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/
+
 At least once:
 * Check if documentation is available and correct (e.g., version numbers)
 * Check if splash screens of visual tools have the correct version number
