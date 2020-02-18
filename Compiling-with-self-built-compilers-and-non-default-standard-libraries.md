@@ -1,7 +1,11 @@
 To choose any specific compiler, instead of the system default, add the whole path to these options for the cmake call:
+
 - GCC: 
+
 `cmake -DCMAKE_C_COMPILER=/path/to/c-compiler/binary/gcc -DCMAKE_CXX_COMPILER=/path/to/c++-compiler/binary/g++`
+
 - Clang:
+
 `cmake -DCMAKE_C_COMPILER=/path/to/c-compiler/binary/clang -DCMAKE_CXX_COMPILER=/path/to/c++-compiler/binary/clang++`
 
 
