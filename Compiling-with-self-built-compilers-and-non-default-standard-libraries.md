@@ -14,6 +14,7 @@ To choose any specific compiler, instead of the system default, add the whole pa
 To compile OpenMS with clang and a specific GCC stdlib, instead of the system default one:
 
 Use this cmake option to specify an additional compiling option for clang:
+
 `cmake -DMY_CXX_FLAGS="--gcc-toolchain=/path/to/gcc"`
 with the path to the top gcc directory (containing the directory lib64) to the cmake call.
 
