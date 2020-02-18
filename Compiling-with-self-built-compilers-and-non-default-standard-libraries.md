@@ -9,6 +9,8 @@ To choose any specific compiler, instead of the system default, add the whole pa
 `cmake -DCMAKE_C_COMPILER=/path/to/c-compiler/binary/clang -DCMAKE_CXX_COMPILER=/path/to/c++-compiler/binary/clang++`
 
 
+***
+
 To compile OpenMS with clang and a specific GCC stdlib, instead of the system default one:
 
 Use this cmake option to specify an additional compiling option for clang:
