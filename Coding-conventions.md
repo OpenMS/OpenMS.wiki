@@ -248,7 +248,7 @@ class Test
     // always implement a set-method
     void setMember(UInt name)
     {
-      name_ = member_;
+      member_ = name;
     }
     
   protected:
