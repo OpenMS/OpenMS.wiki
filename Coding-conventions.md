@@ -271,7 +271,7 @@ class Test
     
     void setMember(const vector<String>& name)
     {
-      name_ = member_;
+      member_ = name;
     }
     
     // if absolutely necessary implement a mutable get-method
