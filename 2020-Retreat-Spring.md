@@ -10,6 +10,7 @@ Room F112 9 - 17 Uhr
 * User interfaces
 
 ## Day 1: Monday
+9 am: short presentations
 
 ## Day 2: Tuesday
 
