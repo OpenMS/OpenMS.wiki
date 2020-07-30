@@ -1,5 +1,7 @@
 # Virtual OpenMS developer meeting 2020
 
+Room F112 9 - 17 Uhr
+
 Key topics
 ## How OpenMS can make a difference.
 
