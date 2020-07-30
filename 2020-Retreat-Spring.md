@@ -2,7 +2,6 @@
 
 Room F112 9 - 17 Uhr
 
-Key topics
 ## How OpenMS can make a difference.
 
 * Integration into public repositories (current problems and updates)
