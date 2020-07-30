@@ -1,0 +1,1 @@
+Virtual OpenMS developer meeting 2020
