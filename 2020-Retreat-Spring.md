@@ -20,6 +20,7 @@ Metablomics (Suggestions):
   * Projects
   * Possible improvements
   * "TODOs" to bring OpenMS to the next level 
+  * VIP+ wish-list
 
 
 ## Day 1: Monday
