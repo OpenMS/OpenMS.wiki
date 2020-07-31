@@ -11,11 +11,15 @@ Room F112 9 - 17 Uhr
 * User interfaces
 
 ## Internal affairs 
-* Metabolomics: Breakout group/Hackathon - identification data structure integration (e.g. AccurateMassSearch)
-* Metabolomics: Breakout group/Hackathon - MzTab-M integration
+Metablomics (Suggestions):
+* Breakout group/Hackathon - identification data structure integration (e.g. AccurateMassSearch)
+* Breakout group/Hackathon - MzTab-M integration
   * Plan: How to proceed (featureXML, consensusXML)
   * Ideas: How to deal with data structure changes   
-* Metabolomics: Overview of Projects, Missing Features, TODOs to bring OpenMS to the next level. 
+* Overview of
+  * Projects
+  * Possible improvements
+  * "TODOs" to bring OpenMS to the next level 
 
 
 ## Day 1: Monday
