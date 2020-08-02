@@ -12,23 +12,33 @@ Room F112 9 - 17 Uhr
 
 ## Internal affairs 
 
-Interfacing with Python:
-* https://github.com/OpenMS/OpenMS/issues/4800
+### Further integration of new ID data structure
+* see https://github.com/OpenMS/OpenMS/projects/29
 
-* Interfacing with C# for real-time processing
+### Release 2.6
+* has to be very soon
+* what to include (check Milestone issues + maybe more)
+* small hackathon for one day?
+* bigger announcement this time
 
-Metabolomics (Suggestions):
+### Interfacing with other languages
+* Python: https://github.com/OpenMS/OpenMS/issues/4800
+* C#: for real-time processing (short presentation Kyowon?)
+* R: Quick status report GSOC?
+
+### Metabolomics (Suggestions):
 * Breakout group/Hackathon - identification data structure integration (e.g. AccurateMassSearch)
 * Breakout group/Hackathon - MzTab-M integration
   * Plan: How to proceed (featureXML, consensusXML)
-  * Ideas: How to deal with data structure changes   
-* Overview of
-  * Projects
+  * Ideas: How to deal with data structure changes  
+ 
+### Misc
+  * Ongoing Projects
   * Possible improvements
   * "TODOs" to bring OpenMS to the next level 
   * VIP+ wish-list
 
-
+# Schedule
 ## Day 1: Monday
 9 am: short presentations
 
