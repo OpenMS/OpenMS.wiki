@@ -23,8 +23,8 @@ Room F112 9 - 17 Uhr
 
 ### Interfacing with other languages
 * Python: https://github.com/OpenMS/OpenMS/issues/4800
-* C#: for real-time processing (short presentation Kyowon?)
-* R: Quick status report GSOC?
+* C#: for real-time processing (Kyowon?)
+* R: Quick status report GSOC (Oliver, Timo)?
 
 ### Metabolomics (Suggestions):
 * Breakout group/Hackathon - identification data structure integration (e.g. AccurateMassSearch)
