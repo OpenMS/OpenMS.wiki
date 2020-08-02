@@ -82,7 +82,8 @@ Release on the OpenMS repo and the OpenMS homepage news. Check that master is in
     1. Check if still current (and update) "Supported Platforms" on main OpenMS webpage
     1. Send a mail notification to the announcements mailing list and the general mailing list
     1. Update the OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
-    1. Create an update versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
+    1. Create an update openms_versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
+and update https://github.com/OpenMS/usage_plots/blob/master/openms_versions.txt
 1. Check links in OpenMS Developer tutorial (how to build OpenMS) and update them if needed
         `doc/OpenMS_tutorial/OpenMS_Tutorial.doxygen`
 1. Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper. 
