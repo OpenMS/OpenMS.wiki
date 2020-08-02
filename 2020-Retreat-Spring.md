@@ -12,9 +12,12 @@ Room F112 9 - 17 Uhr
 
 ## Internal affairs 
 
-https://github.com/OpenMS/OpenMS/issues/4800#issuecomment-667428498
+Interfacing with Python:
+* https://github.com/OpenMS/OpenMS/issues/4800
 
-Metablomics (Suggestions):
+* Interfacing with C# for real-time processing
+
+Metabolomics (Suggestions):
 * Breakout group/Hackathon - identification data structure integration (e.g. AccurateMassSearch)
 * Breakout group/Hackathon - MzTab-M integration
   * Plan: How to proceed (featureXML, consensusXML)
