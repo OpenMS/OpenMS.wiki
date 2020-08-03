@@ -70,4 +70,5 @@ Pool Party @ Fabian? (What about food stuff? Can also ask for other days e.g. be
 
 ## Day 5: Friday
 * SSBI Exam (Kim, Oliver): 9:00 - 17:00
+* Leon away
 
