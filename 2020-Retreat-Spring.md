@@ -44,7 +44,7 @@ Room F122 9 - 17 Uhr
 * 11 am: general discussion, future of OpenMS 
 * 12 am: lunch
 * 1-3 pm: organizational stuff
-* 3-5 pm: Metabolomics MzTab-M breakout group (Oliver, Fabian), OpenMS 2.6 Release preparation (Timo, Julianus)
+* 3-5 pm: Metabolomics MzTab-M breakout group (Oliver, Fabian), OpenMS 2.6 Release preparation (Timo, Julianus), OpenMS webpage (Tjeerd, nextflow, nf-core, command line, bioconda, docker, Galaxy)
 
 * Fabian, Timo not available: Monday 1-3 pm
 * Jihyung, Kyowon not available : Monday 1-2pm
