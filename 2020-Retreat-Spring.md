@@ -59,6 +59,7 @@ Room F122 9 - 17 Uhr
 * Jihyung, Kyowon not available: Monday 1-2pm
 
 ## Day 2: Tuesday
+* 01:00-02:00: VIP+ grant with Sam, Chris and...
 * 14:30-16:00: new ID data structure/file format discussion (Hendrik, ...?)
 * Timo: Tuesday 4 pm
 * Oliver: 10:30 - 12:00; 14:00 - 14:30
