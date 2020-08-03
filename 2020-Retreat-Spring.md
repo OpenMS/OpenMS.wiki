@@ -66,9 +66,11 @@ Room F122 9 - 17 Uhr
 * Jihyung, Kyowon, Sam not available: Tuesday 2-2:40pm
 
 ## Day 3: Wednesday
+* Jihyung, Kyowon not available: Wednesday 2-2:40pm
 
 ## Day 4: Thursday         
 Pool Party @ Fabian? (What about food stuff? Can also ask for other days e.g. because weather)
+* Kyowon not available: Thursday 12-1:00pm
 
 ## Day 5: Friday
 * SSBI Exam (Kim, Oliver): 9:00 - 17:00
