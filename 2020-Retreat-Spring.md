@@ -47,10 +47,12 @@ Room F122 9 - 17 Uhr
 
 ## Day 2: Tuesday
 Timo: Tuesday 4 pm
+Oliver: 10:30 - 12:00; 14:00 - 14:30
 
 ## Day 3: Wednesday
 
 ## Day 4: Thursday         
 
 ## Day 5: Friday
+SSBI Exam (Kim, Oliver): 10:00 - 17:00
 
