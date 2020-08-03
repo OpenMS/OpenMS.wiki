@@ -40,8 +40,11 @@ Room F122 9 - 17 Uhr
 
 # Schedule
 ## Day 1: Monday
-9 am: short presentations
-11 am: general discussion, future of OpenMS 
+* 9 am: short presentations
+* 11 am: general discussion, future of OpenMS 
+* 12 am: lunch
+* 1-3 pm: organizational stuff
+* 3-5 pm: Metabolomics MzTab-M breakout group
 
 * Fabian, Timo not available: Monday 1-3 pm
 * Jihyung, Kyowon not available : Monday 1-2pm
