@@ -52,6 +52,9 @@ Room F122 9 - 17 Uhr
 1. Ideas: Static image(s) or animated gif(s) (cool!) of the command line and pyOpenMS in action
 1. Slider with different workflow systems "OpenMS anywhere"
 
+* MzTab-M breakout group
+  *  https://github.com/OpenMS/OpenMS/projects/33
+
 * Fabian, Timo not available: Monday 1-3 pm
 * Jihyung, Kyowon not available: Monday 1-2pm
 
