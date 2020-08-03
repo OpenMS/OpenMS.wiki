@@ -1,7 +1,7 @@
 # Virtual OpenMS developer meeting 2020
 Post-attendance survey: https://de.surveymonkey.com/r/denbi-course?sc=cibi&id=000268
 
-Room F112 9 - 17 Uhr
+Room F122 9 - 17 Uhr
 
 ## How OpenMS can make a difference.
 
