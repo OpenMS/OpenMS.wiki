@@ -48,31 +48,37 @@ Room F122 9 - 17 Uhr
 * 11 am: general discussion, future of OpenMS 
 * 12 am: lunch
 * 1-3 pm: organizational stuff
-* 3-5 pm: Metabolomics MzTab-M breakout group (Oliver, Fabian), OpenMS 2.6 Release preparation (Timo, Julianus, Eugen), OpenMS webpage (Tjeerd & Leon & Sam & Kyowon & Kim, nextflow, nf-core, command line, bioconda, docker, Galaxy)
-1. Ideas: Static image(s) or animated gif(s) (cool!) of the command line and pyOpenMS in action
-1. Slider with different workflow systems "OpenMS anywhere"
-
+* 3-5 pm:
+  * Metabolomics MzTab-M breakout group (Oliver, Fabian)
+  * OpenMS 2.6 Release preparation (Timo, Julianus, Eugen)
+  * OpenMS webpage (Tjeerd & Leon & Sam & Kyowon & Kim, nextflow, nf-core, command line, bioconda, docker, Galaxy)
+    1. Ideas: Static image(s) or animated gif(s) (cool!) of the command line and pyOpenMS in action
+    2. Slider with different workflow systems "OpenMS anywhere"
 * MzTab-M breakout group
   *  https://github.com/OpenMS/OpenMS/projects/33
-
-* Fabian, Timo not available: Monday 1-3 pm
-* Jihyung, Kyowon not available: Monday 1-2pm
+* People not available:
+  * Fabian, Timo: 1-3 pm
+  * Jihyung, Kyowon: 1-2pm
 
 ## Day 2: Tuesday
 * 01:00-02:00: VIP+ grant with Sam, Chris and...
 * 14:30-16:00: new ID data structure/file format discussion (Hendrik, ...?)
-* Timo: Tuesday 4 pm
-* Oliver: 10:30 - 12:00; 14:00 - 14:30
-* Jihyung, Kyowon, Sam not available: Tuesday 2-2:40pm
+* People not available:
+  * Timo: 4 pm
+  * Oliver: 10:30 - 12:00; 14:00 - 14:30
+  * Jihyung, Kyowon, Sam: 2-2:40 pm
 
 ## Day 3: Wednesday
-* Jihyung, Kyowon not available: Wednesday 2-2:40pm
+* People not available:
+  * Jihyung, Kyowon: 2-2:40 pm
 
 ## Day 4: Thursday         
 Pool Party @ Fabian? (What about food stuff? Can also ask for other days e.g. because weather)
-* Kyowon not available: Thursday 12-1:00pm
+* People not available:
+  * Kyowon: 12-1:00pm
 
 ## Day 5: Friday
-* SSBI Exam (Kim, Oliver): 9:00 - 17:00
-* Leon away
+* People not available:
+  * SSBI Exam (Kim, Oliver): 9:00 - 17:00
+  * Leon away
 
