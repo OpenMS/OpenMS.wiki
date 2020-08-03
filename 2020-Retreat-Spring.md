@@ -52,7 +52,7 @@ Room F122 9 - 17 Uhr
 ## Day 3: Wednesday
 
 ## Day 4: Thursday         
-Pool Party @ Fabian? (What about food stuff?)
+Pool Party @ Fabian? (What about food stuff? Can also ask for other days e.g. because weather)
 
 ## Day 5: Friday
 * SSBI Exam (Kim, Oliver): 10:00 - 17:00
