@@ -62,6 +62,7 @@ Room F122 9 - 17 Uhr
   * Jihyung, Kyowon: 1-2pm
 
 ## Day 2: Tuesday
+* 09:00-12:00: Discussion of leftover Milestone and critical issues and distribution of them for Release. First hackathon on them.
 * 01:00-02:00: VIP+ grant with Sam, Chris and...
 * 14:30-16:00: new ID data structure/file format discussion (Hendrik, ...?)
   * See [Google Doc](https://docs.google.com/document/d/1LkMGiM_KpZgGEJFnennyw_eKL7_2RpCUXq4EfIlWTjA/edit?usp=sharing)
@@ -73,8 +74,9 @@ Room F122 9 - 17 Uhr
 ## Day 3: Wednesday
 * People not available:
   * Jihyung, Kyowon: 2-2:40 pm
+  * Julianus: 11:00-11:30 am, 15:00-16:00 pm (GSOC with Chris, maybe we can choose one)
 
-## Day 4: Thursday         
+## Day 4: Thursday
 Pool Party @ Fabian? (What about food stuff? Can also ask for other days e.g. because weather)
 * People not available:
   * Kyowon: 12-1:00pm
