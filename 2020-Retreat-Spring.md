@@ -31,6 +31,10 @@ Room F122 9 - 17 Uhr
 * Breakout group/Hackathon - MzTab-M integration
   * Plan: How to proceed (featureXML, consensusXML)
   * Ideas: How to deal with data structure changes  
+
+### OpenMS live/RT/...:
+* Talk about integration in official OpenMS
+* Decide what to expose in a first release
  
 ### Misc
   * Ongoing Projects
