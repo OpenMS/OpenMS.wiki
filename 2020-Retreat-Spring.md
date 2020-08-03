@@ -43,9 +43,9 @@ Room F122 9 - 17 Uhr
 9 am: short presentations
 
 Fabian, Timo not available: Monday 1-3 pm
-Timo: Tuesday 4 pm
 
 ## Day 2: Tuesday
+Timo: Tuesday 4 pm
 
 ## Day 3: Wednesday
 
