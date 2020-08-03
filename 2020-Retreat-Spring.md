@@ -9,6 +9,7 @@ Room F122 9 - 17 Uhr
 * Integration into large-scale mass spec processing facilities
 * Developer and user outreach
 * User interfaces
+* Cutting-edge science and algorithms
 
 ## Internal affairs 
 
@@ -63,6 +64,7 @@ Room F122 9 - 17 Uhr
 ## Day 2: Tuesday
 * 01:00-02:00: VIP+ grant with Sam, Chris and...
 * 14:30-16:00: new ID data structure/file format discussion (Hendrik, ...?)
+  * See [Google Doc](https://docs.google.com/document/d/1LkMGiM_KpZgGEJFnennyw_eKL7_2RpCUXq4EfIlWTjA/edit?usp=sharing)
 * People not available:
   * Timo: 4 pm
   * Oliver: 10:30 - 12:00; 14:00 - 14:30
