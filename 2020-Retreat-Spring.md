@@ -42,8 +42,8 @@ Room F122 9 - 17 Uhr
 ## Day 1: Monday
 9 am: short presentations
 
-Fabian, Timo not available: Monday 1-3 pm
-Jihyung, Kyowon not available : Monday 1-2pm
+* Fabian, Timo not available: Monday 1-3 pm
+* Jihyung, Kyowon not available : Monday 1-2pm
 
 ## Day 2: Tuesday
 Timo: Tuesday 4 pm
