@@ -70,7 +70,7 @@ Room F122 9 - 17 Uhr
   * See [Google Doc](https://docs.google.com/document/d/1LkMGiM_KpZgGEJFnennyw_eKL7_2RpCUXq4EfIlWTjA/edit?usp=sharing)
 * People not available:
   * Timo: 4 pm, OpenMS related (11 - 11:30 am, 3 pm - 4 pm)
-  * Oliver: 10:30 - 12:00; 14:00 - 14:30
+  * Oliver: 10:30 - 11:30; 13:00 - 14:30
   * Jihyung, Kyowon, Sam: 2-2:40 pm
 
 ## Day 3: Wednesday
