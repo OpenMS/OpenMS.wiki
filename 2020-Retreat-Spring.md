@@ -75,6 +75,7 @@ Room F122 9 - 17 Uhr
 
 ## Day 3: Wednesday
 * 10 am: Galaxy integration
+* 4 pm: RT presentation
 * People not available:
   * Jihyung, Kyowon: 2-2:40 pm
   * Julianus: 11:00-11:30 am, 15:00-16:00 pm (GSOC with Chris, maybe we can choose one)
