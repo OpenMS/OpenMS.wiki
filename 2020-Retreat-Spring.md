@@ -82,8 +82,10 @@ Room F122 9 - 17 Uhr
 
 ## Day 4: Thursday
 Pool Party @ Fabian? (What about food stuff? Can also ask for other days e.g. because weather)
+  * head of at 2 pm
 * People not available:
   * Kyowon: 12-1:00pm
+
 
 ## Day 5: Friday
 * People not available:
