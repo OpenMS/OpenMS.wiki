@@ -22,6 +22,8 @@ Room F122 9 - 17 Uhr
 * small hackathon for one day?
 * bigger announcement this time
 
+* Deprecate (remove even better) super old/redundant stuff like ERPairFinder, MRMPairFinder, SpecLibCreator) see issue #4570
+
 ### Interfacing with other languages
 * Python: https://github.com/OpenMS/OpenMS/issues/4800
 * C#: for real-time processing (Kyowon will present very shortly)
