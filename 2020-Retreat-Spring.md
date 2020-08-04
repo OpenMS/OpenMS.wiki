@@ -62,12 +62,13 @@ Room F122 9 - 17 Uhr
   * Jihyung, Kyowon: 1-2pm
 
 ## Day 2: Tuesday
-* 09:00-12:00: Discussion of leftover Milestone and critical issues and distribution of them for Release. First hackathon on them.
+* 09:00 Short recap of what was done yesterday
+* 09:30-12:00: Discussion of leftover Milestone and critical issues and distribution of them for Release. First hackathon on them.
 * 01:00-02:00: VIP+ grant with Sam, Chris and...
 * 14:30-16:00: new ID data structure/file format discussion (Hendrik, ...?)
   * See [Google Doc](https://docs.google.com/document/d/1LkMGiM_KpZgGEJFnennyw_eKL7_2RpCUXq4EfIlWTjA/edit?usp=sharing)
 * People not available:
-  * Timo: 4 pm
+  * Timo: 4 pm, OpenMS related (11 - 11:30 am, 3 pm - 4 pm)
   * Oliver: 10:30 - 12:00; 14:00 - 14:30
   * Jihyung, Kyowon, Sam: 2-2:40 pm
 
