@@ -24,6 +24,8 @@ Room F122 9 - 17 Uhr
 
 * Deprecate (remove even better) super old/redundant stuff like ERPairFinder, MRMPairFinder, SpecLibCreator) see issue #4570
 * Zip implicit outputs if multiple, or use CTD prefixes?, see #4404 and others
+* Prefix parameters for CTD #4527
+
 
 ### Interfacing with other languages
 * Python: https://github.com/OpenMS/OpenMS/issues/4800
