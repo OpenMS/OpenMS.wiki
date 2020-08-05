@@ -121,7 +121,7 @@ Additionally, he should determine tasks that might be not obvious to the release
 For instance:
 
 1. Communicate if his classes not ready for release
-1. Look at the Pull requests filtered by finished, merged PRs since the last release, for example: is:pr is:closed merged:>=2019-02-25 
+1. Look at the closed github Pull requests filtered by finished, merged PRs since the last release, for example: is:pr is:closed merged:>=2019-02-25 in order to determine general changes of interest to communicate
 1. Update the CHANGELOG file with information not contained in pull request messages (also document all parameter names of TOPP tools which have changed!
 the easiest way to do this: take all INI files from previous release and call: "<tool> -write_ini bla.ini -ini <previous.ini>" and look at output)
 1. Check his/her classes and TOPP tools. Keep in mind that missing documentation scares off potential users!
