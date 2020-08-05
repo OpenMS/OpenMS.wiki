@@ -51,7 +51,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. In `src/pyOpenMS/doc/Manual.tex`
 
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
-    1. Update the list of authors in AUTHORS
+    1. Check if new developers added themself to the list of authors in AUTHORS
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
     1. Update the ${CURRENTYEAR}.bib files on our Wordpress instance with novel publications by logging in, clicking on OpenMS in the upper left, selecting Media (on the left), searching for ${CURRENTYEAR}.bib, saving and deleting it if present and re-uploading an updated version. Add them to https://scholar.google.de/citations?user=tQ26gxIAAAAJ&hl=en, too.
     1. Create the release branch (e.g.: release/2.3.0) from current develop. 
