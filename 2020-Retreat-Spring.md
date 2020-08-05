@@ -77,6 +77,8 @@ Room F122 9 - 17 Uhr
   * Timo: 4 pm, OpenMS related (11 - 11:30 am, 3 pm - 4 pm)
   * Oliver: 10:30 - 11:30; 13:00 - 14:30
   * Jihyung, Kyowon, Sam: 2-2:40 pm
+* Tjeerd: 9:00 - 17:00
+
 
 ## Day 3: Wednesday
 * 10 am: Galaxy integration
@@ -87,6 +89,7 @@ Room F122 9 - 17 Uhr
   * Leon: 15:00-16:00, 17:30 - 18:30 (HLA meetings)
   * Oliver: 13:00 - 14:30 (SSBI)
   * Sam: 15:00 - 16:30 (PT appt)
+* Tjeerd: 11:30 - 13:00
 
 ## Day 4: Thursday
 Pool Party @ Fabian? (What about food stuff? Can also ask for other days e.g. because weather)
