@@ -93,9 +93,10 @@ Pool Party @ Fabian? (What about food stuff? Can also ask for other days e.g. be
 * People not available:
   * Kyowon: 12-1:00pm
 
-
 ## Day 5: Friday
+* 12:00-13:00 Douglas discussion about his projects (metabolomics FDR)
 * People not available:
   * SSBI Exam (Kim, Oliver): 9:00 - 17:00
   * Leon away
+
 
