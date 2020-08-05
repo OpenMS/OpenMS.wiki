@@ -86,6 +86,7 @@ Room F122 9 - 17 Uhr
   * Julianus: 11:00-11:30 am, 15:00-16:00 pm (GSOC with Chris, maybe we can choose one)
   * Leon: 15:00-16:00, 17:30 - 18:30 (HLA meetings)
   * Oliver: 13:00 - 14:30 (SSBI)
+  * Sam: 15:00 - 16:30 (PT appt)
 
 ## Day 4: Thursday
 Pool Party @ Fabian? (What about food stuff? Can also ask for other days e.g. because weather)
