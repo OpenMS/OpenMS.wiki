@@ -84,6 +84,7 @@ Room F122 9 - 17 Uhr
 * People not available:
   * Jihyung, Kyowon: 2-2:40 pm
   * Julianus: 11:00-11:30 am, 15:00-16:00 pm (GSOC with Chris, maybe we can choose one)
+  * Leon: 15:00-16:00, 17:30 - 18:30 (HLA meetings)
 
 ## Day 4: Thursday
 Pool Party @ Fabian? (What about food stuff? Can also ask for other days e.g. because weather)
