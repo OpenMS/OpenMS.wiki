@@ -2,7 +2,7 @@ Since macOS 10.15 notarization is required for an app to not be blocked by the G
 Notarization is only possible with a paid (99 Euro per year) Apple Developer Membership.
 If it is not notarized, users need to remove the quarantine flag manually on the command-line.
 
-However, even if we would pay the fees again, we need to re-structure our package, since nested Apps in DMGs are not really working well.
+However, even if we would pay the fees again, we need to re-structure our package, since nested Apps in DMGs are not really working well during notarization.
 This is what I wrote and received from the Apple Developer Support (1 support request per paid year):
 
 ***
