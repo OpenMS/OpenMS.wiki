@@ -3,7 +3,7 @@ Notarization is only possible with a paid (99 Euro per year) Apple Developer Mem
 If it is not notarized, users need to remove the quarantine flag manually on the command-line.
 
 However, even if we would pay the fees again, we need to re-structure our package, since nested Apps in DMGs are not really working well.
-This is what I received from the Developer Support:
+This is what I wrote and received from the Apple Developer Support (1 support request per paid year):
 
 
 ***
