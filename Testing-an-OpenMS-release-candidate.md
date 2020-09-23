@@ -1,8 +1,8 @@
 Release Candidate Installers:
-https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/
+https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/2.?.? // add version
 
 Release Candidate KNIME update site:
-https://abibuilder.informatik.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/RC/
+https://abibuilder.informatik.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/RC/2.?.?
 
 Tutorial data and workflows:
 https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/
