@@ -18,7 +18,7 @@
 The release manager is responsible for the organization of an OpenMS release. In general: he distributes tasks among developers, uploads and announces the release. For example, "fix automatic tests" means he should contact authors/maintainers and ask them to fix them before doing it himself.
 
 1. Preparing the release candidate
-    1. Check all the issues labeled with a Release  milestone and fix/implement or postpone/relabel them.
+    1. Check all the issues labeled with a Release milestone and fix/implement or postpone/relabel them.
     1. Check for and fix release critical/blocker issues on GitHub (in all repositories if possible)
     1. Check and fix automatic tests on all platforms (= nightlies)
     1. Check and fix or at least reduce compile warnings in CDASH
@@ -29,12 +29,12 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. Check and fix checker.php script violations
         1. Check and fix pyOpenMS failed tests
         1. Spelling (use spell checker script in tools)
-        1. Ideally, run coverty, communicate result and fix / check, at least, critical bugs
+        1. Ideally, run coverty, communicate result and fix/check, at least, critical bugs
     1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
     1. Update year numbers in:
         1. /cmake/knime/COPYRIGHT
-        1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder) ```
-    1. Update Version Number in:
+        1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder)
+    1. Double-check Version Number (should have been updated on develop after the last release) in:
         1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
           
            ```
@@ -55,43 +55,11 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
     1. Check if tutorial.html#tutorial_library_overview is up-to-date
     1. Update the ${CURRENTYEAR}.bib files on our Wordpress instance with novel publications by logging in, clicking on OpenMS in the upper left, selecting Media (on the left), searching for ${CURRENTYEAR}.bib, saving and deleting it if present and re-uploading an updated version. Add them to https://scholar.google.de/citations?user=tQ26gxIAAAAJ&hl=en, too.
-    1. Create the release branch (e.g.: release/2.3.0) from current develop. 
+    1. Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper. 
+        1. Run the doc target `make doc_xml`
+        1. Identify missing wrappers:
 
-1. Organize packaging/installers (check release candidates [here](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/) )
-    1. Check if all bundled VC redistributables match the visual studio version of OpenMS AND third party tools
-    1. Check if [prerequisites installer](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/PrerequisitesInstaller) used by KNIME to fetch missing packages bundles the correct VC redistributables
-    1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated). Do not forget to update the License.txt of OpenMS concerning links and licenses of the Thirdparty tools.
-    1. Make sure the binary installer/packages are built for all platforms, also in KNIME (e.g. MyriMatch)
-    1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate
-1. Test and update (!) KNIME tutorial workflows in the Tutorials repository as some parameters might have been removed or changed. This usually requires replacing a node (which still has the old parameters) with the corresponding KNIME node from the new release. Please make sure that you adapted all parameters (including advanced ones) to match the ones used with the old node. Please adapt the Tutorial handout, too.
-    1. You can try the Workflow comparison tool for that (right-click on the workflows)
-1. Tag, deploy and announce
-    1. Start openms_release job on Jenkins for the version you want to release.
-    1. Make sure it finished successfully and created tags on all OpenMS and GWN repos, as well as drafts for a 
-Release on the OpenMS repo and the OpenMS homepage news. Check that master is in sync with the release branch.
-    1. Check the links on the archive
-    1. Merge changes on the release/master branch back to develop
-    1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/) to label the last build of the old version as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated. Then change the rsynced folder in the Job configuration to the new version.
-    1. Upload the files to sourceforge (e.g. sftp to SFUSER@frs.sourceforge.net/home/pfs/project/o/op/open-ms/OpenMS/RELEASE_NAME
-    1. Create a release of the OpenMS/Tutorial for the current version and attach https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/Handout/master/*.pdf
-    1. Post news to Website and Social Media (check that there are no links to old docu or downloads, otherwise make it point to "latest")
-        1. http://www.openms.de/download/knime-plugin/
-        1. http://www.openms.de/download/openms-sources/
-        1. http://www.openms.de/download/openms-binaries/
-        1. Announce on "OpenMS Team" twitter account
-        1. A new "News" item for OpenMS webpage
-    1. Check if still current (and update) "Supported Platforms" on main OpenMS webpage
-    1. Send a mail notification to the announcements mailing list and the general mailing list
-    1. Update the OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
-    1. Create an update openms_versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
-and update https://github.com/OpenMS/usage_plots/blob/master/openms_versions.txt
-1. Check links in OpenMS Developer tutorial (how to build OpenMS) and update them if needed
-        `doc/OpenMS_tutorial/OpenMS_Tutorial.doxygen`
-1. Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper. 
-    1. Run the doc target `make doc_xml`
-    1. Identify missing wrappers:
-
-        1. Run the checker (this assumes running it in the source folder, not the build folder): 
+            1. Run the checker (this assumes running it in the source folder, not the build folder): 
 
             ```
             $ mkdir pxd_out_folder
@@ -107,10 +75,43 @@ and update https://github.com/OpenMS/usage_plots/blob/master/openms_versions.txt
             - Could not find matching class in pxd file : 7
             ```
    
-        1. The above output indicates that there are 180 methods that are currently not wrapped and 34 classes that are not wrapped at the moment (for these classes, you can use the `pxd` files in `pxd_out_folder` as starting point for wrapping). Note that it will complain about missing classes / methods that are not wrapped unless they are explicitely marked as not part of the public API in `tools/pychecker_ignore.yaml`
-    1. Add missing classes either to the `tools/pychecker_ignore.yaml` file or add the corresponding `pxd` file from `pxd_out_folder` to `src/pyOpenMS/pxds/` (potentially some manual assembly required)
+            1. The above output indicates that there are 180 methods that are currently not wrapped and 34 classes that are not wrapped at the moment (for these classes, you can use the `pxd` files in `pxd_out_folder` as starting point for wrapping). Note that it will complain about missing classes/methods that are not wrapped unless they are explicitly marked as not part of the public API in `tools/pychecker_ignore.yaml`
+        1. Add missing classes either to the `tools/pychecker_ignore.yaml` file or add the corresponding `pxd` file from `pxd_out_folder` to `src/pyOpenMS/pxds/` (potentially some manual assembly required)
+    1. Create the release branch (e.g.: release/2.3.0) from current develop. This will trigger RC build jobs on jenkins for every push. Fix e.g. remaining installer/packaging issues on that branch (see next step for what a successful installer needs to fulfill).
 
-1. Update bioconda recipe
+1. Organize packaging/installers (check release candidates [here](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/) )
+    1. Check if all bundled VC redistributables match the visual studio version of OpenMS AND third party tools
+    1. Check if [prerequisites installer](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/PrerequisitesInstaller) used by KNIME to fetch missing packages bundles the correct VC redistributables
+    1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated). Do not forget to update the License.txt of OpenMS concerning links and licenses of the Thirdparty tools.
+    1. Make sure the binary installer/packages are built for all platforms, also in KNIME (e.g. MyriMatch)
+    1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate
+1. Test and update (!) KNIME tutorial workflows in the Tutorials repository as some parameters might have been removed or changed. This usually requires replacing a node (which still has the old parameters) with the corresponding KNIME node from the new release (drag&drop on top of it). Please make sure that you adapted all parameters (including advanced ones) to match the ones used with the old node. Please adapt the Tutorial handout, too, if necessary (usually at least the version numbers).
+    1. You can try the Workflow comparison tool for that (right-click on the workflows)
+    1. Update bioconda recipe to build from the RC of OpenMS-X.X.X-src.tar.gz and make sure it builds.
+1. Tag, deploy and announce
+    1. Start the openms/release job on Jenkins for the version you want to release (usually with latest=True and announce=True). This will copy the RC to release folders, create md5sums and softlink the latest release. It will also try to create a draft release with attached assets on GitHub and a news draft on www.openms.de.
+    1. Make sure it finished successfully and created tags on all OpenMS and GWN repos, as well as drafts for a 
+Release (with asset and correct target branch master or release/*) on the OpenMS repo and the OpenMS homepage news. Check that master is in sync with the release branch and tagged as well.
+    1. Make sure that the GitHub action for a pyopenms release was triggered and successful.
+    1. Update bioconda PR to use the release asset from GitHub.
+    1. Check the softlinks on the build archive.
+    1. Merge changes on the release/master branch back to develop
+    1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/) to label the last build of the old version as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated. Then change the rsynced folder in the Job configurations to the new version.
+    1. Upload the files to sourceforge (e.g. sftp to SFUSER@frs.sourceforge.net/home/pfs/project/o/op/open-ms/OpenMS/RELEASE_NAME )
+    1. Create a release of the OpenMS/Tutorial for the current version and attach https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/Handout/master/*.pdf
+    1. Post news to Website and Social Media (check that there are no links to old docu or downloads, otherwise make it point to "latest")
+        1. http://www.openms.de/download/knime-plugin/
+        1. http://www.openms.de/download/openms-sources/
+        1. http://www.openms.de/download/openms-binaries/
+        1. Announce on "OpenMS Team" twitter account
+        1. Approve the draft of the "News" item of the OpenMS webpage if auto-generation worked or create one manually.
+    1. Check if still current (and update) "Supported Platforms" on main OpenMS webpage
+    1. Send a mail notification to the announcements mailing list and the general mailing list
+    1. Update the OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
+    1. Create an update openms_versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
+and update https://github.com/OpenMS/usage_plots/blob/master/openms_versions.txt
+1. Check links in OpenMS Developer tutorial (how to build OpenMS) and update them if needed
+        `doc/OpenMS_tutorial/OpenMS_Tutorial.doxygen`
 
 <a name="release_developer"></a>
 ### What has each developer to do for a release?
