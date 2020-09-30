@@ -85,9 +85,9 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated). Do not forget to update the License.txt of OpenMS concerning links and licenses of the Thirdparty tools.
     1. Make sure the binary installer/packages are built for all platforms, also in KNIME (e.g. MyriMatch)
     1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate
+    1. Update bioconda recipe to build from the RC of OpenMS-X.X.X-src.tar.gz by opening a new PR to bioconda and make sure it builds (do not let it merge yet).
 1. Test and update (!) KNIME tutorial workflows in the Tutorials repository as some parameters might have been removed or changed. This usually requires replacing a node (which still has the old parameters) with the corresponding KNIME node from the new release (drag&drop on top of it). Please make sure that you adapted all parameters (including advanced ones) to match the ones used with the old node. Please adapt the Tutorial handout, too, if necessary (usually at least the version numbers).
     1. You can try the Workflow comparison tool for that (right-click on the workflows)
-    1. Update bioconda recipe to build from the RC of OpenMS-X.X.X-src.tar.gz and make sure it builds.
 1. Tag, deploy and announce
     1. Start the openms/release job on Jenkins for the version you want to release (usually with latest=True and announce=True). This will copy the RC to release folders, create md5sums and softlink the latest release. It will also try to create a draft release with attached assets on GitHub and a news draft on www.openms.de.
     1. Make sure it finished successfully and created tags on all OpenMS and GWN repos, as well as drafts for a 
