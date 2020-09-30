@@ -78,6 +78,7 @@ The release manager is responsible for the organization of an OpenMS release. In
             1. The above output indicates that there are 180 methods that are currently not wrapped and 34 classes that are not wrapped at the moment (for these classes, you can use the `pxd` files in `pxd_out_folder` as starting point for wrapping). Note that it will complain about missing classes/methods that are not wrapped unless they are explicitly marked as not part of the public API in `tools/pychecker_ignore.yaml`
         1. Add missing classes either to the `tools/pychecker_ignore.yaml` file or add the corresponding `pxd` file from `pxd_out_folder` to `src/pyOpenMS/pxds/` (potentially some manual assembly required)
     1. Create the release branch (e.g.: release/2.3.0) from current develop. This will trigger RC build jobs on jenkins for every push. Fix e.g. remaining installer/packaging issues on that branch (see next step for what a successful installer needs to fulfill).
+    1. Increment the version number on develop to signal the start of the new development cycle.
 
 1. Organize packaging/installers (check release candidates [here](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/) )
     1. Check if all bundled VC redistributables match the visual studio version of OpenMS AND third party tools
