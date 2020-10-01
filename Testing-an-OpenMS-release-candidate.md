@@ -23,11 +23,11 @@ For every platform, architecture, and KNIME please check:
 * Check if interactive applications work correctly (e.g., TOPPView, TOPPAS, INIFileEditor, IDEvalutator ...)
 * In TOPPAS, check if "Open containing folder" on the resulting files work (This tests for a regression where this functionality did not work on Mac if OpenMS was installed from the install package)
 
-If you test the KNIME installation:
+# Testing the KNIME installation:
 * Please keep the updated tutorial workflows (https://github.com/OpenMS/Tutorials) so we can use them in the next user meeting. The data can be found at https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/Data/latest/
 * Additionally check if the automatic update in KNIME works
 
-Testing the conda packages:
+# Testing the conda packages:
 Take the update instructions from your recipe update: (see e.g. bottom, https://github.com/bioconda/bioconda-recipes/pull/24604 how this could look like)
 * install miniconda if not already installed on your system
 * create an empty test environment for a specific python version: conda create -n openms26test python=3.6
