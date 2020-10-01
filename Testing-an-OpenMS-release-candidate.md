@@ -30,11 +30,12 @@ For every platform, architecture, and KNIME please check:
 # Testing the python wheels:
 * you can directly download the wheels from the github action and install them with: pip install pyopenms.whl
 * For testing wheel functionality, you can for example run the python cli and execute
+```python
 import pyopenms
 seq = pyopenms.AASequence.fromString("DFPIANGER")
 print(seq.toString())
 seq.getMonoWeight()
-
+```
 
 # Testing the conda packages:
 Take the update instructions from your recipe update: (see e.g. bottom, https://github.com/bioconda/bioconda-recipes/pull/24604 how this could look like)
