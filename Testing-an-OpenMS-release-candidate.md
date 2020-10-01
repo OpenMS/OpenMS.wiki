@@ -27,6 +27,9 @@ For every platform, architecture, and KNIME please check:
 * Please keep the updated tutorial workflows (https://github.com/OpenMS/Tutorials) so we can use them in the next user meeting. The data can be found at https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/Data/latest/
 * Additionally check if the automatic update in KNIME works
 
+# Testing the python wheels:
+* you can directly download the wheels from the github action and install them with: pip install pyopenms.whl
+
 # Testing the conda packages:
 Take the update instructions from your recipe update: (see e.g. bottom, https://github.com/bioconda/bioconda-recipes/pull/24604 how this could look like)
 * install miniconda if not already installed on your system
