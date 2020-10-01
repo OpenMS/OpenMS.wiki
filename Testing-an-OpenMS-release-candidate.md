@@ -29,11 +29,14 @@ If you test the KNIME installation:
 
 Testing the conda packages:
 Take the update instructions from your recipe update: (see e.g. bottom, https://github.com/bioconda/bioconda-recipes/pull/24604 how this could look like)
-Note: the conda CI creates a special channel (here we call it $prlink) with the novel package. Replace the placeholder $prlink with the link provided by the CI system so conda will find the package.  
+* install miniconda if not already installed on your system
+* create an empty test environment for a specific python version: conda create -n openms26test python=3.6
+* only if miniconda is freshly installed: initialize your shell via e.g.,: conda init bash (close and reopen shell afterward)
 
-* to test if you can create the conda packages for different python versions you can run a script like
-`
-for py in 2.7,3.6,3.7,3.8 ; do conda create -n openms26test python=$py ; conda install -c $prlink -c bioconda -c conda-forge openms-thirdparty pyopenms ; done
-`
+* test if you can create the conda packages
+
+Note: the conda CI creates a special channel for the recipe update (here we call it $prlink) with the novel package. Replace the placeholder $prlink with the link provided by the CI system so conda will find the package and call:
+conda install -c $prlink -c bioconda -c conda-forge openms-thirdparty pyopenms
+should then 
 
 Please report bugs as an issue in Github and label it with the appropriate version e.g. "**OpenMS 2.0.0 RC1**"
