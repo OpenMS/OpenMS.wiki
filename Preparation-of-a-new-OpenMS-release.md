@@ -220,26 +220,27 @@ All packages are released through [PyPI pyopenms](https://pypi.org/project/pyope
 All packages are created with the public runners with GitHub Actions: https://github.com/OpenMS/OpenMS/actions?query=workflow%3Apyopenms-wheels
 It runs nightly and on release/* tags.
 In the following are some quick details about specialities in the workflow.
+
 1. Linux
 
-Basically uses the manylinux1 docker container from hroest. Needs little patches in the beginning for our init.py, since auditwheel handles the
-dependencies inside the wheel for us.
+  Basically uses the manylinux1 docker container from hroest. Needs little patches in the beginning for our init.py, since auditwheel handles the
+  dependencies inside the wheel for us.
 
 2. Windows
 
-It is important to use the correct compiler to create the Windows extensions. See 
-[this table](https://wiki.python.org/moin/WindowsCompilers#Which_Microsoft_Visual_C.2B-.2B-_compiler_to_use_with_a_specific_Python_version_.3F): 
+  It is important to use the correct compiler to create the Windows extensions. See 
+  [this table](https://wiki.python.org/moin/WindowsCompilers#Which_Microsoft_Visual_C.2B-.2B-_compiler_to_use_with_a_specific_Python_version_.3F): 
 
-- Python 3.5, 3.6 : Compiler 14.0 (MSVS 2015)
-- Python 3.3, 3.4 : Compiler 10.0 (MSVS 2010)
-- Python 2.6, 2.7, 3.0, 3.1, 3.2 : Compiler 9.0 (MSVS 2008)	
+  - Python 3.5, 3.6 : Compiler 14.0 (MSVS 2015)
+  - Python 3.3, 3.4 : Compiler 10.0 (MSVS 2010)
+  - Python 2.6, 2.7, 3.0, 3.1, 3.2 : Compiler 9.0 (MSVS 2008)	
 
-For the internal numbering, see [this article](https://en.wikipedia.org/wiki/Microsoft_Visual_C%2B%2B#Internal_version_numbering).
-
-Basically **use the right compiler**, configure with Python and follow the install instructions, making the `pyopenms` target will generated the wheels. See also [here](https://github.com/OpenMS/OpenMS/wiki/Build-pyOpenMS-on-Windows) for further information.
+  For the internal numbering, see [this article](https://en.wikipedia.org/wiki/Microsoft_Visual_C%2B%2B#Internal_version_numbering).
+  Basically **use the right compiler**, configure with Python and follow the install instructions, making the `pyopenms` target will generated the 
+  wheels. See also [here](https://github.com/OpenMS/OpenMS/wiki/Build-pyOpenMS-on-Windows) for further information.
 
 3. OSX
 
-Our dependency copying mechanism relies on absolute install_names for all dependencies. We need to fix them e.g. for Qt.
-Also, our include statements expect the headers of each Qt module to be softlinked to the parent folder (as it is done with brew automatically).
-Since we do not use brew, we do it ourselves.
+  Our dependency copying mechanism relies on absolute install_names for all dependencies. We need to fix them e.g. for Qt.
+  Also, our include statements expect the headers of each Qt module to be softlinked to the parent folder (as it is done with brew automatically).
+  Since we do not use brew, we do it ourselves.
