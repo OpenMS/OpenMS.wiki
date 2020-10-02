@@ -91,8 +91,9 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. You can try the Workflow comparison tool for that (right-click on the workflows)
 1. Tag, deploy and announce
     1. Start the openms/release job on Jenkins for the version you want to release (usually with latest=True and announce=True). This will copy the RC to release folders, create md5sums and softlink the latest release. It will also try to create a draft release with attached assets on GitHub and a news draft on www.openms.de.
-    1. Make sure it finished successfully and created tags on all OpenMS and GWN repos, as well as drafts for a 
+    1. Make sure it finished successfully and created tags on all important OpenMS and GWN repos (contrib, THIRDPARTY, Tutorials,...), as well as drafts for a 
 Release (with asset and correct target branch master or release/*) on the OpenMS repo and the OpenMS homepage news. Check that master is in sync with the release branch and tagged as well.
+    1. Check the softlinks on the build archive.
     1. Make sure that the GitHub action for a pyopenms release was triggered and successful.
     1. Optionally update bioconda PR to use the release asset from GitHub instead of archive link. After successful build: Comment "@Bioconda-Bot please fetch artifacts" (or equivalent) and test the artifacts with (replace versions):
 
@@ -108,11 +109,10 @@ Release (with asset and correct target branch master or release/*) on the OpenMS
        ```
 
     1. If tests are successful comment "@Bioconda-Bot please add label" and wait for a review of the bioconda maintainer. Then merge.
-    1. Check the softlinks on the build archive.
     1. Merge changes on the release/master branch back to develop
-    1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/ and latest release) to label the last build of the old version as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated. Then change the rsynced folder in the Job configurations to the new version.
-    1. Upload the files to sourceforge (e.g. sftp to SFUSER@frs.sourceforge.net/home/pfs/project/o/op/open-ms/OpenMS/RELEASE_NAME )
-    1. Create a release of the OpenMS/Tutorial for the current version and attach https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/Handout/master/*.pdf
+    1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/ and latest release) to label the last build of the old version as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated. KNIME should automatically fetch the new plugin, once it is softlinked to release/latest on our archive.
+    1. Upload the installers to sourceforge (e.g. sftp to SFUSER@frs.sourceforge.net/home/pfs/project/o/op/open-ms/OpenMS/RELEASE_NAME )
+    1. Create a release of the OpenMS/Tutorial for the current version tag and attach https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/Handout/master/*.pdf
     1. Post news to Website and Social Media (check that there are no links to old docu or downloads, otherwise make it point to "latest")
         1. http://www.openms.de/download/knime-plugin/
         1. http://www.openms.de/download/openms-sources/
