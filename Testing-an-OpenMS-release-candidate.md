@@ -1,5 +1,5 @@
 Release Candidate Installers:
-https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/2.?.? // add version
+https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/2.?.?
 
 Release Candidate KNIME update site:
 https://abibuilder.informatik.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/RC/2.?.?
@@ -46,5 +46,10 @@ Take the update instructions from your recipe update: (see e.g. bottom, https://
 * test if you can create the conda packages. Note: the conda CI creates two special channels (one for Linux, one for MacOS) for the recipe update (here we call it $prlink) with the novel package. Replace the placeholder $prlink with the link provided by the CI system so conda will find the package and call:
 conda install -c $prlink -c bioconda -c conda-forge openms-thirdparty pyopenms
 
+* if the novel packages are already merged into bioconda this one-line-command can be used to create a conda environment and test the appropriate pyopenms version (here: pyopenms 2.6.0 with python 3.7):
+
+```
+conda create --name conda_pyopenms_test_37 python=3.7 -y && conda activate conda_pyopenms_test_37 && conda install -c bioconda -c conda-forge pyopenms==2.6.0 -y && python -c "exec(\"import pyopenms\nprint(pyopenms.EmpiricalFormula(\'C6H12O6\').getMonoWeight())\")"
+```
 
 Please report bugs as an issue in Github and label it with the appropriate version e.g. "**OpenMS 2.0.0 RC1**"
