@@ -217,10 +217,13 @@ Inside that folder you have the usual structure of the Git repository plus a "co
 ### How are the pyOpenMS packages released?
 
 All packages are released through [PyPI pyopenms](https://pypi.org/project/pyopenms/) which hosts the `.wheel` files.
-
+All packages are created with the public runners with GitHub Actions: https://github.com/OpenMS/OpenMS/actions?query=workflow%3Apyopenms-wheels
+It runs nightly and on release/* tags.
+In the following are some quick details about specialities in the workflow.
 1. Linux
 
-Adopt the `src/pyOpenMS/dist-scripts/create-manylinux.sh` to the current release and then execute the docker container as indicated using `sudo docker run --net=host -v `pwd`:/data ...`. This should produce a folder called `wheelhouse` with manylinux1 wheels suitable for pyPI upload and distribution. 
+Basically uses the manylinux1 docker container from hroest. Needs little patches in the beginning for our init.py, since auditwheel handles the
+dependencies inside the wheel for us.
 
 2. Windows
 
@@ -235,7 +238,8 @@ For the internal numbering, see [this article](https://en.wikipedia.org/wiki/Mic
 
 Basically **use the right compiler**, configure with Python and follow the install instructions, making the `pyopenms` target will generated the wheels. See also [here](https://github.com/OpenMS/OpenMS/wiki/Build-pyOpenMS-on-Windows) for further information.
 
-3. OSX 
+3. OSX
 
-Basically build the `pyopenms` target on OSX and use the `src/pyOpenMS/fix_pyopenms_dependencies_on_mac.sh` script to fix the builds.
-TODO!
+Our dependency copying mechanism relies on absolute install_names for all dependencies. We need to fix them e.g. for Qt.
+Also, our include statements expect the headers of each Qt module to be softlinked to the parent folder (as it is done with brew automatically).
+Since we do not use brew, we do it ourselves.
