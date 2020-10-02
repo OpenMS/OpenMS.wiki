@@ -100,9 +100,12 @@ Release (with asset and correct target branch master or release/*) on the OpenMS
 for py in 3.6 3.7 3.8
   conda create -n openmscondatest-$py python=$py
   conda install -c https://${FULLINK_SEE_PR}-gh.circle-artifacts.com/0/tmp/artifacts/packages -c bioconda -c conda-forge openms-thirdparty=$VERSION pyopenms=$VERSION
+  conda activate openmscondatest-$py
   OpenMSInfo
   python -c "import pyopenms"
+  conda deactivate
 ```
+
     1. If tests are successful comment "@Bioconda-Bot please add label" and wait for a review of the bioconda maintainer. Then merge.
     1. Check the softlinks on the build archive.
     1. Merge changes on the release/master branch back to develop
