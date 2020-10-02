@@ -94,7 +94,16 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Make sure it finished successfully and created tags on all OpenMS and GWN repos, as well as drafts for a 
 Release (with asset and correct target branch master or release/*) on the OpenMS repo and the OpenMS homepage news. Check that master is in sync with the release branch and tagged as well.
     1. Make sure that the GitHub action for a pyopenms release was triggered and successful.
-    1. Update bioconda PR to use the release asset from GitHub.
+    1. Optionally update bioconda PR to use the release asset from GitHub instead of archive link. After successful build: Comment "@Bioconda-Bot please fetch artifacts" (or equivalent) and test the artifacts with (replace versions):
+
+```bash
+for py in 3.6 3.7 3.8
+  conda create -n openmscondatest-$py python=$py
+  conda install -c https://${FULLINK_SEE_PR}-gh.circle-artifacts.com/0/tmp/artifacts/packages -c bioconda -c conda-forge openms-thirdparty=$VERSION pyopenms=$VERSION
+  OpenMSInfo
+  python -c "import pyopenms"
+```
+    1. If tests are successful comment "@Bioconda-Bot please add label" and wait for a review of the bioconda maintainer. Then merge.
     1. Check the softlinks on the build archive.
     1. Merge changes on the release/master branch back to develop
     1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/) to label the last build of the old version as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated. Then change the rsynced folder in the Job configurations to the new version.
