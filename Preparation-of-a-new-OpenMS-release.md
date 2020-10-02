@@ -221,11 +221,13 @@ All packages are created with the public runners with GitHub Actions: https://gi
 It runs nightly and on release/* tags.
 In the following are some quick details about specialities in the workflow.
 
-1. Linux
+1. Linux: 
+
    Basically uses the manylinux1 docker container from hroest. Needs little patches in the beginning for our init.py, since auditwheel handles the
    dependencies inside the wheel for us.
 
-2. Windows
+2. Windows: 
+
    It is important to use the correct compiler to create the Windows extensions. See 
    [this table](https://wiki.python.org/moin/WindowsCompilers#Which_Microsoft_Visual_C.2B-.2B-_compiler_to_use_with_a_specific_Python_version_.3F): 
 
@@ -237,7 +239,8 @@ In the following are some quick details about specialities in the workflow.
    Basically **use the right compiler**, configure with Python and follow the install instructions, making the `pyopenms` target will generated the 
    wheels. See also [here](https://github.com/OpenMS/OpenMS/wiki/Build-pyOpenMS-on-Windows) for further information.
 
-3. OSX
+3. OSX: 
+
    Our dependency copying mechanism relies on absolute install_names for all dependencies. We need to fix them e.g. for Qt.
    Also, our include statements expect the headers of each Qt module to be softlinked to the parent folder (as it is done with brew automatically).
    Since we do not use brew, we do it ourselves.
