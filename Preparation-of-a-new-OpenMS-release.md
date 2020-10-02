@@ -239,7 +239,7 @@ In the following are some quick details about specialities in the workflow.
    Basically **use the right compiler**, configure with Python and follow the install instructions, making the `pyopenms` target will generated the 
    wheels. See also [here](https://github.com/OpenMS/OpenMS/wiki/Build-pyOpenMS-on-Windows) for further information.
 
-3. OSX: 
+3. macOS: 
 
    Our dependency copying mechanism relies on absolute install_names for all dependencies. We need to fix them e.g. for Qt.
    Also, our include statements expect the headers of each Qt module to be softlinked to the parent folder (as it is done with brew automatically).
