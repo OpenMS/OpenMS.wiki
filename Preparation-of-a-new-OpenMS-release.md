@@ -96,16 +96,16 @@ Release (with asset and correct target branch master or release/*) on the OpenMS
     1. Make sure that the GitHub action for a pyopenms release was triggered and successful.
     1. Optionally update bioconda PR to use the release asset from GitHub instead of archive link. After successful build: Comment "@Bioconda-Bot please fetch artifacts" (or equivalent) and test the artifacts with (replace versions):
 
-      ```bash
-for py in 3.6 3.7 3.8 do
-  conda create -n openmscondatest-$py python=$py
-  conda install -c https://${FULLINK_SEE_PR}-gh.circle-artifacts.com/0/tmp/artifacts/packages -c bioconda -c conda-forge openms-thirdparty=$VERSION pyopenms=$VERSION
-  conda activate openmscondatest-$py
-  OpenMSInfo
-  python -c "import pyopenms"
-  conda deactivate
-done
-      ```
+       ```bash
+       for py in 3.6 3.7 3.8 do
+         conda create -n openmscondatest-$py python=$py
+         conda install -c https://${FULLINK_SEE_PR}-gh.circle-artifacts.com/0/tmp/artifacts/packages -c bioconda -c conda-forge openms-thirdparty=$VERSION pyopenms=$VERSION
+         conda activate openmscondatest-$py
+         OpenMSInfo
+         python -c "import pyopenms"
+         conda deactivate
+       done
+       ```
 
     1. If tests are successful comment "@Bioconda-Bot please add label" and wait for a review of the bioconda maintainer. Then merge.
     1. Check the softlinks on the build archive.
