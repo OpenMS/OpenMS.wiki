@@ -12,6 +12,8 @@
 
 [How are the pyOpenMS packages released?](#pyopenms_release)
 
+[How can the release candidate be tested?](#release_candidate_testing)
+
 <a name="release_manager"></a>
 ### What has the release manager to do for a release?
 
@@ -244,3 +246,8 @@ In the following are some quick details about specialities in the workflow.
    Our dependency copying mechanism relies on absolute install_names for all dependencies. We need to fix them e.g. for Qt.
    Also, our include statements expect the headers of each Qt module to be softlinked to the parent folder (as it is done with brew automatically).
    Since we do not use brew, we do it ourselves.
+
+<a name="release_candidate_testing"></a>
+### How can the release candidate be tested?
+Here you can find a few hints, how the release candidate can be tested for the different systems (OS, KNIME, pyopenms, conda). 
+https://github.com/OpenMS/OpenMS/wiki/Testing-an-OpenMS-release-candidate
