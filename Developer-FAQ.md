@@ -241,16 +241,16 @@ Use the latest if you can. Get the latest CMake, as its generator needs to suppo
    1. add a new group target to `src/tests/class_tests/openms/CMakeLists.txt`
 
 <a name="classtestsandtooltests"></a>
-###Class tests and TOPP/Tool tests
-Class tests are standalone "additional" executables that include the class to be tested and our own testing utility classes to test outcomes of single functions of the class in question. Unless you added functions that are intended to be used outside of your new additional mode, you don't need to add anything there.
+### Class/Unit tests and TOPP/Tool tests
+Class tests are unit tests that typically test the functionality of a class. They get build as standalone "additional" executables that include the class to be tested and our own testing utility classes to test outcomes of single functions of the class in question. Unless you added functions that are intended to be used outside of your new additional mode, you don't need to add anything there.
 
-Tool tests are using the tool executable that the user would also receive. We use those executables to run the full algorithm on a small test dataset, to ensure that from version to version the results stay the same/meaningful. The fact that the TOPP test did still pass is a bit weird, since it tests the complete algorithm. Maybe you did not break it enough. Often TOPP tests only use standard settings. Alternative "modes" are unfortunately not always tested. In your case, however, your new alternative mode needs to be added now.
-TOPP tests are registered in the CMakeLists.txt that I mentioned and each test consists of
+Tool tests are using the tool executable that the user would also receive. We use those executables to run the full algorithm on a small test dataset, to ensure that from version to version the results stay the same/meaningful.
 
-an executable call on a test dataset (by using either fixed command line parameters or an ini file)
-a FuzzyDiff call that compares the temporary output file of the last call and a reference test output that you have to provide
-a line to add a dependency of the FuzzyDiff call on the actual executable call (so they get executed after each other)
-Use ctest -V -R IDMapper to only test tests that include the regex "IDMapper" (-V is just verbose). Make sure to build the IDMapper and IDMapper_test (if edited) executable first everytime. "ctest" does not have any automatic dependency on the timestamps of the executables.
+Each tool test consists of
+* an executable call on a test dataset (by using either fixed command line parameters or an ini file)
+* a FuzzyDiff call that compares the temporary output file of the last call and a reference test output that you have to provide
+* a line to add a dependency of the FuzzyDiff call on the actual executable call (so they get executed after each other)
+Use e.g.,  ctest -V -R IDMapper to only test tests that include the regex "IDMapper" (-V is just verbose). Make sure to build the IDMapper and IDMapper_test (if edited) executable first everytime. "ctest" does not have any automatic dependency on the timestamps of the executables.
 
 <a name="addnewclasstest"></a>
 ### How do I add a new test for the class MyClass?
