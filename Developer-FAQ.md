@@ -55,6 +55,7 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
   * [Can I use QT designer to create GUI widgets?](#gui_qtdesigner)
   * [Why are there no source/TEST and source/APPLICATIONS/TOPP|UTILS folder?](#testfolder)
   * [Visual Studio: I'm getting the error "Error C2471: cannot update program database".](#vs_e2471)
+  * [Visual Studio: Visual Studio can't read the clang-format file.](#vs_clangformat)
   * [Eclipse CDT: The indexer gets stuck at some file which #includes seqan](#ecliose_ctd)
   * [Eclipse CDT: The parser is confused after OPENMS_DLLAPI and does not recognize standard C++ headers](#ecliose_ctd2)
 
@@ -316,27 +317,45 @@ $ git push origin develop
 
 # Working in IDE's
 
+## General:
+
 <a name="testfolder"></a>
 ### Why are there no source/TEST and source/APPLICATIONS/TOPP|UTILS folder?
 All source files added to an IDE are associated with their targets. You can find the source files for each test within its own subproject.
 The same is true for the TOPP and UTILS classes.
 
-<a name="vs_e2471"></a>
-### [Visual Studio] I'm getting the error "Error C2471: cannot update program database".
-This is a bug in Visual Studio and there is a bugfix: http://code.msdn.microsoft.com/KB946040
-Only apply it if you encounter the error. The bugfix might have unwanted side effects!
-
-<a name="ecliose_ctd"></a>
-### [Eclipse CDT] The indexer gets stuck at some file which #includes seqan
-It seems that SeqAn code is just too confusing for older eclipse C++ indexers. You should upgrade to eclipse galileo (CDT 6.0.x). Also, increase the available memory limit in eclipse.ini, e.g. -Xmx1024m for one gig.
-<a name="ecliose_ctd2"></a>
-### [Eclipse CDT] The parser is confused after OPENMS_DLLAPI and does not recognize standard C++ headers
-Go to Project -> Properties -> C/C++ Include Paths and Preprocessor Symbols -> Add Preprocessor symbol -> "OPENMS_DLLAPI=". This tells eclipse that the macro is defined empty.
-In the same dialog you can also add an external include path to e.g. /usr/include/c++/4.3.3/, etc. The issue with C++ headers was fixed in the latest galileo release. Hints to resolve the OPENMS_DLLAPI issue using the cmake generator are welcome!
-
 ### How can I easily update a lot of test files (e.g., after a small format change in result files)?
 <a name="change_test_files"></a>
 Using grep one can simply extract the lines starting with diff FILENAME1 FILENAME2 and replace the diff by copy.
+
+## Visual Studio:
+
+<a name="vs_e2471"></a>
+### I'm getting the error "Error C2471: cannot update program database".
+This is a bug in Visual Studio and there is a bugfix: http://code.msdn.microsoft.com/KB946040
+Only apply it if you encounter the error. The bugfix might have unwanted side effects!
+
+<a name="vs_clangformat"></a>
+### Visual Studio can't read the clang-format file.
+Depending on the Visual Studio version you're using you might get an error like "Error while formating with ClangFormat!".
+This is because Visual Studio is using an outdated version of clang-format. Unfortunately there is no easy way to update this
+using Visual Studio itself.<br>
+There is a plugin provided by LLVM designed to fix this exact problem, but the plugin doesn't work with every Visual Studio version.
+However, you can update clang-format by hand using the pre-build clang-format binary. Both the binary and a link to the plugin
+can be found here: [https://llvm.org/builds/](https://llvm.org/builds/).<br>
+To update clang-format by hand just download the binary and exchange it with the clang-format binary in your Visual Studio folder.<br>
+For Visual Studio 17 and 19 it should be located at: "_C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\Llvm\bin_"
+
+## Eclipse CDT:
+
+<a name="ecliose_ctd"></a>
+### The indexer gets stuck at some file which #includes seqan
+It seems that SeqAn code is just too confusing for older eclipse C++ indexers. You should upgrade to eclipse galileo (CDT 6.0.x). Also, increase the available memory limit in eclipse.ini, e.g. -Xmx1024m for one gig.
+
+<a name="ecliose_ctd2"></a>
+### The parser is confused after OPENMS_DLLAPI and does not recognize standard C++ headers
+Go to Project -> Properties -> C/C++ Include Paths and Preprocessor Symbols -> Add Preprocessor symbol -> "OPENMS_DLLAPI=". This tells eclipse that the macro is defined empty.
+In the same dialog you can also add an external include path to e.g. /usr/include/c++/4.3.3/, etc. The issue with C++ headers was fixed in the latest galileo release. Hints to resolve the OPENMS_DLLAPI issue using the cmake generator are welcome!
 
 # Debugging
 
