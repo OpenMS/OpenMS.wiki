@@ -97,6 +97,7 @@ The release manager is responsible for the organization of an OpenMS release. In
 Release (with asset and correct target branch master or release/*) on the OpenMS repo and the OpenMS homepage news. Check that master is in sync with the release branch and tagged as well.
     1. Check the softlinks on the build archive.
     1. Make sure that the GitHub action for a pyopenms release was triggered and successful.
+    1. Update the pyopenms version in the pyopenms documentation ([https://github.com/OpenMS/pyopenms-extra/](https://github.com/OpenMS/pyopenms-extra/))
     1. Optionally update bioconda PR to use the release asset from GitHub instead of archive link. After successful build: Comment "@Bioconda-Bot please fetch artifacts" (or equivalent) and test the artifacts with (replace versions):
 
        ```bash
