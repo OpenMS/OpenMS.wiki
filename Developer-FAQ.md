@@ -8,8 +8,8 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
   * [I have written a class for OpenMS I want to contribute. What should I do?](#contribute_class)
   * [Can I use QT designer to create GUI widgets?](#gui_qtdesigner)
   * [Where are the binary installers created?](#binary_installers)
-* Builds system - Introduction:
-  * [What is cmake?](#cmake_whatisit)
+* Build system - Introduction:
+  * [What is CMake?](#cmake_whatisit)
   * [How do I use CMake?](#cmake_howtouse)
   * [How do I generate a build-system for Eclipse, KDevelop, CodeBlocks etc?](#cmake_generator)
   * [What are user definable CMake Cache Variables?](#cmake_uservariables)
@@ -18,8 +18,8 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
   * [(Windows) What version of Visual Studio should I use?](#windows_whichvsversion)
   * [How can I speed up the compile process of OpenMS?](#compile_speedup)
 
-* Builds system - Trouble shooting:
-  * [OpenMS complains about boost not being found but I'm sure its there!](#boost_not_found)
+* Builds system - Troubleshooting:
+  * [OpenMS complains about boost not being found but I'm sure it's there!](#boost_not_found)
   * [I changed the contrib path, but re-running CMake won't change the library paths?](#cmake_cache)
   * [Can I use another solver than GLPK?](#alternative_solver)
   * [CMake can't seem to find a Qt library (usually QtCore)! What now?](#cmake_cannotfindqtlibrary)
@@ -38,8 +38,14 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
   * [How to create an icon file for a TOPP tool under Windows?](https://github.com/OpenMS/OpenMS/wiki/Adding-your-own-tool-to-the-TOPP-suite#add_toppicon)
 
 * Continuous integration
+  * [What checks/requirements do you have for a pull request?](#prchecks)
   * [How does travis work?](#travis)
   * [What can we do if travis times out?](#travis_to)
+  * [How does GitHub Actions work?](#ghactions)
+  * [How can I debug a GitHub Actions run?](#ghactions_dbg)
+  * [How does Jenkins work?](#jenkins)
+  * [What can we do if Jenkins fails unrelatedly?](#jenkins_to)
+  * [How can I debug a Jenkins run?](#jenkins_dbg)
 
 * Testing
   * [Class tests and tool tests in OpenMS. What is the difference?](#classtestsandtooltests)
@@ -59,7 +65,7 @@ This FAQ (formerly called Internal FAQ) is intended for developers. Note that so
   * [Eclipse CDT: The indexer gets stuck at some file which #includes seqan](#ecliose_ctd)
   * [Eclipse CDT: The parser is confused after OPENMS_DLLAPI and does not recognize standard C++ headers](#ecliose_ctd2)
 
-* PyOpenMS - Trouble shooting
+* PyOpenMS - Troubleshooting
   * [How can I wrap my new method with PyOpenMS?](#pyopenms_method)
   * [How can I wrap my new class with PyOpenMS?](#pyopenms_class)
   * [My method has multiple outputs. Can I use output parameters? I have trouble wrapping them for pyOpenMS](#pyopenms_out_param)
