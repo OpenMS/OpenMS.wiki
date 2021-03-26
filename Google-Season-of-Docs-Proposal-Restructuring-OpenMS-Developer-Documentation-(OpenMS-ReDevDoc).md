@@ -41,3 +41,18 @@ https://summerofcode.withgoogle.com/archive/2018/projects/5921078421487616/
 GSoC 2020 mentors: Hannes Röst, Timo Sachsenberg, Oliver Alka and Chris Bielow, Julianus Pfeuffer
 https://summerofcode.withgoogle.com/archive/2020/projects/5403269754519552/
 https://summerofcode.withgoogle.com/archive/2020/projects/5225514815455232/
+
+
+## Project budget
+
+Budget item | Amount | Running Total | Notes/justifications
+------------|--------|---------------|---------------------
+Technical writer read up on mass spectrometry and current (py)OpenMS tutorials, propose new pyOpenMS tutorials for both proteomics and metabolomics and write documentation |8000.00 |8000.00 | One month for reading up on MS, proteomics and metabolomics. Two months for tutorials in pyOpenMS and one month for interactive code examples and C++ tutorial in lock-step with pyOpenMS one
+------------|--------|---------------|---------------------
+Project t-shirts (10 t-shirts) | 200.00 | 8200.00 | Reuse the OpenMS t-shirt design from ASMS 2019 conference
+------------|--------|---------------|---------------------
+TOTAL | | 8200.00 |
+
+
+
+
