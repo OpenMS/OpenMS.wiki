@@ -54,6 +54,6 @@ Project t-shirts (10 t-shirts) | 200.00 | 8200.00 | Reuse the OpenMS t-shirt des
 TOTAL | | 8200.00 |
 
 ## Contact
-Send an email to Tjeerd Dijkstra (@tjeerdijk) or Timo Sachsenberg (@sachsenberg)
+Tjeerd Dijkstra (@tjeerdijk) or Timo Sachsenberg (@timosachsenberg)
 
 
