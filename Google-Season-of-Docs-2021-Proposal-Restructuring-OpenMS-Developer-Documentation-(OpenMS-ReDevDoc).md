@@ -21,7 +21,7 @@ The OpenMS project (code-named OpenMS ReDevDoc) will:
 Work that is out-of-scope of the OpenMS ReDevDoc project:
 * Substantial changes to the C++ and Python API developer documentation at the level of classes and function
 
-The core OpenMS developers Hannes Rost, Timo Sachsenberg and Tjeerd Dijkstra have committed to supervise the OpenMS ReDevDoc project. We have not yet identified a technical writer to work on the project
+The core OpenMS developers Hannes Rost, Oliver Alka, Timo Sachsenberg and Tjeerd Dijkstra have committed to supervise the OpenMS ReDevDoc project. We have not yet identified a technical writer to work on the project
 
 ## Measuring OpenMS ReDevDoc success
 OpenMS receives an average of 300 pull requests per year to add or update classes or functions. pyOpenMS is downloaded 2500 per quarter on average [pypistats of pyOpenMS](https://pypistats.org/packages/pyopenms)). We believe that improved tutorials will result in more pull requests for OpenMS and more downloads of pyOpenMS.
@@ -54,6 +54,6 @@ Project t-shirts (10 t-shirts) | 200.00 | 8200.00 | Reuse the OpenMS t-shirt des
 TOTAL | | 8200.00 |
 
 ## Contact
-Open an issue on [gitter](https://gitter.im/OpenMS/OpenMS?) to contact Tjeerd Dijkstra (@tjeerdijk) or Timo Sachsenberg (@timosachsenberg)
+Open an issue on [gitter](https://gitter.im/OpenMS/OpenMS?) to contact Tjeerd Dijkstra (@tjeerdijk), Oliver Alka (@oliveralka) or Timo Sachsenberg (@timosachsenberg)
 
 
