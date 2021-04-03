@@ -4,6 +4,7 @@ Topics:
 - C17 update
 - ID data structure
 - IM (grant, collaboration)
+- VIP+
 - Memory leak
 
 # Virtual OpenMS developer meeting 2021
