@@ -5,6 +5,7 @@ Topics:
 - ID data structure
 - IM (grant, collaboration)
 - VIP+
+- Video tutorials
 - Memory leak
 
 # Virtual OpenMS developer meeting 2021
