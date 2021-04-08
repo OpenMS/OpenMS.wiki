@@ -46,10 +46,10 @@ Teaching / Outreach:
 
 # Schedule
 ## Day 1: Thursday (15. April)
-Thursday mooning: 
+morning: 
 Opening talk: Timo Sachsenberg, "OpenMS 2020-2021"
 
-Thursday afternoon:
+afternoon:
 Keynote talk: Hannes Röst, "TBA"
 Short talk: Sam Wein, "VIP+ Grant"
 
