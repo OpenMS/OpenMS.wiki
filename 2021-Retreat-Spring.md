@@ -16,6 +16,7 @@ Grants:
 - IM (grant, collaboration)
 
 Teaching / Outreach:
+- Improved documentation
 - Video tutorials
 
 
