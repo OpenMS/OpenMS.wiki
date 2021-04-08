@@ -1,3 +1,5 @@
+Date: 15-16 April 2021
+Place: online
 
 Keynote: Hannes Röst 
 
