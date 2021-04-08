@@ -5,12 +5,19 @@ Keynote: Hannes Röst
 
 Topics:
 
+Technical / Maintenance:
 - C17 update
 - ID data structure
-- IM (grant, collaboration)
+- Memory leaks
+- core datastructure improvements (e.g., Param / DataValue / CVTerm class)
+
+Grants:
 - VIP+
+- IM (grant, collaboration)
+
+Teaching / Outreach:
 - Video tutorials
-- Memory leak
+
 
 # Virtual OpenMS developer meeting 2021
 
