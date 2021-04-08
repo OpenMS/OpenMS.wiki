@@ -19,17 +19,6 @@ Teaching / Outreach:
 - Improved documentation
 - Video tutorials
 
-Agenda:
-
-Thursday mooning: 
-Opening talk: Timo Sachsenberg, "OpenMS 2020-2021"
-
-Thursday afternoon:
-Keynote talk: Hannes Röst, "TBA"
-Short talk: Sam Wein, "VIP+ Grant"
-
-
-
 
 # Virtual OpenMS developer meeting 2021
 
@@ -57,7 +46,12 @@ Short talk: Sam Wein, "VIP+ Grant"
 
 # Schedule
 ## Day 1: Thursday (15. April)
+Thursday mooning: 
+Opening talk: Timo Sachsenberg, "OpenMS 2020-2021"
 
+Thursday afternoon:
+Keynote talk: Hannes Röst, "TBA"
+Short talk: Sam Wein, "VIP+ Grant"
 
 ## Day 2: Friday (16. April)
 
