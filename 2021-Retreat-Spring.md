@@ -9,7 +9,7 @@ Technical / Maintenance:
 - C17 update
 - ID data structure
 - Memory leaks
-- Core datastructure improvements (e.g., Param / DataValue / CVTerm class)
+- Core data structure improvements (e.g., Param / DataValue / CVTerm class)
 
 Grants:
 - VIP+
@@ -18,6 +18,17 @@ Grants:
 Teaching / Outreach:
 - Improved documentation
 - Video tutorials
+
+Agenda:
+
+Thursday mooning: 
+Opening talk: Timo Sachsenberg, "OpenMS 2020-2021"
+
+Thursday afternoon:
+Keynote talk: Hannes Röst, "TBA"
+Short talk: Sam Wein, "VIP+ Grant"
+
+
 
 
 # Virtual OpenMS developer meeting 2021
