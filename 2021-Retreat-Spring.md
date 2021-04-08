@@ -1,6 +1,8 @@
 Date: 15-16 April 2021
 Place: online
 
+https://www.denbi.de/training/1218-openms-developer-meeting-2021
+
 Keynote: Hannes Röst 
 
 Topics:
