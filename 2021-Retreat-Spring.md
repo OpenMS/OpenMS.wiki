@@ -54,4 +54,9 @@ Keynote talk: Hannes Röst, "TBA"
 Short talk: Sam Wein, "VIP+ Grant"
 
 ## Day 2: Friday (16. April)
+morning: 
+Hackathon
+
+afternoon:
+Hackathon
 
