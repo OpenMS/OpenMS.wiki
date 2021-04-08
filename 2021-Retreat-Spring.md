@@ -9,7 +9,7 @@ Technical / Maintenance:
 - C17 update
 - ID data structure
 - Memory leaks
-- core datastructure improvements (e.g., Param / DataValue / CVTerm class)
+- Core datastructure improvements (e.g., Param / DataValue / CVTerm class)
 
 Grants:
 - VIP+
