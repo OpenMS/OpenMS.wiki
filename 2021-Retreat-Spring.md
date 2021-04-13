@@ -53,6 +53,7 @@ Opening talk: Timo Sachsenberg, "OpenMS 2020-2021"
 
 afternoon:
 Keynote talk: Hannes Röst, "TBA"
+
 Short talk: Sam Wein, "VIP+ Grant"
 
 ## Day 2: Friday (16. April)
