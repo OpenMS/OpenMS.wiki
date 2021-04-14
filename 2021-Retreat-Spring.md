@@ -49,7 +49,8 @@ Teaching / Outreach:
 # Schedule
 ## Day 1: Thursday (15. April)
 morning: 
-Opening talk: Timo Sachsenberg, "OpenMS 2020-2021"
+Opening talk: 
+9:00 CEST Timo Sachsenberg, "OpenMS 2020-2021"
 
 afternoon:
 Keynote talk: Hannes Röst, "TBA"
