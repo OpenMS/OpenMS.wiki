@@ -79,7 +79,10 @@ if (isValid(a))
   return 0;
 ```
 
-Always use braces around a block even if you use only single line. One exception is several if/else statements, which can be written as:
+Use braces around a block even if you use only single line. Single line constructs for trivial tests like:
+```if (test) continue;``` are allowed.
+
+One exception is several if/else statements, which can be written as:
 
 ```cpp
 if (cond1)
