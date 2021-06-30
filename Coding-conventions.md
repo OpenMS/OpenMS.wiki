@@ -26,6 +26,7 @@ You know the desired effects of your code-to-be, so ideally after familiarizing 
     * Enums and preprocessor
     * Parameters
     * Data files
+  * [Python wrapping](#python_wrapping)
 * [Documentation](#documentation)
     * Documentation
     * Commenting Code
@@ -428,6 +429,10 @@ This rule applies to all kinds of parameter strings, both keys and string-values
 #### Data files
 
 The correct capitalization of all data file extensions supported by OpenMS in documented in FileHandler::NamesOfTypes[]. The convention is to use only lowercase letters for file extensions. There are three exceptions: "ML" and "XML" are written in uppercase letters and "mzData" keeps its capital "D". Please remember to keep this consistent when adding new data files or writing new TOPP tools or UTILS (use correct capitalization for file type restrictions, here).
+
+<a name="python_wrapping"></a>
+### Python wrapping
+C++ classes and their methods can be exposed to python via pyOpenMS. If you are interested in exposing your algorithms to python. Please have a look [here](https://pyopenms.readthedocs.io/en/latest/wrap_classes.html) for the coding conventions and examples.
 
 <a name="documentation"></a>
 ## Documentation
