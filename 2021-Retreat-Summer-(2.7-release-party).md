@@ -1,4 +1,7 @@
-Date: Friday 16 July 2021 Place: Online with space (and snacks) at Sand
+Date: Friday 16 July 2021
+
+Place: Online with space (and snacks) at Sand
+
 Github project: https://github.com/OpenMS/OpenMS/projects/46
 
 Release preparation instructions from: https://github.com/OpenMS/OpenMS/wiki/Preparation-of-a-new-OpenMS-release#release_manager
