@@ -25,7 +25,7 @@ The release manager is responsible for the organization of an OpenMS release. In
     1. Check and fix automatic tests on all platforms (= nightlies)
     1. Check and fix or at least reduce compile warnings in CDASH
     1. Check if all examples in OpenMS/doc/code_examples/ compile.
-        1. Build OpenMS with ENABLE_DOCS=ON and ENABLE_TUTORIAL=ON
+        1. Build OpenMS with ENABLE_DOCS=ON and ENABLE_TUTORIALS=ON
         1. Check in your OpenMS-build/bin folder for the compiled example files
         1. Check if you can run the files
     1. Check and fix static code and style analysis
