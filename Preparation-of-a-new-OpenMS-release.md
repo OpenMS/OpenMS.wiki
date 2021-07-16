@@ -129,8 +129,8 @@ Release (with asset and correct target branch master or release/*) on the OpenMS
     1. Check if still current (and update) "Supported Platforms" on main OpenMS webpage
     1. Send a mail notification to the announcements mailing list and the general mailing list
     1. Update the OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
-    1. Create an update openms_versions.txt file used by the REST server (abibuilder0) during update checks (use tools/rest_server_update_helper.sh)
-and update https://github.com/OpenMS/usage_plots/blob/master/openms_versions.txt 
+    1. Create an update openms_versions.txt file used by the REST server (buildusr@abi-services) during update checks (use tools/rest_server_update_helper.sh)
+and update the file in abiservice:/var/www/openms-update/check/resources 
 Note: New GUI tools don't support update checks and therefor must be excluded form the script (e.g, add it to the line with ```grep -v -e "Tutorial\|TOPPAS\|TOPPView\|INIFileEditor\|SEARCHENGINES\|OpenMSInfo\|GenericWrapper\|Testing\|SwathWizard" ```)
 1. Check links in OpenMS Developer tutorial (how to build OpenMS) and update them if needed
         `doc/OpenMS_tutorial/OpenMS_Tutorial.doxygen`
