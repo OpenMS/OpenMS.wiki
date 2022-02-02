@@ -1,6 +1,6 @@
 ## What is TOPP/UTILS?
 
-### The OpenMS proteomics pipeline (TOPP)
+### The OpenMS PiPeline (TOPP)
 
 Any tool that is written with the OpenMS library can easily be made into a TOPP tool by simply using the OpenMS command line parser which is able to parse ParamXML, a powerful XML based description of the tool. Hence most analysis algorithms in OpenMS are available as a stand-alone tool which can be called on the command line or integrated into workflow engines via the CTD mechanism. A current list of TOPP tools can be found [in the documentation](http://ftp.mi.fu-berlin.de/pub/OpenMS/release-documentation/html/index.html).
 
@@ -86,7 +86,7 @@ Voila. You should have an iconized TOPP tool.
 If you want to include the OpenMS library in one of your projects, we recommend to have a look at a small emulated external project in our repository. We strongly suggest to use CMake for building your project together with OpenMS so that you can make use of the macros and environment information generated during the build of the OpenMS library.
 
 <a name="what_ctd"></a>
-###The Common Tool Description (CTD)
+### The Common Tool Description (CTD)
 
 The CTD is a format developed from the OpenMS team to allow the user to use TOPP tools also in other workflow engines. Each tool can output a CTD description of itself (the XML scheme for the CTD can be found here), which can then be used by a node generator program to generate nodes for different workflow engines.
 The CTD mechanism is shared by OpenMS with other mature libraries like SeqAn and BALL. An example for a node generation program are the Generic KNIME Nodes. The most complete description on how to generate your own Generic KNIME Nodes based on a CTD (e.g. from your freshly developed command line tool), can be found on the SeqAn documentation. We are working on a tutorial specifically tailored to OpenMS.
