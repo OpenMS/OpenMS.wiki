@@ -1,5 +1,3 @@
-Based on the work of the [SeqAn project](http://trac.seqan.de/wiki/HowTo/WriteCommitMessages).
-
 ### Format
 
 On every commit to our revision control system please provide a commit message of the following form:
