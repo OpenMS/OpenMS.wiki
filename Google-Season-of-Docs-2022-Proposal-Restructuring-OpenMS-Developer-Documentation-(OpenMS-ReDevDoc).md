@@ -18,10 +18,11 @@ Besides duplicated class documentation, there are also two tutorials for softwar
 ## OpenMS ReDevDoc scope
 The OpenMS project (code-named OpenMS ReDevDoc) will:
 * Review the current C++ tutorial and update to the latest release of OpenMS, currently 2.8 with 3.0 in the works. 
-* Improve the maintainability of the C++ documentation by combining Doxygen, breathe and Sphinx, similar to how it is done for pyOpenMS.
-* Devise and document a metabolomics workflow for example culminating in visualisation of quantities of metabolites in a mixture.
-* Create a quick “cheat sheet” that documents the main classes and methods.
-* Make a documentation landing page that summarizes all available documentation, both on the C++ and the Python side
+* Make the C++ documentation similar to the pyOpenMS by porting it to reST.
+* Improve the maintainability of the C++ documentation by combining Doxygen, Breathe and Sphinx in a CMake script.
+* Translate the pyOpenMS metabolomics workflow to a C++ tutorial example.
+* Create  “cheat sheet” that documents the main classes and methods.
+* Make a documentation landing page that summarizes all available documentation, both on the C++ and the Python side.
 
 Work that is out-of-scope of the OpenMS ReDevDoc project:
 * Substantial changes to the Python API and pyOpenMS tutorial documentation
@@ -29,10 +30,9 @@ Work that is out-of-scope of the OpenMS ReDevDoc project:
 The core OpenMS developers Hannes Rost, Axel Walter, Timo Sachsenberg and Tjeerd Dijkstra have committed to supervise the OpenMS ReDevDoc project. We have identified Rahul Agrawal, who worked on last year's GSoD project as technical writer.
 
 ## Measuring OpenMS ReDevDoc success
-OpenMS receives an average of 300 pull requests per year to add or update classes or functions. pyOpenMS is downloaded 2500 per quarter on average [pypistats of pyOpenMS](https://pypistats.org/packages/pyopenms)). We believe that improved tutorials will result in more pull requests for OpenMS and more downloads of pyOpenMS.
+OpenMS receives an average of 300 pull requests per year to add or update classes or functions. Most of these pull requests are from the core OpenMS developers and only 20 of them were from new developers in 2021. We believe that improved tutorials will result in more pull requests from new developers for OpenMS.
 We would consider the OpenMS ReDevDoc project successful if, after publication of the new documentation:
-* The yearly number of pull requests increases by 25%
-* The quarterly number of downloads of pyOpenMS increases by 25%
+* The yearly number of pull requests by new developers doubles in 2023
 
 ## Previous experience with GSoD or GSoC
 In 2021 we were successful in the GSoD program and Rahul Agrawal improved documentation on the Python side. In detail he documented over 300 classes distributed over 22 pull requests, made the readthedocs code snippets live by integration with binder and wrote a tutorial showing how to integrate pyOpenMS with Machine Learning methods.
@@ -52,7 +52,7 @@ https://summerofcode.withgoogle.com/archive/2020/projects/5225514815455232/
 
 
 ## Project budget
-We estimate that this work will take four months to complete.
+We estimate that this work will take five months to complete.
 
 Budget item | Amount | Running Total | Notes/justifications
 ------------|--------|---------------|---------------------
