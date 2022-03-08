@@ -56,9 +56,11 @@ We estimate that this work will take five months to complete.
 
 Budget item | Amount | Running Total | Notes/justifications
 ------------|--------|---------------|---------------------
-Technical writer read up on mass spectrometry and current (py)OpenMS tutorials, propose new pyOpenMS tutorials for both proteomics and metabolomics and write documentation |8000.00 |8000.00 | One month for reading up on MS, proteomics and metabolomics. Two months for tutorials in pyOpenMS and one month for interactive code examples and C++ tutorial in lock-step with pyOpenMS one
-Project t-shirts (10 t-shirts) | 200.00 | 8200.00 | Reuse the OpenMS t-shirt design from ASMS 2019 conference
-TOTAL | | 8200.00 |
+Review and update current C++ documentation and tutorial |4000.00 |4000.00 | Two months
+Improve maintainability and add metabolomics example |4000.00 |8000.00 | Two months
+Cheatsheet, landing page and final report |2000.00 |10000.00 | One month
+Project t-shirts (10 t-shirts) | 200.00 | 10200.00 | Reuse the OpenMS t-shirt design from ASMS 2019 conference
+TOTAL | | 10200.00 |
 
 ## Contact
 Open an issue on [gitter](https://gitter.im/OpenMS/OpenMS?) to contact Tjeerd Dijkstra (@tjeerdijk), Axel Walter (@axelwalter) or Timo Sachsenberg (@timosachsenberg)
