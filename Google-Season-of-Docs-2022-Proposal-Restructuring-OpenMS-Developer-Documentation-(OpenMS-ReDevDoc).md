@@ -27,7 +27,7 @@ The OpenMS project (code-named OpenMS ReDevDoc) will:
 Work that is out-of-scope of the OpenMS ReDevDoc project:
 * Substantial changes to the Python API and pyOpenMS tutorial documentation
 
-The core OpenMS developers Hannes Rost, Axel Walter, Timo Sachsenberg and Tjeerd Dijkstra have committed to supervise the OpenMS ReDevDoc project. We have identified Rahul Agrawal, who worked on last year's GSoD project as technical writer.
+The core OpenMS developers Hannes Rost, Axel Walter, Timo Sachsenberg, and Tjeerd Dijkstra have committed to supervise the OpenMS ReDevDoc project. We have identified Rahul Agrawal, who worked on last year's GSoD project as technical writer.
 
 ## Measuring OpenMS ReDevDoc success
 OpenMS receives an average of 300 pull requests per year to add or update classes or functions. Most of these pull requests are from the core OpenMS developers and only 20 of them were from new developers in 2021. We believe that improved tutorials will result in more pull requests from new developers for OpenMS.
