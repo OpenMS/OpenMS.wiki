@@ -13,20 +13,18 @@ Rules for the GSoD 2022 program are [here](https://developers.google.com/season-
 ## The documentation problem of OpenMS
 OpenMS uses modern object-oriented, template-based C++, and extensive documentation is available for several thousand C++ functions of the public API. All development is performed in the open, using [GitHub](https://github.com/OpenMS/OpenMS). Besides from C++, most of the functionality of OpenMS is also available from Python through [pyOpenMS](https://www.openms.de/download/pyopenms/). These Python bindings allow for rapid prototyping and offer an easier route to get acquainted with OpenMS for aspiring developers, but also create a documentation issue: classes are documented in C++ using doxygen and (partly duplicated) in Python using doc strings.
 
-Besides duplicated class documentation, there are also two tutorials for software developers, one for C++ (using [doxygen](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Documentation/release/latest/html/tutorial.html#tutorial_introduction)) and one for pyOpenMS (using [readthedocs](https://pyopenms.readthedocs.io/en/latest/)). For historic reasons, these two tutorials have diverged considerably. This divergence in documentation makes it hard to support and difficult for pyOpenMS developers to make the step from pyOpenMS to C++. Also, the C++ tutorial is focused on proteomics with metabolomics completely absent. Thanks to a [2021 GSoD project](https://github.com/OpenMS/OpenMS/wiki/Google-Season-of-Docs-Proposal-Restructuring-OpenMS-Developer-Documentation-(OpenMS-ReDevDoc)), there is a [metabolomics workflow](https://pyopenms.readthedocs.io/en/latest/id_by_mz.html) in the pyOpenMS documentation. Metabolomics is an important use case for OpenMS, and its importance in biomedicine is rapidly growing.
+Besides duplicated class documentation, there are also two tutorials for software developers, one for C++ (using [doxygen](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Documentation/release/latest/html/tutorial.html#tutorial_introduction)) and one for pyOpenMS (using [readthedocs](https://pyopenms.readthedocs.io/en/latest/)). The C++ tutorial has been changed for the last few OpenMS releases and the C++ and pyOpenMS tutorial have diverged considerably. This divergence in documentation makes it hard to support and difficult for pyOpenMS developers to make the step from pyOpenMS to C++. Also, the C++ tutorial is focused on proteomics with metabolomics completely absent. Thanks to a [2021 GSoD project](https://github.com/OpenMS/OpenMS/wiki/Google-Season-of-Docs-Proposal-Restructuring-OpenMS-Developer-Documentation-(OpenMS-ReDevDoc)), there is a [metabolomics workflow](https://pyopenms.readthedocs.io/en/latest/id_by_mz.html) in the pyOpenMS documentation. Metabolomics is an important use case for OpenMS, and its importance in biomedicine is rapidly growing.
 
 ## OpenMS ReDevDoc scope
 The OpenMS project (code-named OpenMS ReDevDoc) will:
-* Review the current pyOpenMS tutorial and propose logical steps of increasing difficulty, culminating in the application of machine learning to a mass spectrometry data set, for example a gradient boosting machine to predict retention time. 
-* Using the review from the previous step, update the tutorial and relegate details (about other classes or functions) that do not fit in the flow to separate chapters.
+* Review the current C++ tutorial and update to the latest release of OpenMS, currently 2.8 with 3.0 in the works. 
+* Improve the maintainability of the C++ documentation by combining Doxygen, breathe and Sphinx, similar to how it is done for pyOpenMS.
 * Devise and document a metabolomics workflow for example culminating in visualisation of quantities of metabolites in a mixture.
 * Create a quick “cheat sheet” that documents the main classes and methods.
-* Implement interactive code examples as Jupyter Notebooks and install a pyOpenMS server, such that the code examples can be run on the server, without the need to install pyOpenMS locally.
-* Rewrite the C++ developers guide such that it is in lock-step with the pyOpenMS tutorial.
 * Make a documentation landing page that summarizes all available documentation, both on the C++ and the Python side
 
 Work that is out-of-scope of the OpenMS ReDevDoc project:
-* Substantial changes to the C++ and Python API developer documentation at the level of classes and function
+* Substantial changes to the Python API and pyOpenMS tutorial documentation
 
 The core OpenMS developers Hannes Rost, Axel Walter, Timo Sachsenberg and Tjeerd Dijkstra have committed to supervise the OpenMS ReDevDoc project. We have identified Rahul Agrawal, who worked on last year's GSoD project as technical writer.
 
