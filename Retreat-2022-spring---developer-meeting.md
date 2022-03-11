@@ -1,0 +1,39 @@
+# OpenMS developer meeting 2022
+
+## How OpenMS can make a difference.
+
+* Integration into public repositories (current problems and updates)
+* Integration into large-scale mass spec processing facilities
+* Developer and user outreach
+* User interfaces
+* Cutting-edge science and algorithms
+
+## Internal affairs 
+
+### Release 3.0
+
+### Metabolomics:
+
+### Proteomics:
+ 
+### Misc
+
+# Schedule
+## Day 1: Monday
+* 9 am: short introduction (1-2 slides each participant)
+* 11 am: general discussion, future of OpenMS 
+* 12 am: lunch
+* 1-3 pm: organizational stuff
+* 3-5 pm:
+* 5:30 pm: wrap-up
+* 8 pm-?: social coding
+
+## Day 2: Tuesday
+* 09:00 Recap of what was done yesterday
+
+## Day 3: Wednesday
+
+## Day 4: Thursday
+
+## Day 5: Friday
+
