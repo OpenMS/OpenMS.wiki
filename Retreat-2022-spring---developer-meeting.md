@@ -13,6 +13,9 @@
 * Spectrum identification for intermediate users, hackathon
 * Behind the curtain: OpenMS build system, automated testing, packaging and deployment
 
+## Topics of interest
+* Production-ready proteomics workflows (QC, search, quant.) - Hendrik
+
 ## Internal affairs 
 
 ### Release 3.0
