@@ -8,6 +8,11 @@
 * User interfaces
 * Cutting-edge science and algorithms
 
+## Training sessions
+* OpenMS for beginners, hackathon
+* Spectrum identification for intermediate users, hackathon
+* Behind the curtain: OpenMS build system, automated testing, packaging and deployment
+
 ## Internal affairs 
 
 ### Release 3.0
