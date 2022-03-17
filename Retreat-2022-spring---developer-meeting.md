@@ -9,15 +9,15 @@
 * Cutting-edge science and algorithms
 
 ## Training sessions
-* OpenMS for beginners, hackathon
-* Spectrum identification for intermediate users, hackathon
-* Behind the curtain: OpenMS build system, automated testing, packaging and deployment
+* OpenMS for beginners, **hackathon: Using GitHub, creating issues and PRs, interpreting the CI results**
+* Spectrum identification for intermediate user, **hackathon: simple top-down identification engine**
+* Behind the curtain: OpenMS build system, automated testing, packaging and deployment, **hackathon: typical errors and how they are solved**
 
 ## Topics of interest
 * Production-ready proteomics workflows (QC, search, quant.) - Hendrik
 * Efficient data layout - GSoC related discussions
 
-Potential hackathon:
+Potential additional hackathon:
 * Speeding up the ID sqlite code
 
 ## Internal affairs 
