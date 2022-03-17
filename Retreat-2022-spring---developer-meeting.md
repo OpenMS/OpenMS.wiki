@@ -10,7 +10,7 @@
 
 ## Training sessions
 * OpenMS for beginners, **hackathon: Using GitHub, creating issues and PRs, interpreting the CI results**
-* Spectrum identification for intermediate user, **hackathon: simple top-down identification engine**
+* Spectrum identification for intermediate user, **hackathon: simple top-down identification engine, tag generation**
 * Behind the curtain: OpenMS build system, automated testing, packaging and deployment, **hackathon: typical errors and how they are solved**
 
 ## Topics of interest
