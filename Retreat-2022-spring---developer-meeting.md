@@ -15,6 +15,10 @@
 
 ## Topics of interest
 * Production-ready proteomics workflows (QC, search, quant.) - Hendrik
+* Efficient data layout - GSoC related discussions
+
+Potential hackathon:
+* Speeding up the ID sqlite code
 
 ## Internal affairs 
 
