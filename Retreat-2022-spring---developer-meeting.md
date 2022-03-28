@@ -21,7 +21,9 @@
 Potential additional hackathon:
 * Speeding up the ID sqlite code
 
-## Internal affairs 
+## Internal affairs
+* EOSS grant call
+* VIP+ grant
 
 ### Release 3.0
 
