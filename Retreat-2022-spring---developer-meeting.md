@@ -25,6 +25,11 @@ Potential additional hackathon:
 * EOSS grant call
 * VIP+ grant
 
+## Training events
+* General and in context of the CZI diversity grant
+* CZI internships
+
+
 ### Release 3.0
 
 ### Metabolomics:
