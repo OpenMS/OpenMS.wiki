@@ -18,6 +18,10 @@
 * Efficient data layout - GSoC related discussions
 * FeatureFinderIdentification problem with TIMS-ToF data (SLIM-Labeling) - Hendrik
 
+Potential additional hackathon:
+* Speeding up the ID sqlite code
+* OpenMS management tips - Julianus Timo 
+
 ## Topics related to Top-Down proteomics
 * Finish merging FLASHDeconv into OpenMS - Kyowon Jihyung
 * Discuss Proforma2.0 - Ayesha Kyowon
@@ -25,9 +29,7 @@
 * Study how pytorch could be used in OpenMS - Kyowon Timo
 
 
-Potential additional hackathon:
-* Speeding up the ID sqlite code
-* OpenMS management tips - Julianus Timo 
+
 
 ## Internal affairs
 * EOSS grant call
