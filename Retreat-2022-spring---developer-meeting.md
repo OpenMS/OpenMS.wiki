@@ -1,5 +1,8 @@
 # OpenMS developer meeting 2022
 
+**Monitoring for funding agency:**
+https://de.surveymonkey.com/r/denbi-course?sc=cibi&id=000340
+
 ## How OpenMS can make a difference.
 
 * Integration into public repositories (current problems and updates)
@@ -27,7 +30,6 @@ Potential additional hackathon:
 * Discuss Proforma2.0 - Ayesha Kyowon
 * Discuss possible GUI for FLASHSuite - Timo Kyowon Jihyung
 * Study how pytorch could be used in OpenMS - Kyowon Timo
-
 
 
 
