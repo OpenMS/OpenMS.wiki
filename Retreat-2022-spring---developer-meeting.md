@@ -45,6 +45,7 @@ Potential additional hackathon:
 ### Release 3.0
 
 ### Metabolomics:
+- Finishing the workflow. Resolving the remaining issue. 
 
 ### Proteomics:
  
