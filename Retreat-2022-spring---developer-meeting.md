@@ -50,6 +50,7 @@ Potential additional hackathon:
 * Brasil? (Julianus checks it out)
 * K-HUPO?
 * PSBC?
+* ISCB Latin America 3-7 November
 
 ### Release 3.0
 
