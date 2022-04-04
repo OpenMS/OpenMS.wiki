@@ -54,10 +54,11 @@ Potential additional hackathon:
 # Schedule
 ## Day 1: Monday
 * 9 am: short introduction (1-2 slides each participant)
-* 11 am: general discussion, future of OpenMS 
+* 9:30 am: Retreat related discussions. Outing, Food, Shopping, Zoom recordings etc.
+* 11 am: Planning of the agenda for Tue, major topics and names assigned to them  
 * 12 am: lunch
-* 1-3 pm: organizational stuff
-* 3-5 pm:
+* 1-3 pm: training and hackathons part 1
+* 3-5 pm: training and hackathons part 2
 * 5:30 pm: wrap-up
 * 8 pm-?: social coding
 
