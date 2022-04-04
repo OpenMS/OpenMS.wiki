@@ -80,8 +80,10 @@ too late:
 * 09:00 Recap of what was done yesterday
 
 ## Day 3: Wednesday
+outing
 
 ## Day 4: Thursday
+* 6 pm: dinner BBQ (Timo, Julianus)
 
 ## Day 5: Friday
 
