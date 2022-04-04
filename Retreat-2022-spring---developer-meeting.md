@@ -46,10 +46,11 @@ Potential additional hackathon:
 * ECCB August 2022? - too late?
 * BOSC at ISMB 2022?
 * ISMB/ECCB 2023?
-* Outreachy?
 * Cuba? ask Yasset
 * Webinars?
 * Brasil? (Julianus checks it out)
+* Outreachy?
+* K-HUPO? 
 
 ### Release 3.0
 
