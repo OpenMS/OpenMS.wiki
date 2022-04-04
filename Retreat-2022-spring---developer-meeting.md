@@ -5,19 +5,17 @@ https://de.surveymonkey.com/r/denbi-course?sc=cibi&id=000340
 
 ## How OpenMS can make a difference.
 
-* Integration into public repositories (current problems and updates)
-* Integration into large-scale mass spec processing facilities
-* Developer and user outreach
-* User interfaces
-* Cutting-edge science and algorithms
+* Integration into public repositories and integration into large-scale mass spec processing facilities (quantms workflow)
+* Developer and user outreach (community manager)
+* User interfaces (refactoring by C. Bielow)
+* Cutting-edge science and algorithms (all)
 
 ## Training sessions
 * OpenMS for beginners, **hackathon: Using GitHub, creating issues and PRs, interpreting the CI results**
 * Spectrum identification for intermediate user, **hackathon: simple top-down identification engine, tag generation**
 * Behind the curtain: OpenMS build system, automated testing, packaging and deployment, **hackathon: typical errors and how they are solved**
 
-## Topics of interest
-* Production-ready proteomics workflows (QC, search, quant.) - Hendrik
+## Smaller topics of interest
 * Efficient data layout - GSoC related discussions
 * FeatureFinderIdentification problem with TIMS-ToF data (SLIM-Labeling) - Hendrik
 
@@ -27,11 +25,9 @@ Potential additional hackathon:
 
 ## Topics related to Top-Down proteomics
 * Finish merging FLASHDeconv into OpenMS - Kyowon Jihyung
-* Discuss Proforma2.0 - Ayesha Kyowon
+* Discuss Proforma 2.0 - Ayesha Kyowon
 * Discuss possible GUI for FLASHSuite - Timo Kyowon Jihyung
 * Study how pytorch could be used in OpenMS - Kyowon Timo
-
-
 
 ## Internal affairs
 * EOSS grant call
@@ -41,15 +37,10 @@ Potential additional hackathon:
 * General and in context of the CZI diversity grant
 * CZI internships
 
-
 ### Release 3.0
 
 ### Metabolomics:
 - Finishing the workflow. Resolving the remaining issue. 
-
-### Proteomics:
- 
-### Misc
 
 # Schedule
 ## Day 1: Monday
