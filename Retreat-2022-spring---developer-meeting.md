@@ -39,9 +39,13 @@ Potential additional hackathon:
 * General and in context of the CZI diversity grant
 * CZI internships
 
-* HUPO Cancun 4th - 8th of December (Sam, request in progress)
-* GCB 6th - 8th September (Timo, will check status)
-
+* HUPO Cancun 4th - 8th of December 2022 (Sam, request in progress)
+* GCB 6th - 8th September 2022 (Timo, will check status)
+* OpenMS (or CIBI?) user meeting? 2022
+* 
+* Outreachy?
+* ASMS 2023
+* ISMB/ECCB 2023?
 
 ### Release 3.0
 
