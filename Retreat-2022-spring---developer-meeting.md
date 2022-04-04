@@ -18,6 +18,7 @@ https://de.surveymonkey.com/r/denbi-course?sc=cibi&id=000340
 ## Smaller topics of interest
 * Efficient data layout - GSoC related discussions
 * FeatureFinderIdentification problem with TIMS-ToF data (SLIM-Labeling) - Hendrik
+* Clang format linting?
 
 Potential additional hackathon:
 * Speeding up the ID sqlite code
