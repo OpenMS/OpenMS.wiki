@@ -41,11 +41,15 @@ Potential additional hackathon:
 
 * HUPO Cancun 4th - 8th of December 2022 (Sam, request in progress)
 * GCB 6th - 8th September 2022 (Timo, will check status)
-* OpenMS (or CIBI?) user meeting? 2022
-* 
-* Outreachy?
+* OpenMS (or CIBI? or ELIXIR?) user meeting? 2022 - wait until May?
 * ASMS 2023
+* ECCB August 2022? - too late?
+* BOSC at ISMB 2022?
 * ISMB/ECCB 2023?
+* Outreachy?
+* Cuba? ask Yasset
+* Webinars?
+* Brasil? (Julianus checks it out)
 
 ### Release 3.0
 
