@@ -40,7 +40,8 @@ Potential additional hackathon:
 * CZI internships
 
 * HUPO Cancun 4th - 8th of December (Sam, request in progress)
-* 
+* GCB 6th - 8th September (Timo, will check status)
+
 
 ### Release 3.0
 
