@@ -52,6 +52,7 @@ request half or full-day trainings at:
 * PSBC?
 * ISCB Latin America 3-7 November
 * Axel/Efi contact individual metabolomics labs
+* Olga May institute 2023 (Oliver)
 
 * ECCB August 2022? - too late?
 ### Release 3.0
