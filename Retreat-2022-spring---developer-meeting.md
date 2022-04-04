@@ -39,6 +39,9 @@ Potential additional hackathon:
 * General and in context of the CZI diversity grant
 * CZI internships
 
+* HUPO Cancun 4th - 8th of December (Sam, request in progress)
+* 
+
 ### Release 3.0
 
 ### Metabolomics:
