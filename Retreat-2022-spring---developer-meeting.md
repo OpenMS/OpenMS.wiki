@@ -39,15 +39,14 @@ Potential additional hackathon:
 * General and in context of the CZI diversity grant
 * CZI internships
 
-request half or full-day trainings at:
+Request half or full-day trainings at:
 * HUPO Cancun 4th - 8th of December 2022 (Sam, request in progress)
 * GCB 6th - 8th September 2022 (Timo, will check status)
 * OpenMS (or CIBI? or ELIXIR?) user meeting? 2022 - wait until May?
-* BOSC at ISMB 2022? (Eugen, check if still possible to apply for training)
 * Cuba? ask Yasset (Timo will ask)
 * Brasil? (Julianus checks it out)
-* K-HUPO? 
-* PSBC?
+* K-HUPO? (Kyuwon)
+* PSB Hawaii, January 3-7, 2023?
 * ISCB Latin America 3-7 November
 * Axel/Efi contact individual metabolomics labs
 * Olga May institute 2023 (Oliver)
@@ -58,6 +57,8 @@ later:
 
 too late:
 * ECCB August 2022? - too late?
+* BOSC at ISMB 2022? (deadline was February)
+
 ### Release 3.0
 
 ### Metabolomics:
