@@ -47,7 +47,7 @@ Request half or full-day trainings at:
 * Brasil? (Julianus checks it out)
 * K-HUPO? (Kyuwon)
 * PSB Hawaii, January 3-7, 2023?
-* ISCB Latin America 3-7 November
+* ISCB Latin America 3-7 November, https://www.iscb.org/la2022-submissions/worktutsub, Deadline for submissions: July 30, 2022
 * Axel/Efi contact individual metabolomics labs
 * Olga May institute 2023 (Oliver)
 
