@@ -43,9 +43,7 @@ request half or full-day trainings at:
 * HUPO Cancun 4th - 8th of December 2022 (Sam, request in progress)
 * GCB 6th - 8th September 2022 (Timo, will check status)
 * OpenMS (or CIBI? or ELIXIR?) user meeting? 2022 - wait until May?
-* ASMS June 4 - 8, 2023 Houston, Texas- later
 * BOSC at ISMB 2022? (apply for training)
-* ISMB/ECCB 2023?
 * Cuba? ask Yasset (Timo will ask)
 * Brasil? (Julianus checks it out)
 * K-HUPO? 
@@ -54,6 +52,11 @@ request half or full-day trainings at:
 * Axel/Efi contact individual metabolomics labs
 * Olga May institute 2023 (Oliver)
 
+later:
+* ASMS June 4 - 8, 2023 Houston, Texas - later
+* ISMB/ECCB 2023? - later
+
+too late:
 * ECCB August 2022? - too late?
 ### Release 3.0
 
