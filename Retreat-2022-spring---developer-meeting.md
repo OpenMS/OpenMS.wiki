@@ -39,19 +39,21 @@ Potential additional hackathon:
 * General and in context of the CZI diversity grant
 * CZI internships
 
+request half or full-day trainings at:
 * HUPO Cancun 4th - 8th of December 2022 (Sam, request in progress)
 * GCB 6th - 8th September 2022 (Timo, will check status)
 * OpenMS (or CIBI? or ELIXIR?) user meeting? 2022 - wait until May?
-* ASMS 2023
-* ECCB August 2022? - too late?
-* BOSC at ISMB 2022?
+* ASMS June 4 - 8, 2023 Houston, Texas- later
+* BOSC at ISMB 2022? (apply for training)
 * ISMB/ECCB 2023?
 * Cuba? ask Yasset (Timo will ask)
 * Brasil? (Julianus checks it out)
-* K-HUPO?
+* K-HUPO? 
 * PSBC?
 * ISCB Latin America 3-7 November
+* Axel/Efi contact individual metabolomics labs
 
+* ECCB August 2022? - too late?
 ### Release 3.0
 
 ### Metabolomics:
