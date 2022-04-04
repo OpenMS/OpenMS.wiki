@@ -48,7 +48,8 @@ Potential additional hackathon:
 * ISMB/ECCB 2023?
 * Cuba? ask Yasset (Timo will ask)
 * Brasil? (Julianus checks it out)
-* K-HUPO? 
+* K-HUPO?
+* PSBC?
 
 ### Release 3.0
 
