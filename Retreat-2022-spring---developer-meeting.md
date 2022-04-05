@@ -127,7 +127,16 @@ Breakout groups
 * VIP+ grant
 * EOSS grant call
 
-2)
+2) flash group (Kyowon, Jihyung, Ayesha)
+* FLASHDeconv
+* ProForma 2.0 
+
+3) Axel, Efi, Arslan, Ayesha, Timo
+* wrapping OpenMS to pyOpenMS
+* Github tutorial
+
+4) Axel, Kyowon, Timo, Efi
+* FDR
 
 Afternoon breakout groups:
 1) Shopping (Oliver, ...)
