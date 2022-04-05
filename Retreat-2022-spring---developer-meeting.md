@@ -123,12 +123,16 @@ Timo:
 * 6 pm: dinner (Tjeerd, Oliver, Ayesha)
 
 Breakout groups
-1) Sam, Oliver, Julianus:
+1) Sam, Oliver, Julianus, Timo:
 * VIP+ grant
 * EOSS grant call
 
+2)
+
 Afternoon breakout groups:
 1) Shopping (Oliver, ...)
+
+2) Top Down (all Top-Down people, Timo, Oliver)
 
 ## Day 3: Wednesday
 outing
