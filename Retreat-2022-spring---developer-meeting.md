@@ -108,6 +108,14 @@ Julianus:
 - Jumper
 - Tutorial preparation
 
+Ayesha and Arslan:
+- CompMS Tutorial attendance
+
+Timo:
+- CompMS Tutorial
+- Jumper
+- quantms
+
 ## Day 2: Tuesday
 * 09:00 Recap of what was done yesterday
 * 12 am: lunch ()
