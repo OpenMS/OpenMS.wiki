@@ -76,9 +76,42 @@ too late:
 * 6 pm: dinner (Tjeerd, Arslan, Efi)
 * 8 pm-?: social coding
 
+Recap:
+
+Hendrik:
+- pMultiQC bug squishing
+- timsTOF waiting for data
+
+Axel, Efi:
+- FFMetaboIdent FDR discussions (linking, requantification), ideas: percolator method
+- GNPSExport pyOpenMS wrapping + hackathon
+
+Flash group:
+- FLASHDeconv integration
+- Wizard refactoring
+- Packaging issue
+- Mash suite
+
+Eugen:
+- ID session slide preparation
+- issue triage
+
+Tjeerd:
+- shopping and cooking
+
+Sam:
+- WiFi Infrastructure
+- CZI diversity grant outreach
+- pyOpenMS wrapping, opened autowrap issues of missing features
+
+Julianus:
+- Jumper
+- Tutorial preparation
+
 ## Day 2: Tuesday
 * 09:00 Recap of what was done yesterday
 * 12 am: lunch ()
+* 4 pm: GitHub / CI talk (Julianus)
 * 6 pm: dinner (Tjeerd, Oliver, Ayesha)
 
 Breakout groups
@@ -94,6 +127,8 @@ outing
 
 ## Day 4: Thursday
 * 6 pm: dinner BBQ (Timo, Julianus)
+- ProForma meeting
+- 
 
 ## Day 5: Friday
 
