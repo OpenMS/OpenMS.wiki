@@ -138,6 +138,9 @@ Breakout groups
 4) Axel, Kyowon, Timo, Efi
 * FDR
 
+5) Julianus, Hendrik
+* ProteomicsLFQ/MultiQC
+
 Afternoon breakout groups:
 1) Shopping (Oliver, ...)
 
