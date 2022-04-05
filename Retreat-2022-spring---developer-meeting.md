@@ -78,6 +78,13 @@ too late:
 
 ## Day 2: Tuesday
 * 09:00 Recap of what was done yesterday
+* 12 am: lunch ()
+* 6 pm: dinner (Tjeerd, )
+
+Breakout groups
+* Sam, Oliver, Julianus:
+* VIP+ grant
+* EOSS grant call
 
 ## Day 3: Wednesday
 outing
