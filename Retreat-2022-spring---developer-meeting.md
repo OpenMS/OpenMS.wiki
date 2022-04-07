@@ -151,14 +151,34 @@ outing
 
 ## Day 4: Thursday
 * 9 am Recap of what was done yesterday
-
+* 9:30 am Templates to assist GitHub users/automatization of releases, linting
+* 10 am start of morning breakout groups
+* 2 pm OpenMS 3.0 release and publication discussion 
+* 3 pm start afternoon breakout groups
 * 6 pm: dinner BBQ (Timo, Julianus)
 
-* TopDown meeting
-* ProForma meeting
-* Discuss possible GUI for FLASHSuite - Timo Kyowon Jihyung
-* Study how pytorch could be used in OpenMS - Kyowon Timo
- 
+Morning breakout groups/sessions:
+* Search engine tutorial (reading and understanding the SimpleSearchEngine and associated algorithms code, Ayesha, Arslan)
+* FLASH Wizard refactoring (Jihyung)
+* Metabolomics high-throughput workflow (Efi, Axel): 
+  * investigate properties of false positive features
+  * metadata table generation for GNPS export
 
+* Debugging of MapAlignerPoseClustering in case of NaN values
+
+Afternoon breakout groups:
+
+* TopDown meeting (2pm, TopDown guys)
+  * ProForma meeting
+  * Discuss possible GUI for FLASHSuite - Timo Kyowon Jihyung
+  * Study how pytorch could be used in OpenMS - Kyowon Timo
+
+* Metabolomics high-throughput workflow (continued, Axel, Efi): 
+  * investigate properties of false positive features
+  * metadata table generation for GNPS export
+
+* ID datastructure (Eugen)
+
+ 
 ## Day 5: Friday
 
