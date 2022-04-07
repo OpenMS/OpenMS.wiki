@@ -117,7 +117,7 @@ Timo:
 - quantms
 
 ## Day 2: Tuesday
-* 09:00 Recap of what was done yesterday
+* 9 am Recap of what was done yesterday
 * 12 am: lunch ()
 * 4 pm: GitHub / CI talk (Julianus)
 * 6 pm: dinner (Tjeerd, Oliver, Ayesha)
@@ -150,9 +150,15 @@ Afternoon breakout groups:
 outing
 
 ## Day 4: Thursday
+* 9 am Recap of what was done yesterday
+
 * 6 pm: dinner BBQ (Timo, Julianus)
-- ProForma meeting
-- 
+
+* TopDown meeting
+* ProForma meeting
+* Discuss possible GUI for FLASHSuite - Timo Kyowon Jihyung
+* Study how pytorch could be used in OpenMS - Kyowon Timo
+ 
 
 ## Day 5: Friday
 
