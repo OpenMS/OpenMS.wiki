@@ -135,7 +135,7 @@ Breakout groups
 * wrapping OpenMS to pyOpenMS
 * Github tutorial
 
-4) Axel, Kyowon, Timo, Efi
+4) Axel, Ayesha, Kyowon, Timo, Efi
 * FDR
 
 5) Julianus, Hendrik
