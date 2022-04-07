@@ -146,6 +146,8 @@ Afternoon breakout groups:
 
 2) Top Down (all Top-Down people, Timo, Oliver)
 
+3) Identification in OpenMS, Simple TopDown ID tool (Eugen, Koywon, Timo, Ayesha, Arslan)
+
 ## Day 3: Wednesday
 outing
 
@@ -164,7 +166,7 @@ Morning breakout groups/sessions:
   * investigate properties of false positive features
   * metadata table generation for GNPS export
 
-* Debugging of MapAlignerPoseClustering in case of NaN values
+* Debugging of MapAlignerPoseClustering in case of NaN values (Eugen)
 
 Afternoon breakout groups:
 
