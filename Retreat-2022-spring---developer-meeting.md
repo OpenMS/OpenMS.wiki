@@ -210,9 +210,15 @@ Misc:
 - Debugging the nightly test failures
 - 3.0 Release and paper discussion. Started paper draft data dump
 
-
-
 Morning breakout groups/sessions:
 * Top Down meeting with Oliver
   * Discuss possible GUI for FLASHSuite - Timo Kyowon Jihyung
 
+Action points and responsibilities:
+- Date for developer meeting 2023 (Tjeerd: propose dates)
+- Date for user meeting 2023 (Timo: Find out if we will do this partner's ELIXIR, propose date September?)
+- Training events (Sam: talk to Mohammad to take over outreach to conferences and give update on responses)
+- Release 3.0 planning (Julianus)
+- OpenMS 3.0 paper (Sam: Biweekly catch up, write-a-thon)
+- Retreat related: photos (all), recordings (Julianus), collection of expenses (Hendrik sheet, second page)
+- https://de.surveymonkey.com/r/denbi-course?sc=cibi&id=000340 
