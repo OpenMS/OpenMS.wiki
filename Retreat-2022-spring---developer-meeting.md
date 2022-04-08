@@ -195,13 +195,13 @@ Top Down group
 - Wizard refactoring
 - PR polishing
 - Pro Forma 2.0 talk and discussion
+- MASHsuite integration, protocols for different instruments etc. example for parameter registration https://github.com/OpenMS/OpenMS/blob/develop/src/topp/PeakPickerHiRes.cpp#L183-L184
 
 Metabolomics:
 - Requantification false positives can be removed with quality filter in feature finder metabo (removes 80% to 90%)
 - Will be added to the tool
 - Workflow polishing
 - Improved ID mapping via feature ID instead of retention time / m/z
-
 
 
 Morning breakout groups/sessions:
