@@ -224,3 +224,8 @@ Action points and responsibilities:
 - https://de.surveymonkey.com/r/denbi-course?sc=cibi&id=000340
 - contact hotel (Jihyung: contact with names, university billing address, emails, Timo: receipt paid via booking.com)
 - ID data structure: documentation, testing (equality on structure and file level), TOPPView integration, Create sqlite queries that replace the address based primary and secondary keys by the actual value(s), export in e.g., TextExporter
+- Top Down: set up regular meetings with Oliver (Kyowon: bi-weekly)
+- Metabolomics: regular meetings with Axel and Efi for finishing the workflow (Efi)
+- MapAlignment issue
+- MetaboliteAdductDecharger issue with adducts (losses vs. adducts), negative ion mode issues?
+- See how MapAlignmentTreeBased could be changed to also work with non-ID data, MapAlignerSpectrum?
