@@ -172,7 +172,6 @@ Afternoon breakout groups:
 
 * TopDown meeting (2pm, TopDown guys)
   * ProForma meeting
-  * Discuss possible GUI for FLASHSuite - Timo Kyowon Jihyung
   * Study how pytorch could be used in OpenMS - Kyowon Timo
 
 * Metabolomics high-throughput workflow (continued, Axel, Efi): 
@@ -203,6 +202,6 @@ Metabolomics:
 - Workflow polishing
 - Improved ID mapping via feature ID instead of retention time / m/z
 
-
 Morning breakout groups/sessions:
 * Top Down meeting with Oliver
+  * Discuss possible GUI for FLASHSuite - Timo Kyowon Jihyung
