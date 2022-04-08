@@ -208,7 +208,7 @@ ID datastructure:
 
 Misc:
 - Debugging the nightly test failures
-- started paper draft data dump
+- 3.0 Release and paper discussion. Started paper draft data dump
 
 Morning breakout groups/sessions:
 * Top Down meeting with Oliver
