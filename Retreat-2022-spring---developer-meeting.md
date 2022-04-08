@@ -183,4 +183,5 @@ Afternoon breakout groups:
 
  
 ## Day 5: Friday
-
+9 am Recap
+2 pm identification of open action points and responsibilities, planning of next user meeting, regular events and hackathons
