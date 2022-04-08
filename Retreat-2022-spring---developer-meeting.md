@@ -186,6 +186,7 @@ Afternoon breakout groups:
 9 am Recap
 10 am morning breakout groups
 2 pm identification of open action points and responsibilities, planning of next user meeting, regular events and hackathons
+3 pm afternoon breakout groups 
 6 pm linter deadline
 
 
