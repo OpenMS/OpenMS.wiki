@@ -189,6 +189,20 @@ Afternoon breakout groups:
 3 pm afternoon breakout groups 
 6 pm linter deadline
 
+Recap:
+Top Down group
+- FLASHDeconv test
+- Wizard refactoring
+- PR polishing
+- Pro Forma 2.0 talk and discussion
+
+Metabolomics:
+- Requantification false positives can be removed with quality filter in feature finder metabo (removes 80% to 90%)
+- Will be added to the tool
+- Workflow polishing
+- Improved ID mapping via feature ID instead of retention time / m/z
+
+
 
 Morning breakout groups/sessions:
 * Top Down meeting with Oliver
