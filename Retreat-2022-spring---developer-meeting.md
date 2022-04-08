@@ -231,3 +231,4 @@ Action points and responsibilities:
 - See how MapAlignmentTreeBased could be changed to also work with non-ID data, MapAlignerSpectrum?
 - pyTorch integration?
 - VIP+ grant, letter of support, KNIME, tech transfer
+- Job description for Qt developer or PhD student (Kyowon)
