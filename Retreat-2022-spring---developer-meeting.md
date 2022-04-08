@@ -184,4 +184,10 @@ Afternoon breakout groups:
  
 ## Day 5: Friday
 9 am Recap
+10 am morning breakout groups
 2 pm identification of open action points and responsibilities, planning of next user meeting, regular events and hackathons
+6 pm linter deadline
+
+
+Morning breakout groups/sessions:
+* Top Down meeting with Oliver
