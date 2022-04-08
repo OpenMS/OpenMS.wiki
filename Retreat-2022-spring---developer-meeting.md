@@ -221,4 +221,6 @@ Action points and responsibilities:
 - Release 3.0 planning (Julianus)
 - OpenMS 3.0 paper (Sam: Biweekly catch up, write-a-thon)
 - Retreat related: photos (all), recordings (Julianus), collection of expenses (Hendrik sheet, second page)
-- https://de.surveymonkey.com/r/denbi-course?sc=cibi&id=000340 
+- https://de.surveymonkey.com/r/denbi-course?sc=cibi&id=000340
+- contact hotel (Jihyung: contact with names, university billing address, emails, Timo: receipt paid via booking.com)
+- ID data structure: documentation, testing (equality on structure and file level), TOPPView integration, Create sqlite queries that replace the address based primary and secondary keys by the actual value(s), export in e.g., TextExporter
