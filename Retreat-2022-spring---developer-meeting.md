@@ -229,3 +229,5 @@ Action points and responsibilities:
 - MapAlignment issue
 - MetaboliteAdductDecharger issue with adducts (losses vs. adducts), negative ion mode issues?
 - See how MapAlignmentTreeBased could be changed to also work with non-ID data, MapAlignerSpectrum?
+- pyTorch integration?
+- VIP+ grant
