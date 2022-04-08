@@ -210,6 +210,8 @@ Misc:
 - Debugging the nightly test failures
 - 3.0 Release and paper discussion. Started paper draft data dump
 
+
+
 Morning breakout groups/sessions:
 * Top Down meeting with Oliver
   * Discuss possible GUI for FLASHSuite - Timo Kyowon Jihyung
