@@ -216,7 +216,7 @@ Morning breakout groups/sessions:
 
 Action points and responsibilities:
 - Date for developer meeting 2023 (Tjeerd: propose dates 17-22 April 2023, 13-18 March)
-- Date for user meeting 2023 (Timo: Find out if we will do this partner's ELIXIR, propose date September?)
+- Date for user meeting 2022 (Timo: Find out if we will do this partner's ELIXIR, propose date September?)
 - Training events (Sam: talk to Mohammad to take over outreach to conferences and give update on responses)
 - Release 3.0 planning (Julianus)
 - OpenMS 3.0 paper (Sam: Biweekly catch up, write-a-thon)
