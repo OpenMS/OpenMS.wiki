@@ -109,7 +109,7 @@ This is safe because the first statement in each else branch is used, which is i
 <a name="ex_class"></a>
 ### Example class files 
 
-In OpenMS, every `.h` file must be accompanied by a `.cpp` file, even if is just a ``dummy''. This way a global make will stumble across errors. The `.h` and `.cpp` files should be structured as follows:
+In OpenMS, every `.h` file must be accompanied by a `.cpp` file, even if is just a ''dummy''. This way a global make will stumble across errors. The `.h` and `.cpp` files should be structured as follows:
 
 Sample .h file
 ```cpp
@@ -187,7 +187,7 @@ class OPENMS_DLLAPI Test
     // assignment operator
     Test& operator=(const Test& test)
     {
-      //ALWAYS CHECK FOR SELF ASSIGNEMT!
+      //ALWAYS CHECK FOR SELF ASSIGNMENT!
       if (this == &test) return *this;
       //...
       return *this;
@@ -202,7 +202,7 @@ Can be omitted when the class is entirely dependent on some information or anoth
 - Destructor: 
 Should be a virtual function, unless you have a very good reason why it shouldn't. (E.g., saving a vtable pointer.) Essentially, the reason is that otherwise a `delete` invocation on a pointer to a base class will call the wrong destructor. See [here](https://isocpp.org/wiki/faq/virtual-functions#virtual-dtors) for details.
 - Copy constructor: 
-Can be omitted when it will not be used anyway, e.g. for classes that represent an anlgorithm. In this case you should declare the copy constructor private!
+Can be omitted when it will not be used anyway, e.g. for classes that represent an algorithm. In this case you should declare the copy constructor private!
 - Assignment operator: 
 Can be omitted when it will not be used anyway, e.g. for classes that represent an algorithm. In this case you should declare the assignment operator private!
 The `OPENMS_DLLAPI` macro on the first line is required for correctly building the DLL. The correct usage of this macro is explained in the OpenMS C++ guide!
@@ -525,7 +525,7 @@ class Test
 
 The defgroup command indicates that a comment block contains documentation for a group of classes, files or namespaces. This can be used to categorize classes, files or namespaces, and document those categories. You can also use groups as members of other groups, thus building a hierarchy of groups. Using the ingroup command a comment block of a class, file or namespace will be added to the group or groups.
 
-The groups (or modules as doxygen calls them) definded by the ingroup command should contain only the classes of special interest to the OpenMS user. Helper classes and such must be omitted.
+The groups (or modules as doxygen calls them) defined by the ingroup command should contain only the classes of special interest to the OpenMS user. Helper classes and such must be omitted.
 
 Documentation which does not belong to a specific .cpp or .h file can be written into a separate Doxygen file (with the ending .doxygen). This file will also be parsed by Doxygen.
 
@@ -540,7 +540,7 @@ Please add the name of the responsible person in parentheses!
 Please add the name of the responsible person in parentheses!
 @deprecated Deprecated class, that must be removed in the next release.
 @experimental Experimental class, that will perhaps not make it to the library.
-@bug Decrription of a bug in the class/method. 
+@bug Description of a bug in the class/method. 
 Please add the name of the finder in parentheses!
 Doxygen is not hard to learn, have a look at the manual :-)
 ```
