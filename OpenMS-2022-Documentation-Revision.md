@@ -15,5 +15,7 @@ Work that is out-of-scope of the OpenMS ReDevDoc project:
 * Substantial changes to the Python API and pyOpenMS tutorial documentation
 
 # OpenMS documentation extras
-* Porting the current Wordpress-based OpenMS web site to a modern design and framework
+1. reworkand improve the structure of the existing webpage
+2. transition to a lightweight web page or framework that is hosted on GitHub (if possible)
+3. improve style and design
 * Adding tags to manual and tutorial pages so frequency of accessing can be tracked by Google analytics
