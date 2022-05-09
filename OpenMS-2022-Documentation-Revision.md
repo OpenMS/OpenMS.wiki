@@ -14,6 +14,6 @@ The OpenMS project (code-named OpenMS ReDevDoc) will:
 Work that is out-of-scope of the OpenMS ReDevDoc project:
 * Substantial changes to the Python API and pyOpenMS tutorial documentation
 
-# OpenMS Extra ideas
+# OpenMS documentation extras
 * Porting the current Wordpress-based OpenMS web site to a modern design and framework
 * Adding tags to manual and tutorial pages so frequency of accessing can be tracked by Google analytics
