@@ -1,6 +1,8 @@
-This page will serve as a high-level description of the work plan for the OpenMS 2022 Documentation Revision. As we (1) have obtained funding outside of the GSoD program and (2) do not need to stick to the letter of the GSoD plan, if we have defendable reasons, we can redefine and extend here.
+This page will serve as a high-level description of the work plan for the OpenMS 2022 Documentation Revision. We can redefine and extend the work plan (project scope) because
+* we have obtained funding outside of the GSoD program
+* we do not need to stick to the letter of the GSoD plan, if we have defendable reasons
 
-## OpenMS ReDevDoc scope (from the [GSoD grant application](https://github.com/OpenMS/OpenMS/wiki/Google-Season-of-Docs-2022-Proposal-Restructuring-OpenMS-Developer-Documentation-(OpenMS-ReDevDoc)))
+# OpenMS ReDevDoc scope (from the [GSoD grant application](https://github.com/OpenMS/OpenMS/wiki/Google-Season-of-Docs-2022-Proposal-Restructuring-OpenMS-Developer-Documentation-(OpenMS-ReDevDoc)))
 The OpenMS project (code-named OpenMS ReDevDoc) will:
 * Review the current C++ tutorial and update to the latest release of OpenMS, currently 2.8 with 3.0 in the works. 
 * Make the C++ documentation similar to the pyOpenMS by porting it to reStructuredText.
@@ -11,3 +13,7 @@ The OpenMS project (code-named OpenMS ReDevDoc) will:
 
 Work that is out-of-scope of the OpenMS ReDevDoc project:
 * Substantial changes to the Python API and pyOpenMS tutorial documentation
+
+# OpenMS Extra ideas
+* Porting the current Wordpress-based OpenMS web site to a modern design and framework
+* Adding tags to manual and tutorial pages so frequency of accessing can be tracked by Google analytics
