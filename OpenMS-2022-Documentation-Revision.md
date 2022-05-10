@@ -26,7 +26,8 @@ We will move to readthedocs:
 * Tutorials from doxygen
 * Tool documentations (will be very tricky since it is a mix of in-source doxygen and generated html from the binaries. We need to checkout OpenMS and get the latest built tools)
 * Use cases and other things from website
-* Workflow tutorials? Tricky since it needs to be nicely printable as a handout. And chapters need to be configurable. And needs to be in-sync with the actual workflow files 
+* Workflow tutorials? Tricky since it needs to be nicely printable as a handout. And chapters need to be configurable. And needs to be in-sync with the actual workflow files
+
 We will keep in doxygen:
 * API docs
 * building instructions, coding conventions, developer faq, cpp guide, (link external code against openms)
