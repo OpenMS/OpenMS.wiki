@@ -38,3 +38,7 @@ We will keep in doxygen:
 Website only has news, people, institutions, publications, and landing page
 
 The wiki should only contain onboarding/release/internal instructions and meeting minutes. Everything else will be converted to the target format of where it should end up
+
+We could try to rewrite the non-API doc parts that stay in doxygen to Markdown but Tapasweni found that there are still a lot of issues with the doxygen support and it might be better to stay with doxygen syntax.
+Trying doxygen themes is a nice-to-have but developers will not care too much.
+Tapasweni even proposed not to couple documentation to releases.
