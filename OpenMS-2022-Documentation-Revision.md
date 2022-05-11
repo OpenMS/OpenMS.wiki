@@ -29,7 +29,8 @@ We will move to readthedocs:
 * Tool documentations (will be very tricky since it is a mix of in-source doxygen and generated html from the binaries. We need to checkout OpenMS and get the latest built tools)
 * Use cases, applications, workflows from website
 * Workflow tutorials? Tricky since it needs to be nicely printable as a handout. And chapters need to be configurable. And needs to be in sync with the actual workflow files
-* building instructions
+  - handbook/PDFs
+* Building instructions
 * GitHub wiki
 
 We will keep in doxygen:
