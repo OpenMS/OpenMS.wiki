@@ -1,4 +1,5 @@
-The workflows require the current [developer version of OpenMS](http://ftp.mi.fu-berlin.de/pub/OpenMS/nightly_binaries/).
+These workflows are **not actively maintained** but might be helpful as a starting point or if you get them to run.
+Expect minor and major differences in parameter names and/or input/output files with current versions of OpenMS (and its corresponding KNIME plugin)
 
 For downloading the workflows, please follow the links and press **[Download ZIP]**.
 
