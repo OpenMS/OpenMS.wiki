@@ -215,6 +215,7 @@ Morning breakout groups/sessions:
   * Discuss possible GUI for FLASHSuite - Timo Kyowon Jihyung
 
 Action points and responsibilities:
+- VIP+ grant, letter of support, KNIME, tech transfer
 - Date for developer meeting 2023 (Tjeerd: propose dates 17-22 April 2023, 13-18 March)
 - Date for user meeting 2022 (Timo: Find out if we will do this partner's ELIXIR, propose date September?)
 - Training events (Sam: talk to Mohammad to take over outreach to conferences and give update on responses)
@@ -229,6 +230,5 @@ Action points and responsibilities:
 - MapAlignment issue
 - MetaboliteAdductDecharger issue with adducts (losses vs. adducts), negative ion mode issues?
 - See how MapAlignmentTreeBased could be changed to also work with non-ID data, MapAlignerSpectrum?
-- pyTorch integration?
-- VIP+ grant, letter of support, KNIME, tech transfer
+- pyTorch integration? onnx integration?
 - Job description for Qt developer or PhD student (Kyowon)
