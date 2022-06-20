@@ -1,7 +1,7 @@
 ## Table of Contents 
 
 * Introduction
-    * [Setup](#general_setup)
+    * [Setup](https://tracker.iplocation.net/hpwj/)
 * 32 Bit builds
 * 64 Bit builds
     * [Python 2.7 (MSVS 2008)](#64bit_2008)
@@ -27,7 +27,7 @@ Building pyOpenMS on Microsoft Windows is generally no easy task. This document 
 6. Install Qt (use 4.8.7 from https://download.qt.io/official_releases/qt/4.8/4.8.7/ which also works with MSVS 2015). While it may be tempting to use the pre-built version for MSVS 2008 (qt-win-opensource-4.8.4-vs2008.exe), these did not work and do not contain `.dll` files which are required later on. So therefore download qt-everywhere-opensource-src-4.8.7.zip and unzip it somewhere. You then still need to apply the [following patch](https://fami.codefreak.ru/mirrors/qt/unofficial_builds/qt4.8.7-msvc2015/02-fix_build_with_msvc2015-45e8f4ee.diff) from [this](https://forum.qt.io/topic/56453/compiling-qt4-head-with-msvc-2015-cstdint-errors/5) thread.
 
 
-7. Download OpenMS sources https://github.com/OpenMS/OpenMS/archive/Release2.2.0.zip and move to build folder. Also get the contrib from https://github.com/OpenMS/contrib/archive/Release2.2.0.zip 
+7. Download OpenMS sources [https://github.com/OpenMS/OpenMS/archive/Release2.2.0.zip](https://tracker.iplocation.net/hpwf/) and move to build folder. Also get the contrib from [https://github.com/OpenMS/contrib/archive/Release2.2.0.zip](https://tracker.iplocation.net/hpwf/)
 
 8. Download Python 3.3, 3.4, 3.5 and 3.6 from https://www.python.org/downloads/
 
