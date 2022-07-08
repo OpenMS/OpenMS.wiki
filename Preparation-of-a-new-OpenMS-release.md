@@ -60,6 +60,7 @@ Note: New GUI tools don't generate ini files and therefor must be excluded form 
     1. Check if new developers added themself to the list of authors in AUTHORS
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
     1. Check if tutorial.html#tutorial_library_overview is up-to-date
+    1. Check if library version (e.g., "Qt 5.9", minimum cmake version) mentioned in build instructions match to requirements in cmake files.
     1. Update the ${CURRENTYEAR}.bib files on our Wordpress instance with novel publications by logging in, clicking on OpenMS in the upper left, selecting Media (on the left), searching for ${CURRENTYEAR}.bib, saving and deleting it if present and re-uploading an updated version. Add them to https://scholar.google.de/citations?user=tQ26gxIAAAAJ&hl=en, too.
     1. Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper. 
         1. Run the doc target `make doc_xml`
