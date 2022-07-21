@@ -29,7 +29,6 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. Check in your OpenMS-build/bin folder for the compiled example files
         1. Check if you can run the files
     1. Check and fix static code and style analysis
-        1. cpplint violations (can be fixed with uncrustify, check if new version of tool exists - report as issue if so)
         1. cppcheck (in general manually fixed, check if newer version of tool exists - report as issue if so)
         1. Check and fix checker.php script violations
         1. Check and fix pyOpenMS failed tests
@@ -119,7 +118,6 @@ Release (with asset and correct target branch master or release/*) on the OpenMS
     1. If tests are successful comment "@Bioconda-Bot please add label" and wait for a review of the bioconda maintainer. Then merge.
     1. Merge changes on the release/master branch back to develop
     1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/ and latest release) to label the last build of the old version as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated. KNIME should automatically fetch the new plugin, once it is softlinked to release/latest on our archive.
-    1. Upload the installers to sourceforge (e.g. sftp to SFUSER@frs.sourceforge.net/home/pfs/project/o/op/open-ms/OpenMS/RELEASE_NAME )
     1. Create a release of the OpenMS/Tutorial for the current version tag and attach https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/Handout/master/*.pdf
     1. Post news to Website and Social Media (check that there are no links to old docu or downloads, otherwise make it point to "latest")
         1. http://www.openms.de/download/knime-plugin/
