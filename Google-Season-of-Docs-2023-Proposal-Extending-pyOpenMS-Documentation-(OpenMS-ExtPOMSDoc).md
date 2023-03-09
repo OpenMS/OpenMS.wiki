@@ -8,8 +8,8 @@ OpenMS uses modern object-oriented, template-based C++, and extensive documentat
 
 Besides duplicated class documentation, there are also two tutorials for software developers, one for C++ (using [doxygen](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Documentation/release/latest/html/tutorial.html#tutorial_introduction)) and one for pyOpenMS (using [readthedocs](https://pyopenms.readthedocs.io/en/latest/)). The C++ tutorial and documentation has not been updated for the last few OpenMS releases whereas the pyOpenMS ones have been updated recently with a 2021 grant from Season of Docs. Thus the documentation and tutorials have diverged considerably. This divergence makes it difficult for starting developers to make the step from pyOpenMS (easier to learn) to C++ (more efficient in runtime and memory and long-term support). Also, the C++ tutorial is focused on proteomics with metabolomics completely absent. Thanks to a [2021 GSoD project](https://github.com/OpenMS/OpenMS/wiki/Google-Season-of-Docs-Proposal-Restructuring-OpenMS-Developer-Documentation-(OpenMS-ReDevDoc)), there is a [metabolomics workflow](https://pyopenms.readthedocs.io/en/latest/id_by_mz.html) in the pyOpenMS documentation. Metabolomics is an important use case for OpenMS, and its importance in biomedicine is growing rapidly.
 
-## OpenMS ReDevDoc scope
-The OpenMS project (code-named OpenMS ReDevDoc) will:
+## OpenMS ExtPOMSDoc scope
+The OpenMS project (code-named OpenMS ExtPOMSDoc) will:
 * Review the current C++ tutorial and update to the latest release of OpenMS, currently 2.8 with 3.0 in the works. 
 * Make the C++ documentation similar to the pyOpenMS by porting it to reStructuredText.
 * Improve the maintainability of the C++ documentation by combining Doxygen, Breathe and Sphinx in a CMake script.
@@ -17,14 +17,14 @@ The OpenMS project (code-named OpenMS ReDevDoc) will:
 * Create “cheat sheet” that documents the main classes and methods.
 * Make a documentation landing page that summarizes all available documentation, both on the C++ and the Python side.
 
-Work that is out-of-scope of the OpenMS ReDevDoc project:
+Work that is out-of-scope of the OpenMS ExtPOMSDoc project:
 * Substantial changes to the Python API and pyOpenMS tutorial documentation
 
 The core OpenMS developers Hannes Rost, Axel Walter, Timo Sachsenberg, and Tjeerd Dijkstra have committed to supervise the OpenMS ReDevDoc project. We have identified Rahul Agrawal, who worked on last year's GSoD project as technical writer.
 
-## Measuring OpenMS ReDevDoc success
+## Measuring OpenMS ExtPOMSDoc success
 OpenMS receives an average of 300 pull requests per year to add or update classes or functions. Most of these pull requests are from the core OpenMS developers and only 20 of them were from new developers in 2021. We believe that improved tutorials will result in more pull requests from new developers for OpenMS. Also, after successful completion, metabolomics workflows will documented both in pyOpenMS and KNIME/TOPPAS.
-We would consider the OpenMS ReDevDoc project successful if, after publication of the new documentation:
+We would consider the OpenMS ExtPOMSDoc project successful if, after publication of the new documentation:
 * The yearly number of pull requests by new developers increase by 50% in 2023
 * The number of questions (on GitHub and Gitter) about metabolomics workflows increases by 25% in 2023
 
