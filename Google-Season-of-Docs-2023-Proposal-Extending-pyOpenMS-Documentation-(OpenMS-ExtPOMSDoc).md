@@ -19,15 +19,15 @@ The OpenMS project (code-named OpenMS ExtPOMSDoc) will:
 * Review the current pyOpenMS manual and update to the latest release of OpenMS, currently 2.8 with 3.0 expected in 2023. 
 * Add an introduction and code examples of the analysis of [top-down proteomics](https://en.wikipedia.org/wiki/Top-down_proteomics) data.
 * Add an introduction and code examples of the analysis of [data independent acquisition proteomics](https://en.wikipedia.org/wiki/Data-independent_acquisition) data.
-* Improve the maintainability of the C++ documentation by combining Doxygen, Breathe and Sphinx in a CMake script.
-* Translate the pyOpenMS metabolomics workflow to a C++ tutorial example including KNIME and TOPPAS.
-* Create “cheat sheet” that documents the main classes and methods.
-* Make a documentation landing page that summarizes all available documentation, both on the C++ and the Python side.
+* Add an introduction and code examples of the analysis of [protein-protein crosslinking](https://www.nature.com/articles/s41467-021-23666-z) data
+* Add an introduction and code examples of the analysis of [RNA mass spectrometry](https://www.nature.com/articles/s41467-020-14665-7) data
+* Polish existing pyOpenMS tutorial to follow good python programming practices.
+* Change readthedocs manual theme from the Furo to the PyData theme so that the theme itself is also under version control.
 
 Work that is out-of-scope of the OpenMS ExtPOMSDoc project:
 * Changes to OpenMS web site, OpenMS readthedocs manual and the OpenMS doxygen documentation
 
-The core OpenMS developers Kyowon Jeong , Eugen Netz, Matteo Pilz, Axel Walter, Timo Sachsenberg, and Tjeerd Dijkstra have committed to supervise the OpenMS ExtPOMSDoc project.
+The core OpenMS developers Kyowon Jeong, Joshua Charkow, Eugen Netz, Sam Wein, Matteo Pilz, Axel Walter, Timo Sachsenberg, and Tjeerd Dijkstra have committed to supervise the OpenMS ExtPOMSDoc project.
 
 ## Measuring OpenMS ExtPOMSDoc success
 OpenMS receives an average of 300 pull requests per year to add or update classes or functions. Most of these pull requests are from the core OpenMS developers and only 20 of them were from new developers in 2021. We believe that improved tutorials will result in more pull requests from new developers for OpenMS. Also, after successful completion, metabolomics workflows will documented both in pyOpenMS and KNIME/TOPPAS.
@@ -36,7 +36,9 @@ We would consider the OpenMS ExtPOMSDoc project successful if, after publication
 * The number of questions (on GitHub and Gitter) about metabolomics workflows increases by 25% in 2023
 
 ## Previous experience with GSoD or GSoC
-In 2021 we were successful in the GSoD program and Rahul Agrawal improved documentation on the Python side. In detail he documented over 300 classes distributed over 22 pull requests, made the readthedocs code snippets live by integration with binder and wrote a tutorial showing how to integrate pyOpenMS with Machine Learning methods.
+In 2021 we were successful in the GSoD program ([proposal]()) and Rahul Agrawal improved documentation on the Python side. In detail he documented over 300 classes distributed over 22 pull requests, made the readthedocs code snippets live by integration with binder and wrote a tutorial showing how to integrate pyOpenMS with Machine Learning methods.
+
+In 2022 we were also successful in the GSoD program. We supplemented the GSoD funds with funds from the Chan-Zuckerberg Initiative (18k) and from the University of Tübingen (6k). We (1) ported the current OpenMS web site dating from 2015 and written in WordPress to static HTML with a modern theme and (2) added an OpenMS manual for starting mass spectrometry data analysts, in a format similar to the pyOpenMS manual. This new manual included the pdf tutorial that was used for training purposes and links to video lectures from the University of Tübingen to explain mass spectrometry concepts. A team of three technical writers helped: Rahul Agrawal worked mostly on the new web site and Tapasweni Patak and Christina Kumar who worked mainly on the new OpenMS manual.
 
 Furthermore, we have been highly active in mentoring GSoC students and participated in the course of three summers under the umbrella of the Open Bioinformatics Foundation (OBF). All students successfully completed GSoC and two of them continued contributing to OpenMS. In 2017 a student added algorithms for high-resolution isotope generators. In 2018, a student improved estimation of error probabilities and extended the project to a master thesis. In 2020, we mentored two students. The first student automatically generated an OpenMS R-package from our python bindings and the second student developed a novel tool for protein database suitability estimation. For every student, we follow the same principles: provide a friendly atmosphere on equal footing, have frequent meetings and work closely to achieve our joint goal of improving open source software and lowering the barrier of entry for beginners.
 
