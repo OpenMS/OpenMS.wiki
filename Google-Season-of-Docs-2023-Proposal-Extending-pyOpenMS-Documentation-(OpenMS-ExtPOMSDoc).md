@@ -10,15 +10,15 @@ OpenMS uses modern object-oriented, template-based C++, and extensive documentat
 * the C++ [doxygen documentation](https://abibuilder.cs.uni-tuebingen.de/archive/openms/Documentation/release/latest/html/index.html), which targets developers
 
 ## Extending the pyOpenMS documentation for specialised purposes
-With help from earlier Season of Docs grants, the OpenMS manuals for beginners and web site are state-of-the-art. These beginners are directed to ready-to-use workflows in Knime or one of the other supported workflow managers (Galaxy and NextFlow). These workflows cover the most common tasks for which mass spectrometry is used: proteomics and metabolomics.
+With help from earlier Season of Docs grants, the OpenMS manual for beginners and web site are state-of-the-art. Beginners are directed to ready-to-use workflows in Knime or in one of the other supported workflow managers (Galaxy and NextFlow). These workflows cover the most common tasks in mass spectrometry: proteomics and metabolomics.
 
-More advanced users and those with needs that cannot be met with a workflow manager are encouraged to use pyOpenMS, a Python interface to all C++ functions of OpenMS. The examples in the pyOpenMS manual cover the most common use cases, proteomics and metabolomics. However, the more specialised functionality of OpenMS, DIA and top-down proteomics, the analysis of cross-linked molecules and nucleic acid identification and quantification, is completely absent from the pyOpenMS manual. Users in these specialised fields are often drawn to OpenMS, because the tools in their sub field are point-and-click and cannot be adapted to their needs. Thus, there is a need of extending the pyOpenMS documentation with examples from specialised fields. Moreover, these sub fields are growing rapidly in importance and many important details differ from general proteomics. Thus, we also aim to provide introductions to data analysis in each of these sub fields.
+More advanced users and those with needs that cannot be met with a workflow manager are encouraged to use pyOpenMS, a Python interface to all C++ functions of OpenMS. The examples in the pyOpenMS manual cover the most common use cases, proteomics and metabolomics. However, the more specialised functionality of OpenMS, DIA and top-down proteomics, the analysis of cross-linked molecules and nucleic acid identification and quantification, is completely absent from the pyOpenMS manual. Users in these specialised fields are often drawn to OpenMS, because the tools in their sub-field are point-and-click and cannot be adapted to their needs. Thus, there is a need of extending the pyOpenMS documentation with examples from specialised fields. Moreover, these sub-fields are growing rapidly in importance and many important details differ from general proteomics. Thus, we also aim to provide introductions to data analysis in each of these sub-fields.
 
 ## OpenMS ExtPOMSDoc scope
 The OpenMS project (code-named OpenMS ExtPOMSDoc) will:
-* Review the current pyOpenMS manual and update to the latest release of OpenMS, currently 2.8 with 3.0 expected in 2023. 
-* Polish existing pyOpenMS tutorial to follow good python programming practices.
-* Change readthedocs manual theme from the Furo to the PyData theme so that the theme itself is also under version control.
+* Review the current pyOpenMS manual and update to the latest release of OpenMS, currently 2.8 with 3.0 expected in the summer of 2023. 
+* Polish the current pyOpenMS tutorial to follow good python programming practices.
+* Change the readthedocs manual theme from the Furo to the PyData theme so that the theme itself is also under version control.
 * Add an introduction and code examples of the analysis of [top-down proteomics](https://en.wikipedia.org/wiki/Top-down_proteomics) data.
 * Add an introduction and code examples of the analysis of [data independent acquisition proteomics](https://en.wikipedia.org/wiki/Data-independent_acquisition) data.
 * Add an introduction and code examples of the analysis of [protein-protein crosslinking](https://www.nature.com/articles/s41467-021-23666-z) data
@@ -30,10 +30,10 @@ Work that is out-of-scope of the OpenMS ExtPOMSDoc project:
 The core OpenMS developers Kyowon Jeong, Joshua Charkow, Eugen Netz, Sam Wein, Matteo Pilz, Axel Walter, Timo Sachsenberg, and Tjeerd Dijkstra have committed to supervise the OpenMS ExtPOMSDoc project.
 
 ## Measuring OpenMS ExtPOMSDoc success
-OpenMS receives an average of 300 pull requests per year to add or update classes or functions. Most of these pull requests are from the core OpenMS developers and only 20 of them were from new developers in 2021. We believe that improved tutorials will result in more pull requests from new developers for OpenMS. Also, after successful completion, metabolomics workflows will documented both in pyOpenMS and KNIME/TOPPAS.
+OpenMS receives an average of 300 pull requests per year to add or update classes or functions. Most of these pull requests are from the core OpenMS developers and only 20 of them were from new developers in 2022. We believe that improved tutorials and exemplary pyOpenMS code will result in more pull requests from new developers for OpenMS.
 We would consider the OpenMS ExtPOMSDoc project successful if, after publication of the new documentation:
-* The yearly number of pull requests by new developers increase by 50% in 2023
-* The number of questions (on GitHub and Gitter) about metabolomics workflows increases by 25% in 2023
+* The yearly number of pull requests by new developers increases by 50% in 2024
+* The number of questions (on GitHub and Gitter) about the four specialised sub-fields increases by 25% in 2024
 
 ## Previous experience with GSoD or GSoC
 In 2021 we were successful in the GSoD program ([proposal](https://github.com/OpenMS/OpenMS/wiki/Google-Season-of-Docs-2021-Proposal-Restructuring-OpenMS-Developer-Documentation-(OpenMS-ReDevDoc))) and Rahul Agrawal improved documentation on the Python side. In detail he documented over 300 classes distributed over 22 pull requests, made the readthedocs code snippets live by integration with binder and wrote a tutorial showing how to integrate pyOpenMS with Machine Learning methods.
