@@ -21,19 +21,19 @@ The OpenMS project (code-named OpenMS ExtPOMSDoc) will:
 * Change the readthedocs manual theme from the Furo to the PyData theme so that the theme itself is also under version control.
 * Add an introduction and code examples of the analysis of [top-down proteomics](https://en.wikipedia.org/wiki/Top-down_proteomics) data.
 * Add an introduction and code examples of the analysis of [data independent acquisition proteomics](https://en.wikipedia.org/wiki/Data-independent_acquisition) data.
-* Add an introduction and code examples of the analysis of [protein-protein crosslinking](https://www.nature.com/articles/s41467-021-23666-z) data
-* Add an introduction and code examples of the analysis of [RNA mass spectrometry](https://www.nature.com/articles/s41467-020-14665-7) data
+* Add an introduction and code examples of the analysis of [protein-protein crosslinking](https://www.nature.com/articles/s41467-021-23666-z) data.
+* Add an introduction and code examples of the analysis of [RNA mass spectrometry](https://www.nature.com/articles/s41467-020-14665-7) data.
 
 Work that is out-of-scope of the OpenMS ExtPOMSDoc project:
-* Changes to the OpenMS web site, the OpenMS readthedocs manual and the OpenMS doxygen documentation
+* Changes to the OpenMS web site, the OpenMS readthedocs manual and the OpenMS doxygen documentation.
 
 The core OpenMS developers Kyowon Jeong, Joshua Charkow, Eugen Netz, Sam Wein, Matteo Pilz, Axel Walter, Timo Sachsenberg, and Tjeerd Dijkstra have committed to supervise the OpenMS ExtPOMSDoc project.
 
 ## Measuring OpenMS ExtPOMSDoc success
 OpenMS receives an average of 300 pull requests per year to add or update classes or functions. Most of these pull requests are from the core OpenMS developers and only 20 of them were from new developers in 2022. We believe that improved tutorials and exemplary pyOpenMS code will result in more pull requests from new developers for OpenMS.
 We would consider the OpenMS ExtPOMSDoc project successful if, after publication of the new documentation:
-* The yearly number of pull requests by new developers increases by 50% in 2024
-* The number of questions (on GitHub and Gitter) about the four specialised sub-fields increases by 25% in 2024
+* The yearly number of pull requests by new developers increases by 50% in 2024.
+* The number of questions (on GitHub and Gitter) about the four specialised sub-fields increases by 25% in 2024.
 
 ## Previous experience with GSoD or GSoC
 In 2021 we were successful in the GSoD program ([proposal](https://github.com/OpenMS/OpenMS/wiki/Google-Season-of-Docs-2021-Proposal-Restructuring-OpenMS-Developer-Documentation-(OpenMS-ReDevDoc))) and Rahul Agrawal improved documentation on the Python side. In detail he documented over 300 classes distributed over 22 pull requests, made the readthedocs code snippets live by integration with binder and wrote a tutorial showing how to integrate pyOpenMS with Machine Learning methods.
