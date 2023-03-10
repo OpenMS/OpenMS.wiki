@@ -12,21 +12,22 @@ OpenMS uses modern object-oriented, template-based C++, and extensive documentat
 ## Extending the pyOpenMS documentation for specialised purposes
 With help from earlier Season of Docs grants, the OpenMS manuals for beginners and web site are state-of-the-art. These beginners are directed to ready-to-use workflows in Knime or one of the other supported workflow managers (Galaxy and NextFlow). These workflows cover the most common tasks for which mass spectrometry is used: proteomics and metabolomics.
 
-More advanced users and those with needs that cannot be met with a workflow manager are encouraged to use pyOpenMS, a Python interface to all C++ functions of OpenMS. The examples in the pyOpenMS manual cover the most common use cases, proteomics and metabolomics. However, the more specialised functionality of OpenMS, DIA and top-down proteomics, the analysis of cross-linked molecules and nucleic acid identification and quantification, is completely absent from the pyOpenMS manual. Users in these specialised fields are often drawn to OpenMS, because the tools in their sub field are point-and-click and cannot be adapted to their needs. Thus, there is a need of extending the pyOpenMS documentation with examples from specialised fields.
+More advanced users and those with needs that cannot be met with a workflow manager are encouraged to use pyOpenMS, a Python interface to all C++ functions of OpenMS. The examples in the pyOpenMS manual cover the most common use cases, proteomics and metabolomics. However, the more specialised functionality of OpenMS, DIA and top-down proteomics, the analysis of cross-linked molecules and nucleic acid identification and quantification, is completely absent from the pyOpenMS manual. Users in these specialised fields are often drawn to OpenMS, because the tools in their sub field are point-and-click and cannot be adapted to their needs. Thus, there is a need of extending the pyOpenMS documentation with examples from specialised fields. Moreover, these sub fields are growing rapidly in importance and many important details differ from general proteomics. Thus, we also aim to provide introductions to data analysis in each of these sub fields.
 
 ## OpenMS ExtPOMSDoc scope
 The OpenMS project (code-named OpenMS ExtPOMSDoc) will:
 * Review the current pyOpenMS manual and update to the latest release of OpenMS, currently 2.8 with 3.0 expected in 2023. 
-* Make the C++ documentation similar to the pyOpenMS by porting it to reStructuredText.
+* Add an introduction and code examples of the analysis of [top-down proteomics](https://en.wikipedia.org/wiki/Top-down_proteomics) data.
+* Add an introduction and code examples of the analysis of [data independent acquisition proteomics](https://en.wikipedia.org/wiki/Data-independent_acquisition) data.
 * Improve the maintainability of the C++ documentation by combining Doxygen, Breathe and Sphinx in a CMake script.
 * Translate the pyOpenMS metabolomics workflow to a C++ tutorial example including KNIME and TOPPAS.
 * Create “cheat sheet” that documents the main classes and methods.
 * Make a documentation landing page that summarizes all available documentation, both on the C++ and the Python side.
 
 Work that is out-of-scope of the OpenMS ExtPOMSDoc project:
-* Substantial changes to the Python API and pyOpenMS tutorial documentation
+* Changes to OpenMS web site, OpenMS readthedocs manual and the OpenMS doxygen documentation
 
-The core OpenMS developers Hannes Rost, Axel Walter, Timo Sachsenberg, and Tjeerd Dijkstra have committed to supervise the OpenMS ReDevDoc project. We have identified Rahul Agrawal, who worked on last year's GSoD project as technical writer.
+The core OpenMS developers Kyowon Jeong , Eugen Netz, Matteo Pilz, Axel Walter, Timo Sachsenberg, and Tjeerd Dijkstra have committed to supervise the OpenMS ExtPOMSDoc project.
 
 ## Measuring OpenMS ExtPOMSDoc success
 OpenMS receives an average of 300 pull requests per year to add or update classes or functions. Most of these pull requests are from the core OpenMS developers and only 20 of them were from new developers in 2021. We believe that improved tutorials will result in more pull requests from new developers for OpenMS. Also, after successful completion, metabolomics workflows will documented both in pyOpenMS and KNIME/TOPPAS.
