@@ -65,7 +65,7 @@ data independent acquisition proteomics introduction and code examples |2000.00 
 protein-protein crosslinking introduction and code examples |2000.00 |8000.00 | One month
 RNA mass spectrometry |2000.00 |10000.00 | One month
 Project t-shirts (12 t-shirts) | 300.00 | 10300.00 | Reuse the OpenMS t-shirt design from ASMS 2019 conference
-TOTAL | | 10200.00 |
+TOTAL | | 10300.00 |
 
 ## Contact
 Open an issue on [gitter](https://gitter.im/OpenMS/OpenMS?) to contact Tjeerd Dijkstra (@tjeerdijk), Axel Walter (@axelwalter) or Timo Sachsenberg (@timosachsenberg)
