@@ -15,8 +15,8 @@ With help from earlier Season of Docs grants, the OpenMS manual for beginners an
 
 More advanced users and those with needs that cannot be met with a workflow manager are encouraged to use pyOpenMS, a Python interface to all C++ functions of OpenMS. The examples in the pyOpenMS manual cover the most common use cases, proteomics and metabolomics. However, the more specialized functionality of OpenMS, in particular DIA and top-down proteomics, the analysis of cross-linked molecules and nucleic acid identification and quantification, is completely absent from the pyOpenMS manual. Since these emerging fields need more expertise in data analysis, users in these fields often find OpenMS appealing. This is because many of the tools available in their respective sub-fields are point-and-click, and cannot be customized to meet their specific needs. Thus, there is a need of extending the pyOpenMS documentation with examples from these fields. Moreover, these sub-fields are growing rapidly in importance, and many important details differ from general proteomics. Thus, we also aim to provide introductions to data analysis in each of these sub-fields.
 
-## OpenMS ExtPOMSDoc scope
-The OpenMS project (code-named OpenMS ExtPOMSDoc) will:
+## OpenMS ExtOMSDoc scope
+The OpenMS project (code-named OpenMS ExtOMSDoc) will:
 * Review the current pyOpenMS and OpenSwath manuals and update to the latest release of OpenMS, currently 2.8 with 3.0 expected in the spring of 2023. 
 * Polish the current pyOpenMS tutorial to follow good python programming practices.
 * Change the readthedocs manual themes to the PyData theme so that the theme itself is also under version control.
@@ -26,14 +26,14 @@ The OpenMS project (code-named OpenMS ExtPOMSDoc) will:
 * Add an introduction and code examples of the analysis of [RNA mass spectrometry](https://www.nature.com/articles/s41467-020-14665-7) data.
 The top-down proteomics, protein-protein crosslinking and RNA mass spectrometry documentation will be added to the pyOpenMS manual, the data independent acquisition proteomics to the OpenSwath manual.
 
-Work that is out-of-scope of the OpenMS ExtPOMSDoc project:
+Work that is out-of-scope of the OpenMS ExtOMSDoc project:
 * Changes to the OpenMS web site and the OpenMS doxygen documentation.
 
-The core OpenMS developers Kyowon Jeong, Joshua Charkow, Eugen Netz, Sam Wein, Matteo Pilz, Axel Walter, Timo Sachsenberg, and Tjeerd Dijkstra have committed to supervise the OpenMS ExtPOMSDoc project.
+The core OpenMS developers Kyowon Jeong, Joshua Charkow, Eugen Netz, Sam Wein, Matteo Pilz, Axel Walter, Timo Sachsenberg, and Tjeerd Dijkstra have committed to supervise the OpenMS ExtOMSDoc project.
 
-## Measuring OpenMS ExtPOMSDoc success
+## Measuring OpenMS ExtOMSDoc success
 OpenMS receives an average of 300 pull requests per year to add or update classes or functions. Most of these pull requests are from the core OpenMS developers and only 20 of them were from new developers in 2022. We believe that improved tutorials and exemplary pyOpenMS code will result in more pull requests from new developers for OpenMS.
-We would consider the OpenMS ExtPOMSDoc project successful if, after publication of the new documentation:
+We would consider the OpenMS ExtOMSDoc project successful if, after publication of the new documentation:
 * The yearly number of pull requests by new developers increases by 50% in 2024.
 * The number of questions (on GitHub and Gitter) about the four specialised sub-fields increases by 25% in 2024.
 
