@@ -17,13 +17,14 @@ More advanced users and those with needs that cannot be met with a workflow mana
 
 ## OpenMS ExtPOMSDoc scope
 The OpenMS project (code-named OpenMS ExtPOMSDoc) will:
-* Review the current pyOpenMS manual and update to the latest release of OpenMS, currently 2.8 with 3.0 expected in the spring of 2023. 
+* Review the current pyOpenMS and OpenSwath manuals and update to the latest release of OpenMS, currently 2.8 with 3.0 expected in the spring of 2023. 
 * Polish the current pyOpenMS tutorial to follow good python programming practices.
-* Change the readthedocs manual theme from the Furo to the PyData theme so that the theme itself is also under version control.
+* Change the readthedocs manual themes to the PyData theme so that the theme itself is also under version control.
 * Add an introduction and code examples of the analysis of [top-down proteomics](https://en.wikipedia.org/wiki/Top-down_proteomics) data.
 * Add an introduction and code examples of the analysis of [data independent acquisition proteomics](https://en.wikipedia.org/wiki/Data-independent_acquisition) data.
 * Add an introduction and code examples of the analysis of [protein-protein crosslinking](https://www.nature.com/articles/s41467-021-23666-z) data.
 * Add an introduction and code examples of the analysis of [RNA mass spectrometry](https://www.nature.com/articles/s41467-020-14665-7) data.
+The top-down proteomics, protein-protein crosslinking and RNA mass spectrometry documentation will be added to the pyOpenMS manual, the data independent acquisition proteomics to the OpenSwath manual.
 
 Work that is out-of-scope of the OpenMS ExtPOMSDoc project:
 * Changes to the OpenMS web site and the OpenMS doxygen documentation.
