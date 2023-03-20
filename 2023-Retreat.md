@@ -10,6 +10,9 @@ Tutorials:
 - pyOpenMS tutorial
 - Streamlit tutorial, https://github.com/axelwalter/umetaflow-gui
 
+GUI session
+
+
 Talks:
 - Talk by Yasset (needs time and date)
 
