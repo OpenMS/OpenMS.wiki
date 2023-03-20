@@ -37,14 +37,14 @@ We would consider the OpenMS ExtPOMSDoc project successful if, after publication
 * The number of questions (on GitHub and Gitter) about the four specialised sub-fields increases by 25% in 2024.
 
 ## Project timeline
-We estimate that this work will take five months to complete.
+We estimate that this work will take seven months to complete.
 
 Dates | Action items 
 ------------|--------
-May |Introduction
-June |polish pyOpenMS tutorial and re-theme readthedocs tutorials
-July-October |specialty topics introduction and code examples
-November |wrap-up
+May | introduction
+June | polish pyOpenMS tutorial and re-theme readthedocs tutorials
+July-October | specialty topics introduction and code examples
+November | wrap-up
 
 
 ## Project budget
