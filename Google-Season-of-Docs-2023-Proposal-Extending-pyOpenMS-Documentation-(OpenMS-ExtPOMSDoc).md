@@ -36,8 +36,18 @@ We would consider the OpenMS ExtPOMSDoc project successful if, after publication
 * The yearly number of pull requests by new developers increases by 50% in 2024.
 * The number of questions (on GitHub and Gitter) about the four specialised sub-fields increases by 25% in 2024.
 
-## Project budget
+## Project timeline
 We estimate that this work will take five months to complete.
+
+Dates | Action items 
+------------|--------
+May |Introduction
+June |polish pyOpenMS tutorial and re-theme readthedocs tutorials
+July-October |specialty topics introduction and code examples
+November |wrap-up
+
+
+## Project budget
 
 Budget item | Amount | Running Total | Notes/justifications
 ------------|--------|---------------|---------------------
@@ -46,7 +56,7 @@ top-down proteomics introduction and code examples |2000.00 |4000.00 | One month
 data independent acquisition proteomics introduction and code examples |2000.00 |6000.00 | One month
 protein-protein crosslinking introduction and code examples |2000.00 |8000.00 | One month
 RNA mass spectrometry |2000.00 |10000.00 | One month
-Project t-shirts (12 t-shirts) | 300.00 | 10300.00 | Reuse the OpenMS t-shirt design from ASMS 2019 conference
+Project t-shirts (10 t-shirts) | 200.00 | 10200.00 | Reuse the OpenMS t-shirt design from ASMS 2019 conference
 TOTAL | | 10300.00 |
 
 ## Previous experience with GSoD or GSoC
