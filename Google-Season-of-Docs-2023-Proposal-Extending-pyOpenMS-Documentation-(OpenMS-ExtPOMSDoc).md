@@ -26,7 +26,7 @@ The OpenMS project (code-named OpenMS ExtPOMSDoc) will:
 * Add an introduction and code examples of the analysis of [RNA mass spectrometry](https://www.nature.com/articles/s41467-020-14665-7) data.
 
 Work that is out-of-scope of the OpenMS ExtPOMSDoc project:
-* Changes to the OpenMS web site, the OpenMS readthedocs manual and the OpenMS doxygen documentation.
+* Changes to the OpenMS web site and the OpenMS doxygen documentation.
 
 The core OpenMS developers Kyowon Jeong, Joshua Charkow, Eugen Netz, Sam Wein, Matteo Pilz, Axel Walter, Timo Sachsenberg, and Tjeerd Dijkstra have committed to supervise the OpenMS ExtPOMSDoc project.
 
