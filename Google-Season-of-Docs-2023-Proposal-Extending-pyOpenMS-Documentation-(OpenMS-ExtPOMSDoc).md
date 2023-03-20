@@ -35,6 +35,19 @@ We would consider the OpenMS ExtPOMSDoc project successful if, after publication
 * The yearly number of pull requests by new developers increases by 50% in 2024.
 * The number of questions (on GitHub and Gitter) about the four specialised sub-fields increases by 25% in 2024.
 
+## Project budget
+We estimate that this work will take five months to complete.
+
+Budget item | Amount | Running Total | Notes/justifications
+------------|--------|---------------|---------------------
+Review, polish and re-theme pyOpenMS manual |2000.00 |2000.00 | One month
+top-down proteomics introduction and code examples |2000.00 |4000.00 | One month
+data independent acquisition proteomics introduction and code examples |2000.00 |6000.00 | One month
+protein-protein crosslinking introduction and code examples |2000.00 |8000.00 | One month
+RNA mass spectrometry |2000.00 |10000.00 | One month
+Project t-shirts (12 t-shirts) | 300.00 | 10300.00 | Reuse the OpenMS t-shirt design from ASMS 2019 conference
+TOTAL | | 10300.00 |
+
 ## Previous experience with GSoD or GSoC
 In 2021 we were successful in the GSoD program ([proposal](https://github.com/OpenMS/OpenMS/wiki/Google-Season-of-Docs-2021-Proposal-Restructuring-OpenMS-Developer-Documentation-(OpenMS-ReDevDoc))) and Rahul Agrawal improved documentation on the Python side. In detail he documented over 300 classes distributed over 22 pull requests, made the readthedocs code snippets live by integration with binder and wrote a tutorial showing how to integrate pyOpenMS with Machine Learning methods.
 
@@ -53,19 +66,5 @@ GSoC 2020 mentors: Hannes Röst, Timo Sachsenberg, Oliver Alka and Chris Bielow,
 https://summerofcode.withgoogle.com/archive/2020/projects/5403269754519552/
 https://summerofcode.withgoogle.com/archive/2020/projects/5225514815455232/
 
-
-## Project budget
-We estimate that this work will take five months to complete.
-
-Budget item | Amount | Running Total | Notes/justifications
-------------|--------|---------------|---------------------
-Review, polish and re-theme pyOpenMS manual |2000.00 |2000.00 | One month
-top-down proteomics introduction and code examples |2000.00 |4000.00 | One month
-data independent acquisition proteomics introduction and code examples |2000.00 |6000.00 | One month
-protein-protein crosslinking introduction and code examples |2000.00 |8000.00 | One month
-RNA mass spectrometry |2000.00 |10000.00 | One month
-Project t-shirts (12 t-shirts) | 300.00 | 10300.00 | Reuse the OpenMS t-shirt design from ASMS 2019 conference
-TOTAL | | 10300.00 |
-
 ## Contact
-Open an issue on [gitter](https://gitter.im/OpenMS/OpenMS?) to contact Tjeerd Dijkstra (@tjeerdijk), Axel Walter (@axelwalter) or Timo Sachsenberg (@timosachsenberg)
+Open an issue on [gitter](https://gitter.im/OpenMS/OpenMS?) to contact Tjeerd Dijkstra (@tjeerdijk), Kyowon Jeong (@kyowonjeong) or Timo Sachsenberg (@timosachsenberg)
