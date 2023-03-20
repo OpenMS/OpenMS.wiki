@@ -8,6 +8,7 @@ Round-table discussions:
 
 Tutorials:
 - pyOpenMS tutorial
+-- Conda?
 - Streamlit tutorial, https://github.com/axelwalter/umetaflow-gui
 
 Talks:
