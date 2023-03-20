@@ -7,6 +7,7 @@ OpenMS uses modern object-oriented, template-based C++, and extensive documentat
 * the [web site](https://www.openms.de), which is the main entry point for OpenMS and was rewritten with partial support from a 2022 Season of Docs grant
 * the OpenMS [readthedocs documentation](https://openms.readthedocs.io/en/latest/), which targets beginners and was rewritten with partial support from a 2022 Season of Docs grant
 * the pyOpenMS [readthedocs documentation](https://pyopenms.readthedocs.io/en/latest/), which targets beginning developers and was extended with support from a 2021 Season of Docs grant
+* the OpenSwath [readthedocs documentation](http://openswath.org/en/latest/), which targets users of OpenSwath and has not been updated since 2019
 * the C++ [doxygen documentation](https://abibuilder.cs.uni-tuebingen.de/archive/openms/Documentation/release/latest/html/index.html), which targets developers
 
 ## Extending the pyOpenMS documentation for specialized purposes
