@@ -12,6 +12,8 @@ Tutorials:
 
 GUI session
 
+Hot topics:
+- timsTOF quantification in OpenMS/quantMS
 
 Talks:
 - Talk by Yasset (needs time and date)
