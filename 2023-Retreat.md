@@ -9,6 +9,7 @@ Round-table discussions:
 Tutorials:
 - pyOpenMS tutorial
 - Streamlit tutorial, https://github.com/axelwalter/umetaflow-gui
+- Streamlit discussion: how to host for apps that require larger memory resources: https://discuss.streamlit.io/t/streamlit-deployment-guide-wiki/5099
 
 GUI session
 
