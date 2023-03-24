@@ -18,3 +18,7 @@ Hot topics:
 Talks:
 - Talk by Yasset (needs time and date)
 
+
+Possible hackathon:
+- Discuss and remove in next release (candidates MSSimulator, RT/PTPredict, others?)
+
