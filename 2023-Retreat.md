@@ -22,4 +22,6 @@ Talks:
 
 Possible hackathon:
 - Discuss and remove in next release (candidates MSSimulator, RT/PTPredict, others?)
+- Release 3.0
+- Publication
 
