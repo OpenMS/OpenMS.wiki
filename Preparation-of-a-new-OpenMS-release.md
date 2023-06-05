@@ -36,10 +36,10 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. Ideally, run coverty, communicate result and fix/check, at least, critical bugs
     1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
 Note: New GUI tools don't generate ini files and therefor must be excluded form the script (e.g, add it to the line with ```grep -v -e "Tutorial\|TOPPAS\|TOPPView\|INIFileEditor\|SEARCHENGINES\|OpenMSInfo\|GenericWrapper\|Testing\|SwathWizard" ```)
-    1. Update year numbers in:
+    1. Double-check year numbers (should have been updated by the GitHub Action every year) in:
         1. /cmake/knime/COPYRIGHT
         1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder)
-    1. Double-check Version Number (should have been updated on develop after the last release) in:
+    1. Double-check Version Number (should have been updated on develop after the last release, with the GitHub Action) in:
         1. CMakeLists.txt of OpenMS (three OPENMS_PACKAGE_VERSION_* variables, and the contrib version check)
           
            ```
@@ -60,7 +60,6 @@ Note: New GUI tools don't generate ini files and therefor must be excluded form 
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
     1. Check if tutorial.html#tutorial_library_overview is up-to-date
     1. Check if library version (e.g., "Qt 5.9", minimum cmake version) mentioned in build instructions match to requirements in cmake files.
-    1. Update the ${CURRENTYEAR}.bib files on our Wordpress instance with novel publications by logging in, clicking on OpenMS in the upper left, selecting Media (on the left), searching for ${CURRENTYEAR}.bib, saving and deleting it if present and re-uploading an updated version. Add them to https://scholar.google.de/citations?user=tQ26gxIAAAAJ&hl=en, too.
     1. Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper. 
         1. Run the doc target `make doc_xml`
         1. Identify missing wrappers:
@@ -83,16 +82,15 @@ Note: New GUI tools don't generate ini files and therefor must be excluded form 
    
             1. The above output indicates that there are 180 methods that are currently not wrapped and 34 classes that are not wrapped at the moment (for these classes, you can use the `pxd` files in `pxd_out_folder` as starting point for wrapping). Note that it will complain about missing classes/methods that are not wrapped unless they are explicitly marked as not part of the public API in `tools/pychecker_ignore.yaml`
         1. Add missing classes either to the `tools/pychecker_ignore.yaml` file or add the corresponding `pxd` file from `pxd_out_folder` to `src/pyOpenMS/pxds/` (potentially some manual assembly required)
-    1. Create the release branch (e.g.: release/2.3.0) from current develop. This will trigger RC build jobs on jenkins for every push. Fix e.g. remaining installer/packaging issues on that branch (see next step for what a successful installer needs to fulfill).
-    1. Increment the version number on develop to signal the start of the new development cycle.
-
-1. Organize packaging/installers (check release candidates [here](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/) )
-    1. Check if all bundled VC redistributables match the visual studio version of OpenMS AND third party tools
-    1. Check if [prerequisites installer](https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/PrerequisitesInstaller) used by KNIME to fetch missing packages bundles the correct VC redistributables
     1. Check version and potentially update third party executables (e.g. proteowizard). Be careful not to break anything (happens easily if search engines are updated). Do not forget to update the License.txt of OpenMS concerning links and licenses of the Thirdparty tools.
-    1. Make sure the binary installer/packages are built for all platforms, also in KNIME (e.g. MyriMatch)
-    1. Check OpenMS installation on target platforms and KNIME: https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate
-    1. Update bioconda recipe to build from the RC of OpenMS-X.X.X-src.tar.gz by opening a new PR to bioconda and make sure it builds (do not let it merge yet).
+    1. Create the release branch (e.g.: release/2.3.0) from current develop. This will trigger RC build jobs on jenkins for every push. Fix e.g. remaining installer/packaging issues on that branch (see next step for what a successful installer needs to fulfill).
+    1. Increment the version number on develop to signal the start of the new development cycle by triggering the GitHub Action manually.
+
+1. Organize packaging/installers (check release candidates [here](https://abibuilder.cs.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/) ). Do everything on a fresh VM. See https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate
+    1. Check successful installation (check various custom install on Windows)
+    1. Check execution of tools. GUI, some command line tools, all thirdparties
+    1. Check KNIME workflows in OpenMS/Tutorials manually or with GitHub Action
+    1. Check **nightly** pypi wheels and conda on all platforms. There are no release candidates for this, yet.
 1. Test and update (!) KNIME tutorial workflows in the Tutorials repository as some parameters might have been removed or changed. This usually requires replacing a node (which still has the old parameters) with the corresponding KNIME node from the new release (drag&drop on top of it). Please make sure that you adapted all parameters (including advanced ones) to match the ones used with the old node. Please adapt the Tutorial handout, too, if necessary (usually at least the version numbers).
     1. You can try the Workflow comparison tool for that (right-click on the workflows)
 1. Tag, deploy and announce
@@ -100,9 +98,9 @@ Note: New GUI tools don't generate ini files and therefor must be excluded form 
     1. Make sure it finished successfully and created tags on all important OpenMS and GWN repos (contrib, THIRDPARTY, Tutorials,...), as well as drafts for a 
 Release (with asset and correct target branch master or release/*) on the OpenMS repo and the OpenMS homepage news. Check that master is in sync with the release branch and tagged as well.
     1. Check the softlinks on the build archive.
-    1. Make sure that the GitHub action for a pyopenms release was triggered and successful.
+    1. Make sure that the GitHub action for a pyopenms pypi release was triggered and successful.
     1. Update the pyopenms version in the pyopenms documentation ([https://github.com/OpenMS/pyopenms-extra/](https://github.com/OpenMS/pyopenms-extra/))
-    1. Optionally update bioconda PR to use the release asset from GitHub instead of archive link. After successful build: Comment "@Bioconda-Bot please fetch artifacts" (or equivalent) and test the artifacts with (replace versions):
+    1. Check the bioconda PR that was created. After successful build: Comment "@Bioconda-Bot please fetch artifacts" (or equivalent) and test the artifacts with (replace versions):
 
        ```bash
        for py in 3.6 3.7 3.8 do
@@ -118,11 +116,7 @@ Release (with asset and correct target branch master or release/*) on the OpenMS
     1. If tests are successful comment "@Bioconda-Bot please add label" and wait for a review of the bioconda maintainer. Then merge.
     1. Merge changes on the release/master branch back to develop
     1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/ and latest release) to label the last build of the old version as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated. KNIME should automatically fetch the new plugin, once it is softlinked to release/latest on our archive.
-    1. Create a release of the OpenMS/Tutorial for the current version tag and attach https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/Handout/master/*.pdf
-    1. Post news to Website and Social Media (check that there are no links to old docu or downloads, otherwise make it point to "latest")
-        1. http://www.openms.de/download/knime-plugin/
-        1. http://www.openms.de/download/openms-sources/
-        1. http://www.openms.de/download/openms-binaries/
+    1. Post news to Website and Social Media (check that there are no links to old docu or downloads, otherwise make it point to "latest"). TODO: Add all this to the Jenkins release job
         1. Announce on "OpenMS Team" twitter account
         1. Approve the draft of the "News" item of the OpenMS webpage if auto-generation worked or create one manually.
     1. Check if still current (and update) "Supported Platforms" on main OpenMS webpage
