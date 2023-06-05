@@ -33,9 +33,8 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. Check and fix checker.php script violations
         1. Check and fix pyOpenMS failed tests
         1. Spelling (use spell checker script in tools)
-        1. Ideally, run coverty, communicate result and fix/check, at least, critical bugs
     1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
-Note: New GUI tools don't generate ini files and therefor must be excluded form the script (e.g, add it to the line with ```grep -v -e "Tutorial\|TOPPAS\|TOPPView\|INIFileEditor\|SEARCHENGINES\|OpenMSInfo\|GenericWrapper\|Testing\|SwathWizard" ```)
+Note: New GUI tools don't generate ini files and therefore must be excluded from the script (e.g, add it to the line with `grep -v -e "Tutorial\|TOPPAS\|TOPPView\|INIFileEditor\|SEARCHENGINES\|OpenMSInfo\|GenericWrapper\|Testing\|SwathWizard"`). TODO AUTOMATE!
     1. Double-check year numbers (should have been updated by the GitHub Action every year) in:
         1. /cmake/knime/COPYRIGHT
         1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder)
