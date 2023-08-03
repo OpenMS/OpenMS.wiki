@@ -113,6 +113,7 @@ Release (with asset and correct target branch master or release/*) on the OpenMS
        ```
 
     1. If tests are successful comment "@Bioconda-Bot please add label" and wait for a review of the bioconda maintainer. Then merge.
+    1. After the release sync OpenMS/bioconda-recipes/master with bioconda/bioconda-recipes/master via GitHub website. Force push OpenMS/bioconda-recipes/nightly to point to OpenMS/bioconda-recipes/master and update the version numbers in the nightly (increase minor version and add "dev" string) 
     1. Merge changes on the release/master branch back to develop
     1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/ and latest release) to label the last build of the old version as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated. KNIME should automatically fetch the new plugin, once it is softlinked to release/latest on our archive.
     1. Post news to Website and Social Media (check that there are no links to old docu or downloads, otherwise make it point to "latest"). TODO: Add all this to the Jenkins release job
