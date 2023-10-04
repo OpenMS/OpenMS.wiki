@@ -1,11 +1,11 @@
 Release Candidate Installers:
-https://abibuilder.informatik.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/2.?.?
+https://abibuilder.cs.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/2.?.?
 
 Release Candidate KNIME update site:
-https://abibuilder.informatik.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/RC/2.?.?
+https://abibuilder.cs.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/RC/2.?.?
 
 Tutorial data and workflows:
-https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/
+https://abibuilder.cs.uni-tuebingen.de/archive/openms/Tutorials/
 
 At least once:
 * Check if documentation is available and correct (e.g., version numbers)
@@ -24,7 +24,7 @@ For every platform, architecture, and KNIME please check:
 * In TOPPAS, check if "Open containing folder" on the resulting files work (This tests for a regression where this functionality did not work on Mac if OpenMS was installed from the install package)
 
 # Testing the KNIME installation:
-* Please keep the updated tutorial workflows (https://github.com/OpenMS/Tutorials) so we can use them in the next user meeting. The data can be found at https://abibuilder.informatik.uni-tuebingen.de/archive/openms/Tutorials/Data/latest/
+* Please keep the updated tutorial workflows (https://github.com/OpenMS/Tutorials) so we can use them in the next user meeting. The data can be found at https://abibuilder.cs.uni-tuebingen.de/archive/openms/Tutorials/Data/latest/
 * Additionally check if the automatic update in KNIME works
 
 # Testing the python wheels:
