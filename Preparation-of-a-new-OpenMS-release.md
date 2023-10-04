@@ -50,7 +50,7 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
            ```
               START_SECTION((static VersionDetails getVersionStruct()))
            ```
-        1. In source/src/tests/topp/WRITE_INI_OUT.ini and src/tests/topp/INIUpdater_1_noupdate.toppas
+        1. In src/tests/topp/WRITE_INI_OUT.ini and src/tests/topp/INIUpdater_1_noupdate.toppas
         1. Optionally in the ini files of the tests in OpenMS/src/tests/topp/ (gets rid of warnings during tests. Might use a script in the future)
         1. In `src/pyOpenMS/doc/Manual.tex`
         1. Update the pyopenms version in the pyopenms documentation ([https://github.com/OpenMS/pyopenms-docs/](https://github.com/OpenMS/pyopenms-docs/))
