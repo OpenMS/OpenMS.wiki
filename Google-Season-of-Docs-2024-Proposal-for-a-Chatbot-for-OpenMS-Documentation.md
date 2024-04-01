@@ -8,13 +8,13 @@ OpenMS uses modern object-oriented, template-based C++, and extensive documentat
 * the OpenSwath [readthedocs documentation](http://openswath.org/en/latest/), which targets users of OpenSwath and has not been updated since 2019
 * the C++ [doxygen documentation](https://abibuilder.cs.uni-tuebingen.de/archive/openms/Documentation/release/latest/html/index.html), which targets developers
 
-## Extending the OpenMS documentation for specialized purposes
-With help from earlier Season of Docs grants, the OpenMS manual for beginners and the web site are state-of-the-art. Beginners are directed to ready-to-use workflows in KNIME or in one of the other supported workflow managers (Galaxy and NextFlow). These workflows cover the most common tasks in mass spectrometry-based proteomics and metabolomics.
+## Enhancing the OpenMS documentation with a chatbot
+Generative Artificial Intelligence (AI) and large language models (LLMs) have become popular lately. LLMs like [chatGPT](https://chat.openai.com/auth/login) or [Gemini](https://gemini.google.com) allow for access to all general knowledge of the internet in a highly interactive fashion. Recently, the power of LLMs has been harnassed to improve the documentation interface of bioinformatics software, as in the [pride-chatbot](https://github.com/PRIDE-Archive/pride-chatbot)
 
 More advanced users and those with needs that cannot be met with a workflow manager are encouraged to use pyOpenMS, a Python interface to all C++ functions of OpenMS. The examples in the pyOpenMS manual cover the most common use cases, proteomics and metabolomics. However, the more specialized functionality of OpenMS, in particular top-down proteomics, the analysis of cross-linked molecules and nucleic acid identification and quantification, is completely absent from the pyOpenMS manual. DIA proteomics is covered in the OpenSwath manual, but given the fast-paced developments, the existing documentation has become out of date. Since these emerging fields need more expertise in data analysis, users in these fields often find OpenMS appealing. This is because many of the tools available in their respective sub-fields are point-and-click, and cannot be customized to meet their specific needs. Thus, there is a need of extending the documentation with examples from these fields. Moreover, these sub-fields are growing rapidly in importance, and many important details differ from general proteomics. Thus, we also aim to provide introductions to data analysis in each of these sub-fields.
 
-## OpenMS ExtOMSDoc scope
-The OpenMS project (code-named OpenMS ExtOMSDoc) will:
+## OpenMS chatbot scope
+The OpenMS chatbot project will:
 * Review the current pyOpenMS and OpenSwath manuals and update to the latest release of OpenMS, currently 2.8 with 3.0 expected in the spring of 2023. 
 * Polish the current pyOpenMS tutorial to follow good python programming practices.
 * Change the readthedocs manual themes to the PyData theme so that the theme itself is also under version control.
