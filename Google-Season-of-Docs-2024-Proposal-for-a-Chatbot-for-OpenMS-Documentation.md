@@ -37,23 +37,22 @@ We estimate that this work will take seven months to complete.
 Dates | Action items 
 ------------|--------
 May | introduction
-June-July | encode documentation with a sentence transformer
-Aug | evaluate the current state of LLMs
-Sep-Oct | implement the chatbot
-November | wrap-up
+June | encode documentation with a sentence transformer
+July | evaluate the current state of LLMs
+Aug-Sep | implement the chatbot
+October | wrap-up
 
 
 ## Project budget
 
 Budget item | Amount | Running Total | Notes/justifications
 ------------|--------|---------------|---------------------
-introduction |2000.00 |2000.00 | One month
-encode documentation with a sentence transformer |2000.00 |4000.00 | One month
-data independent acquisition proteomics introduction and code examples |2000.00 |6000.00 | One month
-protein-protein crosslinking introduction and code examples |2000.00 |8000.00 | One month
-RNA mass spectrometry |2000.00 |10000.00 | One month
-Project t-shirts (10 t-shirts) | 200.00 | 10200.00 | Reuse the OpenMS t-shirt design from ASMS 2019 conference
-TOTAL | | 10300.00 |
+introduction |2500.00 |2500.00 | One month
+encode documentation with sentence transformer |2500.00 |5000.00 | One month
+evaluate current state of LLMs |2500.00 |7500.00 | One month
+implement chatbot |5000.00 |12500.00 | Two months
+Project t-shirts (20 t-shirts) | 600.00 | 13100.00 | Reuse the OpenMS t-shirt design from ASMS 2019 conference
+TOTAL | | 13100.00 |
 
 ## Previous experience with GSoD or GSoC
 In 2021 we were successful in the GSoD program ([proposal](https://github.com/OpenMS/OpenMS/wiki/Google-Season-of-Docs-2021-Proposal-Restructuring-OpenMS-Developer-Documentation-(OpenMS-ReDevDoc))) and Rahul Agrawal improved documentation on the Python side. In detail he documented over 300 classes distributed over 22 pull requests, made the readthedocs code snippets live by integration with binder and wrote a tutorial showing how to integrate pyOpenMS with Machine Learning methods.
