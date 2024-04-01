@@ -9,31 +9,27 @@ OpenMS uses modern object-oriented, template-based C++, and extensive documentat
 * the C++ [doxygen documentation](https://abibuilder.cs.uni-tuebingen.de/archive/openms/Documentation/release/latest/html/index.html), which targets developers
 
 ## Enhancing the OpenMS documentation with a chatbot
-Generative Artificial Intelligence (AI) and large language models (LLMs) have become popular lately. LLMs like [chatGPT](https://chat.openai.com/auth/login) or [Gemini](https://gemini.google.com) allow for access to all general knowledge of the internet in a highly interactive fashion. Recently, the power of LLMs has been harnassed to improve the documentation interface of bioinformatics software, as in the [pride-chatbot](https://github.com/afg1/pride-chatbot)
+While the OpenMS documentation has improved thanks to multiple grants from the Season off Docs program, it has also grown in size and new users often complain of getting lost in the many pages. As a solution, we propose a chat bot that allows users to ask question in natural language like: "I have a data-independent acquisition data set and want to perform quantitate proteomics. What should I start in the manual"
 
-More advanced users and those with needs that cannot be met with a workflow manager are encouraged to use pyOpenMS, a Python interface to all C++ functions of OpenMS. The examples in the pyOpenMS manual cover the most common use cases, proteomics and metabolomics. However, the more specialized functionality of OpenMS, in particular top-down proteomics, the analysis of cross-linked molecules and nucleic acid identification and quantification, is completely absent from the pyOpenMS manual. DIA proteomics is covered in the OpenSwath manual, but given the fast-paced developments, the existing documentation has become out of date. Since these emerging fields need more expertise in data analysis, users in these fields often find OpenMS appealing. This is because many of the tools available in their respective sub-fields are point-and-click, and cannot be customized to meet their specific needs. Thus, there is a need of extending the documentation with examples from these fields. Moreover, these sub-fields are growing rapidly in importance, and many important details differ from general proteomics. Thus, we also aim to provide introductions to data analysis in each of these sub-fields.
+Generative Artificial Intelligence (AI) and large language models (LLMs) have become popular lately. LLMs like [chatGPT](https://chat.openai.com/auth/login) or [Gemini](https://gemini.google.com) allow for access to all general knowledge of the internet in a highly interactive fashion. Recently, the power of LLMs has been harnessed to improve the documentation interface of bioinformatics software, as in the [pride-chatbot](https://github.com/afg1/pride-chatbot). We propose to use the same approach as in the pride-chatbot for a chatbot that allows users to query the OpenMS documentation.
 
 ## OpenMS chatbot scope
 The OpenMS chatbot project will:
-* Review the current pyOpenMS and OpenSwath manuals and update to the latest release of OpenMS, currently 2.8 with 3.0 expected in the spring of 2023. 
-* Polish the current pyOpenMS tutorial to follow good python programming practices.
-* Change the readthedocs manual themes to the PyData theme so that the theme itself is also under version control.
-* Add an introduction and code examples of the analysis of [top-down proteomics](https://en.wikipedia.org/wiki/Top-down_proteomics) data.
-* Add an introduction and code examples of the analysis of [data independent acquisition proteomics](https://en.wikipedia.org/wiki/Data-independent_acquisition) data.
-* Add an introduction and code examples of the analysis of [protein-protein crosslinking](https://www.nature.com/articles/s41467-021-23666-z) data.
-* Add an introduction and code examples of the analysis of [RNA mass spectrometry](https://www.nature.com/articles/s41467-020-14665-7) data.
-The top-down proteomics, protein-protein crosslinking and RNA mass spectrometry documentation will be added to the pyOpenMS manual, the data independent acquisition proteomics to the OpenSwath manual.
+* Review the current OpenMS documentation system and propose an architecture for the chatbot.
+* Encode the OpenMS documentation with a sentence transformer.
+* Evaluate the current state of LLMs and propose a best one. For the pride-chatbot, the authors found mistral-7B-instruct-v0.2 the best LLM but as the landscape of LLMs is rapidly changing, we will re-evaluate this choice for this project. 
+* Implement the chatbot.
 
-Work that is out-of-scope of the OpenMS ExtOMSDoc project:
-* Changes to the OpenMS web site and the OpenMS doxygen documentation.
+Work that is out-of-scope of the OpenMS chatbot project:
+* Changes to the OpenMS web site and the OpenMS C++ doxygen documentation.
 
-The core OpenMS developers Kyowon Jeong, Joshua Charkow, Eugen Netz, Sam Wein, Matteo Pilz, Axel Walter, Timo Sachsenberg, and Tjeerd Dijkstra have committed to supervise the OpenMS ExtOMSDoc project.
+The core OpenMS developers Sam Wein, Matteo Pilz, Timo Sachsenberg, and Tjeerd Dijkstra will supervise the OpenMS chatbot project.
 
-## Measuring OpenMS ExtOMSDoc success
-OpenMS receives an average of 300 pull requests per year to add or update classes or functions. Most of these pull requests are from the core OpenMS developers and only 20 of them were from new developers in 2022. We believe that improved tutorials and exemplary pyOpenMS code will result in more pull requests from new developers for OpenMS.
-We would consider the OpenMS ExtOMSDoc project successful if, after publication of the new documentation:
-* The yearly number of pull requests by new developers increases by 50% in 2024.
-* The number of questions (on GitHub and Gitter) about the four specialised sub-fields increases by 25% in 2024.
+## Measuring OpenMS chatbot success
+OpenMS receives an average of 300 pull requests per year to add or update classes or functions. Most of these pull requests are from the core OpenMS developers and only 20 of them were from new developers in 2023. We believe that the chatbot will increase the number of pull requests from new developers.
+We would consider the OpenMS chatbot project successful if:
+* The number of questions posed to the chatbot exceeds 1000 in 2025.
+* The number of questions (on GitHub and Gitter) about the four specialised sub-fields increases by 25% in 2025.
 
 ## Project timeline
 We estimate that this work will take seven months to complete.
@@ -41,8 +37,9 @@ We estimate that this work will take seven months to complete.
 Dates | Action items 
 ------------|--------
 May | introduction
-June | polish pyOpenMS tutorial and re-theme readthedocs tutorials
-July-October | specialty topics introduction and code examples
+June-July | encode documentation with a sentence transformer
+Aug | evaluate the current state of LLMs
+Sep-Oct | implement the chatbot
 November | wrap-up
 
 
@@ -50,8 +47,8 @@ November | wrap-up
 
 Budget item | Amount | Running Total | Notes/justifications
 ------------|--------|---------------|---------------------
-Review, polish and re-theme pyOpenMS manual |2000.00 |2000.00 | One month
-top-down proteomics introduction and code examples |2000.00 |4000.00 | One month
+introduction |2000.00 |2000.00 | One month
+encode documentation with a sentence transformer |2000.00 |4000.00 | One month
 data independent acquisition proteomics introduction and code examples |2000.00 |6000.00 | One month
 protein-protein crosslinking introduction and code examples |2000.00 |8000.00 | One month
 RNA mass spectrometry |2000.00 |10000.00 | One month
