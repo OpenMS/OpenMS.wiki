@@ -32,7 +32,7 @@ We would consider the OpenMS chatbot project successful if:
 * The yearly number of pull requests by new developers increases by 50% in 2025.
 
 ## Project timeline
-We estimate that this work will take seven months to complete.
+We estimate that this work will take six months to complete.
 
 Dates | Action items 
 ------------|--------
@@ -44,7 +44,6 @@ October | wrap-up
 
 
 ## Project budget
-
 Budget item | Amount | Running Total | Notes/justifications
 ------------|--------|---------------|---------------------
 introduction |2500.00 |2500.00 | One month
