@@ -29,7 +29,7 @@ The core OpenMS developers Sam Wein, Matteo Pilz, Timo Sachsenberg, and Tjeerd D
 OpenMS receives an average of 300 pull requests per year to add or update classes or functions. Most of these pull requests are from the core OpenMS developers and only 20 of them were from new developers in 2023. We believe that the chatbot will increase the number of pull requests from new developers.
 We would consider the OpenMS chatbot project successful if:
 * The number of questions posed to the chatbot exceeds 1000 in 2025.
-* The number of questions (on GitHub and Gitter) about the four specialised sub-fields increases by 25% in 2025.
+* The yearly number of pull requests by new developers increases by 50% in 2025.
 
 ## Project timeline
 We estimate that this work will take seven months to complete.
@@ -51,8 +51,8 @@ introduction |2500.00 |2500.00 | One month
 encode documentation with sentence transformer |2500.00 |5000.00 | One month
 evaluate current state of LLMs |2500.00 |7500.00 | One month
 implement chatbot |5000.00 |12500.00 | Two months
-Project t-shirts (20 t-shirts) | 600.00 | 13100.00 | Reuse the OpenMS t-shirt design from ASMS 2019 conference
-TOTAL | | 13100.00 |
+Project t-shirts (10 t-shirts) | 200.00 | 12700.00 | Reuse the OpenMS t-shirt design from ASMS 2019 conference
+TOTAL | | 12700.00 |
 
 ## Previous experience with GSoD or GSoC
 In 2021 we were successful in the GSoD program ([proposal](https://github.com/OpenMS/OpenMS/wiki/Google-Season-of-Docs-2021-Proposal-Restructuring-OpenMS-Developer-Documentation-(OpenMS-ReDevDoc))) and Rahul Agrawal improved documentation on the Python side. In detail he documented over 300 classes distributed over 22 pull requests, made the readthedocs code snippets live by integration with binder and wrote a tutorial showing how to integrate pyOpenMS with Machine Learning methods.
