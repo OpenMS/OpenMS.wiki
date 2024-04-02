@@ -11,7 +11,7 @@ OpenMS uses modern object-oriented, template-based C++, and extensive documentat
 ## Enhancing the OpenMS documentation with a chatbot
 While the OpenMS documentation has improved thanks to multiple grants from the Season of Docs program, it has also grown in size and new users often complain of getting lost in the many pages. As a solution, we propose a chat bot that allows users to ask question in natural language like: "I have a data-independent acquisition data set and want to perform quantitative proteomics. Where should I start in the manual?"
 
-Generative Artificial Intelligence (AI) and large language models (LLMs) have become popular lately. LLMs like [chatGPT](https://chat.openai.com/auth/login) or [Gemini](https://gemini.google.com) allow for access to all general knowledge of the internet in a highly interactive fashion. Recently, the power of LLMs has been harnessed to improve the documentation interface of bioinformatics software, as in the [pride-chatbot](https://github.com/afg1/pride-chatbot). We propose to use the same approach as in the pride-chatbot for a chatbot that allows users to query the OpenMS documentation.
+LLMs like [chatGPT](https://chat.openai.com/auth/login) or [Gemini](https://gemini.google.com) allow for access to all general knowledge on the internet in a highly interactive fashion. Recently, the power of LLMs has been harnessed to improve the documentation interface of bioinformatics software, like in the [PRIDE-chatbot](https://github.com/afg1/pride-chatbot). We propose to use the same approach for a chatbot that allows users to query the OpenMS documentation
 
 ## OpenMS chatbot scope
 The OpenMS chatbot project will:
@@ -72,4 +72,4 @@ https://summerofcode.withgoogle.com/archive/2020/projects/5403269754519552/
 https://summerofcode.withgoogle.com/archive/2020/projects/5225514815455232/
 
 ## Contact
-Open an issue on [gitter](https://gitter.im/OpenMS/OpenMS?) to contact Tjeerd Dijkstra (@tjeerdijk), Kyowon Jeong (@kyowonjeong) or Timo Sachsenberg (@timosachsenberg)
+Open an issue on [gitter](https://gitter.im/OpenMS/OpenMS?) to contact Tjeerd Dijkstra (@tjeerdijk) or Timo Sachsenberg (@timosachsenberg)
