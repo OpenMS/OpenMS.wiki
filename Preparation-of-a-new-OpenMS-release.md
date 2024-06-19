@@ -89,7 +89,7 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
     1. Create the release branch (e.g.: release/2.3.0) from current develop. This will trigger build jobs for the release candidate on github actions for every push. Fix e.g. remaining installer/packaging issues on that branch (see next step for what a successful installer needs to fulfill).
     1. Increment the version number on develop to signal the start of the new development cycle by triggering the GitHub Action manually.
 
-1. Organize packaging/installers (check release candidates [here](https://abibuilder.cs.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/) ). Do everything on a fresh VM. See https://github.com/OpenMS/OpenMS/wiki/Testing-a-OpenMS-release-candidate
+1. Organize packaging/installers (check release candidates [here](https://abibuilder.cs.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/) ). Do everything on a fresh VM. See [https://github.com/OpenMS/OpenMS/wiki/Testing-an-OpenMS-release-candidate](https://github.com/OpenMS/OpenMS/wiki/Testing-an-OpenMS-release-candidate)
     1. Check successful installation (check various custom install on Windows)
     1. Check execution of tools. GUI, some command line tools, all thirdparties
     1. Check KNIME workflows in OpenMS/Tutorials manually or with GitHub Action
