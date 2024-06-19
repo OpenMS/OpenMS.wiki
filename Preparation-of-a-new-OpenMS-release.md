@@ -56,10 +56,10 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
         1. Update the pyopenms version in the pyopenms documentation ([https://github.com/OpenMS/pyopenms-docs/](https://github.com/OpenMS/pyopenms-docs/))
         1. Update the version in the openms documentation ([https://github.com/OpenMS/OpenMS-docs](https://github.com/OpenMS/OpenMS-docs)) TODO:confirm that this gets affected
         1. Update website with verison number ([https://github.com/OpenMS/OpenMS-website](https://github.com/OpenMS/OpenMS-website)) TODO:confirm that this gets affected
-        1. Update conda verison number ([https://github.com/OpenMS/OpenMS-website](https://github.com/OpenMS/OpenMS-website)) TODO:confirm that this needs to be done
+        1. Update conda version number ([https://github.com/OpenMS/OpenMS-website](https://github.com/OpenMS/OpenMS-website)) TODO:confirm that this needs to be done
 
-    1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
-    1. Check if new developers added themself to the list of authors in AUTHORS
+    1. (Optional: Update the list of active maintainers in tools/ACTIVE_MAINTAINERS )
+    1. (Optional: Check if new developers added themself to the list of authors in AUTHORS )
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
     1. Check if tutorial.html#tutorial_library_overview is up-to-date
     1. Check if library version (e.g., "Qt 5.9", minimum cmake version) mentioned in build instructions match to requirements in cmake files.
