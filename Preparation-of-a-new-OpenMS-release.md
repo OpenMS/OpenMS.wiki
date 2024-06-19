@@ -35,7 +35,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. (Optional: Spelling (use spell checker script in tools))
     1. (Optional: Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
 Note: New GUI tools don't generate ini files and therefore must be excluded from the script (e.g, add it to the line with `grep -v -e "Tutorial\|TOPPAS\|TOPPView\|INIFileEditor\|SEARCHENGINES\|OpenMSInfo\|GenericWrapper\|Testing\|SwathWizard"`). TODO AUTOMATE!)
-    1. Double-check year numbers (should have been updated by the GitHub Action every year) in:
+    1. Double-check year numbers (should have been updated by the GitHub Action https://github.com/OpenMS/OpenMS/actions/workflows/update_version_numbers.yml every year) in:
         1. /cmake/knime/COPYRIGHT
         1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder)
     1. Double-check Version Number (should have been updated on develop after the last release, with the GitHub Action) in:
