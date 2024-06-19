@@ -130,49 +130,6 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
 1. Check links in OpenMS Developer tutorial (how to build OpenMS) and update them if needed
         `doc/OpenMS_tutorial/OpenMS_Tutorial.doxygen`
 
-<a name="release_developer"></a>
-### What does each developer have to do for a release?
-
-OpenMS developers are responsible for the tasks assigned by the release manager. 
-
-Additionally, they should determine tasks that might be not obvious to the release manager.
-
-For instance:
-
-1. Communicate if their classes not ready for release
-1. Look at the closed github Pull requests filtered by finished, merged PRs since the last release, for example: is:pr is:closed merged:>=2019-02-25 in order to determine general changes of interest to communicate
-1. Update the CHANGELOG file with information not contained in pull request messages (also document all parameter names of TOPP tools which have changed!
-the easiest way to do this: take all INI files from previous release and call: "<tool> -write_ini bla.ini -ini <previous.ini>" and look at output)
-1. Check their classes and TOPP tools. Keep in mind that missing documentation scares off potential users!
-
-* Documentation:
-
-**OpenMS**
-
-1. Write / correct tutorials
-1. Write / correct class documentation
-1. Complete method documentation
-
-**TOPP**
-
-1. Write / correct tutorial
-1. Check if each TOPP/UTIL is listed on the TOPP/UTIL documentation page and has the correct category in the source-code (TOPPBase)
-1. Write / correct doxygen documentation of each tool
-1. Proof-read the output of <TOPP-tool> –help
-1. Check if all parameters and sections are documented in INI files (-write_ini and INIFileEditor).
-
-<a name="release_windows_installer"></a>
-### How is the Windows binary release package created? ###
-
-1. Check out release branch or tag
-1. Build contrib
-1. Check out Thirdparty binaries with `git submodule update --init THIRDPARTY` and flatten the directories to only have
-the versions for your platform/architecture as direct subfolders.
-1. Change to build directory
-1. Run `cmake -DSEARCH_ENGINES_DIRECTORY="/your/flattened/THIRDPARTY" -DPACKAGE_TYPE="nsis" $OTHERFLAGS $SOURCE`
-1. Run `make TOPP UTILS doc doc_tutorials`
-1. Run `make package`
-
 <a name="release_linux_installer"></a>
 ### How are the binary release packages for different Linux distributions created?
 
