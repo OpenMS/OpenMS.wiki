@@ -29,8 +29,8 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. Check in your OpenMS-build/bin folder for the compiled example files
         1. Check if you can run the files
         1. (Optional: Check and fix static code and style analysis)
-        1. cppcheck (in general manually fixed, check if newer version of tool exists - report as issue if so)
-        1. Check and fix checker.php script violations
+            1. cppcheck (in general manually fixed, check if newer version of tool exists - report as issue if so)
+            1. Check and fix checker.php script violations
         1. Check and fix pyOpenMS failed tests
         1. Spelling (use spell checker script in tools)
     1. Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
