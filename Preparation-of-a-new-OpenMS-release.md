@@ -107,7 +107,7 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
         1. [OpenMS/de.openms.knime](https://github.com/OpenMS/de.openms.knime/tags)
     1. Check the softlinks on the buildarchive for the [installer](https://abibuilder.cs.uni-tuebingen.de/archive/openms/OpenMSInstaller/release/latest/) and the [knime-plugin](https://abibuilder.cs.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/release/latest/).
     1. Trigger the GitHub action for a pyopenms pypi build. FIXME
-    1. Check the bioconda PR that was created. After successful build: Comment "@Bioconda-Bot please fetch artifacts" (or equivalent) and test the artifacts with (replace versions):
+    1. Edit the OpenMS recipe (https://github.com/bioconda/bioconda-recipes/blob/master/recipes/openms-meta/meta.yaml). You typically need to update version number, checksum, thirdparty tools (if you support e.g., a newer version of a search engine) and dependencies (if some have been added or removed in OpenMS). After a successful build on the bioconda infrastructure: Comment "@Bioconda-Bot please fetch artifacts" (or equivalent) and test the artifacts with (replace versions):
 
        ```bash
        for py in 3.8 3.9 3.10 3.11 do
@@ -120,7 +120,7 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
        done
        ```
 
-    1. If tests are successful comment "@Bioconda-Bot please add label" and wait for a review of the bioconda maintainer. Then merge.
+    1. If local tests of the artefacts are successful comment "@Bioconda-Bot please add label" and wait for a review of the bioconda maintainer. Then merge.
     1. After the release sync OpenMS/bioconda-recipes/master with bioconda/bioconda-recipes/master via GitHub website. Force push OpenMS/bioconda-recipes/nightly to point to OpenMS/bioconda-recipes/master and update the version numbers in the nightly (increase minor version and add "dev" string) 
     1. Merge changes on the release/x.x.x branch back to develop
     1. Post news to Website and Social Media (check that there are no links to old docu or downloads, otherwise make it point to "latest"). 
