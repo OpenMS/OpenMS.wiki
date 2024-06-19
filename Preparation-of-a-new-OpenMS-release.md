@@ -63,7 +63,7 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
     1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
     1. Check if tutorial.html#tutorial_library_overview is up-to-date
     1. Check if library version (e.g., "Qt 5.9", minimum cmake version) mentioned in build instructions match to requirements in cmake files (in the doxygen files e.g., https://github.com/OpenMS/OpenMS/blob/develop/doc/doxygen/install/install-linux.doxygen).
-    1. Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper. 
+    1. (Optional: Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper.)
         1. Run the doc target `make doc_xml`
         1. Identify missing wrappers:
 
