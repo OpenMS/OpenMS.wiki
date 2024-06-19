@@ -110,7 +110,7 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
     1. Check the bioconda PR that was created. After successful build: Comment "@Bioconda-Bot please fetch artifacts" (or equivalent) and test the artifacts with (replace versions):
 
        ```bash
-       for py in 3.6 3.7 3.8 do
+       for py in 3.8 3.9 3.10 3.11 do
          conda create -n openmscondatest-$py python=$py
          conda install -c https://${FULLINK_SEE_PR}-gh.circle-artifacts.com/0/tmp/artifacts/packages -c bioconda -c conda-forge openms-thirdparty=$VERSION pyopenms=$VERSION
          conda activate openmscondatest-$py
@@ -122,22 +122,16 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
 
     1. If tests are successful comment "@Bioconda-Bot please add label" and wait for a review of the bioconda maintainer. Then merge.
     1. After the release sync OpenMS/bioconda-recipes/master with bioconda/bioconda-recipes/master via GitHub website. Force push OpenMS/bioconda-recipes/nightly to point to OpenMS/bioconda-recipes/master and update the version numbers in the nightly (increase minor version and add "dev" string) 
-    1. Merge changes on the release/master branch back to develop
-    1. Make sure that after a successful build of the community contributions on the KNIME Jenkins (e.g. https://community.knime.org/jenkins/job/de.openms.knime.update-trunk/ and latest release) to label the last build of the old version as "Keep forever" (upper right of the overview page of a specific build) and tag it with the released version number of OpenMS (so that it is selectable as an alternative in KNIME (when "Show old version" is activated) for older workflows once this release is outdated. KNIME should automatically fetch the new plugin, once it is softlinked to release/latest on our archive.
-    1. Post news to Website and Social Media (check that there are no links to old docu or downloads, otherwise make it point to "latest"). TODO: Add all this to the Jenkins release job
-        1. Announce on "OpenMS Team" twitter account
-        1. Approve the draft of the "News" item of the OpenMS webpage if auto-generation worked or create one manually.
-    1. Check if still current (and update) "Supported Platforms" on main OpenMS webpage
-    1. Send a mail notification to the announcements mailing list and the general mailing list
+    1. Merge changes on the release/x.x.x branch back to develop
+    1. Post news to Website and Social Media (check that there are no links to old docu or downloads, otherwise make it point to "latest"). 
+        1. Approve the PR for the [OpenMS webpage](https://github.com/OpenMS/OpenMS-website/pulls)
+    1. Send a mail notification to the announcements mailing list and the general mailing list with the announcement text 
     1. Update the OpenMS wikipedia.org site https://en.wikipedia.org/wiki/OpenMS
-    1. Create an update openms_versions.txt file used by the REST server (buildusr@abi-services) during update checks (use tools/rest_server_update_helper.sh)
-and update the file in abiservice:/var/www/openms-update/check/resources 
-Note: New GUI tools don't support update checks and therefor must be excluded form the script (e.g, add it to the line with ```grep -v -e "Tutorial\|TOPPAS\|TOPPView\|INIFileEditor\|SEARCHENGINES\|OpenMSInfo\|GenericWrapper\|Testing\|SwathWizard" ```)
 1. Check links in OpenMS Developer tutorial (how to build OpenMS) and update them if needed
         `doc/OpenMS_tutorial/OpenMS_Tutorial.doxygen`
 
 <a name="release_developer"></a>
-### What has each developer to do for a release?
+### What does each developer have to do for a release?
 
 OpenMS developers are responsible for the tasks assigned by the release manager. 
 
