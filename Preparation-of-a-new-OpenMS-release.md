@@ -54,6 +54,9 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
         1. Optionally in the ini files of the tests in `src/tests/topp/` (gets rid of warnings during tests. Might use a script in the future)
         1. In `src/pyOpenMS/doc/Manual.tex`
         1. Update the pyopenms version in the pyopenms documentation ([https://github.com/OpenMS/pyopenms-docs/](https://github.com/OpenMS/pyopenms-docs/))
+        1. Update the version in the openms documentation ([https://github.com/OpenMS/OpenMS-docs](https://github.com/OpenMS/OpenMS-docs)) TODO:confirm that this gets affected
+        1. Update website with verison number ([https://github.com/OpenMS/OpenMS-website](https://github.com/OpenMS/OpenMS-website)) TODO:confirm that this gets affected
+        1. Update conda verison number ([https://github.com/OpenMS/OpenMS-website](https://github.com/OpenMS/OpenMS-website)) TODO:confirm that this needs to be done
 
     1. Update the list of active maintainers in tools/ACTIVE_MAINTAINERS
     1. Check if new developers added themself to the list of authors in AUTHORS
