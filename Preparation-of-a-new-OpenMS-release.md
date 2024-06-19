@@ -17,7 +17,7 @@
 <a name="release_manager"></a>
 ### What has the release manager to do for a release?
 
-The release manager is responsible for the organization of an OpenMS release. In general: he distributes tasks among developers, uploads and announces the release. For example, "fix automatic tests" means he should contact authors/maintainers and ask them to fix them before doing it himself.
+The release manager is responsible for the organization of an OpenMS release. In general: they distributes tasks among developers, uploads and announces the release. For example, "fix automatic tests" means they should contact authors/maintainers and ask them to fix them before doing it himself.
 
 1. Preparing the release candidate
     1. Check all the issues labeled with a Release milestone and fix/implement or postpone/relabel them.
@@ -136,7 +136,7 @@ Note: New GUI tools don't support update checks and therefor must be excluded fo
 
 OpenMS developers are responsible for the tasks assigned by the release manager. 
 
-Additionally, he should determine tasks that might be not obvious to the release manager.
+Additionally, they should determine tasks that might be not obvious to the release manager.
 
 For instance:
 
