@@ -97,11 +97,16 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
 1. Test and update (!) KNIME tutorial workflows in the Tutorials repository as some parameters might have been removed or changed. This usually requires replacing a node (which still has the old parameters) with the corresponding KNIME node from the new release (drag&drop on top of it). Please make sure that you adapted all parameters (including advanced ones) to match the ones used with the old node. Please adapt the Tutorial handout, too, if necessary (usually at least the version numbers).
     1. You can try the Workflow comparison tool for that (right-click on the workflows)
 1. Tag, deploy and announce
-    1. OUTDATED: was "Start the openms/release job on Jenkins for the version you want to release (usually with latest=True and announce=True). This will copy the RC to release folders, create md5sums and softlink the latest release. It will also try to create a draft release with attached assets on GitHub. TODO: also create a PR with a news item on www.openms.de." this is now probably in the GitHub action
-    1. Make sure it finished successfully and created tags on all important OpenMS and GWN repos (contrib, THIRDPARTY, Tutorials,...), as well as drafts for a 
-Release (with asset and correct target branch master or release/*) on the OpenMS repo and the OpenMS homepage news. Check that master is in sync with the release branch and tagged as well.
-    1. Check the softlinks on the buildarchive.
-    1. Make sure that the GitHub action for a pyopenms pypi release was triggered by the tag and successful.
+    1. Run the [openms-ci-full](https://github.com/OpenMS/OpenMS/actions/workflows/openms_ci_matrix_full.yml) action manually using the run workflow button. Select "Build and upload packages/installer/documentation? ", " Build and upload KNIME plugins and update site?, "Make tags and create a github release? ", "Update latest to point to this release ", and "Update website and create announcement material for release".
+    1. Make sure it finished successfully and created tags on:
+        1. [OpenMS/contrib](https://github.com/OpenMS/contrib/tags)
+        1. [OpenMS/pyopenms-docs](https://github.com/OpenMS/pyopenms-docs/tags)
+        1. [OpenMS/THIRDPARTY](https://github.com/OpenMS/THIRDPARTY/tags)
+        1. [OpenMS/Tutorials](https://github.com/OpenMS/Tutorials/tags)
+        1. [OpenMS/OpenMS-docs](https://github.com/OpenMS/OpenMS-docs/tags)
+        1. [OpenMS/de.openms.knime](https://github.com/OpenMS/de.openms.knime/tags)
+    1. Check the softlinks on the buildarchive for the [installer](https://abibuilder.cs.uni-tuebingen.de/archive/openms/OpenMSInstaller/release/latest/) and the [knime-plugin](https://abibuilder.cs.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/release/latest/).
+    1. Trigger the GitHub action for a pyopenms pypi build. FIXME
     1. Check the bioconda PR that was created. After successful build: Comment "@Bioconda-Bot please fetch artifacts" (or equivalent) and test the artifacts with (replace versions):
 
        ```bash
