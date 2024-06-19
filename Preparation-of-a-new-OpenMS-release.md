@@ -165,6 +165,8 @@ Note that you may have to customise the `CMAKE_OSX_SYSROOT` according to your se
 <a name="release_source_package"></a>
 ### How are the source packages created?
 
+The source package is used, e.g. in the bioconda recipe.
+
 A source package contains:
 * The full contrib sources as an updated and initialised submodule (`git submodule update --init contrib`)
 * The OpenMS source code of the release branch or tag.
