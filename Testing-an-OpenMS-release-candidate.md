@@ -1,8 +1,10 @@
+With the move to github actions we now store the RC builds in the same place as the release builds, but don't link them to latest. You can find them at the locations below under the version folder for the new release:
+
 Release Candidate Installers:
-https://abibuilder.cs.uni-tuebingen.de/archive/openms/OpenMSInstaller/RC/
+https://abibuilder.cs.uni-tuebingen.de/archive/openms/OpenMSInstaller/release/
 
 Release Candidate KNIME update site:
-https://abibuilder.cs.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/RC/
+https://abibuilder.cs.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/release/
 
 Tutorial data and workflows:
 https://abibuilder.cs.uni-tuebingen.de/archive/openms/Tutorials/
