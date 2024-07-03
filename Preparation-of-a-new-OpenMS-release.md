@@ -27,7 +27,7 @@ The release manager is responsible for the organization of an OpenMS release. In
 
     1. The following is obsolete since we test these in CI now
     >     1. Check if all examples in OpenMS/doc/code_examples/ compile.
-    >         1. Build OpenMS with ENABLE_DOCS=ON and ENABLE_TUTORIALS=ON
+    >         1. Build OpenMS with ENABLE_DOCS=ON
     >         1. Check in your OpenMS-build/bin folder for the compiled example files
     >         1. Check if you can run the files
     >         1. (Optional: Check and fix static code and style analysis)
