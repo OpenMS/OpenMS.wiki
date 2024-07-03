@@ -22,19 +22,20 @@ The release manager is responsible for the organization of an OpenMS release. In
 1. Preparing the release candidate
     1. Check all the issues labeled with a Release milestone and fix/implement or postpone/relabel them.
     1. Check for and fix release critical/blocker issues on GitHub (in all repositories if possible)
-    1. Check and fix automatic tests on all platforms (= nightlies)
+    1. Check and fix automatic tests on all platforms ([= nightlies](https://github.com/OpenMS/OpenMS/actions/workflows/openms_ci_matrix_full.yml?query=branch%3Anightly))
     1. Check and fix or at least reduce compile warnings in CDASH
-    1. Check if all examples in OpenMS/doc/code_examples/ compile.
-        1. Build OpenMS with ENABLE_DOCS=ON and ENABLE_TUTORIALS=ON
-        1. Check in your OpenMS-build/bin folder for the compiled example files
-        1. Check if you can run the files
-        1. (Optional: Check and fix static code and style analysis)
-            1. cppcheck (in general manually fixed, check if newer version of tool exists - report as issue if so)
-            1. Check and fix checker.php script violations
-        1. Check and fix pyOpenMS failed tests
-        1. (Optional: Spelling (use spell checker script in tools))
-    1. (Optional: Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
-Note: New GUI tools don't generate ini files and therefore must be excluded from the script (e.g, add it to the line with `grep -v -e "Tutorial\|TOPPAS\|TOPPView\|INIFileEditor\|SEARCHENGINES\|OpenMSInfo\|GenericWrapper\|Testing\|SwathWizard"`). TODO AUTOMATE!)
+The following is obsolete since we test these in CI now
+>     1. Check if all examples in OpenMS/doc/code_examples/ compile.
+>         1. Build OpenMS with ENABLE_DOCS=ON and ENABLE_TUTORIALS=ON
+>         1. Check in your OpenMS-build/bin folder for the compiled example files
+>         1. Check if you can run the files
+>         1. (Optional: Check and fix static code and style analysis)
+>             1. cppcheck (in general manually fixed, check if newer version of tool exists - report as issue if so)
+>             1. Check and fix checker.php script violations
+>         1. Check and fix pyOpenMS failed tests
+>         1. (Optional: Spelling (use spell checker script in tools))
+>     1. (Optional: Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
+> Note: New GUI tools don't generate ini files and therefore must be excluded from the script (e.g, add it to the line with `grep -v -e "Tutorial\|TOPPAS\|TOPPView\|INIFileEditor\|SEARCHENGINES\|OpenMSInfo\|GenericWrapper\|Testing\|SwathWizard"`). TODO AUTOMATE!)
     1. Double-check year numbers (should have been updated by the GitHub Action https://github.com/OpenMS/OpenMS/actions/workflows/update_version_numbers.yml every year) in:
         1. /cmake/knime/COPYRIGHT
         1. All headers and cpp files and License.txt and LICENSE (see the update_header_dates.sh script in the tools folder)
@@ -51,40 +52,38 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
               START_SECTION((static VersionDetails getVersionStruct()))
            ```
         1. In `src/tests/topp/WRITE_INI_OUT.ini` and `src/tests/topp/INIUpdater_1_noupdate.toppas`.
-        1. Optionally in the ini files of the tests in `src/tests/topp/` (gets rid of warnings during tests. Might use a script in the future)
-        1. In `src/pyOpenMS/doc/Manual.tex`
-        1. Update the pyopenms version in the pyopenms documentation ([https://github.com/OpenMS/pyopenms-docs/](https://github.com/OpenMS/pyopenms-docs/))
-        1. Update the version in the openms documentation ([https://github.com/OpenMS/OpenMS-docs](https://github.com/OpenMS/OpenMS-docs)) TODO:confirm that this gets affected
-        1. Update website with version number ([https://github.com/OpenMS/OpenMS-website](https://github.com/OpenMS/OpenMS-website)) TODO:confirm that this gets affected
+        1. Update the pyopenms version in the pyopenms documentation ([conf.py](https://github.com/OpenMS/pyopenms-docs/blob/master/docs/source/conf.py#L85) [switcher.json](https://github.com/OpenMS/pyopenms-docs/blob/master/docs/source/_static/switcher.json))
+        1. Update the version in the openms documentation ([conf.py](https://github.com/OpenMS/OpenMS-docs/blob/develop/docs/conf.py))
+>         1. Update website with version number ([https://github.com/OpenMS/OpenMS-website](https://github.com/OpenMS/OpenMS-website)) TODO:confirm that this gets affected
         1. Update conda version number ([https://github.com/bioconda/bioconda-recipes/blob/master/recipes/openms-meta/meta.yaml](https://github.com/bioconda/bioconda-recipes/blob/master/recipes/openms-meta/meta.yaml)) TODO:confirm that this needs to be done
 
-    1. (Optional: Update the list of active maintainers in tools/ACTIVE_MAINTAINERS )
-    1. (Optional: Check if new developers added themself to the list of authors in AUTHORS )
-    1. Check if novel tools are listed in TOPPToolHandler and in ToolsDialog (if applicable)
-    1. Check if #tutorial_library_overview in doc/doxygen/public/developer_tutorial.doxygen is up-to-date
+    1. (Optional: Update the list of active maintainers in [tools/ACTIVE_MAINTAINERS](https://github.com/OpenMS/OpenMS/blob/develop/tools/ACTIVE_MAINTAINERS) )
+    1. Check if new developers added themself to the list of authors in [AUTHORS](https://github.com/OpenMS/OpenMS/blob/develop/AUTHORS)
+    1. Check if novel tools are listed in [TOPPToolHandler ](https://github.com/OpenMS/OpenMS/blob/develop/src/openms/source/APPLICATIONS/ToolHandler.cpp) and in ToolsDialog (if applicable)
+    1. Check if [tutorial.html#tutorial_library_overview ](https://github.com/OpenMS/OpenMS/blob/develop/doc/doxygen/public/developer_tutorial.doxygen) is up-to-date
     1. Check if library version (e.g., "Qt 5.9", minimum cmake version) mentioned in build instructions match to requirements in cmake files (in the doxygen files e.g., https://github.com/OpenMS/OpenMS/blob/develop/doc/doxygen/install/install-linux.doxygen).
-    1. (Optional: Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper.)
-        1. Run the doc target `make doc_xml`
-        1. Identify missing wrappers:
+>      1. (Optional: Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper.)
+>          1. Run the doc target `make doc_xml`
+>          1. Identify missing wrappers:
 
-            1. Run the checker (this assumes running it in the source folder, not the build folder): 
+>              1. Run the checker (this assumes running it in the source folder, not the build folder): 
 
-            ```
-            $ mkdir pxd_out_folder
-            $ python tools/PythonExtensionChecker.py --bin_path ../../builds/openms/ --src_path . \
-              --ignore-file tools/pychecker_ignore.yaml --pxds-out pxd_out_folder
-            [...]
-            Parsed public methods 4752 (of which were missing 910 and 730 were operator/destructors)
-              - wrapped 3842
-              - unwrapped operators/destructors 730
-              - unwrapped methods 180
-            [...]
-            - Could not find associated pxd file : 27
-            - Could not find matching class in pxd file : 7
-            ```
-   
-            1. The above output indicates that there are 180 methods that are currently not wrapped and 34 classes that are not wrapped at the moment (for these classes, you can use the `pxd` files in `pxd_out_folder` as starting point for wrapping). Note that it will complain about missing classes/methods that are not wrapped unless they are explicitly marked as not part of the public API in `tools/pychecker_ignore.yaml`
-        1. Add missing classes either to the `tools/pychecker_ignore.yaml` file or add the corresponding `pxd` file from `pxd_out_folder` to `src/pyOpenMS/pxds/` (potentially some manual assembly required)
+>              ```
+>              $ mkdir pxd_out_folder
+>              $ python tools/PythonExtensionChecker.py --bin_path ../../builds/openms/ --src_path . \
+>                --ignore-file tools/pychecker_ignore.yaml --pxds-out pxd_out_folder
+>              [...]
+>              Parsed public methods 4752 (of which were missing 910 and 730 were operator/destructors)
+>                - wrapped 3842
+>                - unwrapped operators/destructors 730
+>                - unwrapped methods 180
+>              [...]
+>              - Could not find associated pxd file : 27
+>              - Could not find matching class in pxd file : 7
+>              ```
+>     
+>              1. The above output indicates that there are 180 methods that are currently not wrapped and 34 classes that are not wrapped at the moment (for these classes, you can use the `pxd` files in `pxd_out_folder` as starting point for wrapping). Note that it will complain about missing classes/methods that are not wrapped unless they are explicitly marked as not part of the public API in `tools/pychecker_ignore.yaml`
+>          1. Add missing classes either to the `tools/pychecker_ignore.yaml` file or add the corresponding `pxd` file from `pxd_out_folder` to `src/pyOpenMS/pxds/` (potentially some manual assembly required)
     1. Check version and potentially update third party executables (https://github.com/OpenMS/THIRDPARTY) (e.g. proteowizard, search engines like comet). Be careful not to break anything (happens easily if search engines are updated. You will most likely see failing tests or changed output files). Do not forget to update the License.txt of OpenMS concerning links and licenses of the Thirdparty tools. Also note that you might need to update the search engine version in other places like the conda recipe for thirdparty tools.
     1. Create the release branch (e.g.: release/2.3.0) from current develop. This will trigger build jobs for the release candidate on github actions for every push. Fix e.g. remaining installer/packaging issues on that branch (see next step for what a successful installer needs to fulfill).
     1. Increment the version number on develop to signal the start of the new development cycle by triggering the GitHub Action manually.
@@ -106,7 +105,7 @@ Note: New GUI tools don't generate ini files and therefore must be excluded from
         1. [OpenMS/OpenMS-docs](https://github.com/OpenMS/OpenMS-docs/tags)
         1. [OpenMS/de.openms.knime](https://github.com/OpenMS/de.openms.knime/tags)
     1. Check the softlinks on the buildarchive for the [installer](https://abibuilder.cs.uni-tuebingen.de/archive/openms/OpenMSInstaller/release/latest/) and the [knime-plugin](https://abibuilder.cs.uni-tuebingen.de/archive/openms/knime-plugin/updateSite/release/latest/).
-    1. Trigger the GitHub action for a pyopenms pypi build. FIXME
+    1. Make sure that the GitHub action for a pyopenms pypi build was [triggered and successful](https://github.com/OpenMS/OpenMS/actions/workflows/pyopenms-wheels.yml).
     1. Edit the OpenMS recipe (https://github.com/bioconda/bioconda-recipes/blob/master/recipes/openms-meta/meta.yaml). You typically need to update version number, checksum, thirdparty tools (if you support e.g., a newer version of a search engine) and dependencies (if some have been added or removed in OpenMS). After a successful build on the bioconda infrastructure: Comment "@Bioconda-Bot please fetch artifacts" (or equivalent) and test the artifacts with (replace versions):
 
        ```bash
