@@ -60,7 +60,7 @@ The release manager is responsible for the organization of an OpenMS release. In
         1. Update conda version number ([https://github.com/bioconda/bioconda-recipes/blob/master/recipes/openms-meta/meta.yaml](https://github.com/bioconda/bioconda-recipes/blob/master/recipes/openms-meta/meta.yaml)) TODO:confirm that this needs to be done
 
     1. (Optional: Update the list of active maintainers in [tools/ACTIVE_MAINTAINERS](https://github.com/OpenMS/OpenMS/blob/develop/tools/ACTIVE_MAINTAINERS) )
-    1. Check if new developers added themself to the list of authors in [AUTHORS](https://github.com/OpenMS/OpenMS/blob/develop/AUTHORS)
+    1. Check if any new developers forgot to add themselves to the list of authors in [AUTHORS](https://github.com/OpenMS/OpenMS/blob/develop/AUTHORS) using `git log  Release3.1.0...HEAD --pretty="%aN <%aE>" | sort -u | less`
     1. Check if novel tools are listed in [TOPPToolHandler ](https://github.com/OpenMS/OpenMS/blob/develop/src/openms/source/APPLICATIONS/ToolHandler.cpp) and in ToolsDialog (if applicable)
     1. Check if [tutorial.html#tutorial_library_overview ](https://github.com/OpenMS/OpenMS/blob/develop/doc/doxygen/public/developer_tutorial.doxygen) is up-to-date
     1. Check if library version (e.g., "Qt 5.9", minimum cmake version) mentioned in build instructions match to requirements in cmake files (in the doxygen files e.g., https://github.com/OpenMS/OpenMS/blob/develop/doc/doxygen/install/install-linux.doxygen).
