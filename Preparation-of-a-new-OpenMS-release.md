@@ -35,7 +35,7 @@ The release manager is responsible for the organization of an OpenMS release. In
     >             1. Check and fix checker.php script violations
     >         1. Check and fix pyOpenMS failed tests
     >         1. (Optional: Spelling (use spell checker script in tools))
-    >     1. (Optional: Update the CHANGELOG file with the changed tool parameters (use tools/changelog_helper.sh script)
+    1. (Optional: Update the [CHANGELOG_PARAMS](https://github.com/OpenMS/OpenMS/blob/develop/CHANGELOG_PARAMS) file with the changed tool parameters (use tools/changelog_helper.sh script)
     > Note: New GUI tools don't generate ini files and therefore must be excluded from the script (e.g, add it to the line with `grep -v -e "Tutorial\|TOPPAS\|TOPPView\|INIFileEditor\|SEARCHENGINES\|OpenMSInfo\|GenericWrapper\|Testing\|SwathWizard"`). TODO AUTOMATE!)
 
     1. Double-check year numbers (should have been updated by the GitHub Action https://github.com/OpenMS/OpenMS/actions/workflows/update_version_numbers.yml every year) in:
