@@ -61,7 +61,10 @@ The release manager is responsible for the organization of an OpenMS release. In
 
     1. (Optional: Update the list of active maintainers in [tools/ACTIVE_MAINTAINERS](https://github.com/OpenMS/OpenMS/blob/develop/tools/ACTIVE_MAINTAINERS) )
     1. Check if any new developers forgot to add themselves to the list of authors in [AUTHORS](https://github.com/OpenMS/OpenMS/blob/develop/AUTHORS) using `git log  Release3.1.0...HEAD --pretty="%aN <%aE>" | sort -u | less`
-    1. Check if novel tools are listed in [TOPPToolHandler ](https://github.com/OpenMS/OpenMS/blob/develop/src/openms/source/APPLICATIONS/ToolHandler.cpp) and in ToolsDialog (if applicable)
+    1. Check if novel tools are listed in [TOPPToolHandler ](https://github.com/OpenMS/OpenMS/blob/develop/src/openms/source/APPLICATIONS/ToolHandler.cpp) and in ToolsDialog (if applicable), related to Documentation (see below)
+    1. Check the doxygen documentation at https://openms.de/current_doxygen/
+        1. Check all new tools are properly linked and do not show up on the ['Related Pages' section](https://openms.de/current_doxygen/html/pages.html)
+        1. Check installation instructions for all three platforms are up-to-date, especially package names for current Linux distros
     1. Check if [tutorial.html#tutorial_library_overview ](https://github.com/OpenMS/OpenMS/blob/develop/doc/doxygen/public/developer_tutorial.doxygen) is up-to-date
     1. Check if library version (e.g., "Qt 5.9", minimum cmake version) mentioned in build instructions match to requirements in cmake files (in the doxygen files e.g., https://github.com/OpenMS/OpenMS/blob/develop/doc/doxygen/install/install-linux.doxygen).
     >      1. (Optional: Run the Python extension checker to ensure that the public API is accessible through the pyOpenMS Python wrapper.)
