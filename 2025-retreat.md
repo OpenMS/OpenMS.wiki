@@ -5,6 +5,8 @@ Welcome and Introductions:
 
 Round-table discussions:
 - How can OpenMS stay relevant in academia and for commercial use
+- GSOC topics
+- discuss: refactor pyOpenMS to a separate repo?
 
 Tutorials:
 - pyOpenMS tutorial
@@ -13,6 +15,7 @@ Tutorials:
 
 
 Possible hackathon:
+- ditch GLPK&CoinOR, switch to https://highs.dev/
 - Discuss and remove tools in next release
 - Release 3.X
 - Publication
