@@ -1,4 +1,4 @@
-Schedule and todo's for 2024 retreat.
+Schedule and todo's for 2025 retreat.
 
 Welcome and Introductions:
 - Lightning talks: introduce yourself and your research
@@ -9,7 +9,7 @@ Round-table discussions:
 Tutorials:
 - pyOpenMS tutorial
 - Streamlit tutorial
-- Streamlit discussion: how to host for apps that require larger memory resources; scheduling of tasks
+- Streamlit discussion: how to host apps that require larger memory resources; scheduling of tasks
 
 
 Possible hackathon:
