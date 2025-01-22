@@ -7,6 +7,7 @@ Round-table discussions:
 - How can OpenMS stay relevant in academia and for commercial use
 - GSOC topics
 - discuss: refactor pyOpenMS to a separate repo?
+- move to another hoster for Docs/Release (away from EKU)
 
 Tutorials:
 - pyOpenMS tutorial
@@ -19,4 +20,4 @@ Possible hackathon:
 - Discuss and remove tools in next release
 - Release 3.X
 - Publication
-
+- move to another hoster for Docs/Release (away from EKU)
