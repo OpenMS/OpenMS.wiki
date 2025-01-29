@@ -8,6 +8,7 @@ Round-table discussions:
 - GSOC topics
 - discuss: refactor pyOpenMS to a separate repo?
 - move to another hoster for Docs/Release (away from EKU)
+- discuss zarr as a storage solution for mass spectra
 
 Tutorials:
 - pyOpenMS tutorial
