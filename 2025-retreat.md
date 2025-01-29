@@ -1,5 +1,9 @@
-Schedule and todo's for 2025 retreat.
+Schedule and todo's for 2025 meeting.
 
+### Pre-meeting on Sunday 16 March
+- grant writing for OpenMS
+
+### Main meeting from Monday 17 March until Friday 21 March
 Welcome and Introductions:
 - Lightning talks: introduce yourself and your research
 
@@ -22,3 +26,6 @@ Possible hackathon:
 - Release 3.X
 - Publication
 - move to another hoster for Docs/Release (away from EKU)
+
+### Post-meeting on Saturday 22 March
+- meeting of focus groups
