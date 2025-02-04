@@ -9,10 +9,11 @@ Welcome and Introductions:
 
 Round-table discussions:
 - How can OpenMS stay relevant in academia and for commercial use
-- GSOC topics
 - discuss: refactor pyOpenMS to a separate repo?
 - move to another hoster for Docs/Release (away from EKU)
+- support of quantms.io, a parquet-based result format that could be turned into a replacement of many of our file formats
 - discuss zarr as a storage solution for mass spectra
+
 
 Tutorials:
 - pyOpenMS tutorial
