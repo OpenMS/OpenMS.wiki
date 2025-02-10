@@ -12,20 +12,20 @@ Round-table discussions:
 - discuss: refactor pyOpenMS to a separate repo?
 - move to another hoster for Docs/Release (away from EKU)
 - support of quantms.io, a parquet-based result format that could be turned into a replacement of many of our file formats
-- discuss zarr as a storage solution for mass spectra
-
+- discuss zarr/parquet/hdf5 as a storage solution for mass spectra
+- IM in OpenMS
+- WebApps discussion: how to host apps that require larger memory resources; scheduling of tasks
+- MSSimulator 2.0 
 
 Tutorials:
 - pyOpenMS tutorial
 - Streamlit tutorial
-- Streamlit discussion: how to host apps that require larger memory resources; scheduling of tasks
-
 
 Possible hackathon:
-- ditch GLPK&CoinOR, switch to https://highs.dev/
+- ditch GLPK&CoinOR, switch to https://highs.dev/ (can someone add context here. is everything we need covered by highs.dev? what is the packaging situation etc.)
 - Discuss and remove tools in next release
 - Release 3.X
-- Publication
+- Publication 
 - move to another hoster for Docs/Release (away from EKU)
 
 ### Post-meeting on Saturday 22 March
