@@ -15,7 +15,7 @@ Round-table discussions:
 - discuss zarr/parquet/hdf5 as a storage solution for mass spectra
 - IM in OpenMS
 - WebApps discussion: how to host apps that require larger memory resources; scheduling of tasks
-- MSSimulator 2.0 
+- MSSimulator 2.0
 
 Tutorials:
 - pyOpenMS tutorial
@@ -23,6 +23,7 @@ Tutorials:
 
 Possible hackathon:
 - ditch GLPK&CoinOR, switch to https://highs.dev/ (can someone add context here. is everything we need covered by highs.dev? what is the packaging situation etc.)
+- Review issues in OpenMS/website/pyopenms + docs
 - Discuss and remove tools in next release
 - Release 3.X
 - Publication 
