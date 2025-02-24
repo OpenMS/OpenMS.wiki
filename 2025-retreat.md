@@ -1,7 +1,7 @@
 Schedule and todo's for 2025 meeting.
 
 ### Pre-meeting on Sunday 16 March
-- grant writing for OpenMS
+- grant writing for OpenMS and grant money (CZI)
 
 ### Main meeting from Monday 17 March until Friday 21 March
 Welcome and Introductions:
