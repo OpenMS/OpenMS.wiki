@@ -9,13 +9,19 @@ Welcome and Introductions:
 
 Round-table discussions:
 - How can OpenMS stay relevant in academia and for commercial use
-- discuss: refactor pyOpenMS to a separate repo?
-- move to another hoster for Docs/Release (away from EKU)
+- Future of metabolomics in OpenMS?
+- Current state of default analysis workflows in OpenMS and support of novel instruments. (TMT, LFQ, DDA, DIA)
+
+- Infrastructure
+  - Discuss: refactor pyOpenMS to a separate repo? pro or even more issuess with keeping the documentation versioned?
+  - move to another hoster for Docs/Release (away from EKU)
+
 - support of quantms.io, a parquet-based result format that could be turned into a replacement of many of our file formats
 - discuss zarr/parquet/hdf5 as a storage solution for mass spectra
 - still no wide support for FAIMS and IM in OpenMS (see e.g. https://github.com/OpenMS/OpenMS/pull/7851, ...)
 - WebApps discussion: how to host apps that require larger memory resources; scheduling of tasks
 - MSSimulator 2.0
+
 
 Tutorials:
 - pyOpenMS tutorial
@@ -28,6 +34,7 @@ Possible hackathon:
 - Release 3.X
 - Publication 
 - move to another hoster for Docs/Release (away from EKU)
+- finish TMT PR by Julianus
 
 ### Post-meeting on Saturday 22 March
 - meeting of focus groups
