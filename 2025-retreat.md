@@ -13,7 +13,7 @@ Round-table discussions:
 - move to another hoster for Docs/Release (away from EKU)
 - support of quantms.io, a parquet-based result format that could be turned into a replacement of many of our file formats
 - discuss zarr/parquet/hdf5 as a storage solution for mass spectra
-- IM in OpenMS
+- still no wide support for FAIMS and IM in OpenMS (see e.g. https://github.com/OpenMS/OpenMS/pull/7851, ...)
 - WebApps discussion: how to host apps that require larger memory resources; scheduling of tasks
 - MSSimulator 2.0
 
