@@ -38,3 +38,27 @@ Possible hackathon:
 
 ### Post-meeting on Saturday 22 March
 - meeting of focus groups
+
+
+# Minutes
+
+## Monday
+- Timo gives introduction and welcome.
+  - Past, present and future of OpenMS
+  - How to get people to cite and recognize OpenMS
+    - Print "please cite" message at installation
+  - 15 articles published last year
+  - How to handle github issues
+    - Peter and Tjeerd to work on best practices. (Always assign to Chris)
+  - GSoC - accepted as umbrella org.
+    - ~450 students joined the Discord channel
+  - 2025 Roadmap
+    - merge in top-down tools
+    - large-scale match between runs
+    - Ion Mobility support
+  - Ion mobility work
+    - Separating isobaric proteoforms by ion mobility
+    - Library free workflow
+    - Feature specific boundary peak-picking
+    - MHCquant2 (featuring +IMDeep)
+    - Peak Picking TimsTOF
