@@ -35,6 +35,7 @@ Possible hackathon:
 - Publication 
 - move to another hoster for Docs/Release (away from EKU)
 - finish TMT PR by Julianus
+- making pyopenms more pythonic (look into pyx files for e.g. overloads)
 
 ### Post-meeting on Saturday 22 March
 - meeting of focus groups
