@@ -66,4 +66,4 @@ Hackathon:
 - Release 3.4 (Peter, Tom, Sam)
 - Top-Down (Tom, Kyowon, Timo)
 - FAIMS (Chris, Timo)
-- 
+- Issue cleanup (website, docs)
