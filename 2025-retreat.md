@@ -31,7 +31,6 @@ Possible hackathon:
 - ditch GLPK&CoinOR, switch to https://highs.dev/ (can someone add context here. is everything we need covered by highs.dev? what is the packaging situation etc.)
 - Review issues in OpenMS/website/pyopenms + docs
 - Discuss and remove tools in next release
-- Release 3.X
 - Publication 
 - move to another hoster for Docs/Release (away from EKU)
 - finish TMT PR by Julianus
@@ -39,7 +38,6 @@ Possible hackathon:
 
 ### Post-meeting on Saturday 22 March
 - meeting of focus groups
-
 
 # Minutes
 
@@ -63,3 +61,9 @@ Possible hackathon:
     - Feature specific boundary peak-picking
     - MHCquant2 (featuring +IMDeep)
     - Peak Picking TimsTOF
+
+Hackathon:
+- Release 3.4 (Peter, Tom, Sam)
+- Top-Down (Tom, Kyowon, Timo)
+- FAIMS (Chris, Timo)
+- 
