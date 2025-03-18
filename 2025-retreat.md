@@ -61,6 +61,9 @@ Possible hackathon:
     - Feature specific boundary peak-picking
     - MHCquant2 (featuring +IMDeep)
     - Peak Picking TimsTOF
+- Afternoon discussion on strategy
+  - We need to increase usage numbers in Germany
+  - Get multiple year statistics
 
 Hackathon:
 - Release 3.4 (Peter, Tom, Sam)
