@@ -65,6 +65,18 @@ Possible hackathon:
   - We need to increase usage numbers in Germany
   - Get multiple year statistics
 
+## Tuesday
+- Yasset gives keynote about quantMS
+  - Public data reanalysis
+  - Based on standard file formats
+    - QuantMS.io
+  - Curated AI ready dataset
+  - FAIR
+  - ms2rescore
+  - QuantMS is the only workflow that continues to use multiple search engines
+  - Add top-down support?
+  - 
+
 Hackathon:
 - Release 3.4 (Peter, Tom, Sam)
 - Top-Down (Tom, Kyowon, Timo)
