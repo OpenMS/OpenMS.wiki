@@ -80,6 +80,6 @@ Possible hackathon:
 Hackathon:
 - Release 3.4 (Peter, Tom, Sam)
 - Top-Down (Tom, Kyowon, Timo)
-- FAIMS (Chris, Timo)
+- FAIMS (Chris, Timo) https://github.com/OpenMS/OpenMS/pull/7919/files
 - Issue cleanup - website, docs, webapps (Matteo, Tjeerd, Arslan)
 - QC (Yasset, Chris)
