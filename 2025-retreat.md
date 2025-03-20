@@ -83,3 +83,14 @@ Hackathon:
 - FAIMS (Chris, Timo) https://github.com/OpenMS/OpenMS/pull/7919/files
 - Issue cleanup - website, docs, webapps (Matteo, Tjeerd, Arslan)
 - QC (Yasset, Chris)
+
+## Wednesday
+- File format discussion
+- Focus groups
+
+Hackathon:
+- Isobaric reagent detection (Chris)
+- pyOpenMS fixes (Timo)
+- Application page website (Matteo)
+- Spring cleaning (removed old MascotAdapter, Timo)
+- Update of contrib (Sam)
