@@ -81,6 +81,8 @@ Hackathon:
 - Issue cleanup - website, docs, webapps (Matteo, Tjeerd, Arslan)
 - QC (Yasset, Chris)
 
+-Tom contacts people at research institutions across Germany/EU regarding workshops
+
 ## Wednesday
 - File format discussion
 - discuss zarr/parquet/hdf5 as a storage solution for mass spectra
@@ -92,6 +94,7 @@ Hackathon:
 - Application page website (Matteo)
 - Spring cleaning (removed old MascotAdapter, Timo)
 - Update of contrib (Sam)
+- Top-Down (Tom, Kyowon)
 
 ## Friday
 - support of quantms.io, a parquet-based result format that could be turned into a replacement of many of our file formats
