@@ -88,6 +88,29 @@ Hackathon:
 - discuss zarr/parquet/hdf5 as a storage solution for mass spectra
 - Focus groups
 
+## Friday
+- Summary and wrap
+  - Matteo updated the apps on the website and organized them into categories.
+    - Discussion about the best way to organize tools
+    - Putting tools/apps in categories a tree-like structure
+    - Everyone with publications write to Chris
+  - Isobaric reagent detection
+    - Prototyped tool to tell if a mzml file is labelled
+  - PyOpenMS fixes
+    - Fixed wrapping issues on everything besides ARM64
+  - Spring cleaning
+    - removed old mascot adapter
+    - drafting FAIMS support for featurefindermultiplex
+  - Top-down
+    - Need to merge in new version of FLASHTools
+    - do we wait on 3.4.0?
+      - start process hope that we can put new FLASHTools in?
+
+  - Update of THIRDPARTY
+    - Check if pyopenms uses correct versions
+    - fix pepxml (probably?) issue.
+
+
 Hackathon:
 - Isobaric reagent detection (Chris)
 - pyOpenMS fixes (Timo)
