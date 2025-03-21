@@ -105,10 +105,10 @@ Hackathon:
     - Need to merge in new version of FLASHTools
     - do we wait on 3.4.0?
       - start process hope that we can put new FLASHTools in?
-
   - Update of THIRDPARTY
     - Check if pyopenms uses correct versions
     - fix pepxml (probably?) issue.
+- Yasset talk on quantms.io
 
 
 Hackathon:
