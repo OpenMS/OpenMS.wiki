@@ -93,7 +93,7 @@ Hackathon:
 - pyOpenMS fixes (Timo)
 - Application page website (Matteo)
 - Spring cleaning (removed old MascotAdapter, Timo)
-- Update of contrib (Sam)
+- Update of contrib, thirdparty tools (Sam)
 - Top-Down (Tom, Kyowon)
 
 ## Friday
