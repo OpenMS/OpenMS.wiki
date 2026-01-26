@@ -28,3 +28,7 @@ how to host apps that require larger memory resources; scheduling of tasks
 ## Post-meeting on Saturday 28 March
 
 meeting of focus groups
+
+## Individual projects
+
+Dave Tabb: interpreting UniProtKB XML format as PEFF objects; evaluating JSON serializations of PEFF objects
