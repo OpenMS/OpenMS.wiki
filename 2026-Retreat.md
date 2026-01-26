@@ -32,4 +32,5 @@ meeting of focus groups
 ## Individual projects
 
 Dave Tabb: interpreting UniProtKB XML format as PEFF objects; evaluating JSON serializations of PEFF objects
+
 Dave Tabb: evaluating OpenMS ability to localize promiscuous oxidation marks in FPOP data
