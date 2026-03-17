@@ -29,7 +29,8 @@ issue hunting on the OpenMS web site and the OpenMS and pyOpenMS readthedocs sit
 |-----------------|----------|
 | 07:00–09:00     | Breakfast |
 | 09:00–09:30     | Plenum (Sam) |
-| 09:30–12:00     | Topic Presentations & Discussion (TBD) |
+| 09:30–10:00     | Major Core Developments & and where we need help (Timo) |
+| 10:00–12:00     | Topic Presentations & Discussion (TBD) |
 | 12:00–13:30     | Lunch |
 | 13:30–16:00     | Interest Group Meetings |
 | 16:00–18:00     | Online: Strategic Directions for the Project |
@@ -42,7 +43,8 @@ issue hunting on the OpenMS web site and the OpenMS and pyOpenMS readthedocs sit
 |-----------------|----------|
 | 07:00–09:00     | Breakfast |
 | 09:00–09:30     | Plenum (Sam) |
-| 09:30–12:00     | Topic Presentations & Discussion (TBD) |
+| 09:30–10:00     | Major Core Developments & and where we need help (Timo) |
+| 10:00–12:00     | Topic Presentations & Discussion (TBD) |
 | 10:30–11:30     | *(Parallel)* Board Meeting (OpenMS Inc.) |
 | 12:00–13:30     | Lunch |
 | 13:30–17:30     | Interest Group Hackathon |
