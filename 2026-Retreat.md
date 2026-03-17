@@ -55,12 +55,7 @@ issue hunting on the OpenMS web site and the OpenMS and pyOpenMS readthedocs sit
 | Time            | Activity |
 |-----------------|----------|
 | 07:00–09:00     | Breakfast |
-| 09:00–09:30     | Plenum (Sam) |
-| 09:30–12:00     | Topic Presentations & Discussion (TBD) |
-| 12:00–13:30     | Lunch |
-| 13:30–17:00     | Interest Group Hackathon |
-| 17:00–18:00     | Closing Plenum |
-| 18:00–20:00     | Dinner |
+| —               | Social Event (TBD) |
 
 ---
 
@@ -68,7 +63,12 @@ issue hunting on the OpenMS web site and the OpenMS and pyOpenMS readthedocs sit
 | Time            | Activity |
 |-----------------|----------|
 | 07:00–09:00     | Breakfast |
-| —               | Social Event (TBD) |
+| 09:00–09:30     | Plenum (Sam) |
+| 09:30–12:00     | Topic Presentations & Discussion (TBD) |
+| 12:00–13:30     | Lunch |
+| 13:30–17:00     | Interest Group Hackathon |
+| 17:00–18:00     | Closing Plenum |
+| 18:00–20:00     | Dinner |
 
 
 ### Welcome and Introductions:
