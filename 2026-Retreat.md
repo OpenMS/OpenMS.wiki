@@ -7,6 +7,70 @@ issue hunting on the OpenMS web site and the OpenMS and pyOpenMS readthedocs sit
 
 ## Main meeting from Monday 23 March until Friday 27 March
 
+# 📅 Weekly Schedule
+
+## Monday
+| Time            | Activity |
+|-----------------|----------|
+| 07:00–09:00     | Breakfast |
+| 09:00–09:15     | Orientation / Greetings (Sam) |
+| 09:15–09:45     | State of the Project (Sam / Timo) |
+| 09:45–12:00     | Lightning Talks & Introductions |
+| 12:00–13:30     | Lunch |
+| 13:30–15:00     | Set Up Interest Groups / Topics |
+| 15:00–16:30     | Online Meeting |
+| 16:30–17:30     | Scheduling for the Rest of the Week |
+| 18:00–20:00     | Dinner |
+
+---
+
+## Tuesday
+| Time            | Activity |
+|-----------------|----------|
+| 07:00–09:00     | Breakfast |
+| 09:00–09:30     | Plenum (Sam) |
+| 09:30–12:00     | Topic Presentations & Discussion (TBD) |
+| 12:00–13:30     | Lunch |
+| 13:30–16:00     | Interest Group Meetings |
+| 16:00–18:00     | Online: Strategic Directions for the Project |
+| 18:00–20:00     | Dinner |
+
+---
+
+## Wednesday
+| Time            | Activity |
+|-----------------|----------|
+| 07:00–09:00     | Breakfast |
+| 09:00–09:30     | Plenum (Sam) |
+| 09:30–12:00     | Topic Presentations & Discussion (TBD) |
+| 10:30–11:30     | *(Parallel)* Board Meeting (OpenMS Inc.) |
+| 12:00–13:30     | Lunch |
+| 13:30–17:30     | Interest Group Hackathon |
+| 17:30–18:00     | Interest Group Reports |
+| 18:00–20:00     | Dinner |
+
+---
+
+## Thursday
+| Time            | Activity |
+|-----------------|----------|
+| 07:00–09:00     | Breakfast |
+| 09:00–09:30     | Plenum (Sam) |
+| 09:30–12:00     | Topic Presentations & Discussion (TBD) |
+| 12:00–13:30     | Lunch |
+| 13:30–17:00     | Interest Group Hackathon |
+| 17:00–18:00     | Closing Plenum |
+| 18:00–20:00     | Dinner |
+
+---
+
+## Friday
+| Time            | Activity |
+|-----------------|----------|
+| 07:00–09:00     | Breakfast |
+| —               | Social Event (TBD) |
+
+
 ### Welcome and Introductions:
 
 ### Lightning talks:
