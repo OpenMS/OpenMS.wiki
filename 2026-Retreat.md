@@ -30,7 +30,10 @@ issue hunting on the OpenMS web site and the OpenMS and pyOpenMS readthedocs sit
 | 07:00–09:00     | Breakfast |
 | 09:00–09:30     | Plenum (Sam) |
 | 09:30–10:00     | Major Core Developments & and where we need help (Timo) |
-| 10:00–12:00     | Topic Presentations & Discussion (TBD) |
+| 10:00–10:30     | Developments in webapps (Tom) |
+| 10:30-11:00     | FullSeeOmics |
+| 11:00-11:30     | Wasserstein based stuff (Michal) |
+| 11:30-12:00     | Targeted Proteomics (Thanadol) |
 | 12:00–13:30     | Lunch |
 | 13:30–16:00     | Interest Group Meetings |
 | 16:00–18:00     | Online: Strategic Directions for the Project |
